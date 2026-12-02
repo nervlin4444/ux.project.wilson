@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilson Project Charter — 星球架构图</title>
+<meta name="description" content="多代理交付架构：主管层、团队层、Subagent 流水线。以漩涡星球呈现每个节点之间的关系。">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 45%,#0b1424 0%,#070d18 45%,#04070e 100%);
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    color:#e6eefc;-webkit-font-smoothing:antialiased}
+  #galaxy{position:fixed;inset:0;display:block;touch-action:manipulation}
+
+  /* ── 頂部標題 ── */
+  .hud-top{position:fixed;top:0;left:0;right:0;padding:22px 28px 0;pointer-events:none;z-index:5}
+  .hud-top h1{margin:0;font-size:19px;font-weight:650;letter-spacing:.06em;
+    background:linear-gradient(90deg,#dceaff,#8fb8ff);-webkit-background-clip:text;
+    background-clip:text;color:transparent}
+  .hud-top p{margin:5px 0 0;font-size:12.5px;color:#7f93b5;letter-spacing:.02em}
+
+  /* ── 右下說明 ── */
+  .hud-legend{position:fixed;right:26px;bottom:24px;z-index:5;pointer-events:none;
+    font-size:11.5px;line-height:1.9;color:#8095b8;text-align:right}
+  .hud-legend b{color:#b9cde8;font-weight:600}
+  .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:6px;vertical-align:middle}
+
+  /* ── 左下入口 ── */
+  .hud-links{position:fixed;left:26px;bottom:24px;z-index:5;display:flex;gap:14px;font-size:12.5px}
+  .hud-links a{color:#8fb8ff;text-decoration:none;border-bottom:1px solid rgba(143,184,255,.28);
+    padding-bottom:2px;transition:.2s}
+  .hud-links a:hover{color:#cfe2ff;border-color:#cfe2ff}
+
+  /* ── 節點資料卡 ── */
+  .card{position:fixed;right:26px;top:86px;width:290px;z-index:6;
+    background:rgba(12,20,34,.82);backdrop-filter:blur(14px);
+    border:1px solid rgba(110,150,220,.26);border-radius:14px;padding:16px 18px 18px;
+    opacity:0;transform:translateY(-6px);transition:opacity .18s,transform .18s;
+    pointer-events:none;box-shadow:0 18px 48px rgba(0,0,0,.5)}
+  .card.show{opacity:1;transform:translateY(0);pointer-events:auto}
+  .card .tag{font-size:10.5px;letter-spacing:.14em;color:#6f87ad;text-transform:uppercase}
+  .card h2{margin:6px 0 2px;font-size:17px;font-weight:650;color:#eef4ff}
+  .card .sub{font-size:12px;color:#8fa4c4;margin-bottom:10px}
+  .card dl{margin:0;font-size:12.5px;line-height:1.75}
+  .card dt{color:#6f87ad;font-size:11px;letter-spacing:.05em;margin-top:8px}
+  .card dd{margin:1px 0 0;color:#c7d6ec}
+  .card a{display:inline-block;margin-top:12px;font-size:12px;color:#8fb8ff;
+    text-decoration:none;border-bottom:1px solid rgba(143,184,255,.3)}
+
+  @media (max-width:820px){
+    .hud-top{padding:16px 18px 0}.hud-top h1{font-size:16px}.hud-top p{font-size:11px}
+    .hud-legend{display:none}
+    .card{right:12px;left:12px;width:auto;top:auto;bottom:64px}
+    .hud-links{left:16px;font-size:11.5px}
+  }
+</style>
+</head>
+<body>
+<canvas id="galaxy"></canvas>
+
+<div class="hud-top">
+  <h1>Wilson Project Charter</h1>
+  <p>多代理交付架構 — 把滑鼠移近任何星球，看它與誰相連</p>
+</div>
+
+<div class="card" id="card">
+  <div class="tag" id="c-tag"></div>
+  <h2 id="c-name"></h2>
+  <div class="sub" id="c-sub"></div>
+  <dl id="c-body"></dl>
+  <a id="c-link" href="#">查看章程章節 →</a>
+</div>
+
+<div class="hud-legend">
+  <div><b>核心</b><span class="dot" style="background:#ffe9a8"></span></div>
+  <div><b>主管層</b> P·C·G·E·A<span class="dot" style="background:#7dd3fc"></span></div>
+  <div><b>團隊層</b> 九隊<span class="dot" style="background:#9aa8c4"></span></div>
+  <div><b>Subagent</b> 由團隊自管<span class="dot" style="background:#4d5f7d"></span></div>
+</div>
+
+<div class="hud-links">
+  <a href="CHARTER.html">完整章程</a>
+  <a href="https://github.com/nervlin4444/ux.project.wilson" target="_blank" rel="noopener">原始碼</a>
+</div>
+
+<script>
+/* ═══════════════════════════════════════════════════════════════════
+   漩渦星球架構圖
+   ───────────────────────────────────────────────────────────────────
+   為何用星球而不純文字：
+     架構的本質是「關係」—— 誰對誰負責、誰在誰的下游。純文字要靠讀者
+     自己重建這張圖；星球圖把關係直接畫出來，滑鼠靠近就亮起整條鏈。
+
+   如何避免誤讀：
+     ① 軌道半徑即層級（越外層越接近執行），不靠顏色單獨表達；
+     ② 關係線只在 hover 該節點時全亮，其餘時間保持極淡 → 不會變成
+        一團亂線；
+     ③ 每個節點都可點擊跳到章程對應章節，圖與文互為索引。
+
+   怎樣補救（若顯示異常）：
+     純 HTML/CSS 的 fallback 連結常駐左下角，即使 canvas 失敗仍可讀章程。
+   ═══════════════════════════════════════════════════════════════════ */
+(function () {
+  'use strict';
+
+  var canvas = document.getElementById('galaxy');
+  var ctx = canvas.getContext('2d');
+  var DPR = Math.min(window.devicePixelRatio || 1, 2);
+
+  var W = 0, H = 0, CX = 0, CY = 0, SCALE = 1;
+  var mouse = { x: -9999, y: -9999, active: false };
+  var lastMove = 0;
+  var hoverNode = null;
+  var pinnedNode = null;   // 觸控點選後固定
+
+  /* ── 架構資料（單一真源，畫面與資料卡共用）─────────────────────── */
+  var SUPERVISORS = [
+    { id:'P', name:'規劃',   role:'需求 → 測試用例', color:'#7dd3fc',
+      chain:'上游輸入', out:'交付給 C', anchor:'#2-五个主管的分工',
+      detail:'讀上游交付內容，產出需求條目、測試用例、第一階段可執行清單。' },
+    { id:'C', name:'檢查',   role:'逐條預期結果', color:'#a78bfa',
+      chain:'接 P', out:'交付給 G', anchor:'#2-五个主管的分工',
+      detail:'把每條需求落成可驗證的預期結果；模擬器優化與自測。' },
+    { id:'G', name:'生成',   role:'實作與遷移', color:'#fbbf24',
+      chain:'接 C', out:'交付給 E', anchor:'#2-五个主管的分工',
+      detail:'模擬器全套優化、Java／C# 源碼遷移、預期結果逐列邊界落實。' },
+    { id:'E', name:'評估',   role:'數據與驗收', color:'#34d399',
+      chain:'接 G', out:'交付給 A', anchor:'#2-五个主管的分工',
+      detail:'數據準備、SQL 核對、測試執行與反覆修正、缺陷報告填寫。' },
+    { id:'A', name:'審計',   role:'上傳與回覆', color:'#f472b6',
+      chain:'接 E', out:'交付給專案方', anchor:'#2-五个主管的分工',
+      detail:'工單上傳、退件回覆、版本仲裁。有獨立的版本控制程序，不跟 P→C→G→E 鏈。' }
+  ];
+
+  var TEAMS = [
+    { id:'wecom',      name:'wecom',      chain:'①⑥', note:'監視上游新包、合併、上傳下游閉環' },
+    { id:'testkit',    name:'testkit',    chain:'②④⑤', note:'三級並行開工、雙閘評估、兩份報表' },
+    { id:'simulator',  name:'simulator',  chain:'③', note:'出第二階段缺陷報告（按接口選對格式）' },
+    { id:'generator',  name:'generator',  chain:'④b', note:'收工單修到 100% 真打通過' },
+    { id:'reporter',   name:'reporter',   chain:'⑦', note:'定時轉 SIT 與缺陷常設循環' },
+    { id:'uxjira',     name:'uxjira',     chain:'A 線', note:'工單內容交付與退件回覆' },
+    { id:'database',   name:'database',   chain:'A 線', note:'資料庫欄位與值域核對' },
+    { id:'source',     name:'source',     chain:'A 線', note:'源碼定位與行號追溯' },
+    { id:'backend',    name:'backend',    chain:'A 線', note:'接口契約與服務端行為' }
+  ];
+
+  var nodes = [];      // 全部可互動節點
+  var stars = [];      // 背景星塵
+  var swirl = [];      // 漩渦臂粒子
+  var nodeByKey = {};
+
+  /* ── 尺寸與節點佈局 ──────────────────────────────────────────────── */
+  function layout() {
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = W * DPR;
+    canvas.height = H * DPR;
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+
+    CX = W * 0.5;
+    CY = H * 0.5;
+    // 以短邊決定尺度，確保小螢幕不會擠爆
+    SCALE = Math.min(W, H) / 900;
+    SCALE = Math.max(0.52, Math.min(SCALE, 1.5));
+
+    buildNodes();
+    buildStars();
+    buildSwirl();
+  }
+
+  function buildNodes() {
+    nodes = [];
+    nodeByKey = {};
+
+    // 核心
+    var core = {
+      key:'core', kind:'core', label:'Wilson Project', sub:'業主 · 最終裁決',
+      r:26 * SCALE, orbit:0, angle:0, speed:0,
+      color:'#ffe9a8', tag:'L0  核心',
+      body:[['角色','專案方（Project Owner）'],['權責','最終裁決 · 對外承諾 · 授權邊界']],
+      anchor:'#1-系统全景'
+    };
+    nodes.push(core); nodeByKey.core = core;
+
+    // 主管層（內環，順時針）
+    var R1 = 132 * SCALE;
+    SUPERVISORS.forEach(function (s, i) {
+      var n = {
+        key:'sup-' + s.id, kind:'sup', label:s.id + '  ' + s.name, sub:s.role,
+        r:15 * SCALE, orbit:R1, angle:-Math.PI / 2 + i * (Math.PI * 2 / SUPERVISORS.length),
+        speed:0.000055, color:s.color, tag:'L1  主管',
+        body:[['能力', s.role],['鏈位', s.chain + ' → ' + s.out],['說明', s.detail]],
+        anchor:s.anchor, src:s
+      };
+      nodes.push(n); nodeByKey[n.key] = n;
+    });
+
+    // 團隊層（中環，逆時針慢轉）
+    var R2 = 236 * SCALE;
+    TEAMS.forEach(function (t, i) {
+      var n = {
+        key:'team-' + t.id, kind:'team', label:t.name, sub:'鏈位 ' + t.chain,
+        r:8.5 * SCALE, orbit:R2, angle:Math.PI / 2 - i * (Math.PI * 2 / TEAMS.length),
+        speed:-0.000032, color:'#9aa8c4', tag:'L2  團隊',
+        body:[['鏈位', t.chain],['職能', t.note]],
+        anchor:'#3-团队层七段链位', src:t
+      };
+      nodes.push(n); nodeByKey[n.key] = n;
+    });
+
+    // Subagent 外環（只做示意，不可互動 —— 由團隊自行建立與回收）
+    var R3 = 330 * SCALE;
+    for (var i = 0; i < 18; i++) {
+      nodes.push({
+        key:'sub-' + i, kind:'sub', label:'subagent', sub:'由團隊自管',
+        r:2.6 * SCALE, orbit:R3 + (i % 3) * 14 * SCALE,
+        angle:i * (Math.PI * 2 / 18), speed:-0.000018,
+        color:'#4d5f7d', tag:'L3  Subagent',
+        body:[['生命週期','由團隊自行建立與回收'],['能力','同團隊的 subagent 能力一致'],
+              ['原則','主管不介入，避免變成瓶頸']],
+        anchor:'#1-系统全景'
+      });
+    }
+  }
+
+  function buildStars() {
+    stars = [];
+    var count = Math.max(70, Math.min(260, Math.round((W * H) / 7200)));
+    for (var i = 0; i < count; i++) stars.push({ x:Math.random()*W, y:Math.random()*H, r:0.4+Math.random()*1.4, a:0.3+Math.random()*0.55, ph:Math.random()*6.28, sp:0.4+Math.random()*1.5, vx:(Math.random()-0.5)*0.12, vy:(Math.random()-0.5)*0.12 });
+  }
+
+  function buildSwirl() {
+    swirl = [];
+    var n = 150;
+    for (var i = 0; i < n; i++) {
+      swirl.push({ arm:i % 3, base:(i / n) * 1.0, r:0.06 + Math.random()*0.94, w:0.35 + Math.random()*0.5 });
+    }
+  }
+
+  /* ── 位置計算 ────────────────────────────────────────────────────── */
+  function pos(node, t) {
+    var a = node.angle + t * node.speed;
+    // 軌道做輕微橢圓 + 傾斜，產生 3D 盤面感
+    var x = CX + Math.cos(a) * node.orbit;
+    var y = CY + Math.sin(a) * node.orbit * 0.52;
+    return { x:x, y:y, a:a };
+  }
+
+  function hitTest(mx, my, t) {
+    var best = null, bestD = 1e9;
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      if (n.kind === 'sub') continue;
+      var p = pos(n, t);
+      var d = Math.hypot(p.x - mx, p.y - my);
+      var pad = Math.max(14, n.r + 12);
+      if (d < pad && d < bestD) { best = n; bestD = d; }
+    }
+    return best;
+  }
+
+  /* ── 關係：誰連誰 ────────────────────────────────────────────────── */
+  function relatedKeys(node) {
+    var out = {};
+    if (!node) return out;
+    out[node.key] = 2;
+    if (node.kind === 'core') {
+      SUPERVISORS.forEach(function (s) { out['sup-' + s.id] = 1; });
+      return out;
+    }
+    if (node.kind === 'sup') {
+      out.core = 1;
+      // 主鏈：P→C→G→E→A
+      var idx = SUPERVISORS.findIndex(function (s) { return s.id === node.src.id; });
+      if (idx > 0) out['sup-' + SUPERVISORS[idx-1].id] = 1;
+      if (idx < SUPERVISORS.length - 1) out['sup-' + SUPERVISORS[idx+1].id] = 1;
+      // 該主管管哪幾隊（用鏈位關鍵字配對）
+      var keyMap = { 'P':['wecom','testkit'], 'C':['simulator','testkit'],
+                     'G':['generator','simulator'], 'E':['testkit','database'],
+                     'A':['uxjira','source','backend','reporter'] };
+      (keyMap[node.src.id] || []).forEach(function (k) { out['team-' + k] = 1; });
+      return out;
+    }
+    if (node.kind === 'team') {
+      out.core = 0;
+      var map2 = { 'wecom':['P','A'], 'testkit':['P','C','E'], 'simulator':['C','G'],
+                   'generator':['G'], 'reporter':['A'], 'uxjira':['A'],
+                   'database':['E'], 'source':['A'], 'backend':['A'] };
+      (map2[node.src.id] || ['A']).forEach(function (id) { out['sup-' + id] = 1; });
+      return out;
+    }
+    return out;
+  }
+
+  /* ── 繪製 ────────────────────────────────────────────────────────── */
+  function drawFrame(t) {
+    ctx.clearRect(0, 0, W, H);
+
+    var now = performance.now();
+    var mActive = mouse.active && (now - lastMove) < 2200;
+    var focus = pinnedNode || (mActive ? hitTest(mouse.x, mouse.y, t) : null);
+    if (focus !== hoverNode) { hoverNode = focus; updateCard(focus); }
+    var rel = relatedKeys(focus);
+
+    // 1) 背景星塵 + 滑鼠輝光（沿用原 demo 觀感）
+    for (var i = 0; i < stars.length; i++) {
+      var s = stars[i];
+      s.x += s.vx; s.y += s.vy;
+      if (s.x < -8) s.x = W + 8; else if (s.x > W + 8) s.x = -8;
+      if (s.y < -8) s.y = H + 8; else if (s.y > H + 8) s.y = -8;
+      var a = s.a * (0.6 + 0.4 * Math.sin(s.ph + t * 0.0012 * s.sp));
+      var glow = 0;
+      if (mActive) {
+        var dm = Math.hypot(s.x - mouse.x, s.y - mouse.y);
+        if (dm < 120) glow = 1 - dm / 120;
+      }
+      if (glow > 0.05) {
+        ctx.shadowColor = 'rgba(190,215,255,' + (0.8 * glow) + ')';
+        ctx.shadowBlur = 14 * glow;
+      } else { ctx.shadowBlur = 0; }
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r + glow * 1.1, 0, 6.2832);
+      ctx.fillStyle = 'rgba(210,228,255,' + Math.min(1, a + glow * 0.5) + ')';
+      ctx.fill();
+    }
+    ctx.shadowBlur = 0;
+
+    // 2) 漩渦臂（三個螺旋，緩慢旋轉 —— 「漩渦」的視覺來源）
+    var swirlR = Math.max(W, H) * 0.62;
+    for (var k = 0; k < swirl.length; k++) {
+      var p = swirl[k];
+      var ang = (t * 0.00008 * p.w) + p.base * 5.2 + p.arm * 2.0944;
+      var rad = swirlR * p.r;
+      var sx = CX + Math.cos(ang) * rad;
+      var sy = CY + Math.sin(ang) * rad * 0.52;
+      var alpha = 0.045 + 0.075 * (1 - p.r);
+      ctx.beginPath();
+      ctx.arc(sx, sy, 0.9 + (1 - p.r) * 1.3, 0, 6.2832);
+      ctx.fillStyle = 'rgba(120,160,235,' + alpha + ')';
+      ctx.fill();
+    }
+
+    // 3) 三條軌道（極淡）
+    [132, 236, 330].forEach(function (base, idx) {
+      var R = base * SCALE;
+      ctx.beginPath();
+      ctx.ellipse(CX, CY, R, R * 0.52, 0, 0, 6.2832);
+      ctx.strokeStyle = 'rgba(110,150,220,' + (idx === 0 ? 0.14 : idx === 1 ? 0.10 : 0.06) + ')';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    });
+
+    // 4) 關係線
+    //    4a 主鏈 P→C→G→E→A（永遠淡淡顯示，因為它是主幹）
+    var ring = SUPERVISORS.map(function (s) { return pos(nodeByKey['sup-' + s.id], t); });
+    for (var q = 0; q < ring.length - 1; q++) {
+      var hot = focus && focus.kind === 'sup' &&
+                (rel['sup-' + SUPERVISORS[q].id] && rel['sup-' + SUPERVISORS[q+1].id]);
+      ctx.beginPath();
+      ctx.moveTo(ring[q].x, ring[q].y);
+      ctx.lineTo(ring[q+1].x, ring[q+1].y);
+      ctx.strokeStyle = hot ? 'rgba(200,225,255,.55)' : 'rgba(120,165,235,.13)';
+      ctx.lineWidth = hot ? 1.6 : 1;
+      ctx.stroke();
+    }
+    //    4b 中心 → 各主管
+    var coreP = pos(nodeByKey.core, t);
+    SUPERVISORS.forEach(function (s) {
+      var p = pos(nodeByKey['sup-' + s.id], t);
+      var on = focus && (rel['sup-' + s.id] || focus.kind === 'core');
+      ctx.beginPath();
+      ctx.moveTo(coreP.x, coreP.y);
+      ctx.lineTo(p.x, p.y);
+      ctx.strokeStyle = on ? 'rgba(255,233,168,.42)' : 'rgba(150,180,230,.07)';
+      ctx.lineWidth = on ? 1.3 : 0.8;
+      ctx.stroke();
+    });
+    //    4c 主管 → 團隊（只在 focus 時亮，避免一團亂線）
+    if (focus) {
+      for (var nk in rel) {
+        var fn = nodeByKey[nk];
+        if (!fn) continue;
+        var fp = pos(fn, t);
+        for (var mk in rel) {
+          if (mk <= nk) continue;
+          var tn = nodeByKey[mk];
+          if (!tn) continue;
+          var both = (fn.kind === 'team' && tn.kind === 'sup') || (fn.kind === 'sup' && tn.kind === 'team');
+          if (!both) continue;
+          var tp = pos(tn, t);
+          ctx.beginPath();
+          ctx.moveTo(fp.x, fp.y);
+          ctx.lineTo(tp.x, tp.y);
+          ctx.strokeStyle = 'rgba(150,200,255,.30)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+      }
+    }
+
+    // 5) 節點
+    for (var j = 0; j < nodes.length; j++) {
+      var n = nodes[j];
+      var np = pos(n, t);
+      var isFocus = focus && focus.key === n.key;
+      var inRel = rel[n.key];
+
+      if (n.kind === 'core') {
+        // 核心：脈動光暈
+        var pulse = 1 + 0.07 * Math.sin(t * 0.0016);
+        var g = ctx.createRadialGradient(np.x, np.y, 0, np.x, np.y, n.r * 3.1 * pulse);
+        g.addColorStop(0, 'rgba(255,240,190,.95)');
+        g.addColorStop(0.35, 'rgba(255,215,130,.28)');
+        g.addColorStop(1, 'rgba(255,200,90,0)');
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, n.r * 3.1 * pulse, 0, 6.2832);
+        ctx.fillStyle = g; ctx.fill();
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, n.r * 0.52, 0, 6.2832);
+        ctx.fillStyle = '#fff6dc'; ctx.fill();
+      } else if (n.kind === 'sub') {
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, n.r, 0, 6.2832);
+        ctx.fillStyle = inRel ? 'rgba(140,175,230,.7)' : 'rgba(90,110,140,.42)';
+        ctx.fill();
+      } else {
+        var rr = n.r * (isFocus ? 1.3 : 1);
+        if (isFocus || inRel) {
+          ctx.shadowColor = n.color;
+          ctx.shadowBlur = isFocus ? 26 : 12;
+        }
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, rr, 0, 6.2832);
+        ctx.fillStyle = n.color;
+        ctx.globalAlpha = (isFocus || inRel) ? 1 : (focus ? 0.35 : 0.86);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.shadowBlur = 0;
+
+        // 主管加一圈光環
+        if (n.kind === 'sup') {
+          ctx.beginPath();
+          ctx.arc(np.x, np.y, rr + 6, 0, 6.2832);
+          ctx.strokeStyle = n.color.replace(')', ',0.34)').replace('rgb', 'rgba');
+          ctx.globalAlpha = (isFocus || inRel) ? 0.75 : (focus ? 0.15 : 0.34);
+          ctx.lineWidth = 1.1;
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      // 標籤：核心與主管常駐，團隊只在 focus/inRel 時顯示（減字）
+      var showLabel = n.kind === 'core' || n.kind === 'sup' || isFocus || inRel;
+      if (showLabel) {
+        var lx = np.x, ly = np.y + n.r + 17;
+        ctx.font = (n.kind === 'core' ? '600 14px' : n.kind === 'sup' ? '600 12.5px' : '11.5px') +
+                   ' system-ui,-apple-system,sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        var lab = n.label;
+        ctx.fillStyle = (n.kind === 'core') ? 'rgba(255,244,215,.95)'
+                       : (isFocus || inRel) ? 'rgba(238,246,255,.95)'
+                       : 'rgba(190,210,235,.6)';
+        ctx.fillText(lab, lx, ly);
+      }
+    }
+
+    // 6) 滑鼠與近節點連線（原 demo 手法，但只連節點 —— 保持資訊性）
+    if (mActive && focus) {
+      var fp2 = pos(focus, t);
+      ctx.beginPath();
+      ctx.moveTo(fp2.x, fp2.y);
+      ctx.lineTo(mouse.x, mouse.y);
+      ctx.strokeStyle = 'rgba(180,210,255,.18)';
+      ctx.lineWidth = 0.8;
+      ctx.stroke();
+    }
+
+    requestAnimationFrame(drawFrame);
+  }
+
+  /* ── 資料卡 ──────────────────────────────────────────────────────── */
+  function updateCard(node) {
+    var el = document.getElementById('card');
+    if (!node) { el.classList.remove('show'); return; }
+    document.getElementById('c-tag').textContent = node.tag;
+    document.getElementById('c-name').textContent = node.label;
+    document.getElementById('c-sub').textContent = node.sub || '';
+    var dl = document.getElementById('c-body');
+    dl.innerHTML = '';
+    (node.body || []).forEach(function (row) {
+      var dt = document.createElement('dt'); dt.textContent = row[0];
+      var dd = document.createElement('dd'); dd.textContent = row[1];
+      dl.appendChild(dt); dl.appendChild(dd);
+    });
+    var link = document.getElementById('c-link');
+    link.href = 'CHARTER.html' + (node.anchor || '');
+    el.classList.add('show');
+  }
+
+  /* ── 事件 ────────────────────────────────────────────────────────── */
+  window.addEventListener('resize', layout);
+
+  window.addEventListener('mousemove', function (e) {
+    mouse.x = e.clientX; mouse.y = e.clientY;
+    mouse.active = true; lastMove = performance.now();
+  });
+  window.addEventListener('mouseleave', function () { mouse.active = false; });
+
+  window.addEventListener('click', function (e) {
+    // 點在卡片或連結上就不處理
+    if (e.target.closest('.card') || e.target.closest('.hud-links')) return;
+    var t = performance.now();
+    var n = hitTest(e.clientX, e.clientY, t);
+    pinnedNode = (n && pinnedNode && pinnedNode.key === n.key) ? null : n;
+    updateCard(pinnedNode);
+    if (n && !pinnedNode) updateCard(null);
+  });
+
+  // 觸控
+  window.addEventListener('touchstart', function (e) {
+    if (e.target.closest('.card') || e.target.closest('.hud-links')) return;
+    var t0 = e.touches[0];
+    var t = performance.now();
+    var n = hitTest(t0.clientX, t0.clientY, t);
+    pinnedNode = (n && pinnedNode && pinnedNode.key === n.key) ? null : n;
+    updateCard(pinnedNode);
+  }, { passive: true });
+
+  /* ── 啟動 ────────────────────────────────────────────────────────── */
+  layout();
+  requestAnimationFrame(drawFrame);
+})();
+</script>
+</body>
+</html>
