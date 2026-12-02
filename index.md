@@ -1,9 +1,12 @@
 ---
 layout: default
-title: Wilson Project Charter
+title: Wilson Project Charter — 文字版導覽
+permalink: /planet-text/
 ---
 
 # Wilson Project Charter
+
+> 星球視圖看這裡：[首頁 →](/)　（文字版為無障礙備份）
 
 多代理交付架構：**主管層 — 團隊層 — Subagent 流水線**
 
