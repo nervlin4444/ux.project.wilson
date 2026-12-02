@@ -26,12 +26,6 @@
   .hud-legend b{color:#b9cde8;font-weight:600}
   .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:6px;vertical-align:middle}
 
-  /* ── 左下入口 ── */
-  .hud-links{position:fixed;left:26px;bottom:24px;z-index:5;display:flex;gap:14px;font-size:12.5px}
-  .hud-links a{color:#8fb8ff;text-decoration:none;border-bottom:1px solid rgba(143,184,255,.28);
-    padding-bottom:2px;transition:.2s}
-  .hud-links a:hover{color:#cfe2ff;border-color:#cfe2ff}
-
   /* ── 節點資料卡 ── */
   .card{position:fixed;right:26px;top:86px;width:290px;z-index:6;
     background:rgba(12,20,34,.82);backdrop-filter:blur(14px);
@@ -52,7 +46,6 @@
     .hud-top{padding:16px 18px 0}.hud-top h1{font-size:16px}.hud-top p{font-size:11px}
     .hud-legend{display:none}
     .card{right:12px;left:12px;width:auto;top:auto;bottom:64px}
-    .hud-links{left:16px;font-size:11.5px}
   }
 </style>
 </head>
@@ -61,7 +54,6 @@
 
 <div class="hud-top">
   <h1>Wilson Project Charter</h1>
-  <p>多代理交付架構 — 把滑鼠移近任何星球，看它與誰相連</p>
 </div>
 
 <div class="card" id="card">
@@ -77,11 +69,6 @@
   <div><b>主管層</b> P·C·G·E·A<span class="dot" style="background:#7dd3fc"></span></div>
   <div><b>團隊層</b> 九隊<span class="dot" style="background:#9aa8c4"></span></div>
   <div><b>Subagent</b> 由團隊自管<span class="dot" style="background:#4d5f7d"></span></div>
-</div>
-
-<div class="hud-links">
-  <a href="CHARTER.html">完整章程</a>
-  <a href="https://github.com/nervlin4444/ux.project.wilson" target="_blank" rel="noopener">原始碼</a>
 </div>
 
 <script>
@@ -114,6 +101,16 @@
   var TILT = 0.62;          // 軌道橢圓比：0.52 太扁，令垂直方向浪費
   var hoverNode = null;
   var pinnedNode = null;   // 觸控點選後固定
+
+  /* ── 中央標誌：OpenRouter 官方圖示（48×48 內嵌，零外部依賴）─────────
+     為何內嵌而不外鏈：外鏈依賴對方伺服器可用性與 CORS，且公開頁不應在
+     使用者不知情下向其第三方伺服器發請求。內嵌 base64 後完全離線自足。
+     圖示為白色圖形＋鏤空中心，背景透明 —— 正好與深色星空融合。 */
+  var LOGO_SRC = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABFUlEQVR42u3YMQrCQBAF0AWxtEljKTa2nkGE4G28gSdJJ9gJgVzATmz0EkIQC7GwHiMkjSSwzs5sHPgfpgtJ3hJ2Z+KIyFkuBwAAAAAAAAAAGAakVZ1JLmV9T3XAi/Qz1wDsKW7WkoC+MpEA9J0gwMXjAZ9rsqpyJcCYC0i4K1ODpJJzAV05eH56IyHAkwMYMFf+uyYCgBsHUAi8fFNlICDjANpyDTi1o+9CbUmtA4Y9AJxlwEwasIoICO5Gu9pdTcBGch6Q3Ebvkqse+yCbanw6oa3E0fMBicbOE6uZ22rt/b+20z4zb9NOF7HmAEsDjfmRkkhwqN/9G4J7KD2sA5paVHWK8PJL/FoEAAAAAAAAAAAU6g3m8Fd+r63+0wAAAABJRU5ErkJggg==';
+  var logoImg = new Image();
+  var logoReady = false;
+  logoImg.onload = function () { logoReady = true; };
+  logoImg.src = LOGO_SRC;
 
   /* ── 架構資料（單一真源，畫面與資料卡共用）─────────────────────── */
   var SUPERVISORS = [
@@ -180,7 +177,7 @@
 
     // 核心
     var core = {
-      key:'core', kind:'core', label:'Wilson Project', sub:'業主 · 最終裁決',
+      key:'core', kind:'core', label:'Project Charter', sub:'多代理交付架構',
       r:26 * SCALE, orbit:0, angle:0, speed:0,
       color:'#ffe9a8', tag:'L0  核心',
       body:[['角色','專案方（Project Owner）'],['權責','最終裁決 · 對外承諾 · 授權邊界']],
@@ -413,17 +410,26 @@
 
       if (n.kind === 'core') {
         // 核心：脈動光暈
-        var pulse = 1 + 0.07 * Math.sin(t * 0.0016);
-        var g = ctx.createRadialGradient(np.x, np.y, 0, np.x, np.y, n.r * 3.1 * pulse);
-        g.addColorStop(0, 'rgba(255,240,190,.95)');
-        g.addColorStop(0.35, 'rgba(255,215,130,.28)');
-        g.addColorStop(1, 'rgba(255,200,90,0)');
+        var pulse = 1 + 0.06 * Math.sin(t * 0.0016);
+        var g = ctx.createRadialGradient(np.x, np.y, 0, np.x, np.y, n.r * 3.2 * pulse);
+        g.addColorStop(0, 'rgba(210,228,255,.26)');
+        g.addColorStop(0.32, 'rgba(140,180,250,.15)');
+        g.addColorStop(1, 'rgba(120,160,235,0)');
         ctx.beginPath();
-        ctx.arc(np.x, np.y, n.r * 3.1 * pulse, 0, 6.2832);
+        ctx.arc(np.x, np.y, n.r * 3.2 * pulse, 0, 6.2832);
         ctx.fillStyle = g; ctx.fill();
-        ctx.beginPath();
-        ctx.arc(np.x, np.y, n.r * 0.52, 0, 6.2832);
-        ctx.fillStyle = '#fff6dc'; ctx.fill();
+
+        var ls = n.r * 1.95;   // 標誌繪製尺寸
+        if (logoReady) {
+          ctx.drawImage(logoImg, np.x - ls / 2, np.y - ls / 2, ls, ls);
+        } else {
+          // 圖未解碼完成時的等價佔位（同尺寸白環，不會閃出空洞）
+          ctx.beginPath();
+          ctx.arc(np.x, np.y, ls * 0.34, 0, 6.2832);
+          ctx.strokeStyle = 'rgba(255,255,255,.9)';
+          ctx.lineWidth = ls * 0.18;
+          ctx.stroke();
+        }
       } else if (n.kind === 'sub') {
         ctx.beginPath();
         ctx.arc(np.x, np.y, n.r, 0, 6.2832);
@@ -459,7 +465,7 @@
       // 但用低透明度，避免搶過主管層的視覺層級。
       var showLabel = n.kind === 'core' || n.kind === 'sup' || n.kind === 'team' || isFocus || inRel;
       if (showLabel) {
-        var lx = np.x, ly = np.y + n.r + 17;
+        var lx = np.x, ly = np.y + (n.kind === 'core' ? n.r * 1.35 : n.r) + 17;
         ctx.font = (n.kind === 'core' ? '600 14px' : n.kind === 'sup' ? '600 12.5px' : '11.5px') +
                    ' system-ui,-apple-system,sans-serif';
         ctx.textAlign = 'center';
@@ -517,7 +523,7 @@
 
   window.addEventListener('click', function (e) {
     // 點在卡片或連結上就不處理
-    if (e.target.closest('.card') || e.target.closest('.hud-links')) return;
+    if (e.target.closest('.card')) return;
     var t = performance.now();
     var n = hitTest(e.clientX, e.clientY, t);
     pinnedNode = (n && pinnedNode && pinnedNode.key === n.key) ? null : n;
@@ -527,7 +533,7 @@
 
   // 觸控
   window.addEventListener('touchstart', function (e) {
-    if (e.target.closest('.card') || e.target.closest('.hud-links')) return;
+    if (e.target.closest('.card')) return;
     var t0 = e.touches[0];
     var t = performance.now();
     var n = hitTest(t0.clientX, t0.clientY, t);
