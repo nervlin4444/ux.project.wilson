@@ -1,30 +1,45 @@
 # ux.project.wilson
 
-Wilson POS 專案的 UX 相關交付存放庫。
+Wilson POS 專案的交付架構與協作章程。
 
-## 用途
+## 本庫內容
 
-集中存放 Wilson POS 系統在 UX 層面的交付物，包括介面規格、內容簽收文件、測試證據與驗收記錄。
-
-## 目錄約定
-
-| 目錄 | 內容 |
+| 檔案 | 內容 |
 |---|---|
-| `specs/` | 介面規格與需求條文 |
-| `signoff/` | 內容簽收文件（需求／測試案例／預期結果／程式實作／其他） |
-| `evidence/` | 測試證據、實測記錄、截圖 |
-| `reports/` | 階段性報告與對照表 |
+| [`CHARTER.md`](CHARTER.md) | **Wilson Project Charter** — 多代理交付架構：主管層、團隊層、Subagent 流水線 |
+| `_config.yml` | 靜態網站設定 |
 
-## 存取方式
+即時閱讀：<https://nervlin4444.github.io/ux.project.wilson/>
 
-本庫為 private。讀寫一律經 `github-io-editor` 技能（底層使用 `github-restful-api-connector`），憑證由 Gravitee 提供，不落地。
+## 這份章程講什麼
 
-```bash
-python <skills>/github-io-editor/scripts/doc_github.py --ls --repo nervlin4444/ux.project.wilson
-python <skills>/github-io-editor/scripts/doc_github.py --cat --repo nervlin4444/ux.project.wilson --path README.md
-```
+一個企業系統交付（POS／SAP／電商接口）需要同時處理需求澄清、測試案例、預期結果、程式實作、資料驗證、工單回覆與版本發佈。這些工作不能串行 —— 串行會令每一步都成為整鏈瓶頸；但並行又會帶來「同一份內容被兩個代理同時改」「下游用了上游舊版」「沒人知道卡在哪裡」三個新問題。
 
-## 維護
+章程記錄的是這三個問題的機制化解法：
 
-- 本檔由 `github-io-editor` 建立與更新。
-- 不提供刪除操作；如需下架內容，改為替換成說明字串並在 commit 訊息寫明原因。
+- **分層** — 主管層（五個能力分工）／團隊層（領域）／Subagent（工序）
+- **錯時** — 60 分鐘節拍、120 分鐘窗口、搬運先於測試
+- **機械閘** — 八道出廠閘、七類上載前檢查、寫入後必回讀
+
+## 章節導覽
+
+| 節 | 主題 |
+|---|---|
+| §1 | 系統全景（五層架構） |
+| §2 | 五個主管的分工（P／C／G／E／A） |
+| §3 | 團隊層：七段鏈位 |
+| §4 | Subagent 流水線：時間紀律 |
+| §5 | 並行與排隊（兩個不同的病） |
+| §6 | 平台能力差異與三級驅動 |
+| §7 | 交付閘：什麼條件下可以交付 |
+| §8 | 治理機制（工序帳／三指標／知識沉澱） |
+| §9–10 | 現況快照與已知缺口（如實列出） |
+| §11 | 術語表 |
+
+## 狀態
+
+公開草案，持續更新。內容只描述架構與方法，不含客戶資料、不含憑證。
+
+## 授權
+
+內部專案文件，對外僅供架構參考。
