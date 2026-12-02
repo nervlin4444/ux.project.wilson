@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wilson Project Charter — 星球架构图</title>
+<title>Wilson Project Charter</title>
 <meta name="description" content="多代理交付架构：主管层、团队层、Subagent 流水线。以漩涡星球呈现每个节点之间的关系。">
 <style>
   *{box-sizing:border-box}
@@ -61,14 +61,14 @@
   <h2 id="c-name"></h2>
   <div class="sub" id="c-sub"></div>
   <dl id="c-body"></dl>
-  <a id="c-link" href="#">查看章程章節 →</a>
+  <a id="c-link" href="#">View charter section →</a>
 </div>
 
 <div class="hud-legend">
-  <div><b>核心</b><span class="dot" style="background:#ffe9a8"></span></div>
-  <div><b>主管層</b> P·C·G·E·A<span class="dot" style="background:#7dd3fc"></span></div>
-  <div><b>團隊層</b> 九隊<span class="dot" style="background:#9aa8c4"></span></div>
-  <div><b>Subagent</b> 由團隊自管<span class="dot" style="background:#4d5f7d"></span></div>
+  <div><b>Core</b><span class="dot" style="background:#dce9ff"></span></div>
+  <div><b>Supervisors</b> 5<span class="dot" style="background:#7dd3fc"></span></div>
+  <div><b>Teams</b> 9<span class="dot" style="background:#9fb4d6"></span></div>
+  <div><b>Subagents</b> 47<span class="dot" style="background:#56708f"></span></div>
 </div>
 
 <script>
@@ -114,34 +114,58 @@
 
   /* ── 架構資料（單一真源，畫面與資料卡共用）─────────────────────── */
   var SUPERVISORS = [
-    { id:'P', name:'規劃',   role:'需求 → 測試用例', color:'#7dd3fc',
-      chain:'上游輸入', out:'交付給 C', anchor:'#2-五个主管的分工',
-      detail:'讀上游交付內容，產出需求條目、測試用例、第一階段可執行清單。' },
-    { id:'C', name:'檢查',   role:'逐條預期結果', color:'#a78bfa',
-      chain:'接 P', out:'交付給 G', anchor:'#2-五个主管的分工',
-      detail:'把每條需求落成可驗證的預期結果；模擬器優化與自測。' },
-    { id:'G', name:'生成',   role:'實作與遷移', color:'#fbbf24',
-      chain:'接 C', out:'交付給 E', anchor:'#2-五个主管的分工',
-      detail:'模擬器全套優化、Java／C# 源碼遷移、預期結果逐列邊界落實。' },
-    { id:'E', name:'評估',   role:'數據與驗收', color:'#34d399',
-      chain:'接 G', out:'交付給 A', anchor:'#2-五个主管的分工',
-      detail:'數據準備、SQL 核對、測試執行與反覆修正、缺陷報告填寫。' },
-    { id:'A', name:'審計',   role:'上傳與回覆', color:'#f472b6',
-      chain:'接 E', out:'交付給專案方', anchor:'#2-五个主管的分工',
-      detail:'工單上傳、退件回覆、版本仲裁。有獨立的版本控制程序，不跟 P→C→G→E 鏈。' }
+    { id:'P', name:'Planner',   role:'Requirements & test cases', color:'#7dd3fc',
+      chain:'upstream input', out:'delivers to Checker', anchor:'#2-五个主管的分工',
+      weight:11, detail:'Reads upstream deliverables and produces requirement items, test cases and the phase-1 executable list.' },
+    { id:'C', name:'Checker',   role:'Expected outcomes', color:'#a78bfa',
+      chain:'receives from Planner', out:'delivers to Generator', anchor:'#2-五个主管的分工',
+      weight:12, detail:'Turns each requirement into verifiable expected outcomes; optimises the simulator and self-tests.' },
+    { id:'G', name:'Generator', role:'Implementation', color:'#fbbf24',
+      chain:'receives from Checker', out:'delivers to Evaluator', anchor:'#2-五个主管的分工',
+      weight:10, detail:'Full simulator build, Java / C# source migration, per-column boundary enforcement on expected outcomes.' },
+    { id:'E', name:'Evaluator', role:'Data & validation', color:'#34d399',
+      chain:'receives from Generator', out:'delivers to Auditor', anchor:'#2-五个主管的分工',
+      weight:10, detail:'Data preparation, SQL verification, test execution and iterative fixing, defect report authoring.' },
+    { id:'A', name:'Auditor',   role:'Publishing & replies', color:'#f472b6',
+      chain:'receives from Evaluator', out:'delivers to owner', anchor:'#2-五个主管的分工',
+      weight:25, detail:'Ticket uploads, return replies, version arbitration. Runs its own version-control programme, outside P>C>G>E.' }
   ];
 
+  // 每隊：display 用正式英文名；weight = 任務數 × 節拍頻率係數（決定節點大小）
+  // subs = 該隊編排的真實 subagent 任務 id（外環逐個顯示）
   var TEAMS = [
-    { id:'wecom',      name:'wecom',      chain:'①⑥', note:'監視上游新包、合併、上傳下游閉環' },
-    { id:'testkit',    name:'testkit',    chain:'②④⑤', note:'三級並行開工、雙閘評估、兩份報表' },
-    { id:'simulator',  name:'simulator',  chain:'③', note:'出第二階段缺陷報告（按接口選對格式）' },
-    { id:'generator',  name:'generator',  chain:'④b', note:'收工單修到 100% 真打通過' },
-    { id:'reporter',   name:'reporter',   chain:'⑦', note:'定時轉 SIT 與缺陷常設循環' },
-    { id:'uxjira',     name:'uxjira',     chain:'A 線', note:'工單內容交付與退件回覆' },
-    { id:'database',   name:'database',   chain:'A 線', note:'資料庫欄位與值域核對' },
-    { id:'source',     name:'source',     chain:'A 線', note:'源碼定位與行號追溯' },
-    { id:'backend',    name:'backend',    chain:'A 線', note:'接口契約與服務端行為' }
+    { id:'wecom', name:'WeCom Bot Messager', chain:'W1-W4', cadence:'hourly',
+      weight:4, note:'Watches upstream packages, merges, publishes downstream to close the loop',
+      subs:['W1','W2','W3','W4'] },
+    { id:'testkit', name:'Testkit Projector', chain:'K1-K7', cadence:'hourly',
+      weight:7, note:'Three-tier parallel start, dual-gate evaluation, two reports',
+      subs:['K1','K2','K3','K4','K5','K6','K7'] },
+    { id:'uxjira', name:'UX Jira Prober', chain:'J0-J13', cadence:'hourly',
+      weight:14, note:'Ticket content delivery, return replies, defect intake',
+      subs:['J0','J1','J2','J3','J4','J5','J6','J7','J8','J9','J10','J11','J12','J13'] },
+    { id:'simulator', name:'Testcase Simulator', chain:'S1-S5', cadence:'pending',
+      weight:1.75, note:'Phase-2 defect reports, per-interface templates',
+      subs:['S1','S2','S3','S4','S5'] },
+    { id:'reporter', name:'Testcase Reporter', chain:'R1-R5', cadence:'pending',
+      weight:1.75, note:'Scheduled SIT and defect standing loop',
+      subs:['R1','R2','R3','R4','R5'] },
+    { id:'source', name:'UX Source Prober', chain:'SRC-1..3', cadence:'parked',
+      weight:0.9, note:'Source-code location and line-number traceability',
+      subs:['SRC-1','SRC-2','SRC-3'] },
+    { id:'backend', name:'UX Backend Prober', chain:'BE-1..3', cadence:'parked',
+      weight:0.9, note:'Screen-to-API mapping and interface contracts',
+      subs:['BE-1','BE-2','BE-3'] },
+    { id:'database', name:'UX Database Prober', chain:'DB-1..3', cadence:'parked',
+      weight:0.9, note:'Column, value-domain and data-lineage verification',
+      subs:['DB-1','DB-2','DB-3'] },
+    { id:'main', name:'Swarm Orchestrator', chain:'M1-M3', cadence:'demand',
+      weight:1.5, note:'Governance, gates, version arbitration and knowledge library',
+      subs:['M1','M2','M3'] }
   ];
+
+  // 節拍頻率係數：每小時一輪 = 1，接需 = 0.5，待開 automation = 0.35，停泊 = 0.3
+  var CADENCE_FACTOR = { hourly:1, demand:0.5, pending:0.35, parked:0.3 };
+  var MAX_WEIGHT = 14;   // T-UXJIRA，用來歸一化
 
   var nodes = [];      // 全部可互動節點
   var stars = [];      // 背景星塵
@@ -175,55 +199,80 @@
     nodes = [];
     nodeByKey = {};
 
-    // 核心
+    // 核心（3D 球體，見 drawFrame）
     var core = {
-      key:'core', kind:'core', label:'Project Charter', sub:'多代理交付架構',
-      r:26 * SCALE, orbit:0, angle:0, speed:0,
-      color:'#ffe9a8', tag:'L0  核心',
-      body:[['角色','專案方（Project Owner）'],['權責','最終裁決 · 對外承諾 · 授權邊界']],
+      key:'core', kind:'core', label:'', sub:'',
+      r:34 * SCALE, orbit:0, angle:0, speed:0,
+      color:'#dce9ff', tag:'L0  Core',
+      body:[['Role','Project Owner'],['Authority','Final decision · external commitment · authorisation boundary']],
       anchor:'#1-系统全景'
     };
     nodes.push(core); nodeByKey.core = core;
 
-    // 主管層（內環，順時針）
-    var R1 = 132 * SCALE;
-    SUPERVISORS.forEach(function (s, i) {
+    // 位置→權重歸一化：體積反映「執行頻率 × 任務量」
+    function rad(base, min, max, w) {
+      var k = Math.pow(Math.max(w, 0.15) / MAX_WEIGHT, 0.7);
+      return (min + (max - min) * k) * SCALE;
+    }
+
+    // 主管層（內環）
+    var R1 = 140 * SCALE;
+    SUPERVISORS.forEach(function (sp, i) {
       var n = {
-        key:'sup-' + s.id, kind:'sup', label:s.id + '  ' + s.name, sub:s.role,
-        r:15 * SCALE, orbit:R1, angle:-Math.PI / 2 + i * (Math.PI * 2 / SUPERVISORS.length),
-        speed:0.000055, color:s.color, tag:'L1  主管',
-        body:[['能力', s.role],['鏈位', s.chain + ' → ' + s.out],['說明', s.detail]],
-        anchor:s.anchor, src:s
+        key:'sup-' + sp.id, kind:'sup', label:sp.name, sub:sp.role,
+        r: rad(0, 9, 18, sp.weight),
+        orbit:R1, angle:-Math.PI / 2 + i * (Math.PI * 2 / SUPERVISORS.length),
+        speed:0.000055, color:sp.color, tag:'L1  Supervisor',
+        body:[['Capability', sp.role],['Chain', sp.chain + ' → ' + sp.out],
+              ['Managed load', sp.weight + ' tasks downstream'],['Detail', sp.detail]],
+        anchor:sp.anchor, src:sp
       };
       nodes.push(n); nodeByKey[n.key] = n;
     });
 
     // 團隊層（中環，逆時針慢轉）
-    var R2 = 236 * SCALE;
-    TEAMS.forEach(function (t, i) {
+    var R2 = 250 * SCALE;
+    TEAMS.forEach(function (tm, i) {
       var n = {
-        key:'team-' + t.id, kind:'team', label:t.name, sub:'鏈位 ' + t.chain,
-        r:8.5 * SCALE, orbit:R2, angle:Math.PI / 2 - i * (Math.PI * 2 / TEAMS.length),
-        speed:-0.000032, color:'#9aa8c4', tag:'L2  團隊',
-        body:[['鏈位', t.chain],['職能', t.note]],
-        anchor:'#3-团队层七段链位', src:t
+        key:'team-' + tm.id, kind:'team', label:tm.name, sub:tm.chain + ' · ' + tm.cadence,
+        r: rad(0, 5.5, 16, tm.weight),
+        orbit:R2, angle:Math.PI / 2 - i * (Math.PI * 2 / TEAMS.length),
+        speed:-0.000032, color:'#9fb4d6', tag:'L2  Team',
+        body:[['Chain positions', tm.chain],['Cadence', tm.cadence],
+              ['Subagents', tm.subs.length + '（' + tm.subs[0] + '–' + tm.subs[tm.subs.length-1] + '）'],
+              ['Function', tm.note]],
+        anchor:'#3-团队层七段链位', src:tm
       };
       nodes.push(n); nodeByKey[n.key] = n;
     });
 
-    // Subagent 外環（只做示意，不可互動 —— 由團隊自行建立與回收）
-    var R3 = 330 * SCALE;
-    for (var i = 0; i < 18; i++) {
-      nodes.push({
-        key:'sub-' + i, kind:'sub', label:'subagent', sub:'由團隊自管',
-        r:2.6 * SCALE, orbit:R3 + (i % 3) * 14 * SCALE,
-        angle:i * (Math.PI * 2 / 18), speed:-0.000018,
-        color:'#4d5f7d', tag:'L3  Subagent',
-        body:[['生命週期','由團隊自行建立與回收'],['能力','同團隊的 subagent 能力一致'],
-              ['原則','主管不介入，避免變成瓶頸']],
-        anchor:'#1-系统全景'
+    // 外環 Subagent：逐隊一個扇區，扇區寬度 ∝ 該隊任務數（真實 id）
+    var R3 = 352 * SCALE;
+    var total = TEAMS.reduce(function (a, tm) { return a + tm.subs.length; }, 0);
+    var cursor = 0;
+    TEAMS.forEach(function (tm) {
+      tm._arcStart = cursor;
+      tm._arcSpan = tm.subs.length / total * Math.PI * 2;
+      tm._subAngles = [];
+      tm.subs.forEach(function (sid, k) {
+        // 扇區內均分，留出首尾空隙避免相鄰隊黏在一起
+        var a = cursor + (k + 0.5) / tm.subs.length * tm._arcSpan;
+        tm._subAngles.push(a);
+        var n = {
+          key:'sub-' + tm.id + '-' + sid, kind:'sub', label:sid, sub:tm.name,
+          r:(1.9 + Math.min(2.4, tm.subs.length * 0.11)) * SCALE,
+          orbit:R3 + (tm.subs.length > 8 ? 16 * SCALE : 0),
+          angle:a, speed:-0.000018, color:'#56708f', tag:'L3  Subagent · ' + tm.name,
+          teamId:tm.id, baseAngle:a,
+          body:[['Task', sid],['Team', tm.name],['Cadence', tm.cadence],
+                ['Role','Single work item inside the team, scheduled by its own supervisor']],
+          anchor:'#3-团队层七段链位'
+        };
+        nodes.push(n); nodeByKey[n.key] = n;
       });
-    }
+      cursor += tm._arcSpan;
+    });
+    nodes.subCount = total;
   }
 
   function buildStars() {
@@ -268,28 +317,39 @@
     if (!node) return out;
     out[node.key] = 2;
     if (node.kind === 'core') {
-      SUPERVISORS.forEach(function (s) { out['sup-' + s.id] = 1; });
+      SUPERVISORS.forEach(function (sp) { out['sup-' + sp.id] = 1; });
       return out;
     }
     if (node.kind === 'sup') {
       out.core = 1;
-      // 主鏈：P→C→G→E→A
-      var idx = SUPERVISORS.findIndex(function (s) { return s.id === node.src.id; });
+      var idx = SUPERVISORS.findIndex(function (sp) { return sp.id === node.src.id; });
       if (idx > 0) out['sup-' + SUPERVISORS[idx-1].id] = 1;
       if (idx < SUPERVISORS.length - 1) out['sup-' + SUPERVISORS[idx+1].id] = 1;
-      // 該主管管哪幾隊（用鏈位關鍵字配對）
       var keyMap = { 'P':['wecom','testkit'], 'C':['simulator','testkit'],
                      'G':['generator','simulator'], 'E':['testkit','database'],
-                     'A':['uxjira','source','backend','reporter'] };
+                     'A':['uxjira','source','backend','reporter','main'] };
       (keyMap[node.src.id] || []).forEach(function (k) { out['team-' + k] = 1; });
       return out;
     }
     if (node.kind === 'team') {
-      out.core = 0;
       var map2 = { 'wecom':['P','A'], 'testkit':['P','C','E'], 'simulator':['C','G'],
                    'generator':['G'], 'reporter':['A'], 'uxjira':['A'],
-                   'database':['E'], 'source':['A'], 'backend':['A'] };
+                   'database':['E'], 'source':['A'], 'backend':['A'], 'main':['A'] };
       (map2[node.src.id] || ['A']).forEach(function (id) { out['sup-' + id] = 1; });
+      // 該隊自己的 subagent 全部標為相關 → hover 團隊時外環整個扇區亮起
+      (node.src.subs || []).forEach(function (sid) {
+        out['sub-' + node.src.id + '-' + sid] = 1;
+      });
+      return out;
+    }
+    if (node.kind === 'sub') {
+      var tid = node.teamId;
+      TEAMS.forEach(function (tm) {
+        if (tm.id === tid) {
+          (tm.subs || []).forEach(function (sid) { out['sub-' + tid + '-' + sid] = 1; });
+        }
+      });
+      out['team-' + tid] = 1;
       return out;
     }
     return out;
@@ -353,6 +413,38 @@
       ctx.stroke();
     });
 
+    // 3.5) 外環扇區弧：每隊一格，闊度 ∝ 該隊 subagent 數
+    //      為何要畫：47 個點散在圓周上，若不標扇區就只像一堆雜點，
+    //      看不出「這隊有 14 個、那隊有 3 個」。
+    TEAMS.forEach(function (tm) {
+      var hot = focus && ((focus.kind === 'team' && focus.src === tm) ||
+                          (focus.kind === 'sub' && focus.teamId === tm.id));
+      var Rr = 352 * SCALE + (tm.subs.length > 8 ? 16 * SCALE : 0);
+      ctx.beginPath();
+      // 逐點畫橢圓弧：必須與 pos() 用同一個 TILT，否則點會浮在弧外
+      var steps = Math.max(10, Math.ceil(tm._arcSpan * 24));
+      for (var q = 0; q <= steps; q++) {
+        var aa = tm._arcStart + tm._arcSpan * q / steps - t * 0.000018;
+        var xx = CX + Math.cos(aa) * Rr;
+        var yy = CY + Math.sin(aa) * Rr * TILT;
+        if (q === 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy);
+      }
+      ctx.strokeStyle = hot ? 'rgba(170,205,255,.45)' : 'rgba(90,120,170,.13)';
+      ctx.lineWidth = hot ? 2 : 1;
+      ctx.stroke();
+
+      // 聚焦時在扇區外側標該隊 subagent 數 → 一眼看到「這隊編排了幾個」
+      if (hot) {
+        var midA = tm._arcStart + tm._arcSpan / 2 - t * 0.000018;
+        var mx = CX + Math.cos(midA) * (Rr + 26 * SCALE);
+        var my = CY + Math.sin(midA) * (Rr + 26 * SCALE) * TILT;
+        ctx.font = '600 13px ui-monospace,Menlo,monospace';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillStyle = 'rgba(190,215,255,.95)';
+        ctx.fillText(tm.subs.length + ' sub', mx, my);
+      }
+    });
+
     // 4) 關係線
     //    4a 主鏈 P→C→G→E→A（永遠淡淡顯示，因為它是主幹）
     var ring = SUPERVISORS.map(function (s) { return pos(nodeByKey['sup-' + s.id], t); });
@@ -410,26 +502,65 @@
 
       if (n.kind === 'core') {
         // 核心：脈動光暈
-        var pulse = 1 + 0.06 * Math.sin(t * 0.0016);
-        var g = ctx.createRadialGradient(np.x, np.y, 0, np.x, np.y, n.r * 3.2 * pulse);
-        g.addColorStop(0, 'rgba(210,228,255,.26)');
-        g.addColorStop(0.32, 'rgba(140,180,250,.15)');
-        g.addColorStop(1, 'rgba(120,160,235,0)');
-        ctx.beginPath();
-        ctx.arc(np.x, np.y, n.r * 3.2 * pulse, 0, 6.2832);
-        ctx.fillStyle = g; ctx.fill();
+        // ── 3D 球體 ──────────────────────────────────────────────
+        // 為何要「畫」而不是貼圖：平面 PNG 沒有光照，縮放後只像貼紙。
+        // 用五層疊出球感：外光暈 → 球體徑向漸變 → 邊緣 rim light → 白色標誌 → 高光點。
+        var R = n.r;
+        var pulse = 1 + 0.05 * Math.sin(t * 0.0016);
 
-        var ls = n.r * 1.95;   // 標誌繪製尺寸
+        // (a) 外層大氣光暈
+        var g0 = ctx.createRadialGradient(np.x, np.y, R * 0.6, np.x, np.y, R * 3.4 * pulse);
+        g0.addColorStop(0, 'rgba(150,190,255,.20)');
+        g0.addColorStop(0.45, 'rgba(110,150,235,.09)');
+        g0.addColorStop(1, 'rgba(90,130,215,0)');
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, R * 3.4 * pulse, 0, 6.2832);
+        ctx.fillStyle = g0; ctx.fill();
+
+        // (b) 球體本體：光源在左上，故高光偏左上、暗部收右下
+        var gx = np.x - R * 0.34, gy = np.y - R * 0.38;
+        var gb = ctx.createRadialGradient(gx, gy, R * 0.05, np.x, np.y, R);
+        gb.addColorStop(0, '#5f87c4');
+        gb.addColorStop(0.42, '#2b456e');
+        gb.addColorStop(0.78, '#14243d');
+        gb.addColorStop(1, '#070d18');
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, R, 0, 6.2832);
+        ctx.fillStyle = gb; ctx.fill();
+
+        // (c) 邊緣 rim light（左下偏冷、右上偏暖，模擬環境光）
+        var rim = ctx.createLinearGradient(np.x - R, np.y + R, np.x + R, np.y - R);
+        rim.addColorStop(0, 'rgba(140,190,255,.55)');
+        rim.addColorStop(0.5, 'rgba(120,170,240,.10)');
+        rim.addColorStop(1, 'rgba(200,225,255,.42)');
+        ctx.beginPath();
+        ctx.arc(np.x, np.y, R * 0.985, 0, 6.2832);
+        ctx.strokeStyle = rim;
+        ctx.lineWidth = Math.max(1, R * 0.055);
+        ctx.stroke();
+
+        // (d) 白色標誌貼在球面（略縮，留出球體邊緣）
+        var ls = R * 1.36;
         if (logoReady) {
+          ctx.save();
+          ctx.globalAlpha = 0.96;
           ctx.drawImage(logoImg, np.x - ls / 2, np.y - ls / 2, ls, ls);
+          ctx.restore();
         } else {
-          // 圖未解碼完成時的等價佔位（同尺寸白環，不會閃出空洞）
           ctx.beginPath();
-          ctx.arc(np.x, np.y, ls * 0.34, 0, 6.2832);
+          ctx.arc(np.x, np.y, ls * 0.32, 0, 6.2832);
           ctx.strokeStyle = 'rgba(255,255,255,.9)';
-          ctx.lineWidth = ls * 0.18;
+          ctx.lineWidth = ls * 0.16;
           ctx.stroke();
         }
+
+        // (e) 左上高光點（球感的關鍵：一個小而亮的不透明點）
+        var hg = ctx.createRadialGradient(gx, gy, 0, gx, gy, R * 0.42);
+        hg.addColorStop(0, 'rgba(255,255,255,.72)');
+        hg.addColorStop(1, 'rgba(255,255,255,0)');
+        ctx.beginPath();
+        ctx.arc(gx, gy, R * 0.42, 0, 6.2832);
+        ctx.fillStyle = hg; ctx.fill();
       } else if (n.kind === 'sub') {
         ctx.beginPath();
         ctx.arc(np.x, np.y, n.r, 0, 6.2832);
@@ -461,22 +592,31 @@
         }
       }
 
-      // 標籤：核心與主管常駐；團隊改為「淡顯」—— 靜態也能讀出是哪一隊，
-      // 但用低透明度，避免搶過主管層的視覺層級。
-      var showLabel = n.kind === 'core' || n.kind === 'sup' || n.kind === 'team' || isFocus || inRel;
-      if (showLabel) {
-        var lx = np.x, ly = np.y + (n.kind === 'core' ? n.r * 1.35 : n.r) + 17;
-        ctx.font = (n.kind === 'core' ? '600 14px' : n.kind === 'sup' ? '600 12.5px' : '11.5px') +
-                   ' system-ui,-apple-system,sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        var lab = n.label;
-        ctx.fillStyle = (n.kind === 'core') ? 'rgba(255,244,215,.95)'
-                       : (isFocus || inRel) ? 'rgba(238,246,255,.98)'
-                       : (n.kind === 'team') ? 'rgba(160,182,214,.52)'
-                       : 'rgba(190,210,235,.62)';
-        ctx.fillText(lab, lx, ly);
+      // 標籤規則（公開頁要「少字但看得懂」）：
+      //  · 主管 / 團隊：常駐顯示正式英文名，團隊用低透明度分層
+      //  · subagent：常駐只顯示極短 id（J0…），字更小 —— 目的是讓人一眼看出
+      //    「這隊到底編排了幾個 subagent」，而不是讀全名（全名在資料卡）
+      if (!n.label) continue;   // 核心不寫字（3D 球體本身即識別）
+      var isSub = n.kind === 'sub';
+      var showLabel = true;
+      var lx = np.x, ly = np.y + n.r + (isSub ? 9 : 17);
+      if (isSub) {
+        // 外環點太密，標籤向外推並縮小
+        ly = np.y + n.r + 8;
+        ctx.font = '9px ui-monospace,SFMono-Regular,Menlo,monospace';
+      } else if (n.kind === 'sup') {
+        ctx.font = '600 12.5px system-ui,-apple-system,sans-serif';
+      } else {
+        ctx.font = '11.5px system-ui,-apple-system,sans-serif';
       }
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = isSub
+        ? ((isFocus || inRel) ? 'rgba(210,230,255,.95)' : 'rgba(130,152,182,.55)')
+        : (isFocus || inRel) ? 'rgba(238,246,255,.98)'
+        : (n.kind === 'team') ? 'rgba(170,192,224,.60)'
+        : 'rgba(196,216,240,.68)';
+      ctx.fillText(n.label, lx, ly);
     }
 
     // 6) 滑鼠與近節點連線（原 demo 手法，但只連節點 —— 保持資訊性）
