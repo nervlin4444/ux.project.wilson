@@ -43,8 +43,8 @@
   .card h2{margin:6px 0 2px;font-size:17px;font-weight:650;color:#eef4ff}
   .card .sub{font-size:12px;color:#8fa4c4;margin-bottom:10px}
   .card dl{margin:0;font-size:12.5px;line-height:1.75}
-  .card dt{color:#6f87ad;font-size:11px;letter-spacing:.05em;margin-top:8px}
-  .card dd{margin:1px 0 0;color:#c7d6ec}
+  .card dt{color:#6f87ad;font-size:10.5px;letter-spacing:.06em;margin-top:11px}
+  .card dd{margin:3px 0 0;color:#c7d6ec;line-height:1.6}
   .card a{display:inline-block;margin-top:12px;font-size:12px;color:#8fb8ff;
     text-decoration:none;border-bottom:1px solid rgba(143,184,255,.3)}
 
@@ -111,6 +111,7 @@
   var W = 0, H = 0, CX = 0, CY = 0, SCALE = 1;
   var mouse = { x: -9999, y: -9999, active: false };
   var lastMove = 0;
+  var TILT = 0.62;          // 軌道橢圓比：0.52 太扁，令垂直方向浪費
   var hoverNode = null;
   var pinnedNode = null;   // 觸控點選後固定
 
@@ -162,9 +163,11 @@
 
     CX = W * 0.5;
     CY = H * 0.5;
-    // 以短邊決定尺度，確保小螢幕不會擠爆
-    SCALE = Math.min(W, H) / 900;
-    SCALE = Math.max(0.52, Math.min(SCALE, 1.5));
+    // [為何用 min(W/720, H/560)] 舊版用 /900 令整個星系只佔畫面三分之一，
+    // 大片空白反而令「關係」看不清。改為以「外環要佔畫面 ~73%」回推：
+    // 外環半徑 330，水平需 2×330×SCALE ≤ 0.73W、垂直需 2×330×TILT×SCALE ≤ 0.73H。
+    SCALE = Math.min(W / 720, H / 560);
+    SCALE = Math.max(0.46, Math.min(SCALE, 1.75));
 
     buildNodes();
     buildStars();
@@ -234,7 +237,7 @@
 
   function buildSwirl() {
     swirl = [];
-    var n = 150;
+    var n = 210;
     for (var i = 0; i < n; i++) {
       swirl.push({ arm:i % 3, base:(i / n) * 1.0, r:0.06 + Math.random()*0.94, w:0.35 + Math.random()*0.5 });
     }
@@ -245,7 +248,7 @@
     var a = node.angle + t * node.speed;
     // 軌道做輕微橢圓 + 傾斜，產生 3D 盤面感
     var x = CX + Math.cos(a) * node.orbit;
-    var y = CY + Math.sin(a) * node.orbit * 0.52;
+    var y = CY + Math.sin(a) * node.orbit * TILT;
     return { x:x, y:y, a:a };
   }
 
@@ -329,16 +332,16 @@
     ctx.shadowBlur = 0;
 
     // 2) 漩渦臂（三個螺旋，緩慢旋轉 —— 「漩渦」的視覺來源）
-    var swirlR = Math.max(W, H) * 0.62;
+    var swirlR = Math.max(W, H) * 0.70;
     for (var k = 0; k < swirl.length; k++) {
       var p = swirl[k];
       var ang = (t * 0.00008 * p.w) + p.base * 5.2 + p.arm * 2.0944;
       var rad = swirlR * p.r;
       var sx = CX + Math.cos(ang) * rad;
-      var sy = CY + Math.sin(ang) * rad * 0.52;
-      var alpha = 0.045 + 0.075 * (1 - p.r);
+      var sy = CY + Math.sin(ang) * rad * TILT;
+      var alpha = 0.075 + 0.16 * (1 - p.r);
       ctx.beginPath();
-      ctx.arc(sx, sy, 0.9 + (1 - p.r) * 1.3, 0, 6.2832);
+      ctx.arc(sx, sy, 1.0 + (1 - p.r) * 1.9, 0, 6.2832);
       ctx.fillStyle = 'rgba(120,160,235,' + alpha + ')';
       ctx.fill();
     }
@@ -347,8 +350,8 @@
     [132, 236, 330].forEach(function (base, idx) {
       var R = base * SCALE;
       ctx.beginPath();
-      ctx.ellipse(CX, CY, R, R * 0.52, 0, 0, 6.2832);
-      ctx.strokeStyle = 'rgba(110,150,220,' + (idx === 0 ? 0.14 : idx === 1 ? 0.10 : 0.06) + ')';
+      ctx.ellipse(CX, CY, R, R * TILT, 0, 0, 6.2832);
+      ctx.strokeStyle = 'rgba(110,150,220,' + (idx === 0 ? 0.22 : idx === 1 ? 0.16 : 0.10) + ')';
       ctx.lineWidth = 1;
       ctx.stroke();
     });
@@ -424,7 +427,7 @@
       } else if (n.kind === 'sub') {
         ctx.beginPath();
         ctx.arc(np.x, np.y, n.r, 0, 6.2832);
-        ctx.fillStyle = inRel ? 'rgba(140,175,230,.7)' : 'rgba(90,110,140,.42)';
+        ctx.fillStyle = inRel ? 'rgba(150,185,240,.8)' : 'rgba(108,130,165,.55)';
         ctx.fill();
       } else {
         var rr = n.r * (isFocus ? 1.3 : 1);
@@ -452,8 +455,9 @@
         }
       }
 
-      // 標籤：核心與主管常駐，團隊只在 focus/inRel 時顯示（減字）
-      var showLabel = n.kind === 'core' || n.kind === 'sup' || isFocus || inRel;
+      // 標籤：核心與主管常駐；團隊改為「淡顯」—— 靜態也能讀出是哪一隊，
+      // 但用低透明度，避免搶過主管層的視覺層級。
+      var showLabel = n.kind === 'core' || n.kind === 'sup' || n.kind === 'team' || isFocus || inRel;
       if (showLabel) {
         var lx = np.x, ly = np.y + n.r + 17;
         ctx.font = (n.kind === 'core' ? '600 14px' : n.kind === 'sup' ? '600 12.5px' : '11.5px') +
@@ -462,8 +466,9 @@
         ctx.textBaseline = 'middle';
         var lab = n.label;
         ctx.fillStyle = (n.kind === 'core') ? 'rgba(255,244,215,.95)'
-                       : (isFocus || inRel) ? 'rgba(238,246,255,.95)'
-                       : 'rgba(190,210,235,.6)';
+                       : (isFocus || inRel) ? 'rgba(238,246,255,.98)'
+                       : (n.kind === 'team') ? 'rgba(160,182,214,.52)'
+                       : 'rgba(190,210,235,.62)';
         ctx.fillText(lab, lx, ly);
       }
     }
@@ -532,6 +537,16 @@
 
   /* ── 啟動 ────────────────────────────────────────────────────────── */
   layout();
+
+  // [為何要支援 ?focus=] 分享連結時可以直接把對方帶到指定節點，
+  // 亦令自動截圖可以驗證資料卡而不需要模擬滑鼠。
+  (function applyFocusFromUrl(){
+    var q = new URLSearchParams(location.search).get('focus');
+    if (!q) return;
+    var n = nodeByKey['sup-' + q] || nodeByKey['team-' + q] || (q === 'core' ? nodeByKey.core : null);
+    if (n) { pinnedNode = n; updateCard(n); }
+  })();
+
   requestAnimationFrame(drawFrame);
 })();
 </script>
