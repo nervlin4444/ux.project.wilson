@@ -56,7 +56,7 @@
   th .ar{opacity:.4;margin-left:4px}
   tbody tr:hover{background:#0f1a2b}
   td.num{text-align:right;font-variant-numeric:tabular-nums}
-  td.brief{white-space:normal;min-width:180px;max-width:300px;color:#c7d6ec}
+  td.brief{white-space:normal;min-width:150px;max-width:240px;color:#c7d6ec}
   .tag{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;line-height:1.7}
   .lv-main{background:#3a2a12;color:#fbbf24}
   .lv-swarm{background:#12283c;color:#7dd3fc}
@@ -203,6 +203,7 @@
   var COLS = {
     checklist: [
       { k: 'level', t: 'level', f: function (r) { return lvTag(r.level); } },
+      { k: 'state', t: 'state', f: function (r) { return stTag(r.state); } },
       { k: 'team', t: 'agent / team', f: function (r) { return teamCell(r.team); } },
       { k: 'task_id', t: 'task', f: function (r) { return esc(r.task_id); } },
       { k: 'brief', t: 'brief', cls: 'brief', f: function (r) {
@@ -222,7 +223,6 @@
           return '<span style="color:' + col + '">' + (v > 0 ? '+' : '') + v.toFixed(1) + '</span>'; } },
       { k: 'chars', t: 'chars', cls: 'num', f: function (r) { return fmtNum(r.chars); } },
       { k: 'est_tokens', t: 'est tokens', cls: 'num', f: function (r) { return fmtNum(r.est_tokens); } },
-      { k: 'state', t: 'state', f: function (r) { return stTag(r.state); } },
     ],
     pipeline: [
       { k: 'level', t: 'level', f: function (r) { return lvTag(r.level); } },
