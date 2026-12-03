@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilson Project — Work Report</title>
+<meta name="description" content="Pipeline 與 Checklist 兩個統一格式的機器可讀工作報表。">
+<style>
+  :root{
+    --bg:#070d18; --panel:#0d1626; --panel2:#111c30; --line:#1d2c45;
+    --fg:#e6eefc; --dim:#7f93b5; --dim2:#5a6d8a;
+    --ok:#34d399; --warn:#fbbf24; --run:#7dd3fc; --idle:#64748b;
+    --c1:#7dd3fc; --c2:#a78bfa; --c3:#fbbf24; --c4:#34d399; --c5:#f472b6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--fg);
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    -webkit-font-smoothing:antialiased;font-size:14px}
+  a{color:#8fb8ff;text-decoration:none}
+  .wrap{max-width:1480px;margin:0 auto;padding:26px 22px 70px}
+
+  header{display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;margin-bottom:20px}
+  h1{margin:0;font-size:19px;font-weight:650;letter-spacing:.04em}
+  .meta{font-size:12px;color:var(--dim2)}
+  .nav{margin-left:auto;font-size:12.5px;display:flex;gap:14px}
+
+  /* 匯總卡 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card .k{font-size:11px;letter-spacing:.1em;color:var(--dim2);text-transform:uppercase}
+  .card .v{font-size:22px;font-weight:650;margin-top:6px;font-variant-numeric:tabular-nums}
+  .card .s{font-size:11.5px;color:var(--dim);margin-top:3px}
+
+  /* 提示條 */
+  .banner{display:none;border-radius:10px;padding:11px 14px;font-size:12.5px;line-height:1.6;
+    margin-bottom:14px;border:1px solid}
+  .banner.warn{display:block;background:#2a2210;border-color:#5a4a18;color:#f0d9a0}
+  .banner.info{display:block;background:#0f1e2e;border-color:#25415c;color:#a9c8e6}
+  .banner b{color:#fff}
+
+  /* 分頁 */
+  .tabs{display:flex;gap:6px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+  .tab{padding:9px 16px;font-size:13px;color:var(--dim);cursor:pointer;border-bottom:2px solid transparent;
+    background:none;border-top:none;border-left:none;border-right:none;font-family:inherit}
+  .tab:hover{color:var(--fg)}
+  .tab.on{color:#cfe2ff;border-bottom-color:#7dd3fc}
+
+  /* 表格 */
+  .panelbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .scroll{overflow:auto;max-height:calc(100vh - 300px)}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th,td{padding:7px 8px;text-align:left;white-space:nowrap;border-bottom:1px solid #142033}
+  th{position:sticky;top:0;background:var(--panel2);font-size:11px;letter-spacing:.05em;
+    color:var(--dim);text-transform:uppercase;cursor:pointer;user-select:none;z-index:2}
+  th:hover{color:#cfe2ff}
+  th .ar{opacity:.4;margin-left:4px}
+  tbody tr:hover{background:#0f1a2b}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  td.brief{white-space:normal;min-width:180px;max-width:300px;color:#c7d6ec}
+  .tag{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;line-height:1.7}
+  .lv-main{background:#3a2a12;color:#fbbf24}
+  .lv-swarm{background:#12283c;color:#7dd3fc}
+  .lv-dispatch{background:#2a1c33;color:#c4a3f0}
+  .st-done{background:#0f2a20;color:#34d399}
+  .st-running{background:#0f2436;color:#7dd3fc}
+  .st-claimed{background:#1c2432;color:#8fa4c4}
+  .md{font-size:11.5px;font-family:ui-monospace,Menlo,monospace;color:#a9bcd8}
+  .nul{color:#4a5a72}
+  .empty{padding:40px;text-align:center;color:var(--dim2);font-size:13px}
+  footer{margin-top:22px;font-size:11.5px;color:var(--dim2);line-height:1.8}
+  code{background:#121e30;padding:1px 5px;border-radius:4px;font-size:11.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Wilson Project — Work Report</h1>
+    <span class="meta" id="meta">loading…</span>
+    <nav class="nav">
+      <a href="./">Architecture map</a>
+    </nav>
+  </header>
+
+  <div class="cards" id="cards"></div>
+  <div class="banner warn" id="banner-warn"></div>
+  <div class="banner info" id="banner-info"></div>
+
+  <div class="tabs">
+    <button class="tab on" data-tab="checklist">Checklist — 領取／簽入／簽到／簽出</button>
+    <button class="tab" data-tab="pipeline">Pipeline — 個體開工情況</button>
+  </div>
+
+  <div class="panelbox">
+    <div class="scroll">
+      <table id="tbl">
+        <thead id="thead"></thead>
+        <tbody id="tbody"><tr><td class="empty">loading…</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 資料來源：由 agent-swarm-orchestrator/scripts/doc_report.py --all --publish 產生
+     兩個 JSON 都是機器產物，不含人手編輯 → 表上任何數字都可追回原始事件流。 */
+  var SRC = { checklist: 'data/checklist.json', pipeline: 'data/pipeline.json' };
+  var DATA = {};
+  // team 代號 → 正式名（與架構圖一致；代號縮小附在後面供核對）
+  var TEAM_LABEL = {
+    'T-UXJIRA': 'UX Jira Prober', 'T-TESTKIT': 'Testkit Projector',
+    'T-WECOM': 'WeCom Bot Messager', 'T-TCSIM': 'Testcase Simulator',
+    'T-TCRPT': 'Testcase Reporter', 'T-UXSRC': 'UX Source Prober',
+    'T-UXBE': 'UX Backend Prober', 'T-UXDB': 'UX Database Prober',
+    'MAIN': 'Swarm Orchestrator'
+  };
+  var TAB = 'checklist';
+  var SORT = { key: null, dir: 1 };
+
+  function fmtNum(n) {
+    if (n === null || n === undefined) return '<span class="nul">—</span>';
+    return Number(n).toLocaleString('en-US');
+  }
+  function fmtMin(n) {
+    if (n === null || n === undefined) return '<span class="nul">—</span>';
+    return Number(n).toFixed(1);
+  }
+  // 時間：同日只顯示時分秒；跨日顯示月-日 時:分
+  function fmtT(ts, ref) {
+    if (!ts) return '<span class="nul">—</span>';
+    var d = new Date(ts);
+    if (isNaN(d)) return '<span class="nul">—</span>';
+    var p = function (x) { return String(x).padStart(2, '0'); };
+    var same = ref && d.toDateString() === new Date(ref).toDateString();
+    return same
+      ? p(d.getHours()) + ':' + p(d.getMinutes()) + ':' + p(d.getSeconds())
+      : p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function teamCell(code) {
+    var label = TEAM_LABEL[code];
+    if (!label) return '<span class="md">' + esc(code) + '</span>';
+    return esc(label) + ' <span class="md nul">' + esc(code) + '</span>';
+  }
+  function lvTag(lv) {
+    return '<span class="tag lv-' + lv + '">' + lv + '</span>';
+  }
+  function stTag(s) {
+    return '<span class="tag st-' + s + '">' + s + '</span>';
+  }
+  function modelTag(m) {
+    if (!m || m === 'UNKNOWN') return '<span class="md nul">UNKNOWN</span>';
+    var short = m.replace('custom-local:', '');
+    return '<span class="md">' + esc(short) + '</span>';
+  }
+
+  /* ── 匯總卡 ── */
+  function renderCards() {
+    var el = document.getElementById('cards');
+    var c = DATA.checklist, p = DATA.pipeline;
+    if (!c) { el.innerHTML = ''; return; }
+    var r = c.rollup;
+    var items = [
+      ['Tasks', fmtNum(r.total_tasks), 'done ' + r.done + ' · running ' + r.running],
+      ['Peak concurrency', p ? fmtNum(p.concurrency.peak) : '—',
+        p && p.concurrency.peak_at ? 'at ' + fmtT(p.concurrency.peak_at) : ''],
+      ['Output', fmtNum(r.chars_total), 'characters written'],
+      ['Est. tokens', fmtNum(r.est_tokens_total), '≈ ' + fmtNum(r.tokens_per_task) + ' / task'],
+      ['Individuals', p ? fmtNum(p.agents.length) : '—',
+        p ? ('main ' + p.levels.main + ' · swarm ' + p.levels.swarm + ' · dispatch ' + p.levels.dispatch) : ''],
+    ];
+    el.innerHTML = items.map(function (x) {
+      return '<div class="card"><div class="k">' + x[0] + '</div><div class="v">' + x[1] +
+             '</div><div class="s">' + (x[2] || '&nbsp;') + '</div></div>';
+    }).join('');
+  }
+
+  /* ── 提示條 ── */
+  function renderBanners() {
+    var c = DATA.checklist, p = DATA.pipeline;
+    var w = document.getElementById('banner-warn');
+    var i = document.getElementById('banner-info');
+    if (c && c.degraded && c.degraded.length) {
+      w.innerHTML = '<b>降級欄位（不是 0，是沒有資料）</b><br>' +
+        c.degraded.map(function (x) { return '· ' + esc(x); }).join('<br>');
+    }
+    if (p && p.silent_teams && p.silent_teams.length) {
+      i.innerHTML = '<b>零申報隊</b>（有任務定義、事件流無記錄 —— 不是不存在，是沒報）：' +
+        p.silent_teams.map(function (t) { return '<code>' + esc(t) + '</code>'; }).join(' ');
+    }
+  }
+
+  /* ── 表格定義 ── */
+  var COLS = {
+    checklist: [
+      { k: 'level', t: 'level', f: function (r) { return lvTag(r.level); } },
+      { k: 'team', t: 'agent / team', f: function (r) { return teamCell(r.team); } },
+      { k: 'task_id', t: 'task', f: function (r) { return esc(r.task_id); } },
+      { k: 'brief', t: 'brief', cls: 'brief', f: function (r) {
+          return r.brief ? esc(r.brief) : '<span class="nul">—</span>'; } },
+      { k: 'model', t: 'model', f: function (r) { return modelTag(r.model); } },
+      { k: 'claimed_at', t: 'claimed', f: function (r) { return fmtT(r.claimed_at, r.claimed_at); } },
+      { k: 'signin_at', t: 'sign-in', f: function (r) { return fmtT(r.signin_at, r.claimed_at); } },
+      { k: 'last_seen_at', t: 'last seen', f: function (r) {
+          return fmtT(r.last_seen_at, r.claimed_at) +
+            (r.heartbeat ? '' : ' <span class="nul" title="無 heartbeat 事件，用 sign-in 代替">*</span>'); } },
+      { k: 'signout_at', t: 'sign-out', f: function (r) { return fmtT(r.signout_at, r.claimed_at); } },
+      { k: 'planned_min', t: 'plan m', cls: 'num', f: function (r) { return fmtMin(r.planned_min); } },
+      { k: 'actual_min', t: 'actual m', cls: 'num', f: function (r) { return fmtMin(r.actual_min); } },
+      { k: 'slack_min', t: 'slack m', cls: 'num', f: function (r) {
+          if (r.slack_min === null) return '<span class="nul">—</span>';
+          var v = r.slack_min, col = v > 0 ? '#fbbf24' : '#34d399';
+          return '<span style="color:' + col + '">' + (v > 0 ? '+' : '') + v.toFixed(1) + '</span>'; } },
+      { k: 'chars', t: 'chars', cls: 'num', f: function (r) { return fmtNum(r.chars); } },
+      { k: 'est_tokens', t: 'est tokens', cls: 'num', f: function (r) { return fmtNum(r.est_tokens); } },
+      { k: 'state', t: 'state', f: function (r) { return stTag(r.state); } },
+    ],
+    pipeline: [
+      { k: 'level', t: 'level', f: function (r) { return lvTag(r.level); } },
+      { k: 'team', t: 'agent / team', f: function (r) { return teamCell(r.team); } },
+      { k: 'model', t: 'model', f: function (r) { return modelTag(r.model); } },
+      { k: 'tasks', t: 'tasks', cls: 'num', f: function (r) { return fmtNum(r.tasks); } },
+      { k: 'first_start', t: 'first start', f: function (r) {
+          return fmtT(r.first_start, r.first_start); } },
+      { k: 'last_end', t: 'last end', f: function (r) { return fmtT(r.last_end, r.first_start); } },
+      { k: 'span', t: 'span m', cls: 'num', f: function (r) {
+          if (!r.first_start || !r.last_end) return '<span class="nul">—</span>';
+          var m = (new Date(r.last_end) - new Date(r.first_start)) / 60000;
+          return m.toFixed(0); } },
+      { k: 'runs', t: 'runs', cls: 'num', f: function (r) { return fmtNum((r.runs || []).length); } },
+    ],
+  };
+
+  function currentRows() {
+    if (TAB === 'checklist') return (DATA.checklist && DATA.checklist.rows) || [];
+    return (DATA.pipeline && DATA.pipeline.agents) || [];
+  }
+
+  function renderTable() {
+    var cols = COLS[TAB];
+    var rows = currentRows().slice();
+    if (SORT.key) {
+      var col = cols.filter(function (c) { return c.k === SORT.key; })[0];
+      rows.sort(function (a, b) {
+        var x = a[SORT.key], y = b[SORT.key];
+        if (x === y) return 0;
+        if (x === null || x === undefined) return 1;
+        if (y === null || y === undefined) return -1;
+        if (typeof x === 'number' && typeof y === 'number') return (x - y) * SORT.dir;
+        return String(x).localeCompare(String(y)) * SORT.dir;
+      });
+    } else if (TAB === 'checklist') {
+      rows.sort(function (a, b) { return String(a.claimed_at || '').localeCompare(String(b.claimed_at || '')); });
+    } else {
+      var ord = { main: 0, swarm: 1, dispatch: 2 };
+      rows.sort(function (a, b) { return (ord[a.level] - ord[b.level]) || a.team.localeCompare(b.team); });
+    }
+
+    document.getElementById('thead').innerHTML = '<tr>' + cols.map(function (c) {
+      var ar = SORT.key === c.k ? (SORT.dir > 0 ? '▲' : '▼') : '↕';
+      return '<th data-k="' + c.k + '"' + (c.cls ? ' class="' + c.cls + '"' : '') + '>' +
+             esc(c.t) + '<span class="ar">' + ar + '</span></th>';
+    }).join('') + '</tr>';
+
+    var tb = document.getElementById('tbody');
+    if (!rows.length) {
+      tb.innerHTML = '<tr><td class="empty" colspan="' + cols.length + '">無資料</td></tr>';
+    } else {
+      tb.innerHTML = rows.map(function (r) {
+        return '<tr>' + cols.map(function (c) {
+          var v;
+          try { v = c.f(r); } catch (e) { v = '<span class="nul">err</span>'; }
+          return '<td' + (c.cls ? ' class="' + c.cls + '"' : '') + '>' + v + '</td>';
+        }).join('') + '</tr>';
+      }).join('');
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('#thead th'), function (th) {
+      th.addEventListener('click', function () {
+        var k = th.dataset.k;
+        if (SORT.key === k) SORT.dir = -SORT.dir; else { SORT.key = k; SORT.dir = 1; }
+        renderTable();
+      });
+    });
+  }
+
+  function renderFoot() {
+    var c = DATA.checklist, p = DATA.pipeline;
+    var parts = [];
+    if (c) parts.push('checklist 產生於 ' + esc(c.generated_at) + '（schema ' + esc(c.schema) + '）');
+    if (p) parts.push('pipeline 產生於 ' + esc(p.generated_at));
+    if (c && c.formula) parts.push('token 估算：<code>' + esc(c.formula.est_tokens) +
+      '</code> — ' + esc(c.formula.note));
+    parts.push('資料由 <code>doc_report.py --all</code> 從工序帳事件流產生；表上每個數字都可追回原始事件。');
+    document.getElementById('foot').innerHTML = parts.join('<br>');
+    document.getElementById('meta').textContent = c ? ('updated ' + c.generated_at.replace('T', ' ').slice(0, 19)) : '';
+  }
+
+  /* ── 分頁 ── */
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (b) {
+    b.addEventListener('click', function () {
+      Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (x) {
+        x.classList.remove('on');
+      });
+      b.classList.add('on');
+      TAB = b.dataset.tab;
+      SORT.key = null; SORT.dir = 1;
+      renderTable();
+    });
+  });
+
+  /* ── 載入 ── */
+  function load(name) {
+    return fetch(SRC[name], { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(name + ' HTTP ' + r.status); return r.json(); })
+      .then(function (j) { DATA[name] = j; })
+      .catch(function (e) {
+        console.warn('load fail', name, e);
+        document.getElementById('tbody').innerHTML =
+          '<tr><td class="empty">讀不到 ' + esc(SRC[name]) + '（' + esc(e.message) +
+          '）<br>請先執行 <code>python scripts/doc_report.py --all --publish</code></td></tr>';
+      });
+  }
+
+  // 支援 #pipeline / #checklist 直連：分享連結可直接開到某張表
+  (function initTabFromHash(){
+    var h = (location.hash || '').replace('#', '');
+    if (h === 'pipeline' || h === 'checklist') {
+      TAB = h;
+      Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (x) {
+        x.classList.toggle('on', x.dataset.tab === h);
+      });
+    }
+  })();
+
+  Promise.all([load('checklist'), load('pipeline')]).then(function () {
+    if (!DATA.checklist && !DATA.pipeline) return;
+    renderCards(); renderBanners(); renderTable(); renderFoot();
+  });
+})();
+</script>
+</body>
+</html>
