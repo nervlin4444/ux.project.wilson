@@ -19,6 +19,10 @@
     background:linear-gradient(90deg,#dceaff,#8fb8ff);-webkit-background-clip:text;
     background-clip:text;color:transparent}
   .hud-top p{margin:5px 0 0;font-size:12.5px;color:#7f93b5;letter-spacing:.02em}
+  .hud-report{position:fixed;top:24px;right:28px;z-index:6;font-size:12px;letter-spacing:.03em;
+    color:#9fc0ee;text-decoration:none;border:1px solid rgba(120,165,235,.35);
+    padding:6px 12px;border-radius:999px;transition:.18s;background:rgba(12,22,38,.5)}
+  .hud-report:hover{color:#e2eeff;border-color:rgba(160,200,255,.75);background:rgba(20,36,60,.8)}
 
   /* ── 右下說明 ── */
   .hud-legend{position:fixed;right:26px;bottom:24px;z-index:5;pointer-events:none;
@@ -55,6 +59,7 @@
 <div class="hud-top">
   <h1>Wilson Project Charter</h1>
 </div>
+<a class="hud-report" href="board.html">Work Report →</a>
 
 <div class="card" id="card">
   <div class="tag" id="c-tag"></div>
