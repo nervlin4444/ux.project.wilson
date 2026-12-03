@@ -1,0 +1,550 @@
+{
+ "schema": "wilson-pipeline/1.0",
+ "generated_at": "2026-12-03T08:56:59+08:00",
+ "agents": [
+  {
+   "level": "swarm",
+   "team": "T-TESTKIT",
+   "model": "custom-local:upstage/solar-mini-4-5",
+   "runs": [
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "S1",
+     "brief": "K1 刷新Jira快照計Return",
+     "started_at": "2026-12-01T19:45:41+08:00",
+     "ended_at": "2026-12-01T19:46:29+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "S2",
+     "brief": "K2 內容對賬+更新index",
+     "started_at": "2026-12-01T19:46:34+08:00",
+     "ended_at": "2026-12-01T19:47:13+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "S3",
+     "brief": "K3 PCGE進度差距",
+     "started_at": "2026-12-01T19:47:13+08:00",
+     "ended_at": "2026-12-01T19:47:13+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "S4",
+     "brief": "K4 八閘+包對賬",
+     "started_at": "2026-12-01T19:47:14+08:00",
+     "ended_at": "2026-12-01T19:54:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "S5",
+     "brief": "K5 落檔+回覆+報告",
+     "started_at": "2026-12-01T19:54:43+08:00",
+     "ended_at": "2026-12-01T19:54:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R48-S1",
+     "brief": "K1刷新Jira快照計Return",
+     "started_at": "2026-12-01T21:03:32+08:00",
+     "ended_at": "2026-12-01T21:03:32+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R48-S2",
+     "brief": "K2內容對賬+更新index",
+     "started_at": "2026-12-01T21:03:32+08:00",
+     "ended_at": "2026-12-01T21:03:33+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R48-S3",
+     "brief": "K3 PCGE進度差距",
+     "started_at": "2026-12-01T21:03:33+08:00",
+     "ended_at": "2026-12-01T21:03:33+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R48-S4",
+     "brief": "K4八閘+包對賬",
+     "started_at": "2026-12-01T21:03:33+08:00",
+     "ended_at": "2026-12-01T21:03:33+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R48-S5",
+     "brief": "K5落檔+回覆+報告",
+     "started_at": "2026-12-01T21:05:09+08:00",
+     "ended_at": "2026-12-01T21:05:09+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R49-S1",
+     "brief": "K1 Jira 快照刷新與計數",
+     "started_at": "2026-12-01T22:14:47+08:00",
+     "ended_at": "2026-12-01T22:14:48+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R49-S2",
+     "brief": "K2 內容對帳與 index 更新",
+     "started_at": "2026-12-01T22:14:48+08:00",
+     "ended_at": "2026-12-01T22:14:48+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R49-S3",
+     "brief": "K3 PCGE 進度差距",
+     "started_at": "2026-12-01T22:14:48+08:00",
+     "ended_at": "2026-12-01T22:14:48+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R49-S4",
+     "brief": "K4 八閘與包對帳",
+     "started_at": "2026-12-01T22:14:48+08:00",
+     "ended_at": "2026-12-01T22:14:49+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R49-S5",
+     "brief": "報告與 state 落檔",
+     "started_at": "2026-12-01T22:16:01+08:00",
+     "ended_at": "2026-12-01T22:16:01+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R50-S1",
+     "brief": "K1 Jira 快照刷新與計數",
+     "started_at": "2026-12-01T23:25:38+08:00",
+     "ended_at": "2026-12-01T23:25:39+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R50-S2",
+     "brief": "K2 內容對帳與 index 更新",
+     "started_at": "2026-12-01T23:25:38+08:00",
+     "ended_at": "2026-12-01T23:25:39+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R50-S3",
+     "brief": "K3 PCGE 進度差距",
+     "started_at": "2026-12-01T23:25:38+08:00",
+     "ended_at": "2026-12-01T23:25:39+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R50-S4",
+     "brief": "K4 八閘與包對帳",
+     "started_at": "2026-12-01T23:25:38+08:00",
+     "ended_at": "2026-12-01T23:25:39+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-TESTKIT-v7",
+     "step": "R50-S5",
+     "brief": "報告與 state 落檔",
+     "started_at": "2026-12-01T23:26:29+08:00",
+     "ended_at": "2026-12-01T23:26:29+08:00",
+     "state": "done"
+    }
+   ],
+   "first_start": "2026-12-01T19:45:41+08:00",
+   "last_end": "2026-12-01T23:26:29+08:00",
+   "tasks": 20
+  },
+  {
+   "level": "swarm",
+   "team": "T-UXJIRA",
+   "model": "deepseek-v4.1-flash",
+   "runs": [
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "J12 重驗刷新",
+     "brief": "重跑內容閘50張刷新J12分類",
+     "started_at": "2026-12-01T19:26:42+08:00",
+     "ended_at": "2026-12-01T19:26:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "S4",
+     "brief": "通訊與收工報告",
+     "started_at": "2026-12-01T20:39:22+08:00",
+     "ended_at": "2026-12-01T20:39:22+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "S1",
+     "brief": "J2/J12/J13 自述回覆",
+     "started_at": "2026-12-01T21:47:43+08:00",
+     "ended_at": "2026-12-01T21:47:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "S2",
+     "brief": "Done Gate 評估出報告",
+     "started_at": "2026-12-01T21:47:43+08:00",
+     "ended_at": "2026-12-01T21:47:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "S3",
+     "brief": "J1 掃描＋收工報告",
+     "started_at": "2026-12-01T21:49:00+08:00",
+     "ended_at": "2026-12-01T21:49:00+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R49-S1",
+     "brief": "對賬輪+DONE GATE評估",
+     "started_at": "2026-12-02T00:01:36+08:00",
+     "ended_at": "2026-12-02T00:01:36+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R51-S1",
+     "brief": "開工四步對賬",
+     "started_at": "2026-12-02T12:15:30+08:00",
+     "ended_at": "2026-12-02T12:15:30+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R54-S1",
+     "brief": "隊列綠覆核＋Return 判定",
+     "started_at": "2026-12-02T16:02:16+08:00",
+     "ended_at": "2026-12-02T16:02:19+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R55-S1",
+     "brief": "遺留隊列覆核＋對賬",
+     "started_at": "2026-12-02T17:12:22+08:00",
+     "ended_at": "2026-12-02T17:15:04+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R56-S1",
+     "brief": "signoff上載加版本參數",
+     "started_at": "2026-12-02T18:25:41+08:00",
+     "ended_at": "2026-12-02T18:25:41+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R57-S1",
+     "brief": "WIL-1355 遺留引用修復",
+     "started_at": "2026-12-02T19:38:26+08:00",
+     "ended_at": "2026-12-02T19:38:26+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R58-S1",
+     "brief": "裸§盤點與放行請求",
+     "started_at": "2026-12-02T20:45:51+08:00",
+     "ended_at": "2026-12-02T20:46:17+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R59-S1",
+     "brief": "第59輪對賬與制度收口",
+     "started_at": "2026-12-02T21:52:46+08:00",
+     "ended_at": "2026-12-02T21:55:24+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-UXJIRA-v7",
+     "step": "R60-S1",
+     "brief": "遺留修復輪值＋C3/C9量化",
+     "started_at": "2026-12-02T23:05:29+08:00",
+     "ended_at": "2026-12-02T23:06:19+08:00",
+     "state": "done"
+    }
+   ],
+   "first_start": "2026-12-01T19:26:42+08:00",
+   "last_end": "2026-12-02T23:06:19+08:00",
+   "tasks": 14
+  },
+  {
+   "level": "swarm",
+   "team": "T-WECOM",
+   "model": "hy4flash-free",
+   "runs": [
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R47-S2",
+     "brief": "W2健康檢查",
+     "started_at": null,
+     "ended_at": "2026-12-02T11:36:12+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "S1",
+     "brief": "W1-W2 三目錄鏡像+健康",
+     "started_at": "2026-12-02T00:26:02+08:00",
+     "ended_at": "2026-12-02T00:27:21+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "S2",
+     "brief": "W3 發佈件 drift 同步",
+     "started_at": "2026-12-02T00:27:21+08:00",
+     "ended_at": "2026-12-02T00:28:28+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "S3",
+     "brief": "W4 收工報告 A2A",
+     "started_at": "2026-12-02T00:28:28+08:00",
+     "ended_at": "2026-12-02T00:28:38+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R47-S1",
+     "brief": "W1三目錄鏡像",
+     "started_at": "2026-12-02T11:35:21+08:00",
+     "ended_at": "2026-12-02T11:36:12+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R47-S3",
+     "brief": "W3發佈件更新",
+     "started_at": "2026-12-02T11:36:16+08:00",
+     "ended_at": "2026-12-02T11:37:18+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R48-S1",
+     "brief": "W1 三監視目錄鏡像",
+     "started_at": "2026-12-02T12:40:05+08:00",
+     "ended_at": "2026-12-02T12:41:05+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R48-S2",
+     "brief": "W2 健康檢查",
+     "started_at": "2026-12-02T12:41:05+08:00",
+     "ended_at": "2026-12-02T12:41:05+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R48-S3",
+     "brief": "W3 發佈件更新",
+     "started_at": "2026-12-02T12:41:12+08:00",
+     "ended_at": "2026-12-02T12:42:08+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R49-S1",
+     "brief": "W1 三監視目錄鏡像",
+     "started_at": "2026-12-02T13:46:09+08:00",
+     "ended_at": "2026-12-02T13:46:55+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R49-S2",
+     "brief": "W2 健康檢查",
+     "started_at": "2026-12-02T13:46:56+08:00",
+     "ended_at": "2026-12-02T13:47:08+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R49-S3",
+     "brief": "W3 發佈件更新+W4報告",
+     "started_at": "2026-12-02T13:47:08+08:00",
+     "ended_at": "2026-12-02T13:48:06+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R50-S1",
+     "brief": "W1三監視目錄鏡像",
+     "started_at": "2026-12-02T14:51:11+08:00",
+     "ended_at": "2026-12-02T14:55:02+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R50-S2",
+     "brief": "W2監視目錄健康檢查",
+     "started_at": "2026-12-02T14:52:13+08:00",
+     "ended_at": "2026-12-02T14:55:02+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R50-S3",
+     "brief": "W3技能發佈件更新",
+     "started_at": "2026-12-02T14:52:36+08:00",
+     "ended_at": "2026-12-02T14:55:02+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R51-S1",
+     "brief": "三監視目錄鏡像",
+     "started_at": "2026-12-02T15:57:32+08:00",
+     "ended_at": "2026-12-02T15:58:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R51-S2",
+     "brief": "監視目錄健康檢查",
+     "started_at": "2026-12-02T15:58:43+08:00",
+     "ended_at": "2026-12-02T15:58:44+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R51-S3",
+     "brief": "技能發佈件更新",
+     "started_at": "2026-12-02T15:58:47+08:00",
+     "ended_at": "2026-12-02T15:59:42+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R52-S1",
+     "brief": "W1 三監視目錄鏡像",
+     "started_at": "2026-12-02T17:07:42+08:00",
+     "ended_at": "2026-12-02T17:07:42+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R52-S2",
+     "brief": "W2 健康檢查",
+     "started_at": "2026-12-02T17:07:42+08:00",
+     "ended_at": "2026-12-02T17:07:43+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R52-S3",
+     "brief": "W3 發佈件更新",
+     "started_at": "2026-12-02T17:07:43+08:00",
+     "ended_at": "2026-12-02T17:09:23+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R53-S1",
+     "brief": "W1三監視目錄鏡像",
+     "started_at": "2026-12-02T19:26:48+08:00",
+     "ended_at": "2026-12-02T19:26:48+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R53-S2",
+     "brief": "W2健康檢查",
+     "started_at": "2026-12-02T19:26:48+08:00",
+     "ended_at": "2026-12-02T19:26:49+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R53-S3",
+     "brief": "W3技能發佈件更新",
+     "started_at": "2026-12-02T19:26:48+08:00",
+     "ended_at": "2026-12-02T19:26:49+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R53-S4",
+     "brief": "裁決C FTP清理",
+     "started_at": "2026-12-02T19:26:48+08:00",
+     "ended_at": "2026-12-02T19:26:49+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R56-S1",
+     "brief": "W1+W2 三目錄鏡像+健康",
+     "started_at": "2026-12-02T22:49:27+08:00",
+     "ended_at": "2026-12-02T22:51:20+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R56-S2",
+     "brief": "W3 發佈件 drift 同步",
+     "started_at": "2026-12-02T22:51:20+08:00",
+     "ended_at": "2026-12-02T22:53:27+08:00",
+     "state": "done"
+    },
+    {
+     "run_id": "WS-T-WECOM-v4",
+     "step": "R56-S3",
+     "brief": "W4 收工報告 A2A",
+     "started_at": "2026-12-02T22:53:27+08:00",
+     "ended_at": "2026-12-02T22:53:51+08:00",
+     "state": "done"
+    }
+   ],
+   "first_start": "2026-12-02T00:26:02+08:00",
+   "last_end": "2026-12-02T22:53:51+08:00",
+   "tasks": 28
+  }
+ ],
+ "concurrency": {
+  "peak": 4,
+  "peak_at": "2026-12-01T23:25:38+08:00",
+  "events": 122
+ },
+ "levels": {
+  "main": 0,
+  "swarm": 3,
+  "dispatch": 0
+ },
+ "silent_teams": [
+  "MAIN",
+  "T-TCRPT",
+  "T-TCSIM",
+  "T-UXBE",
+  "T-UXDB",
+  "T-UXSRC"
+ ]
+}
