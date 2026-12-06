@@ -1,3 +1,2 @@
-# upload check (updated 02:23)
-
-read+write verified
+# upload check via io-editor
+written 2026-12-07 02:45 after connector fix
