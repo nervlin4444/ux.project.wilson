@@ -1,0 +1,4 @@
+# 上传权限验证（2026-12-07 02:22）
+
+由 skill-version-updater 的 PAT 自检生成，用于确认 token 具备 contents:write。
+可安全忽略。
