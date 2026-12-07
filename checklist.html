@@ -30,15 +30,15 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Wilson Pipeline/Checklist 2026-12-07</h1>
-  <p class="meta">Generated 2026-12-07 12:46 HKT</p>
+  <p class="meta">Generated 2026-12-07 13:05 HKT</p>
 </header>
 <main>
-<h2>Pipeline ＋ Checklist（2026-12-07 12:45 實時版）</h2>
+<h2>Pipeline ＋ Checklist（2026-12-07 13:05 實時版）</h2>
 <h3>一、Pipeline（五段制）</h3>
 <p>1 真打 → 2 審核 → 3 驗收 → 4 公測 → **5 跟進（A 腿＝Jira）**</p>
 <h3>二、Outstanding（audit 側）</h3>
 <table><thead><tr><th>類</th><th>數</th><th>狀態</th></tr></thead><tbody>
-<tr><td>v2 批次（24 張）</td><td>4 張 v3 已上載（1336／1337／1339／1340；12:30；append-only；Return 待逐件批）；20 張＝WIL-1335 v3 下一件、逐件出逐件批（12:41 業務方覆 a）</td><td>A 出稿→業務方逐件批→上載回讀</td></tr>
+<tr><td>v2 批次（24 張）</td><td>4 張 v3 已上載（1336／1337／1339／1340；12:30；append-only；Return；未當完成）——待業務方逐件批；20 張＝WIL-1335 v3 已停手，等業務方回 13:01 三問（a/b/c）</td><td>A 出稿→業務方逐件批（13:01 起自動化只讀＋報告，Jira 零寫入）</td></tr>
 <tr><td>5 張「可判完成」轉狀態</td><td>5</td><td>待業務方定（無 Return→Done 直達）</td></tr>
 <tr><td>escalate</td><td>4</td><td>待裁決（XN01WP／B01_SS20／003／004）</td></tr>
 <tr><td>WIL-1275 draft</td><td>1</td><td>待批</td></tr>
@@ -46,23 +46,24 @@ color:var(--muted);font-size:12px}
 </tbody></table>
 <h3>三、群組團隊狀態（是否在工作中）</h3>
 <table><thead><tr><th>團隊</th><th>現況</th><th>證據</th></tr></thead><tbody>
-<tr><td>G-團隊主管＋Generator</td><td>支援 4/4 全收＋匯總（G_SUPPORT_AGG_20261207.md 6,851B：11 接口交叉對照、9 斷點、7 口徑陷阱）；交料 DDL v2＋testkit v2 已交</td><td>Generator 群組 seq 36／46／50</td></tr>
-<tr><td>E-團隊主管＋Evaluator</td><td>文件級 PASS（12:18）；執行級 BLOCKED＝等真 ES# 或 mock（ARB-014）</td><td>主管群組 seq 136（報告 6,590B／sha cc5b8536…）</td></tr>
-<tr><td>A-團隊主管</td><td>4 張 v3 已上載（12:30）；下一件 WIL-1335 v3 修稿中</td><td>主管群組 seq 140</td></tr>
-<tr><td>UX Jira</td><td>7/7 現況＋追加兩項完成；候命逐張上載／八項回讀</td><td>Generator 群組 seq 33</td></tr>
+<tr><td>G-團隊主管＋Generator</td><td>支援 4/4 全收＋匯總（G_SUPPORT_AGG_20261207.md 6,851B）；交料 DDL v2＋testkit v2 已交</td><td>Generator 群組 seq 36／46／50</td></tr>
+<tr><td>E-團隊主管＋Evaluator</td><td>文件級 PASS（12:18）；執行級 BLOCKED＝等真 ES# 或 mock（ARB-014）</td><td>主管群組 seq 136</td></tr>
+<tr><td>A-團隊主管</td><td>13:01 起只讀＋報告；4 張 v3 已上載（12:30），Jira 零改動</td><td>主管群組 seq 140；Jira 六單回讀 12:30 後零變</td></tr>
+<tr><td>UX Jira</td><td>7/7 現況＋追加兩項完成；候命</td><td>Generator 群組 seq 33</td></tr>
 <tr><td>UX Source</td><td>11 接口 source＋L3 規則 13 檔交付</td><td>Generator 群組 seq 42／46</td></tr>
 <tr><td>UX Backend</td><td>11 接口 Swagger／認證 2 檔交付</td><td>Generator 群組 seq 45</td></tr>
 <tr><td>UX Database</td><td>L2 staging／L5 uxdoc 11 檔交付</td><td>Generator 群組 seq 38</td></tr>
 <tr><td>SVU</td><td>候命（兩頁可隨時代跑；A 已按 LIVE 真寫）</td><td>Auditor seq 152</td></tr>
-<tr><td>TKPROJ</td><td>33 欄契約對照表已交；等 1335 v3 上載回寫鏡像</td><td>D26</td></tr>
+<tr><td>TKPROJ</td><td>33 欄契約對照表已交；待命</td><td>D26</td></tr>
 </tbody></table>
-<h3>四、一輪一問（本輪 12:45）</h3>
-<p>**問題：E 執行級測試要真 ES# 樣本單——**</p>
+<p>六群組本輪（13:05）after-seq 實查全空。</p>
+<h3>四、一輪一問（本輪 13:05）</h3>
+<p>**問題：E 執行級測試要真 ES# 樣本單**（12:45 已問未答，本輪追問；最阻塞）：</p>
 <p>a) 業務方畀 3 張（未提貨／已提貨／可退款各一）</p>
 <p>b) 准 E 先用 mock 數跑</p>
 <p>答 a 或 b 即可。</p>
 <p>---</p>
-<p>更新：2026-12-07 12:45（A-60589 20min 循環；內容源＝本檔；含 12:36 事件輪 4 張 v3 上載＋Generator seq 50 支援 4/4 匯總＋WeCom 12:41「一件一件批准」政策）</p>
+<p>更新：2026-12-07 13:05（A-60589 20min 循環；內容源＝本檔；含 13:01 主會話收緊「只讀＋報告、Jira 零寫入」＋13:05 輪報；Jira 六單 12:30 後零改動）</p>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
