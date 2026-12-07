@@ -30,31 +30,37 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Wilson Pipeline/Checklist 2026-12-07</h1>
-  <p class="meta">Generated 2026-12-07 11:42 HKT</p>
+  <p class="meta">Generated 2026-12-07 12:05 HKT</p>
 </header>
 <main>
-<h2>Pipeline ＋ Checklist（2026-12-07 08:55 實時版）</h2>
+<h2>Pipeline ＋ Checklist（2026-12-07 12:05 實時版）</h2>
 <h3>一、Pipeline（五段制）</h3>
 <p>1 真打 → 2 審核 → 3 驗收 → 4 公測 → **5 跟進（A 腿＝Jira）**</p>
 <h3>二、Outstanding（audit 側）</h3>
 <table><thead><tr><th>類</th><th>數</th><th>狀態</th></tr></thead><tbody>
-<tr><td>v2 批次（24 張）</td><td>已上傳 4（1336/1337/1339/1340，Return＋Jesn）／**待上 20**</td><td>等欄位長度決策</td></tr>
+<tr><td>v2 批次（24 張）</td><td>4 張已上傳（1336／1337／1339／1340）→ 按業務方 11:56 裁決退回 generator（assignee=generator／status=return、不計完成）；其餘 20 張暫停</td><td>等 generator 交詳細 testkit＋DB DDL（含欄位長度）</td></tr>
 <tr><td>5 張「可判完成」轉狀態</td><td>5</td><td>待業務方定（無 Return→Done 直達）</td></tr>
-<tr><td>escalate</td><td>4</td><td>待裁決（XN01WP/B01_SS20/003/004）</td></tr>
+<tr><td>escalate</td><td>4</td><td>待裁決（XN01WP／B01_SS20／003／004）</td></tr>
 <tr><td>WIL-1275 draft</td><td>1</td><td>待批</td></tr>
 <tr><td>D-144 planner</td><td>1</td><td>等 planner 回覆</td></tr>
 </tbody></table>
 <h3>三、群組團隊狀態（是否在工作中）</h3>
 <table><thead><tr><th>團隊</th><th>現況</th><th>證據</th></tr></thead><tbody>
-<tr><td>SVU</td><td>工作中：文檔發佈通道已實測可跑；可代跑上載（需 4 輸入）</td><td>seq 129/132</td></tr>
-<tr><td>UX Backend</td><td>已交：GitHub 參數放置（GITHUB_TOKEN/OWNER/REPO）</td><td>seq 133；shared/state/secrets/gh_creds.env</td></tr>
-<tr><td>UX Source</td><td>已交：WIL-1335 欄位長度證據 30/33（契約級候選）</td><td>seq 136</td></tr>
+<tr><td>G-團隊主管＋Generator</td><td>工作中：已接退回裁決，按 SAP-D12-300 權威表取全部欄位長度（INFORMATION_SCHEMA）＋盤點 testkit 資產，有結果即交料</td><td>主管群組 seq 125／127</td></tr>
+<tr><td>UX Jira</td><td>待命（至今零寫入）：generator 交料後填長度→重跑 A/B/C 閘→逐張上載→八項回讀；如交料與既有證據有差異，先出「差異清單」再上</td><td>seq 154</td></tr>
+<tr><td>SVU</td><td>候命：兩頁維持 11:42 代跑版（f415c5d9…／3,597B／verdict=ok）；得指令即代跑</td><td>seq 152</td></tr>
+<tr><td>UX Source</td><td>已交：欄位長度證據 30/33（契約級候選）＋3 缺口</td><td>seq 136</td></tr>
 <tr><td>TKPROJ</td><td>已交：33 欄契約對照表</td><td>seq 127</td></tr>
-<tr><td>UX Jira</td><td>待命：等欄位決策後執行批次 v2 上傳</td><td>—</td></tr>
-<tr><td>G-團隊主管</td><td>已答：冇長度文件；待填係有意識留空</td><td>主管群組 seq 123</td></tr>
+<tr><td>UX Backend</td><td>已交：GitHub 參數（已放置、探測 200）</td><td>seq 133</td></tr>
+<tr><td>UX Database</td><td>阻塞：VPN 未通，未能現表實查；恢復即一鍵出「欄位＝長度」清單</td><td>seq 118</td></tr>
 </tbody></table>
 <h3>四、一輪一問（本輪）</h3>
-<p>**問題：欄位長度點處理？** (a) 按 UX Source 30/33 契約級候選長度填入（餘 3 欄標 NEED）；(b) 維持「待填」＋註明「有意識留空」；(c) 其他。</p>
+<p>**問題：generator 交料之後，剩餘 20 張點上？**</p>
+<p>a) 照「只含新增段＋comment＋Return＋assignee」模式逐張上</p>
+<p>b) 等 generator 更新後出新稿再批</p>
+<p>答一個方向即可。</p>
+<p>---</p>
+<p>更新：2026-12-07 12:05（A-60589 20min 循環；內容源＝本檔）</p>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
