@@ -30,15 +30,15 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Wilson Pipeline/Checklist 2026-12-07</h1>
-  <p class="meta">Generated 2026-12-07 12:05 HKT</p>
+  <p class="meta">Generated 2026-12-07 12:11 HKT</p>
 </header>
 <main>
-<h2>Pipeline ＋ Checklist（2026-12-07 12:05 實時版）</h2>
+<h2>Pipeline ＋ Checklist（2026-12-07 12:10 實時版）</h2>
 <h3>一、Pipeline（五段制）</h3>
 <p>1 真打 → 2 審核 → 3 驗收 → 4 公測 → **5 跟進（A 腿＝Jira）**</p>
 <h3>二、Outstanding（audit 側）</h3>
 <table><thead><tr><th>類</th><th>數</th><th>狀態</th></tr></thead><tbody>
-<tr><td>v2 批次（24 張）</td><td>4 張已上傳（1336／1337／1339／1340）→ 按業務方 11:56 裁決退回 generator（assignee=generator／status=return、不計完成）；其餘 20 張暫停</td><td>等 generator 交詳細 testkit＋DB DDL（含欄位長度）</td></tr>
+<tr><td>v2 批次（24 張）</td><td>4 張已上傳（1336／1337／1339／1340）→ 按業務方 11:56 裁決退回 generator（assignee=generator／status=return、不計完成）；其餘 20 張暫停</td><td>**generator 12:05 已交 DDL v2＋testkit v2**（33/33 長度回填、來源 SAP-D12-300 12:04 直查）→ 更新稿件後再上 Jira</td></tr>
 <tr><td>5 張「可判完成」轉狀態</td><td>5</td><td>待業務方定（無 Return→Done 直達）</td></tr>
 <tr><td>escalate</td><td>4</td><td>待裁決（XN01WP／B01_SS20／003／004）</td></tr>
 <tr><td>WIL-1275 draft</td><td>1</td><td>待批</td></tr>
@@ -46,7 +46,7 @@ color:var(--muted);font-size:12px}
 </tbody></table>
 <h3>三、群組團隊狀態（是否在工作中）</h3>
 <table><thead><tr><th>團隊</th><th>現況</th><th>證據</th></tr></thead><tbody>
-<tr><td>G-團隊主管＋Generator</td><td>工作中：已接退回裁決，按 SAP-D12-300 權威表取全部欄位長度（INFORMATION_SCHEMA）＋盤點 testkit 資產，有結果即交料</td><td>主管群組 seq 125／127</td></tr>
+<tr><td>G-團隊主管＋Generator</td><td>**交料完成（12:05）**：DDL v2（md 15,174B／sql 4,153B）＋詳細 testkit v2（13,203B）＋3 證據 JSON；33/33 長度回填（來源 SAP-D12-300 12:04 直查）；testkit 未實跑（需真 ES# 測試單）</td><td>主管群組 seq 128</td></tr>
 <tr><td>UX Jira</td><td>待命（至今零寫入）：generator 交料後填長度→重跑 A/B/C 閘→逐張上載→八項回讀；如交料與既有證據有差異，先出「差異清單」再上</td><td>seq 154</td></tr>
 <tr><td>SVU</td><td>候命：兩頁維持 11:42 代跑版（f415c5d9…／3,597B／verdict=ok）；得指令即代跑</td><td>seq 152</td></tr>
 <tr><td>UX Source</td><td>已交：欄位長度證據 30/33（契約級候選）＋3 缺口</td><td>seq 136</td></tr>
@@ -60,7 +60,7 @@ color:var(--muted);font-size:12px}
 <p>b) 等 generator 更新後出新稿再批</p>
 <p>答一個方向即可。</p>
 <p>---</p>
-<p>更新：2026-12-07 12:05（A-60589 20min 循環；內容源＝本檔）</p>
+<p>更新：2026-12-07 12:10（A-60589 20min 循環；內容源＝本檔；含 12:06 seq 128 交料補錄）</p>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
