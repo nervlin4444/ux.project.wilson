@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Swarm Checklist — 真實委派鏈（agent 名稱 / ID）</title>
+<title>Swarm Checklist 匯總</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,39 +29,20 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>Swarm Checklist — 真實委派鏈（agent 名稱 / ID）</h1>
-  <p class="meta">Generated 2026-12-07 19:54 中國標準時間</p>
+  <h1>Swarm Checklist 匯總</h1>
+  <p class="meta">Generated 2026-12-08 12:20 中國標準時間</p>
 </header>
 <main>
-<h2>Swarm Checklist — 真實委派鏈（agent 名稱 / ID）</h2>
-<blockquote>更新時間：2026-12-07T19:54:48+08:00　任務數：12　完成：11（91.7%，Done 0／Deployed 11）　進行中：0　阻塞：1</blockquote>
-<h3>任務清單</h3>
-<table><thead><tr><th>id</th><th>title</th><th>委派（by → assignee）</th><th>state</th><th>priority</th><th>evidence</th><th>next_step</th><th>updated_at</th></tr></thead><tbody>
-<tr><td>T-20261207-001</td><td>SVU 1.10.38 修 doc_portal 假乾跑＋五道閘</td><td>Executor@44489 → Executor@44489</td><td>Deployed</td><td>P0</td><td>commit 37ded820 回填 126,885 B；dry=true 實測遠端零變動</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-002</td><td>orchestrator 3.43.1 任務級 checklist 閉環</td><td>Executor@44489 → Executor@44489</td><td>Deployed</td><td>P0</td><td>19 欄／7 入口；MCO 18 行批量 0.008s；19/19 ok</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-003</td><td>合併 ux-testcase-reporter 1.4.9 入中央</td><td>Executor@44489 → G-TCRPT</td><td>Deployed</td><td>P1</td><td>registry 1.4.9；本機逐檔 hash 0 不一致</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-010</td><td>↳ 1.4.9 逐檔 hash 核對（67 檔）</td><td>G-TCRPT → Executor@44489（父 T-20261207-003）</td><td>Deployed</td><td>P1</td><td>抽 4 檔 hash 一致：SKILL.md／manifest／wo25／golden v1.9</td><td>—</td><td>2026-12-07T19:54:41+08:00</td></tr>
-<tr><td>T-20261207-004</td><td>合併 ux-testcase-simulator 4.3.8 入中央</td><td>Executor@44489 → G-TCSIM</td><td>Deployed</td><td>P1</td><td>1,640 檔；雙閘 unknown=[]</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-011</td><td>↳ 4.3.8 包頂層結構驗證</td><td>G-TCSIM → Executor@44489（父 T-20261207-004）</td><td>Deployed</td><td>P1</td><td>top-level 只有白名單項；身份閘 verdict=ok</td><td>—</td><td>2026-12-07T19:54:41+08:00</td></tr>
-<tr><td>T-20261207-005</td><td>合併 ux-testkit-simulator 0.1.10 入中央</td><td>Executor@44489 → G-TESTKIT</td><td>Deployed</td><td>P1</td><td>929 檔；MANIFEST 0.1.10</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-006</td><td>wilson.db assignee 白名單 100% 合規</td><td>Executor@44489 → G-UXDB</td><td>Deployed</td><td>P1</td><td>5,585 行全合規；越界 0／空值 0</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-007</td><td>33 欄長度契約證據（MSSQL DDL 出處）</td><td>Executor@44489 → G-UXSRC</td><td>Deployed</td><td>P1</td><td>30/33 有候選長度；3 缺口已列</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-008</td><td>GitHub 參數落地＋讀寫回讀</td><td>Executor@44489 → G-UXBE</td><td>Deployed</td><td>P1</td><td>gh_creds.env 700/600；GET /user 200</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-009</td><td>Jira 工序核對（WIL-1335 系列）</td><td>Executor@44489 → C-UXJIRA</td><td>Deployed</td><td>P1</td><td>1335 真 v1 對照 +98/−2；零寫入待命</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-<tr><td>T-20261207-012</td><td>checklist 上公開頁（audience A/B 待主人定）</td><td>Executor@44489 → Executor@44489</td><td>Blocked</td><td>P0</td><td>—</td><td>—</td><td>2026-12-07T19:54:36+08:00</td></tr>
-</tbody></table>
-<h3>Agent 互動（委派方向）</h3>
-<table><thead><tr><th>由</th><th>派給</th><th>任務數</th></tr></thead><tbody>
-<tr><td>Executor@44489</td><td>Executor@44489</td><td>3</td></tr>
-<tr><td>Executor@44489</td><td>C-UXJIRA</td><td>1</td></tr>
-<tr><td>Executor@44489</td><td>G-TCRPT</td><td>1</td></tr>
-<tr><td>Executor@44489</td><td>G-TCSIM</td><td>1</td></tr>
-<tr><td>Executor@44489</td><td>G-TESTKIT</td><td>1</td></tr>
-<tr><td>Executor@44489</td><td>G-UXBE</td><td>1</td></tr>
-<tr><td>Executor@44489</td><td>G-UXDB</td><td>1</td></tr>
-<tr><td>Executor@44489</td><td>G-UXSRC</td><td>1</td></tr>
-<tr><td>G-TCRPT</td><td>Executor@44489</td><td>1</td></tr>
-<tr><td>G-TCSIM</td><td>Executor@44489</td><td>1</td></tr>
+<h2>Swarm Checklist 匯總</h2>
+<blockquote>更新時間：2026-12-08T12:20:38+08:00</blockquote>
+<h3>匯總</h3>
+<table><thead><tr><th>指標</th><th>數值</th></tr></thead><tbody>
+<tr><td>任務總數</td><td>12</td></tr>
+<tr><td>已完成（Done＋Deployed）</td><td>11</td></tr>
+<tr><td>完成率</td><td>91.7%</td></tr>
+<tr><td>進行中</td><td>0</td></tr>
+<tr><td>阻塞</td><td>1</td></tr>
+<tr><td>機械校驗</td><td>PASS（0 項）</td></tr>
 </tbody></table>
 <h3>狀態分佈</h3>
 <table><thead><tr><th>狀態</th><th>數量</th></tr></thead><tbody>
@@ -73,19 +54,33 @@ color:var(--muted);font-size:12px}
 <tr><td>Done</td><td>0</td></tr>
 <tr><td>Blocked</td><td>1</td></tr>
 </tbody></table>
-<h3>分階段（phase）</h3>
-<table><thead><tr><th>phase</th><th>任務數</th></tr></thead><tbody>
+<h3>分階段</h3>
+<table><thead><tr><th>階段</th><th>任務數</th></tr></thead><tbody>
 <tr><td>1</td><td>2</td></tr>
 <tr><td>2</td><td>5</td></tr>
 <tr><td>3</td><td>4</td></tr>
 <tr><td>4</td><td>1</td></tr>
 </tbody></table>
-<h3>機械校驗</h3>
+<h3>狀態釋義</h3>
+<table><thead><tr><th>狀態</th><th>含義</th></tr></thead><tbody>
+<tr><td>Todo</td><td>已登記，未開始</td></tr>
+<tr><td>Doing</td><td>執行中</td></tr>
+<tr><td>QC</td><td>已完成，待檢驗</td></tr>
+<tr><td>Return</td><td>檢驗未過，退回重做</td></tr>
+<tr><td>Deployed</td><td>完成檢驗，可交下游</td></tr>
+<tr><td>Done</td><td>全部收尾完成</td></tr>
+<tr><td>Blocked</td><td>受阻，等外部條件</td></tr>
+</tbody></table>
+<h3>數據說明</h3>
 <ul>
-<li>verdict：**PASS**（0 個問題）</li>
+<li>**更新頻率**：由記錄系統在每次狀態變更後重新發佈。</li>
+<li>**統計口徑**：「已完成」＝ `Done` ＋ `Deployed`；完成率 ＝ 已完成 ÷ 任務總數。</li>
+<li>**校驗**：每次發佈前跑機械校驗（欄位完整性、狀態值域、完成項必須有實證），結果見上表「機械校驗」一行。</li>
+<li>**明細去處**：任務名稱、負責人、實證與下一步**只留在內部記錄**，本頁不含任何個人或內部識別資料。</li>
+<li>**本頁可機械讀取**：所有數字皆由同一份記錄渲染，如需對賬請以上表六個指標為準。</li>
 </ul>
 <p>---</p>
-<blockquote>本頁由 `agent-swarm-orchestrator/state/checklist.json` 渲染，**唔准手改 HTML**（下次上載會覆蓋）。改任務請用 `doc_checklist_add_task`／`doc_checklist_complete_task`／`doc_checklist_update_task`。</blockquote>
+<blockquote>本頁只列**匯總數字**，不含任務明細。</blockquote>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
