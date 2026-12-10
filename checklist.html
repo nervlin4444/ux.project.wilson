@@ -30,32 +30,36 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm Checklist v3.0.0（22 欄）</h1>
-  <p class="meta">Generated 2026-12-10 19:52 中國標準時間</p>
+  <p class="meta">Generated 2026-12-10 19:53 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm Checklist v3.0.0（22 欄）</h2>
-<blockquote>更新時間：2026-12-10T19:52:57+08:00　任務數：11　完成：9（81.8%）　Doing：0　Todo：2　Return：0　返工：1</blockquote>
+<blockquote>更新時間：2026-12-10T19:53:51+08:00　任務數：11　完成：9（81.8%）　Doing：0　Todo：2　Return：0　返工：1</blockquote>
 <h3>任務清單</h3>
-<table><thead><tr><th>id</th><th>title</th><th>閘／階段</th><th>委派（creator → assignee）</th><th>state</th><th>返工</th><th>evidence</th><th>next_step</th><th>updated_at</th></tr></thead><tbody>
-<tr><td>T-20261210-013</td><td>界定本輪範圍：WIL-109／WIL-111 Stocktake 六支 API（A1-A6）</td><td>R1.S1 Cycle／Plan</td><td>user → planner</td><td>Done</td><td>—</td><td>planner 已核對，見 note</td><td>交 planner 定 API 清單與驗收邊界</td><td>2026-12-10T18:46:57+08:00</td></tr>
-<tr><td>T-20261210-014</td><td>備齊素材：9 表 109 欄 DDL、樣本資料庫、介面清單</td><td>R1.S2 Build／Plan</td><td>planner → planner</td><td>Done</td><td>—</td><td>planner 已核對，見 note</td><td>素材落共享 pool 並核 sha256</td><td>2026-12-10T18:46:58+08:00</td></tr>
-<tr><td>T-20261210-015</td><td>由工單抽取驗收點：A1-A6 對應 TC 清單 30 條</td><td>R1.S3 Extract／Check</td><td>planner → checker</td><td>Done</td><td>—</td><td>TC 清單 30 條落在 WIL-109 側（1421/1419/1423/1427/1425）；A7 明確排除</td><td>抽成 test case 清單交 checker 核對</td><td>2026-12-10T18:47:16+08:00</td></tr>
-<tr><td>T-20261210-016</td><td>驗工單夠料：unit_cost 判定門檻與單一批次規則可機械判斷</td><td>R1.S4 Validate／Check</td><td>checker → checker</td><td>Done</td><td>1 次</td><td>stock 與 result 兩表已加 unit_cost；缺欄即 400，禁零售價近似</td><td>補 unit_cost 欄位後重驗</td><td>2026-12-10T18:47:21+08:00</td></tr>
-<tr><td>T-20261210-017</td><td>跑模擬鏈產出：st_chain 建庫、落 9 表、出信封回應</td><td>R1.S5 Transform／Generate</td><td>checker → generator</td><td>Done</td><td>—</td><td>st_selftest 99 PASS；六支信封一致；缺 unit_cost 即 400</td><td>產物交 auditor 獨立復跑</td><td>2026-12-10T18:47:27+08:00</td></tr>
-<tr><td>T-20261210-018</td><td>產物落 staging：data/export 兩個樣本庫可回退</td><td>R1.S6 Stage／Generate</td><td>generator → generator</td><td>Done</td><td>—</td><td>stocktake_empty.db 0 行／stocktake_sample.db 118 行；integrity_check=ok</td><td>標 staging 版本供回退</td><td>2026-12-10T18:47:28+08:00</td></tr>
-<tr><td>T-20261210-019</td><td>獨立復跑審計：st_selftest 與契約 46 斷言不經 LLM 自認</td><td>R1.S7 Audit／Evaluate</td><td>generator → auditor</td><td>Done</td><td>—</td><td>st_contract_test 46 斷言全 PASS；script 復跑，非 LLM 自認</td><td>PASS 才准進 Publish</td><td>2026-12-10T18:47:34+08:00</td></tr>
-<tr><td>T-20261210-020</td><td>打包發佈：zip ＋ sha256 ＋ 回讀核對</td><td>R1.S8 Publish／Evaluate</td><td>auditor → evaluator</td><td>Done</td><td>—</td><td>zip sha256 回讀相符；交付區單一現役包 v3.51.0</td><td>上架後跑四處對賬</td><td>2026-12-10T18:47:35+08:00</td></tr>
-<tr><td>T-20261210-021</td><td>收尾封盤：舊版移 archive（只移不刪）＋ 素材交接下一手</td><td>R1.S9 Archive／Evaluate</td><td>evaluator → evaluator</td><td>Done</td><td>—</td><td>舊版移 archive 只移不刪；九閘全 Done，本輪封盤</td><td>封盤後開新輪</td><td>2026-12-10T18:47:44+08:00</td></tr>
-<tr><td>T-20261210-022</td><td>R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）</td><td>R2.S1 Cycle／Plan</td><td>user → planner</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-10T18:47:50+08:00</td></tr>
-<tr><td>T-20261210-023</td><td>複核素材：客戶回覆後 DDL 與樣本庫是否需加欄</td><td>R2.S2 Build／Plan</td><td>planner → planner</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-10T19:50:18+08:00</td></tr>
+<table><thead><tr><th>id</th><th>title</th><th>位置（pipeline R.S.sub）</th><th>閘／階段</th><th>委派（creator → assignee）</th><th>優先</th><th>state</th><th>返工</th><th>evidence</th><th>next_step</th><th>updated_at</th></tr></thead><tbody>
+<tr><td>T-20261210-013</td><td>界定本輪範圍：WIL-109／WIL-111 Stocktake 六支 API（A1-A6）</td><td>stocktake　R1.S1.1</td><td>Cycle／Plan</td><td>user → planner</td><td>Top</td><td>Done</td><td>—</td><td>planner 已核對，見 note</td><td>交 planner 定 API 清單與驗收邊界</td><td>2026-12-10T18:46:57+08:00</td></tr>
+<tr><td>T-20261210-014</td><td>備齊素材：9 表 109 欄 DDL、樣本資料庫、介面清單</td><td>stocktake　R1.S2.1</td><td>Build／Plan</td><td>planner → planner</td><td>Top</td><td>Done</td><td>—</td><td>planner 已核對，見 note</td><td>素材落共享 pool 並核 sha256</td><td>2026-12-10T18:46:58+08:00</td></tr>
+<tr><td>T-20261210-015</td><td>由工單抽取驗收點：A1-A6 對應 TC 清單 30 條</td><td>stocktake　R1.S3.1</td><td>Extract／Check</td><td>planner → checker</td><td>Top</td><td>Done</td><td>—</td><td>TC 清單 30 條落在 WIL-109 側（1421/1419/1423/1427/1425）；A7 明確排除</td><td>抽成 test case 清單交 checker 核對</td><td>2026-12-10T18:47:16+08:00</td></tr>
+<tr><td>T-20261210-016</td><td>驗工單夠料：unit_cost 判定門檻與單一批次規則可機械判斷</td><td>stocktake　R1.S4.1</td><td>Validate／Check</td><td>checker → checker</td><td>Top</td><td>Done</td><td>1 次</td><td>stock 與 result 兩表已加 unit_cost；缺欄即 400，禁零售價近似</td><td>補 unit_cost 欄位後重驗</td><td>2026-12-10T18:47:21+08:00</td></tr>
+<tr><td>T-20261210-017</td><td>跑模擬鏈產出：st_chain 建庫、落 9 表、出信封回應</td><td>stocktake　R1.S5.1</td><td>Transform／Generate</td><td>checker → generator</td><td>Top</td><td>Done</td><td>—</td><td>st_selftest 99 PASS；六支信封一致；缺 unit_cost 即 400</td><td>產物交 auditor 獨立復跑</td><td>2026-12-10T18:47:27+08:00</td></tr>
+<tr><td>T-20261210-018</td><td>產物落 staging：data/export 兩個樣本庫可回退</td><td>stocktake　R1.S6.1</td><td>Stage／Generate</td><td>generator → generator</td><td>High</td><td>Done</td><td>—</td><td>stocktake_empty.db 0 行／stocktake_sample.db 118 行；integrity_check=ok</td><td>標 staging 版本供回退</td><td>2026-12-10T18:47:28+08:00</td></tr>
+<tr><td>T-20261210-019</td><td>獨立復跑審計：st_selftest 與契約 46 斷言不經 LLM 自認</td><td>stocktake　R1.S7.1</td><td>Audit／Evaluate</td><td>generator → auditor</td><td>Top</td><td>Done</td><td>—</td><td>st_contract_test 46 斷言全 PASS；script 復跑，非 LLM 自認</td><td>PASS 才准進 Publish</td><td>2026-12-10T18:47:34+08:00</td></tr>
+<tr><td>T-20261210-020</td><td>打包發佈：zip ＋ sha256 ＋ 回讀核對</td><td>stocktake　R1.S8.1</td><td>Publish／Evaluate</td><td>auditor → evaluator</td><td>Top</td><td>Done</td><td>—</td><td>zip sha256 回讀相符；交付區單一現役包 v3.51.0</td><td>上架後跑四處對賬</td><td>2026-12-10T18:47:35+08:00</td></tr>
+<tr><td>T-20261210-021</td><td>收尾封盤：舊版移 archive（只移不刪）＋ 素材交接下一手</td><td>stocktake　R1.S9.1</td><td>Archive／Evaluate</td><td>evaluator → evaluator</td><td>High</td><td>Done</td><td>—</td><td>舊版移 archive 只移不刪；九閘全 Done，本輪封盤</td><td>封盤後開新輪</td><td>2026-12-10T18:47:44+08:00</td></tr>
+<tr><td>T-20261210-022</td><td>R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）</td><td>stocktake　R2.S1.1</td><td>Cycle／Plan</td><td>user → planner</td><td>High</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-10T18:47:50+08:00</td></tr>
+<tr><td>T-20261210-023</td><td>複核素材：客戶回覆後 DDL 與樣本庫是否需加欄</td><td>stocktake　R2.S2.1</td><td>Build／Plan</td><td>planner → planner</td><td>High</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-10T19:50:18+08:00</td></tr>
 </tbody></table>
 <h3>Agent 互動（委派方向）</h3>
 <table><thead><tr><th>由</th><th>派給</th><th>任務數</th></tr></thead><tbody>
-<tr><td>—</td><td>planner</td><td>4</td></tr>
-<tr><td>—</td><td>checker</td><td>2</td></tr>
-<tr><td>—</td><td>evaluator</td><td>2</td></tr>
-<tr><td>—</td><td>generator</td><td>2</td></tr>
-<tr><td>—</td><td>auditor</td><td>1</td></tr>
+<tr><td>planner</td><td>planner</td><td>2</td></tr>
+<tr><td>user</td><td>planner</td><td>2</td></tr>
+<tr><td>auditor</td><td>evaluator</td><td>1</td></tr>
+<tr><td>checker</td><td>checker</td><td>1</td></tr>
+<tr><td>checker</td><td>generator</td><td>1</td></tr>
+<tr><td>evaluator</td><td>evaluator</td><td>1</td></tr>
+<tr><td>generator</td><td>auditor</td><td>1</td></tr>
+<tr><td>generator</td><td>generator</td><td>1</td></tr>
+<tr><td>planner</td><td>checker</td><td>1</td></tr>
 </tbody></table>
 <h3>狀態分佈</h3>
 <table><thead><tr><th>狀態</th><th>數量</th></tr></thead><tbody>
