@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>G-團隊主管 checklist 2026-12-08</title>
+<title>Swarm Checklist — Wilson Stocktake</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,36 +29,64 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>G-團隊主管 checklist 2026-12-08</h1>
-  <p class="meta">Generated 2026-12-08 16:16 HKT</p>
+  <h1>Swarm Checklist — Wilson Stocktake</h1>
+  <p class="meta">Generated 2026-12-10 18:48 中國標準時間</p>
 </header>
 <main>
-<h2>G-團隊主管 checklist 2026-12-08</h2>
-<blockquote>更新時間：2026-12-08T16:16:49+08:00　任務數：1　完成：1（100.0%，Done 1／Deployed 0）　進行中：0　阻塞：0</blockquote>
-<h3>任務清單</h3>
-<table><thead><tr><th>id</th><th>title</th><th>委派（by → assignee）</th><th>state</th><th>priority</th><th>evidence</th><th>next_step</th><th>updated_at</th></tr></thead><tbody>
-<tr><td>T-20261208-001</td><td>他機模擬</td><td>G-TCRPT → G-TCRPT</td><td>Done</td><td>P2</td><td>作廢：adapter 可移植性測試殘留，清理</td><td>已交 SVU 上載｜handoff=WKR-20261208103252-G-TCRPT-6847｜/tmp/other_hd/WKR-20261208103252-G-TCRPT-6847.json</td><td>2026-12-08T10:33:01+08:00</td></tr>
-</tbody></table>
-<h3>Agent 互動（委派方向）</h3>
-<table><thead><tr><th>由</th><th>派給</th><th>任務數</th></tr></thead><tbody>
-<tr><td>G-TCRPT</td><td>G-TCRPT</td><td>1</td></tr>
+<h2>Swarm Checklist — Wilson Stocktake</h2>
+<blockquote>更新時間：2026-12-10T18:48:02+08:00</blockquote>
+<h3>匯總</h3>
+<table><thead><tr><th>指標</th><th>數值</th></tr></thead><tbody>
+<tr><td>任務總數</td><td>10</td></tr>
+<tr><td>已完成（Done）</td><td>9</td></tr>
+<tr><td>完成率</td><td>90.0%</td></tr>
+<tr><td>進行中（Doing）</td><td>0</td></tr>
+<tr><td>待領工（Todo）</td><td>1</td></tr>
+<tr><td>退回（Return）</td><td>0</td></tr>
+<tr><td>返工總次數</td><td>1（1 個 node）</td></tr>
+<tr><td>機械校驗</td><td>PASS（0 項）</td></tr>
 </tbody></table>
 <h3>狀態分佈</h3>
 <table><thead><tr><th>狀態</th><th>數量</th></tr></thead><tbody>
-<tr><td>Todo</td><td>0</td></tr>
+<tr><td>Todo</td><td>1</td></tr>
 <tr><td>Doing</td><td>0</td></tr>
-<tr><td>QC</td><td>0</td></tr>
+<tr><td>Done</td><td>9</td></tr>
 <tr><td>Return</td><td>0</td></tr>
-<tr><td>Deployed</td><td>0</td></tr>
-<tr><td>Done</td><td>1</td></tr>
-<tr><td>Blocked</td><td>0</td></tr>
 </tbody></table>
-<h3>機械校驗</h3>
+<h3>分輪（round）</h3>
+<table><thead><tr><th>輪</th><th>任務數</th></tr></thead><tbody>
+<tr><td>R1</td><td>9</td></tr>
+<tr><td>R2</td><td>1</td></tr>
+</tbody></table>
+<h3>分閘（ETL 九閘）</h3>
+<table><thead><tr><th>閘</th><th>任務數</th></tr></thead><tbody>
+<tr><td>Cycle</td><td>2</td></tr>
+<tr><td>Build</td><td>1</td></tr>
+<tr><td>Extract</td><td>1</td></tr>
+<tr><td>Validate</td><td>1</td></tr>
+<tr><td>Transform</td><td>1</td></tr>
+<tr><td>Stage</td><td>1</td></tr>
+<tr><td>Audit</td><td>1</td></tr>
+<tr><td>Publish</td><td>1</td></tr>
+<tr><td>Archive</td><td>1</td></tr>
+</tbody></table>
+<h3>狀態釋義</h3>
+<table><thead><tr><th>狀態</th><th>含義</th></tr></thead><tbody>
+<tr><td>Todo</td><td>已登記未領工（`creator` 派單）</td></tr>
+<tr><td>Doing</td><td>已領工執行中（`assignee` 在做）</td></tr>
+<tr><td>Done</td><td>已完成並有實證</td></tr>
+<tr><td>Return</td><td>退回重做（必帶理由，累加 `return_count`）</td></tr>
+</tbody></table>
+<h3>數據說明</h3>
 <ul>
-<li>verdict：**PASS**（0 個問題）</li>
+<li>**更新頻率**：由記錄系統在每次狀態變更後重新發佈。</li>
+<li>**統計口徑**：「已完成」＝ `Done`；完成率 ＝ Done ÷ 任務總數。「返工」＝ `return_count` 總和（同一 node 退 3 次＝流程有問題，唔係 agent 唔勤力）。</li>
+<li>**校驗**：每次發佈前跑機械校驗（欄位完整性、狀態值域、完成項必須有實證），結果見上表「機械校驗」一行。</li>
+<li>**明細去處**：任務名稱、負責人、實證與下一步**只留在內部記錄**，本頁不含任何個人或內部識別資料。</li>
+<li>**本頁可機械讀取**：所有數字皆由同一份記錄渲染，如需對賬請以上表六個指標為準。</li>
 </ul>
 <p>---</p>
-<blockquote>本頁由 `agent-swarm-orchestrator/state/checklist.json` 渲染，**唔准手改 HTML**（下次上載會覆蓋）。改任務請用 `doc_checklist_add_task`／`doc_checklist_complete_task`／`doc_checklist_update_task`。</blockquote>
+<blockquote>本頁只列**匯總數字**，不含任務明細。</blockquote>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
