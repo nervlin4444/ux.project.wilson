@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Swarm Checklist — skcg-checklist@4.0.0（新技能）</title>
+<title>Swarm Checklist — api-admission</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,66 +29,120 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>Swarm Checklist — skcg-checklist@4.0.0（新技能）</h1>
-  <p class="meta">Generated 2026-12-10 21:31 中國標準時間</p>
+  <h1>Swarm Checklist — api-admission</h1>
+  <p class="meta">Generated 2026-12-11 17:20 中國標準時間</p>
 </header>
 <main>
-<h2>Swarm Checklist — skcg-checklist@4.0.0（新技能）</h2>
-<blockquote>更新時間：2026-12-10T21:31:27+08:00　任務數：11　完成：9（81.8%）　Doing：0　Todo：2　Return：0　返工：1</blockquote>
+<h2>Swarm Checklist — api-admission</h2>
+<blockquote>更新時間：2026-12-11T17:20:09+08:00　任務數：63　完成：58（92.1%）　Doing：3　Todo：2　Return：0　返工：0</blockquote>
 <h3>任務清單</h3>
 <table><thead><tr><th>id</th><th>title</th><th>位置（pipeline R.S.sub）</th><th>閘／階段</th><th>委派（creator → assignee）</th><th>優先</th><th>state</th><th>返工</th><th>evidence</th><th>next_step</th><th>updated_at</th></tr></thead><tbody>
-<tr><td>T-20261210-013</td><td>界定本輪範圍：WIL-109／WIL-111 Stocktake 六支 API（A1-A6）</td><td>stocktake　R1.S1.1</td><td>Cycle／Plan</td><td>user → planner</td><td>Top</td><td>Done</td><td>—</td><td>planner 已核對，見 note</td><td>交 planner 定 API 清單與驗收邊界</td><td>2026-12-10T18:46:57+08:00</td></tr>
-<tr><td>T-20261210-014</td><td>備齊素材：9 表 109 欄 DDL、樣本資料庫、介面清單</td><td>stocktake　R1.S2.1</td><td>Build／Plan</td><td>planner → planner</td><td>Top</td><td>Done</td><td>—</td><td>planner 已核對，見 note</td><td>素材落共享 pool 並核 sha256</td><td>2026-12-10T18:46:58+08:00</td></tr>
-<tr><td>T-20261210-015</td><td>由工單抽取驗收點：A1-A6 對應 TC 清單 30 條</td><td>stocktake　R1.S3.1</td><td>Extract／Check</td><td>planner → checker</td><td>Top</td><td>Done</td><td>—</td><td>TC 清單 30 條落在 WIL-109 側（1421/1419/1423/1427/1425）；A7 明確排除</td><td>抽成 test case 清單交 checker 核對</td><td>2026-12-10T18:47:16+08:00</td></tr>
-<tr><td>T-20261210-016</td><td>驗工單夠料：unit_cost 判定門檻與單一批次規則可機械判斷</td><td>stocktake　R1.S4.1</td><td>Validate／Check</td><td>checker → checker</td><td>Top</td><td>Done</td><td>1 次</td><td>stock 與 result 兩表已加 unit_cost；缺欄即 400，禁零售價近似</td><td>補 unit_cost 欄位後重驗</td><td>2026-12-10T18:47:21+08:00</td></tr>
-<tr><td>T-20261210-017</td><td>跑模擬鏈產出：st_chain 建庫、落 9 表、出信封回應</td><td>stocktake　R1.S5.1</td><td>Transform／Generate</td><td>checker → generator</td><td>Top</td><td>Done</td><td>—</td><td>st_selftest 99 PASS；六支信封一致；缺 unit_cost 即 400</td><td>產物交 auditor 獨立復跑</td><td>2026-12-10T18:47:27+08:00</td></tr>
-<tr><td>T-20261210-018</td><td>產物落 staging：data/export 兩個樣本庫可回退</td><td>stocktake　R1.S6.1</td><td>Stage／Generate</td><td>generator → generator</td><td>High</td><td>Done</td><td>—</td><td>stocktake_empty.db 0 行／stocktake_sample.db 118 行；integrity_check=ok</td><td>標 staging 版本供回退</td><td>2026-12-10T18:47:28+08:00</td></tr>
-<tr><td>T-20261210-019</td><td>獨立復跑審計：st_selftest 與契約 46 斷言不經 LLM 自認</td><td>stocktake　R1.S7.1</td><td>Audit／Evaluate</td><td>generator → auditor</td><td>Top</td><td>Done</td><td>—</td><td>st_contract_test 46 斷言全 PASS；script 復跑，非 LLM 自認</td><td>PASS 才准進 Publish</td><td>2026-12-10T18:47:34+08:00</td></tr>
-<tr><td>T-20261210-020</td><td>打包發佈：zip ＋ sha256 ＋ 回讀核對</td><td>stocktake　R1.S8.1</td><td>Publish／Evaluate</td><td>auditor → evaluator</td><td>Top</td><td>Done</td><td>—</td><td>zip sha256 回讀相符；交付區單一現役包 v3.51.0</td><td>上架後跑四處對賬</td><td>2026-12-10T18:47:35+08:00</td></tr>
-<tr><td>T-20261210-021</td><td>收尾封盤：舊版移 archive（只移不刪）＋ 素材交接下一手</td><td>stocktake　R1.S9.1</td><td>Archive／Evaluate</td><td>evaluator → evaluator</td><td>High</td><td>Done</td><td>—</td><td>舊版移 archive 只移不刪；九閘全 Done，本輪封盤</td><td>封盤後開新輪</td><td>2026-12-10T18:47:44+08:00</td></tr>
-<tr><td>T-20261210-022</td><td>R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）</td><td>stocktake　R2.S1.1</td><td>Cycle／Plan</td><td>user → planner</td><td>High</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-10T18:47:50+08:00</td></tr>
-<tr><td>T-20261210-023</td><td>複核素材：客戶回覆後 DDL 與樣本庫是否需加欄</td><td>stocktake　R2.S2.1</td><td>Build／Plan</td><td>planner → planner</td><td>High</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-10T19:50:18+08:00</td></tr>
+<tr><td>AP-20261211-001</td><td>SIP API Wilson outbound：以 Barcode／SN／IMEI 查 on-hand 庫存｜Cycle 所有需求的grubber</td><td>api-admission　R1.S1.1</td><td>Cycle／Plan</td><td>planner → planner</td><td>High</td><td>Done</td><td>—</td><td>需求全集齊：topic＝新增 SIP API Wilson outbound（Barcode／SN／IMEI 查 on-hand 庫存）；真源＝jira:WIL-955 comment 2026-10-26（Kevin Lam）＋主人 2026-12-11 定性『新增接口』；交付種類＝REQ；desc 11 條客戶要求＋TS-IM4 12 步（jira:WIL-955）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-002</td><td>SIP API Wilson outbound：檢查真源資料是否可行</td><td>api-admission　R1.S1.2</td><td>Cycle／Check</td><td>planner → planner</td><td>High</td><td>Done</td><td>—</td><td>六源查證：J2 comment 命中（需求本體）；W2 v2.3 Get Closing Inventory Lookup 可作基線；S1 issue list 0 命中；J1 desc 無契約；W1 0 章節；C1 源碼 0 命中 ⇒ 真源可行，缺口三項（三選一規則／12 欄回應／聚合口徑）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-003</td><td>SIP API Wilson outbound：如果需求不足，詢問用戶是否有更多需求</td><td>api-admission　R1.S1.3</td><td>Cycle／Check</td><td>planner → planner</td><td>High</td><td>Doing</td><td>—</td><td>—</td><td>等 owner／用戶補：①三選一規則＋各情況 resp_code ②『多倉庫存 12 欄』逐欄定義 ③多序號聚合／分頁口徑</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-004</td><td>SIP API Wilson outbound：把相關需求管理在代處理的目錄上</td><td>api-admission　R1.S1.4</td><td>Cycle／Generate</td><td>planner → planner</td><td>High</td><td>Doing</td><td>—</td><td>—</td><td>需求項逐條落 output/doc_checklist_cycle_view/；新需求進入即更新</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-005</td><td>SIP API Wilson outbound：把相關狀態註冊共享state/ 當中</td><td>api-admission　R1.S1.5</td><td>Cycle／Generate</td><td>planner → planner</td><td>High</td><td>Doing</td><td>—</td><td>—</td><td>狀態註冊共享 state/：state/api_admission_checklist.json＋config/admission.json＋config/api_ledger.json</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-006</td><td>SIP API Wilson outbound：核實相關需求管理在代處理的目錄上</td><td>api-admission　R1.S1.6</td><td>Cycle／Evaluate</td><td>planner → —</td><td>High</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-007</td><td>SIP API Wilson outbound：核實相關狀態註冊共享state/ 當中</td><td>api-admission　R1.S1.7</td><td>Cycle／Evaluate</td><td>planner → —</td><td>High</td><td>Todo</td><td>—</td><td>—</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-008</td><td>eShop 落訂金 Create Deposit：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.8</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-009</td><td>eShop 落訂金 Create Deposit：檢查真源（J1 WIL-142 desc／comment＋W2 API Requirements doc 1669 交付版）</td><td>api-admission　R1.S1.9</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142 desc／comment＋W2 API Requirements doc 1669 交付版</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-010</td><td>eShop 落訂金 Create Deposit：執行判定（verdict=pass）</td><td>api-admission　R1.S1.10</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-011</td><td>eShop 落訂金 Create Deposit：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.11</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 請求欄位、回應欄位、必填選填、交易類型值域、錯誤碼、non-goals、窗口＋時區＋版本。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-012</td><td>eShop 開單 Create Order：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.12</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-013</td><td>eShop 開單 Create Order：檢查真源（J1 WIL-142＋W2 doc 1669）</td><td>api-admission　R1.S1.13</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142＋W2 doc 1669</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-014</td><td>eShop 開單 Create Order：執行判定（verdict=pass）</td><td>api-admission　R1.S1.14</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-015</td><td>eShop 開單 Create Order：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.15</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 請求欄位、回應欄位、必填選填、值域、錯誤碼、non-goals、窗口＋時區＋版本。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-016</td><td>訂金補差額開單 Deposit Fix-up Invoice：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.16</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-017</td><td>訂金補差額開單 Deposit Fix-up Invoice：檢查真源（J1 WIL-142＋W2 doc 1669）</td><td>api-admission　R1.S1.17</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142＋W2 doc 1669</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-018</td><td>訂金補差額開單 Deposit Fix-up Invoice：執行判定（verdict=pass）</td><td>api-admission　R1.S1.18</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-019</td><td>訂金補差額開單 Deposit Fix-up Invoice：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.19</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 請求／回應欄位、補差金額與原單關聯規則、值域、錯誤碼、non-goals、窗口＋時區＋版本。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-020</td><td>訂金／eShop 單狀態更新 Update Status：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.20</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-021</td><td>訂金／eShop 單狀態更新 Update Status：檢查真源（J1 WIL-142＋W2 doc 1694（狀態回寫 payload 7 欄））</td><td>api-admission　R1.S1.21</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142＋W2 doc 1694（狀態回寫 payload 7 欄）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-022</td><td>訂金／eShop 單狀態更新 Update Status：執行判定（verdict=pass）</td><td>api-admission　R1.S1.22</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-023</td><td>訂金／eShop 單狀態更新 Update Status：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.23</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 狀態值域與流轉表、請求欄位（狀態＋單號＋可選原因）、回應欄位、錯誤碼、non-goals、窗口＋時區＋版本；另確認呼叫位址與憑證已回簽。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-024</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.24</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-025</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up：檢查真源（J1 WIL-142＋W2 doc 1694（信用單歸屬 B25 未裁定））</td><td>api-admission　R1.S1.25</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142＋W2 doc 1694（信用單歸屬 B25 未裁定）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-026</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up：執行判定（verdict=pass）</td><td>api-admission　R1.S1.26</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-027</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.27</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>先裁定 退款／作廢／換貨 三選一嘅動作值域與信用單歸屬；再補 請求／回應／錯誤碼／non-goals／窗口。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-028</td><td>送貨單確認 Confirm Delivery：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.28</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-029</td><td>送貨單確認 Confirm Delivery：檢查真源（J1 WIL-142＋W2 doc 1600）</td><td>api-admission　R1.S1.29</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142＋W2 doc 1600</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-030</td><td>送貨單確認 Confirm Delivery：執行判定（verdict=pass）</td><td>api-admission　R1.S1.30</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-031</td><td>送貨單確認 Confirm Delivery：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.31</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 請求欄位（單號／確認人／時間）、回應欄位、確認後狀態變化、錯誤碼、non-goals、窗口。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-032</td><td>送貨單過帳 Post Delivery：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.32</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-033</td><td>送貨單過帳 Post Delivery：檢查真源（J1 WIL-142＋W2 doc 1600）</td><td>api-admission　R1.S1.33</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142＋W2 doc 1600</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-034</td><td>送貨單過帳 Post Delivery：執行判定（verdict=pass）</td><td>api-admission　R1.S1.34</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-035</td><td>送貨單過帳 Post Delivery：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.35</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 請求欄位、回應欄位、過帳後狀態與庫存影響、錯誤碼、non-goals、窗口。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-036</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.36</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-037</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：檢查真源（J1 WIL-1006／1007／1008（母單）＋Vikunja gid=18417 IF-031＋W2 doc 1649 值域）</td><td>api-admission　R1.S1.37</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-1006／1007／1008（母單）＋Vikunja gid=18417 IF-031＋W2 doc 1649 值域</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-038</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：執行判定（verdict=pass）</td><td>api-admission　R1.S1.38</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-039</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.39</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 請求參數、回應欄位逐欄、五類取貨單型值域（1 Welab／2 eShop／3 B2B／4 團購／5 虛擬）、錯誤碼、non-goals、窗口。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-040</td><td>門店取貨通知 Received eShop／Welab Shop Pickup：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.40</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-041</td><td>門店取貨通知 Received eShop／Welab Shop Pickup：檢查真源（J1 WIL-142（P25）＋W2 doc 1694 D-03／B6）</td><td>api-admission　R1.S1.41</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-142（P25）＋W2 doc 1694 D-03／B6</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-042</td><td>門店取貨通知 Received eShop／Welab Shop Pickup：執行判定（verdict=pass）</td><td>api-admission　R1.S1.42</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-043</td><td>門店取貨通知 Received eShop／Welab Shop Pickup：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.43</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>先定承載方式（端點定事件）；再補 請求／回應（回應欄數四欄定兩欄要先定案）、錯誤碼、non-goals、窗口。端點現時 404。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-044</td><td>庫存搶貨查詢 Buffer Order Enquiry：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.44</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-045</td><td>庫存搶貨查詢 Buffer Order Enquiry：檢查真源（J1 WIL-166＋Vikunja gid=18374 藍圖 F-01＋gid=18375 A6）</td><td>api-admission　R1.S1.45</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-166＋Vikunja gid=18374 藍圖 F-01＋gid=18375 A6</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-046</td><td>庫存搶貨查詢 Buffer Order Enquiry：執行判定（verdict=pass）</td><td>api-admission　R1.S1.46</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-047</td><td>庫存搶貨查詢 Buffer Order Enquiry：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.47</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 快照窗口口徑與 TTL（30 分鐘定無有效期）；其餘契約已足。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-048</td><td>庫存搶貨預留 Buffer Order Reserve Qty：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.48</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-049</td><td>庫存搶貨預留 Buffer Order Reserve Qty：檢查真源（J1 WIL-166＋藍圖 F-02）</td><td>api-admission　R1.S1.49</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-166＋藍圖 F-02</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-050</td><td>庫存搶貨預留 Buffer Order Reserve Qty：執行判定（verdict=pass）</td><td>api-admission　R1.S1.50</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-051</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.51</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 預留有效期 TTL、冪等鍵、non-goals（部分成交禁止規則）；其餘契約已足。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-052</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.52</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-053</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：檢查真源（J1 WIL-167＋藍圖 F-03（A1／A3 已裁定））</td><td>api-admission　R1.S1.53</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-167＋藍圖 F-03（A1／A3 已裁定）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-054</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：執行判定（verdict=pass）</td><td>api-admission　R1.S1.54</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-055</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.55</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 守恒式核對與 non-goals（部分釋放規則）、回補是否即時生效。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-056</td><td>庫存搶貨成交 Buffer Order Commit：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.56</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-057</td><td>庫存搶貨成交 Buffer Order Commit：檢查真源（J1 WIL-167＋藍圖 F-04／Q13（v1）＋主人 v2 裁定）</td><td>api-admission　R1.S1.57</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-167＋藍圖 F-04／Q13（v1）＋主人 v2 裁定</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-058</td><td>庫存搶貨成交 Buffer Order Commit：執行判定（verdict=pass）</td><td>api-admission　R1.S1.58</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-059</td><td>庫存搶貨成交 Buffer Order Commit：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.59</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>補 我方上傳格式：欄位／信封／錯誤碼／冪等鍵（v2 新要求：本地寫入之外同時寫對方 API）。</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-060</td><td>庫存搶貨取消 Buffer Order Cancel：編排 Cycle 判定（五問＋額度）</td><td>api-admission　R1.S1.60</td><td>Cycle／Plan</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>編排完成（批次 api-admission-2026-12-11）</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-061</td><td>庫存搶貨取消 Buffer Order Cancel：檢查真源（J1 WIL-168＋裁定冊 A8）</td><td>api-admission　R1.S1.61</td><td>Cycle／Check</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>J1 WIL-168＋裁定冊 A8</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-062</td><td>庫存搶貨取消 Buffer Order Cancel：執行判定（verdict=pass）</td><td>api-admission　R1.S1.62</td><td>Cycle／Generate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>verdict=pass；topic／真源指針／交付種類落 ledger cycle</td><td>—</td><td>2026-12-11T16:48:47+08:00</td></tr>
+<tr><td>AP-20261211-063</td><td>庫存搶貨取消 Buffer Order Cancel：驗收（validate＋audit＋capacity）</td><td>api-admission　R1.S1.63</td><td>Cycle／Evaluate</td><td>planner → planner</td><td>Normal</td><td>Done</td><td>—</td><td>框架 validate ok；api_ledger audit PASS；capacity 核算</td><td>先定承載方式（調整類型作廢定獨立端點）；補 請求／回應／錯誤碼、金額口徑、non-goals、窗口。</td><td>2026-12-11T16:48:47+08:00</td></tr>
 </tbody></table>
 <h3>Agent 互動（委派方向）</h3>
 <table><thead><tr><th>由</th><th>派給</th><th>任務數</th></tr></thead><tbody>
-<tr><td>planner</td><td>planner</td><td>2</td></tr>
-<tr><td>user</td><td>planner</td><td>2</td></tr>
-<tr><td>auditor</td><td>evaluator</td><td>1</td></tr>
-<tr><td>checker</td><td>checker</td><td>1</td></tr>
-<tr><td>checker</td><td>generator</td><td>1</td></tr>
-<tr><td>evaluator</td><td>evaluator</td><td>1</td></tr>
-<tr><td>generator</td><td>auditor</td><td>1</td></tr>
-<tr><td>generator</td><td>generator</td><td>1</td></tr>
-<tr><td>planner</td><td>checker</td><td>1</td></tr>
+<tr><td>planner</td><td>planner</td><td>61</td></tr>
+<tr><td>planner</td><td>—</td><td>2</td></tr>
 </tbody></table>
 <h3>狀態分佈</h3>
 <table><thead><tr><th>狀態</th><th>數量</th></tr></thead><tbody>
 <tr><td>Todo</td><td>2</td></tr>
-<tr><td>Doing</td><td>0</td></tr>
-<tr><td>Done</td><td>9</td></tr>
+<tr><td>Doing</td><td>3</td></tr>
+<tr><td>Done</td><td>58</td></tr>
 <tr><td>Return</td><td>0</td></tr>
-</tbody></table>
-<h3>分輪（round）</h3>
-<table><thead><tr><th>輪</th><th>任務數</th></tr></thead><tbody>
-<tr><td>R1</td><td>9</td></tr>
-<tr><td>R2</td><td>2</td></tr>
 </tbody></table>
 <h3>分閘（ETL 九閘）</h3>
 <table><thead><tr><th>閘</th><th>任務數</th></tr></thead><tbody>
-<tr><td>Cycle</td><td>2</td></tr>
-<tr><td>Build</td><td>2</td></tr>
-<tr><td>Extract</td><td>1</td></tr>
-<tr><td>Validate</td><td>1</td></tr>
-<tr><td>Transform</td><td>1</td></tr>
-<tr><td>Stage</td><td>1</td></tr>
-<tr><td>Audit</td><td>1</td></tr>
-<tr><td>Publish</td><td>1</td></tr>
-<tr><td>Archive</td><td>1</td></tr>
+<tr><td>Cycle</td><td>63</td></tr>
 </tbody></table>
 <h3>機械校驗</h3>
 <ul>
-<li>verdict：**PASS**（0 個問題）</li>
+<li>verdict：**FAIL**（61 個問題）</li>
 </ul>
+<table><thead><tr><th>id</th><th>code</th><th>detail</th></tr></thead><tbody>
+<tr><td>AP-20261211-003</td><td>bad_position</td><td>`substep` 3 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-004</td><td>bad_position</td><td>`substep` 4 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-005</td><td>bad_position</td><td>`substep` 5 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-006</td><td>bad_position</td><td>`substep` 6 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-007</td><td>bad_position</td><td>`substep` 7 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-008</td><td>bad_position</td><td>`substep` 8 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-009</td><td>bad_position</td><td>`substep` 9 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-010</td><td>bad_position</td><td>`substep` 10 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-011</td><td>bad_position</td><td>`substep` 11 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-012</td><td>bad_position</td><td>`substep` 12 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-013</td><td>bad_position</td><td>`substep` 13 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-014</td><td>bad_position</td><td>`substep` 14 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-015</td><td>bad_position</td><td>`substep` 15 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-016</td><td>bad_position</td><td>`substep` 16 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-017</td><td>bad_position</td><td>`substep` 17 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-018</td><td>bad_position</td><td>`substep` 18 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-019</td><td>bad_position</td><td>`substep` 19 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-020</td><td>bad_position</td><td>`substep` 20 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-021</td><td>bad_position</td><td>`substep` 21 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+<tr><td>AP-20261211-022</td><td>bad_position</td><td>`substep` 22 唔存在於 api-admission step 1；合法：1=逐支編號並列清單, 2=寫明批次邊界（客戶／系統／期間）</td></tr>
+</tbody></table>
 <p>---</p>
 <blockquote>本頁由 `skill-checklist-governor/state/checklist.json` 渲染，**唔准手改 HTML**（下次上載會覆蓋）。改任務請用 `doc_checklist_todo`／`doc_checklist_doing`／`doc_checklist_done`／`doc_checklist_return`／`doc_checklist_note`。</blockquote>
 </main>
