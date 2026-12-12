@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T01:17:24+08:00",
+ "generated_at": "2026-12-13T01:18:34+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 183,
  "agents": [
@@ -26,8 +26,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV(0 命中)／Jira WIL-955 desc(11 條要求)／WIL-955 comment 2026-10-26(命中本體)／W2 v2.3 Get Closing Inventory Lookup(基線)／W1 BPD(0 章節)／C1 源碼(0 命中)｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-002",
@@ -44,8 +46,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV(0 命中)／Jira WIL-955 desc(11 條要求)／WIL-955 comment 2026-10-26(命中本體)／W2 v2.3 Get Closing Inventory Lookup(基線)／W1 BPD(0 章節)／C1 源碼(0 命中)｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-003",
@@ -62,8 +66,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV(0 命中)／Jira WIL-955 desc(11 條要求)／WIL-955 comment 2026-10-26(命中本體)／W2 v2.3 Get Closing Inventory Lookup(基線)／W1 BPD(0 章節)／C1 源碼(0 命中)｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-004",
@@ -80,8 +86,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV(0 命中)／Jira WIL-955 desc(11 條要求)／WIL-955 comment 2026-10-26(命中本體)／W2 v2.3 Get Closing Inventory Lookup(基線)／W1 BPD(0 章節)／C1 源碼(0 命中)｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-005",
@@ -98,8 +106,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142 desc+comment／W2 doc 1669 交付版／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-006",
@@ -116,8 +126,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142 desc+comment／W2 doc 1669 交付版／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-007",
@@ -134,8 +146,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142 desc+comment／W2 doc 1669 交付版／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-008",
@@ -152,8 +166,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142 desc+comment／W2 doc 1669 交付版／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-009",
@@ -170,8 +186,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-010",
@@ -188,8 +206,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-011",
@@ -206,8 +226,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-012",
@@ -224,8 +246,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-013",
@@ -242,8 +266,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-014",
@@ -260,8 +286,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-015",
@@ -278,8 +306,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-016",
@@ -296,8 +326,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-017",
@@ -314,8 +346,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-018",
@@ -332,8 +366,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-019",
@@ -350,8 +386,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-020",
@@ -368,8 +406,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-021",
@@ -386,8 +426,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-022",
@@ -404,8 +446,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-023",
@@ -422,8 +466,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-024",
@@ -440,8 +486,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-025",
@@ -458,8 +506,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-026",
@@ -476,8 +526,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-027",
@@ -494,8 +546,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-028",
@@ -512,8 +566,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-029",
@@ -530,8 +586,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-030",
@@ -548,8 +606,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-031",
@@ -566,8 +626,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-032",
@@ -584,8 +646,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-033",
@@ -602,8 +666,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-1006／1007／1008(母單)／Vikunja gid=18417 IF-031＋W2 doc 1649 值域／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-034",
@@ -620,8 +686,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-1006／1007／1008(母單)／Vikunja gid=18417 IF-031＋W2 doc 1649 值域／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-035",
@@ -638,8 +706,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-1006／1007／1008(母單)／Vikunja gid=18417 IF-031＋W2 doc 1649 值域／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-036",
@@ -656,8 +726,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-1006／1007／1008(母單)／Vikunja gid=18417 IF-031＋W2 doc 1649 值域／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-037",
@@ -674,8 +746,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-038",
@@ -692,8 +766,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-039",
@@ -710,8 +786,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-040",
@@ -728,8 +806,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-041",
@@ -746,8 +826,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-042",
@@ -764,8 +846,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-043",
@@ -782,8 +866,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-044",
@@ -800,8 +886,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-045",
@@ -818,8 +906,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-046",
@@ -836,8 +926,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-047",
@@ -854,8 +946,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-048",
@@ -872,8 +966,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-049",
@@ -890,8 +986,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-050",
@@ -908,8 +1006,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-051",
@@ -926,8 +1026,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-052",
@@ -944,8 +1046,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-053",
@@ -962,8 +1066,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-054",
@@ -980,8 +1086,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／W2／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-055",
@@ -998,8 +1106,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／W2／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-056",
@@ -1016,8 +1126,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-057",
@@ -1034,8 +1146,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）",
+   "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-058",
@@ -1052,8 +1166,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜內部溯源（對方無需查）",
+   "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-059",
@@ -1070,8 +1186,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-060",
@@ -1088,8 +1206,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "acceptance": "evidence 逐條寫 BQ1✓–BQ8✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-001",
@@ -1106,8 +1226,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-002",
@@ -1124,8 +1246,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-003",
@@ -1142,8 +1266,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-004",
@@ -1160,8 +1286,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-005",
@@ -1178,8 +1306,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-006",
@@ -1196,8 +1326,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-007",
@@ -1214,8 +1346,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-008",
@@ -1232,8 +1366,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-009",
@@ -1250,8 +1386,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-010",
@@ -1268,8 +1406,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-011",
@@ -1286,8 +1426,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-012",
@@ -1304,8 +1446,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-013",
@@ -1322,8 +1466,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-014",
@@ -1340,8 +1486,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-015",
@@ -1358,8 +1506,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-016",
@@ -1376,8 +1526,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-017",
@@ -1394,8 +1546,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-018",
@@ -1412,8 +1566,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-019",
@@ -1430,8 +1586,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-020",
@@ -1448,8 +1606,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-021",
@@ -1466,8 +1626,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-022",
@@ -1484,8 +1646,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-023",
@@ -1502,8 +1666,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-024",
@@ -1520,8 +1686,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-025",
@@ -1538,8 +1706,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-026",
@@ -1556,8 +1726,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-027",
@@ -1574,8 +1746,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-028",
@@ -1592,8 +1766,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-029",
@@ -1610,8 +1786,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-030",
@@ -1628,8 +1806,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-031",
@@ -1646,8 +1826,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-032",
@@ -1664,8 +1846,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-033",
@@ -1682,8 +1866,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-034",
@@ -1700,8 +1886,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-035",
@@ -1718,8 +1906,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-036",
@@ -1736,8 +1926,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-037",
@@ -1754,8 +1946,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-038",
@@ -1772,8 +1966,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-039",
@@ -1790,8 +1986,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-040",
@@ -1808,8 +2006,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-041",
@@ -1826,8 +2026,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-042",
@@ -1844,8 +2046,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-043",
@@ -1862,8 +2066,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-044",
@@ -1880,8 +2086,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-045",
@@ -1898,8 +2106,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-046",
@@ -1916,8 +2126,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-047",
@@ -1934,8 +2146,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-048",
@@ -1952,8 +2166,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-049",
@@ -1970,8 +2186,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-050",
@@ -1988,8 +2206,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-051",
@@ -2006,8 +2226,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-052",
@@ -2024,8 +2246,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-053",
@@ -2042,8 +2266,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-054",
@@ -2060,8 +2286,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-055",
@@ -2078,8 +2306,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-056",
@@ -2096,8 +2326,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-057",
@@ -2114,8 +2346,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-058",
@@ -2132,8 +2366,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-059",
@@ -2150,8 +2386,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）",
+   "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AB-20261212-060",
@@ -2168,8 +2406,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "planner",
-   "status": "Todo"
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "AP-20261211-001",
@@ -2186,8 +2426,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "grubber＝收集 Cycle 全部需求（topic／真源／種類／缺口三項）",
+   "acceptance": "topic／真源指針／交付種類三項齊，並可反查（落 evidence 與 ledger）",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-002",
@@ -2204,8 +2446,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "報告：output/doc_checklist_cycle_view/SIX_SOURCE_CHECK_01_CheckIMEI.md",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫查咗邊個源、用咩詞",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-003",
@@ -2222,8 +2466,10 @@
    "return_count": 0,
    "next_step": "轉 AP-004：把答案落成 REC＋TC 正文",
    "note": "詢問中：blockers REQ-CHK-01／02／03 已列 api_ledger",
+   "acceptance": "owner 就三項缺口（三選一規則／12 欄／聚合口徑）逐項回覆；收齊即轉 Done",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-004",
@@ -2240,8 +2486,10 @@
    "return_count": 0,
    "next_step": "轉 AP-005：註冊狀態到 state/",
    "note": "代處理目錄＝output/doc_checklist_cycle_view/",
+   "acceptance": "代處理目錄內有最新需求檔（六源報告＋缺口清單），與 ledger 一致",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-005",
@@ -2258,8 +2506,10 @@
    "return_count": 0,
    "next_step": "轉 AP-006/007：核實目錄與 state",
    "note": "共享 state/＝ux-testkit-governor/state/ 與 config/",
+   "acceptance": "state/ 三檔（checklist／admission／api_ledger）同步且各自 validate 過",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-006",
@@ -2276,8 +2526,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "對照實況核實目錄內容；不一致即開 blocker",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-007",
@@ -2294,8 +2546,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "對照實況核實 state/ 註冊；validate＋audit 全綠",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-008",
@@ -2312,8 +2566,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-009",
@@ -2330,8 +2586,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-010",
@@ -2348,8 +2606,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-011",
@@ -2366,8 +2626,10 @@
    "return_count": 0,
    "next_step": "補 請求欄位、回應欄位、必填選填、交易類型值域、錯誤碼、non-goals、窗口＋時區＋版本。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-012",
@@ -2384,8 +2646,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-013",
@@ -2402,8 +2666,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-014",
@@ -2420,8 +2686,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-015",
@@ -2438,8 +2706,10 @@
    "return_count": 0,
    "next_step": "補 請求欄位、回應欄位、必填選填、值域、錯誤碼、non-goals、窗口＋時區＋版本。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-016",
@@ -2456,8 +2726,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-017",
@@ -2474,8 +2746,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-018",
@@ -2492,8 +2766,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-019",
@@ -2510,8 +2786,10 @@
    "return_count": 0,
    "next_step": "補 請求／回應欄位、補差金額與原單關聯規則、值域、錯誤碼、non-goals、窗口＋時區＋版本。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-020",
@@ -2528,8 +2806,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-021",
@@ -2546,8 +2826,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-022",
@@ -2564,8 +2846,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-023",
@@ -2582,8 +2866,10 @@
    "return_count": 0,
    "next_step": "補 狀態值域與流轉表、請求欄位（狀態＋單號＋可選原因）、回應欄位、錯誤碼、non-goals、窗口＋時區＋版本；另確認呼叫位址與憑證已回簽。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-024",
@@ -2600,8 +2886,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-025",
@@ -2618,8 +2906,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-026",
@@ -2636,8 +2926,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-027",
@@ -2654,8 +2946,10 @@
    "return_count": 0,
    "next_step": "先裁定 退款／作廢／換貨 三選一嘅動作值域與信用單歸屬；再補 請求／回應／錯誤碼／non-goals／窗口。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-028",
@@ -2672,8 +2966,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-029",
@@ -2690,8 +2986,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-030",
@@ -2708,8 +3006,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-031",
@@ -2726,8 +3026,10 @@
    "return_count": 0,
    "next_step": "補 請求欄位（單號／確認人／時間）、回應欄位、確認後狀態變化、錯誤碼、non-goals、窗口。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-032",
@@ -2744,8 +3046,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-033",
@@ -2762,8 +3066,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-034",
@@ -2780,8 +3086,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-035",
@@ -2798,8 +3106,10 @@
    "return_count": 0,
    "next_step": "補 請求欄位、回應欄位、過帳後狀態與庫存影響、錯誤碼、non-goals、窗口。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-036",
@@ -2816,8 +3126,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-037",
@@ -2834,8 +3146,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-038",
@@ -2852,8 +3166,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-039",
@@ -2870,8 +3186,10 @@
    "return_count": 0,
    "next_step": "補 請求參數、回應欄位逐欄、五類取貨單型值域（1 Welab／2 eShop／3 B2B／4 團購／5 虛擬）、錯誤碼、non-goals、窗口。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-040",
@@ -2888,8 +3206,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-041",
@@ -2906,8 +3226,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-042",
@@ -2924,8 +3246,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-043",
@@ -2942,8 +3266,10 @@
    "return_count": 0,
    "next_step": "先定承載方式（端點定事件）；再補 請求／回應（回應欄數四欄定兩欄要先定案）、錯誤碼、non-goals、窗口。端點現時 404。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-044",
@@ -2960,8 +3286,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-045",
@@ -2978,8 +3306,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-046",
@@ -2996,8 +3326,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-047",
@@ -3014,8 +3346,10 @@
    "return_count": 0,
    "next_step": "補 快照窗口口徑與 TTL（30 分鐘定無有效期）；其餘契約已足。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-048",
@@ -3032,8 +3366,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-049",
@@ -3050,8 +3386,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-050",
@@ -3068,8 +3406,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-051",
@@ -3086,8 +3426,10 @@
    "return_count": 0,
    "next_step": "補 預留有效期 TTL、冪等鍵、non-goals（部分成交禁止規則）；其餘契約已足。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-052",
@@ -3104,8 +3446,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-053",
@@ -3122,8 +3466,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-054",
@@ -3140,8 +3486,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-055",
@@ -3158,8 +3506,10 @@
    "return_count": 0,
    "next_step": "補 守恒式核對與 non-goals（部分釋放規則）、回補是否即時生效。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-056",
@@ -3176,8 +3526,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-057",
@@ -3194,8 +3546,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-058",
@@ -3212,8 +3566,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-059",
@@ -3230,8 +3586,10 @@
    "return_count": 0,
    "next_step": "補 我方上傳格式：欄位／信封／錯誤碼／冪等鍵（v2 新要求：本地寫入之外同時寫對方 API）。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-060",
@@ -3248,8 +3606,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "編排齊：判定對象（topic）＋判據（五問）＋額度（capacity）三項落 note",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-061",
@@ -3266,8 +3626,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "內部溯源（對方無需查）",
+   "acceptance": "六源逐格有結論：命中寫 locator；0 命中都要寫",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-062",
@@ -3284,8 +3646,10 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
+   "acceptance": "verdict 落 ledger（cycle.verdict）；三問實值可反查",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AP-20261211-063",
@@ -3302,8 +3666,10 @@
    "return_count": 0,
    "next_step": "先定承載方式（調整類型作廢定獨立端點）；補 請求／回應／錯誤碼、金額口徑、non-goals、窗口。",
    "note": "Build 缺口＝本紀錄 next_step（入 Build 前要補）",
+   "acceptance": "框架 validate ok＋api_ledger audit PASS＋capacity 核算",
    "agent": "planner",
-   "status": "Done"
+   "status": "Done",
+   "has_evidence": true
   }
  ]
 }
