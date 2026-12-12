@@ -653,7 +653,15 @@
       dl.appendChild(dt); dl.appendChild(dd);
     });
     var link = document.getElementById('c-link');
-    link.href = 'CHARTER.html' + (node.anchor || '');
+    if (node.key === 'core') {
+      // [2026-12-12 主人令] 中間圖示（Core）按下 → Swarm 執行現況（按 agent 分組）。
+      // 原本指向 CHARTER.html 但該檔不存在（404），改為指向真實存在的 agents.html。
+      link.href = 'agents.html';
+      link.textContent = '查看 Swarm 執行現況 →';
+    } else {
+      link.href = 'CHARTER.html' + (node.anchor || '');
+      link.textContent = 'View charter section →';
+    }
     el.classList.add('show');
   }
 
