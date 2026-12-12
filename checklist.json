@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T02:34:36+08:00",
+ "generated_at": "2026-12-13T02:37:18+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 194,
  "agents": [
@@ -3878,10 +3878,10 @@
   }
  ],
  "_merge": {
-  "added": 11,
+  "added": 0,
   "updated": 0,
-  "kept_remote": 0,
-  "total_remote": 183,
+  "kept_remote": 11,
+  "total_remote": 194,
   "total_local": 11
  }
 }
