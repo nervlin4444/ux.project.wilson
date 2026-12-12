@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swarm 執行現況</title>
+<style>
+:root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 20px 64px;background:var(--bg);color:var(--fg);
+font:15px/1.75 -apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:960px;margin:0 auto}
+header{max-width:960px;margin:0 auto 24px;border-bottom:1px solid var(--line);padding-bottom:14px}
+h1{margin:0 0 6px;font-size:26px;letter-spacing:.2px}
+.meta{margin:0;color:var(--muted);font-size:13px}
+h2{margin:32px 0 10px;font-size:19px;border-left:4px solid var(--accent);padding-left:10px}
+h3{margin:22px 0 8px;font-size:16px}
+p,li{color:var(--fg)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f8fa;font-weight:600}
+code{background:#f6f8fa;padding:2px 5px;border-radius:4px;font-size:13px}
+pre{background:#f6f8fa;padding:14px;border-radius:6px;overflow:auto}
+pre code{background:none;padding:0}
+blockquote{margin:12px 0;padding:6px 14px;color:var(--muted);border-left:3px solid var(--line)}
+footer{max-width:960px;margin:48px auto 0;padding-top:14px;border-top:1px solid var(--line);
+color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Swarm 執行現況</h1>
+  <p class="meta">Generated 2026-12-12 22:04 中國標準時間</p>
+</header>
+<main>
+<h2>Swarm 執行現況</h2>
+<blockquote>更新：2026-12-12T22:04:46+08:00　任務 11｜Doing 0｜Todo 2｜Done 9｜Return 0｜完成率 81.8%</blockquote>
+<h3>各 agent 現況</h3>
+<table><thead><tr><th>agent</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th></tr></thead><tbody>
+<tr><td>auditor</td><td>—</td><td>—</td><td>1</td><td>0</td><td>2026-12-10T18:47 獨立復跑審計：st_selftest 與契約 46</td></tr>
+<tr><td>checker</td><td>—</td><td>—</td><td>2</td><td>0</td><td>2026-12-10T18:47 驗工單夠料：unit_cost 判定門檻與單一批次規</td></tr>
+<tr><td>evaluator</td><td>—</td><td>—</td><td>2</td><td>0</td><td>2026-12-10T18:47 收尾封盤：舊版移 archive（只移不刪）＋ 素材</td></tr>
+<tr><td>generator</td><td>—</td><td>—</td><td>2</td><td>0</td><td>2026-12-10T18:47 產物落 staging：data/export 兩個</td></tr>
+<tr><td>planner</td><td>—</td><td>T-20261210-022 R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）（Cycle 1.1）&lt;br&gt;T-20261210-023 複核素材：客戶回覆後 DDL 與樣本庫是否需加欄（Build 1.1）</td><td>2</td><td>0</td><td>2026-12-10T18:46 備齊素材：9 表 109 欄 DDL、樣本資料庫、介</td></tr>
+</tbody></table>
+<h3>進行中明細</h3>
+<p>（目前冇 Doing；以下為 Todo 排隊）</p>
+<h3>Todo 排隊</h3>
+<table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>agent</th><th>優先</th></tr></thead><tbody>
+<tr><td>T-20261210-022</td><td>R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）</td><td>Cycle 1.1</td><td>planner</td><td>High</td></tr>
+<tr><td>T-20261210-023</td><td>複核素材：客戶回覆後 DDL 與樣本庫是否需加欄</td><td>Build 1.1</td><td>planner</td><td>High</td></tr>
+</tbody></table>
+</main>
+<footer>Automated publication. Content owner is responsible for accuracy.</footer>
+</body>
+</html>
