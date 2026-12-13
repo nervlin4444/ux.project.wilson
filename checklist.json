@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T20:21:13+08:00",
+ "generated_at": "2026-12-13T20:24:00+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -228,11 +228,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "抽／併／標／補／定口徑五步；每步留 evidence 可反查",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）｜SWARM:claim eta=2 秒 sug=先用 014 交接三點定母本（W2F L69–L81；W2S 整段前移 8 行，唔好拿 L69 對位），七條逐條落七欄；最易錯是把 S1 七行 UI／Trade-In 字眼塞入需求集——它們只屬 non-goals 旁證。｜①渠道清單：見 output/doc_checklist_cycle_view/BUILD_15_W20_DEPOSIT_FIXUP_GENERATE.md §0／§0.1（sha 5aacda9d）——七載體：W2F 216 行／W2S 194 行／TC34 5,370 行／S1 999 條／swagger 120 path／WIL-142 desc 212 行／listing\n②需求集七欄：同上 §2，7 條 REQ-W20-01..07 逐條落七欄；01／02／07 用 TC34 全文（W2F/W2S 截斷 250 字→GAP-W20-TRUNC250）\n③non-goals：同上 §1 共 11 條（N1–N11）",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）｜SWARM:claim eta=2 秒 sug=先用 014 交接三點定母本（W2F L69–L81；W2S 整段前移 8 行，唔好拿 L69 對位），七條逐條落七欄；最易錯是把 S1 七行 UI／Trade-In 字眼塞入需求集——它們只屬 non-goals 旁證。｜①渠道清單：見 output/doc_checklist_cycle_view/BUILD_15_W20_DEPOSIT_FIXUP_GENERATE.md §0／§0.1（sha 5aacda9d）——七載體：W2F 216 行／W2S 194 行／TC34 5,370 行／S1 999 條／swagger 120 path／WIL-142 desc 212 行／listing\n②需求集七欄：同上 §2，7 條 REQ-W20-01..07 逐條落七欄；01／02／07 用 TC34 全文（W2F/W2S 截斷 250 字→GAP-W20-TRUNC250）\n③non-goals：同上 §1 共 11 條（N1–N11）｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:22:14+08:00",
    "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "P-TCSIM-1",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-016",
@@ -284,14 +284,14 @@
    "substep": 18,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T18:27:59+08:00",
+   "state_since": "2026-12-13T20:22:19+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
@@ -1424,14 +1424,14 @@
    "substep": 18,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-12T21:36:04+08:00",
+   "state_since": "2026-12-13T20:21:43+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 秒 sug=先按 W21 碼族（W21 本接口＋W22∪W23 相鄰）逐格重算 ticket／comment／alias／round_dispatch 並分層驗 A56／B469／C8，再與 017 audit 目標數比對；最易錯是把 descript",
    "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "P-TCSIM-2",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
@@ -1588,11 +1588,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 秒 sug=先按 W24 碼族逐格重算 ticket／comment／alias／round_dispatch 並分層驗 A54／B471／C8、再與 025 audit 目標數比對；最易錯係把 /uxwholesale/bilDeliveryNote｜檔案：EXTRACT_26_W24_CONFIRM_DELIVERY_INVENTORY.md（sha256 18694168921dd431b5c2bb72b91abdb3c9348af377d50cc1307e383e093c1bfc；201 行／13,053 字元）\n①每類素材實查數量＋樣本：§1 ticket 54（rec 28／tc 25／eo 1，樣本 sig-W24.idx0／tc-TC-W24-01-1）、§2 comment 46（qc 45＋status_change 1，樣本 comment 304／6389）、§3 alias 7（樣本 REQ-W24-01→sig-W24.idx0）、§4 round_dispatch 48（樣本 dispatch 629）\n②分層計數（A／B／C）：§6 A54／B471／C8／D5,131，合計 5,664，A+B=525，互斥 0\n③可達性（source_path）：§5 0/54（全庫 1 張非 W24）\n④0 命中查過咩詞：§7 confirmDelivery=0；eshop=1；delivery=24（15 條 BilCouponDelivery 撞名）；confirm=47；真源樹 .cs/.java 0\n⑤缺口即列：§8 GAP-W24-06／10／11＋4 項覆蓋缺口（code／owner／阻塞哪步）\n⑥acceptance 自檢：§11 五項全 ✔；Q1–Q9／Q11／Q12 與 025 一致，Q10 delivery 18→24 口徑差立 GAP-W24-11",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 秒 sug=先按 W24 碼族逐格重算 ticket／comment／alias／round_dispatch 並分層驗 A54／B471／C8、再與 025 audit 目標數比對；最易錯係把 /uxwholesale/bilDeliveryNote｜檔案：EXTRACT_26_W24_CONFIRM_DELIVERY_INVENTORY.md（sha256 18694168921dd431b5c2bb72b91abdb3c9348af377d50cc1307e383e093c1bfc；201 行／13,053 字元）\n①每類素材實查數量＋樣本：§1 ticket 54（rec 28／tc 25／eo 1，樣本 sig-W24.idx0／tc-TC-W24-01-1）、§2 comment 46（qc 45＋status_change 1，樣本 comment 304／6389）、§3 alias 7（樣本 REQ-W24-01→sig-W24.idx0）、§4 round_dispatch 48（樣本 dispatch 629）\n②分層計數（A／B／C）：§6 A54／B471／C8／D5,131，合計 5,664，A+B=525，互斥 0\n③可達性（source_path）：§5 0/54（全庫 1 張非 W24）\n④0 命中查過咩詞：§7 confirmDelivery=0；eshop=1；delivery=24（15 條 BilCouponDelivery 撞名）；confirm=47；真源樹 .cs/.java 0\n⑤缺口即列：§8 GAP-W24-06／10／11＋4 項覆蓋缺口（code／owner／阻塞哪步）\n⑥acceptance 自檢：§11 五項全 ✔；Q1–Q9／Q11／Q12 與 025 一致，Q10 delivery 18→24 口徑差立 GAP-W24-11｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:21:32+08:00",
    "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "P-TCSIM-2",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-027",
