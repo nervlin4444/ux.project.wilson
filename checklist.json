@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T20:21:00+08:00",
+ "generated_at": "2026-12-13T20:21:13+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -228,7 +228,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "抽／併／標／補／定口徑五步；每步留 evidence 可反查",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）｜SWARM:claim eta=2 秒 sug=先用 014 交接三點定母本（W2F L69–L81；W2S 整段前移 8 行，唔好拿 L69 對位），七條逐條落七欄；最易錯是把 S1 七行 UI／Trade-In 字眼塞入需求集——它們只屬 non-goals 旁證。",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）｜SWARM:claim eta=2 秒 sug=先用 014 交接三點定母本（W2F L69–L81；W2S 整段前移 8 行，唔好拿 L69 對位），七條逐條落七欄；最易錯是把 S1 七行 UI／Trade-In 字眼塞入需求集——它們只屬 non-goals 旁證。｜①渠道清單：見 output/doc_checklist_cycle_view/BUILD_15_W20_DEPOSIT_FIXUP_GENERATE.md §0／§0.1（sha 5aacda9d）——七載體：W2F 216 行／W2S 194 行／TC34 5,370 行／S1 999 條／swagger 120 path／WIL-142 desc 212 行／listing\n②需求集七欄：同上 §2，7 條 REQ-W20-01..07 逐條落七欄；01／02／07 用 TC34 全文（W2F/W2S 截斷 250 字→GAP-W20-TRUNC250）\n③non-goals：同上 §1 共 11 條（N1–N11）",
    "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "P-TCSIM-1",
    "status": "Doing",
