@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T21:20:25+08:00",
+ "generated_at": "2026-12-13T21:21:29+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -249,7 +249,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先重讀 014／015 並自行重算關鍵數字（W2F／W2S 行號差 8 行、swagger 120 path、S1 7 行）；BQ9 直接在 uat.retailbilposinvoicefixup 跑 field_value_probe。",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先重讀 014／015 並自行重算關鍵數字（W2F／W2S 行號差 8 行、swagger 120 path、S1 7 行）；BQ9 直接在 uat.retailbilposinvoicefixup 跑 field_value_probe。｜①渠道清單：見 BUILD_16 §1 BQ1（六源逐格；S1 SP CSV 本體 sha 5801e29d…；J1 L19；J2 0/0/29；W1 半閉環 422；W2F L69–81／W2S L61–71；C1 120 path）②需求集 7 條＋locator：見 BUILD_16 §1 BQ2（W2F:L69–81／TC34 L3392／L3411／L3437／L3475／L3513–3517；W2S 前移 8 行）③non-goals：見 BUILD_16 §1 BQ4（N1–N11，015 §1 逐條；W26 併 W18；TC-01-009/010 已移除）｜檔名：BUILD_16_W20_DEPOSIT_FIXUP_EVALUATE.md；sha256 3807fbe6fe492b02（16 碼）",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
    "status": "Doing",
@@ -2129,11 +2129,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先讀 Extract 框架 I-1~I-5 與同主題現存素材，邊界詞表先寫「唔屬本接口」反例詞，最易錯係只列正例、冇反例詞｜SWARM:note by=P-TCSIM-2 at=2026-12-13T21:20+08:00 ① EXTRACT_53_PS05-04_BUFFER_ORDER_COMMIT.md §1 邊界詞表：正 8／反 13 類／API 20 支（R1–R6·B1 逐群 C1–C6），sha 347c67735ec574e7｜② 同檔 §2 分層規則：A33／B595／C9／D5027＝5664、A∩B=A∩C=B∩C=0；B 逐族 128／433／33／1／−1 雙計；C 9 份具名，sha 同上｜③ 同檔 §3 統一 schema 8 欄（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）＋EXTRACT_53_materials.csv 33 行（表頭＋32 錨行，sha 2471215ebe2f8855）｜④ 同檔 §5 四件骨架＋EXTRACT_53_IFACE_CARD.md 58 行（sha db7c99128c5dd74f）＋EXTRACT_53_BACKLOG.md 61 行（sha b434fed0936dbcdf）｜實查：DEV swagger 20 支同名 0 屬 PS-05-04／真源樹 168 檔 commit 0；W27・IF-027・WIL-167 共用列 GAP-53-LBL/JIRA/DUP",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先讀 Extract 框架 I-1~I-5 與同主題現存素材，邊界詞表先寫「唔屬本接口」反例詞，最易錯係只列正例、冇反例詞｜SWARM:note by=P-TCSIM-2 at=2026-12-13T21:20+08:00 ① EXTRACT_53_PS05-04_BUFFER_ORDER_COMMIT.md §1 邊界詞表：正 8／反 13 類／API 20 支（R1–R6·B1 逐群 C1–C6），sha 347c67735ec574e7｜② 同檔 §2 分層規則：A33／B595／C9／D5027＝5664、A∩B=A∩C=B∩C=0；B 逐族 128／433／33／1／−1 雙計；C 9 份具名，sha 同上｜③ 同檔 §3 統一 schema 8 欄（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）＋EXTRACT_53_materials.csv 33 行（表頭＋32 錨行，sha 2471215ebe2f8855）｜④ 同檔 §5 四件骨架＋EXTRACT_53_IFACE_CARD.md 58 行（sha db7c99128c5dd74f）＋EXTRACT_53_BACKLOG.md 61 行（sha b434fed0936dbcdf）｜實查：DEV swagger 20 支同名 0 屬 PS-05-04／真源樹 168 檔 commit 0；W27・IF-027・WIL-167 共用列 GAP-53-LBL/JIRA/DUP｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:21:05+08:00",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-054",
