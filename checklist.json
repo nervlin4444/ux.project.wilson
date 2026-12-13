@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T03:38:16+08:00",
+ "generated_at": "2026-12-14T03:38:41+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -269,7 +269,7 @@
    "completed_at": "2026-12-13T18:55:03+08:00",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=20 秒 sug=先分清方向：W21 係 Wilson 推入我方收（REQ-W21-01），Blueprint F-04 卻寫我方回寫（REQ-W21-06 混在同一支）——最易錯係把回寫方向當成本接口；其次 W2F/W2S 兩載體 REQ 尾段被 … 截斷｜①渠道清單（六源）：見 output/doc_checklist_cycle_view/BUILD_17_W21_UPDATE_STATUS_PLAN.md §2（sha 716543a2）六行——S1 通（0 直接命中，列 8 個查證詞＋3 個假朋友 I0217/I0220/I0402）／J1 通（jira:WIL-142 desc L20 帶端點、L27 定義 L2）／J2 真空（comments=[]＋attachment=[]，附兩檔查法）／W1 通（BLUEPRINT_ESHOP v1.2 L544 F-04 回寫、L548 簽名）／W2 通（W2F 216 行 85420837、W2S 193 行 3c4c161f，REQ-W21-01~07 在 L86–L98）／C1 結構性 0（13 份 swagger 2,191 path，eshop 0）。②需求集五欄格式：見同檔 §3——§3.1 六格定義（內容／真假判法／locator／範圍／口徑／時間線）、§3.2 以 REQ-W21-04 做可執行樣例（W2F:L94 逐字，三情形可重跑）、§3.3 七條拒收、§3.4 編號規則沿用 REQ-W21-01–07。③non-goals 要求：見同檔 §4——§4.1 四格格式、§4.2 九條 NG-A~NG-I 各帶 locator（W2F:L86/L88/L92/L96/L98、W1:L544）、§4.3 三條鐵律。｜SWARM:qc by=P-UXPROBE at=2026-12-13T18:20:08+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-13T18:24:20+08:00｜SWARM:qc by=P-UXPROBE at=2026-12-13T18:54:49+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T18:54:55+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-13T18:55:03+08:00",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=20 秒 sug=先分清方向：W21 係 Wilson 推入我方收（REQ-W21-01），Blueprint F-04 卻寫我方回寫（REQ-W21-06 混在同一支）——最易錯係把回寫方向當成本接口；其次 W2F/W2S 兩載體 REQ 尾段被 … 截斷｜①渠道清單（六源）：見 output/doc_checklist_cycle_view/BUILD_17_W21_UPDATE_STATUS_PLAN.md §2（sha 716543a2）六行——S1 通（0 直接命中，列 8 個查證詞＋3 個假朋友 I0217/I0220/I0402）／J1 通（jira:WIL-142 desc L20 帶端點、L27 定義 L2）／J2 真空（comments=[]＋attachment=[]，附兩檔查法）／W1 通（BLUEPRINT_ESHOP v1.2 L544 F-04 回寫、L548 簽名）／W2 通（W2F 216 行 85420837、W2S 193 行 3c4c161f，REQ-W21-01~07 在 L86–L98）／C1 結構性 0（13 份 swagger 2,191 path，eshop 0）。②需求集五欄格式：見同檔 §3——§3.1 六格定義（內容／真假判法／locator／範圍／口徑／時間線）、§3.2 以 REQ-W21-04 做可執行樣例（W2F:L94 逐字，三情形可重跑）、§3.3 七條拒收、§3.4 編號規則沿用 REQ-W21-01–07。③non-goals 要求：見同檔 §4——§4.1 四格格式、§4.2 九條 NG-A~NG-I 各帶 locator（W2F:L86/L88/L92/L96/L98、W1:L544）、§4.3 三條鐵律。｜SWARM:qc by=P-UXPROBE at=2026-12-13T18:20:08+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-13T18:24:20+08:00｜SWARM:qc by=P-UXPROBE at=2026-12-13T18:54:49+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T18:54:55+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-13T18:55:03+08:00｜PLAN_AUDIT 核 2026-12-14 03:40（planner）：EXTRACT_17_PLAN_AUDIT_20261213.txt 係 canonical（6474 B，sha256 61901167…）；EXTRACT_21_PLAN_AUDIT 逐位相同，已在 021 標複製／唔重出。017 保持 Done，當做 PLAN_AUDIT 唯一真值。",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
    "status": "Done",
