@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T21:01:51+08:00",
+ "generated_at": "2026-12-13T21:18:02+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -11,6 +11,7 @@
  "statuses": [
   "Doing",
   "Done",
+  "Return",
   "Todo"
  ],
  "rows": [
@@ -1644,14 +1645,14 @@
    "substep": 29,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-13T19:08:27+08:00",
+   "state_since": "2026-12-13T21:17:40+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 秒 sug=先定死 A 層只計 rec/tc/eo 且 code 含 W25（md 檔本身 type=eo 會計入），再核 tc 07 組 7 張逐張成行；最易錯位係把 /uxwholesale/bilDeliveryNote/post（中文同樣叫送貨",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 秒 sug=先定死 A 層只計 rec/tc/eo 且 code 含 W25（md 檔本身 type=eo 會計入），再核 tc 07 組 7 張逐張成行；最易錯位係把 /uxwholesale/bilDeliveryNote/post（中文同樣叫送貨｜[Return#1] 逾時 128 分鐘零進度（19:08 領工，20:20／21:00／21:16 三次查核皆同）：主檔自 19:09 未再改，且 §4.1 宣告的四件骨架實缺 EXTRACT_29_BACKLOG.md 同 EXTRACT_29_EVALUATE_W25.md（全盤 find 0 命中）。同隊期間已另領 026（已完成）／018（已完成）／053（進行中）→ 本件屬「領而不做」。planner 代行退回：重新 claim 時請先補齊四件骨架再做 qc（新檔檢閘會擋），並在 suggestion 寫『點解呢次做得成』。",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
-   "status": "Doing",
+   "status": "Return",
    "has_evidence": false
   },
   {
@@ -1724,14 +1725,14 @@
    "substep": 33,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-13T19:08:30+08:00",
+   "state_since": "2026-12-13T21:17:40+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 秒 sug=本件無 W 碼（IF-031），A 層要用族錨 PS-04-01；最易錯位係 IF-031 在 DB 0 命中就當無料，其實 swagger 有 /wilson/outbound/shopPickupOrders/enquiry 可取參數級",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 秒 sug=本件無 W 碼（IF-031），A 層要用族錨 PS-04-01；最易錯位係 IF-031 在 DB 0 命中就當無料，其實 swagger 有 /wilson/outbound/shopPickupOrders/enquiry 可取參數級｜[Return#1] 逾時 128 分鐘零進度（19:08:30 領工，至今僅有 EXTRACT_33_PLAN_AUDIT_20261213.txt 一個檔，主檔／materials.csv／IFACE_CARD／BACKLOG／EVALUATE 全缺）。同隊期間已另領 026（done）／018（done）／053（進行中）→ 本件屬「領而不做」。planner 代行退回：重新 claim 後先出主檔＋四件骨架再交 qc（新檔檢閘會擋缺件）。",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
-   "status": "Doing",
+   "status": "Return",
    "has_evidence": false
   },
   {
@@ -2124,14 +2125,14 @@
    "substep": 53,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-12T21:36:04+08:00",
+   "state_since": "2026-12-13T21:13:27+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先讀 Extract 框架 I-1~I-5 與同主題現存素材，邊界詞表先寫「唔屬本接口」反例詞，最易錯係只列正例、冇反例詞",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
