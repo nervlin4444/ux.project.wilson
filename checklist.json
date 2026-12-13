@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T06:19:23+08:00",
+ "generated_at": "2026-12-14T06:29:12+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -569,7 +569,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜交付 output/doc_checklist_cycle_view/BUILD_032_W25_POST_DELIVERY_EVALUATE.md（129 行/15,090 B/sha256 31d0289b7533b7518a11aac3c8ca9179a6235f5c694a7d348f5089526bca0d61）；逐 BQ 對應：BQ1–BQ8→§1 表（各條 locator/sha；BQ1 六源：S1 5801e29d／J1 1ba64946／W1 281839c8／W2F 85420837／W2S 3c4c161f／C1 0 hits；doc1600 未落地列 GAP）／BQ9→§2 M1–M4（field_value_probe：uat-staging 85 行/14 關鍵欄，item_qty 5 負/item_price 2 負/item_amt 7 負 為 BLOCK；dev 0 行假綠；trx_deposit_list 找不到表）＋build_gate --rec BUILD_31 --ledger RETIRED_TC_LEDGER → BLOCKED 5/6（BG-COLUMN-COUNT L237 唯一 FAIL，否定敘述可能誤觸）→ §3 結論→ Return（BQ9 NOT_READY；031 需修訂新版附表+裁定，或 planner 書面 deferred/外部解鎖）。",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
    "status": "Todo",
@@ -669,7 +669,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 sug=先讀 Build 框架 I-1~I-5 與 031 交件（BUILD_31），按 P1 Plan 三樣出渠道清單／五欄格式／non-goals；最易錯是漏查 Jira comment 或把 W2 兩版本當單一真源｜SWARM:qc by=P-UXPROBE at=2026-12-14T05:27:57+08:00",
+   "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 sug=先讀 Build 框架 I-1~I-5 與 031 交件（BUILD_31），按 P1 Plan 三樣出渠道清單／五欄格式／non-goals；最易錯是漏查 Jira comment 或把 W2 兩版本當單一真源｜SWARM:qc by=P-UXPROBE at=2026-12-14T05:27:57+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-14T06:20:34+08:00",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
    "status": "Doing",
@@ -749,11 +749,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 秒 sug=先讀 Build 框架 I-1~I-5 再逐源抽：SP CSV／Jira WIL-166／Vikunja gid=18374 F-01／W2／C1 源碼；最易錯係把 F-01 與 F-02 混編、或把 W2 口徑套錯——抽完逐條留 loca｜①渠道清單（六源）：BUILD_041_WIL166_BUFFER_ENQUIRY_PLAN.md §2（sha8 6c62adca；S1 b42b655f／J1 10bb7fa2／W1 0220d25e／W2 4427579c／C1 :9031 0 命中／J2 live 0+kit 2 PNG；:9031 未建 ENV-32-01 T-C8-1／:1000 活 200-726ms）\n②需求集五欄格式：同上 §3（sha8 6c62adca；§3.1 六格＋§3.2 REQ-IF032-01 樣例（標非需求）＋§3.3 八條拒收＋§3.4 編號/縮寫）\n③non-goals：同上 §4（sha8 6c62adca；§4.1 四格＋§4.2 九條 NG-A..NG-I＋§4.3 鐵律）\n本檔 223 行/25189 B/sha256 6c62adcaceecde…（Plan 三樣齊；唔寫 REQ 內容/BQ/verdict/deployed/done）",
+   "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 秒 sug=先讀 Build 框架 I-1~I-5 再逐源抽：SP CSV／Jira WIL-166／Vikunja gid=18374 F-01／W2／C1 源碼；最易錯係把 F-01 與 F-02 混編、或把 W2 口徑套錯——抽完逐條留 loca｜①渠道清單（六源）：BUILD_041_WIL166_BUFFER_ENQUIRY_PLAN.md §2（sha8 6c62adca；S1 b42b655f／J1 10bb7fa2／W1 0220d25e／W2 4427579c／C1 :9031 0 命中／J2 live 0+kit 2 PNG；:9031 未建 ENV-32-01 T-C8-1／:1000 活 200-726ms）\n②需求集五欄格式：同上 §3（sha8 6c62adca；§3.1 六格＋§3.2 REQ-IF032-01 樣例（標非需求）＋§3.3 八條拒收＋§3.4 編號/縮寫）\n③non-goals：同上 §4（sha8 6c62adca；§4.1 四格＋§4.2 九條 NG-A..NG-I＋§4.3 鐵律）\n本檔 223 行/25189 B/sha256 6c62adcaceecde…（Plan 三樣齊；唔寫 REQ 內容/BQ/verdict/deployed/done）｜SWARM:qc by=P-UXPROBE at=2026-12-14T06:19:54+08:00",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-042",
@@ -1829,7 +1829,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 sug=先用 projector 只讀重算 037 的 A 層（35 sig＋36 tc＋1 eo＋2 label），最易錯是把 tc-TC-P25-07-C1/C2 漏算、或把 10 張 done 卡誤當無派工；分層照凍結 C8 名單，v1.1.｜SWARM:qc by=P-UXPROBE at=2026-12-14T05:23:57+08:00",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 sug=先用 projector 只讀重算 037 的 A 層（35 sig＋36 tc＋1 eo＋2 label），最易錯是把 tc-TC-P25-07-C1/C2 漏算、或把 10 張 done 卡誤當無派工；分層照凍結 C8 名單，v1.1.｜SWARM:qc by=P-UXPROBE at=2026-12-14T05:23:57+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T06:20:29+08:00",
    "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "P-TCSIM-2",
    "status": "Doing",
@@ -2149,11 +2149,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 sug=先核對 053／041 既有落檔，再按六源逐格盤點 Buffer Order Commit：ticket 按 ticket_type、comment 按 kind、ticket_alias、round_dispatch 各出數字＋樣本 ti",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 sug=先核對 053／041 既有落檔，再按六源逐格盤點 Buffer Order Commit：ticket 按 ticket_type、comment 按 kind、ticket_alias、round_dispatch 各出數字＋樣本 ti｜SWARM:qc by=P-UXPROBE at=2026-12-14T06:20:27+08:00",
    "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "P-TCSIM-2",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-055",
