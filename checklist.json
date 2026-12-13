@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T21:29:10+08:00",
+ "generated_at": "2026-12-13T21:51:02+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -9,7 +9,6 @@
   "planner"
  ],
  "statuses": [
-  "Doing",
   "Done",
   "Return",
   "Todo"
@@ -245,14 +244,14 @@
    "substep": 16,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-13T21:18:39+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-13T21:50:34+08:00",
+   "completed_at": "2026-12-13T21:50:34+08:00",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先重讀 014／015 並自行重算關鍵數字（W2F／W2S 行號差 8 行、swagger 120 path、S1 7 行）；BQ9 直接在 uat.retailbilposinvoicefixup 跑 field_value_probe。｜①渠道清單：見 BUILD_16 §1 BQ1（六源逐格；S1 SP CSV 本體 sha 5801e29d…；J1 L19；J2 0/0/29；W1 半閉環 422；W2F L69–81／W2S L61–71；C1 120 path）②需求集 7 條＋locator：見 BUILD_16 §1 BQ2（W2F:L69–81／TC34 L3392／L3411／L3437／L3475／L3513–3517；W2S 前移 8 行）③non-goals：見 BUILD_16 §1 BQ4（N1–N11，015 §1 逐條；W26 併 W18；TC-01-009/010 已移除）｜檔名：BUILD_16_W20_DEPOSIT_FIXUP_EVALUATE.md；sha256 3807fbe6fe492b02（16 碼）｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:22:01+08:00",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先重讀 014／015 並自行重算關鍵數字（W2F／W2S 行號差 8 行、swagger 120 path、S1 7 行）；BQ9 直接在 uat.retailbilposinvoicefixup 跑 field_value_probe。｜①渠道清單：見 BUILD_16 §1 BQ1（六源逐格；S1 SP CSV 本體 sha 5801e29d…；J1 L19；J2 0/0/29；W1 半閉環 422；W2F L69–81／W2S L61–71；C1 120 path）②需求集 7 條＋locator：見 BUILD_16 §1 BQ2（W2F:L69–81／TC34 L3392／L3411／L3437／L3475／L3513–3517；W2S 前移 8 行）③non-goals：見 BUILD_16 §1 BQ4（N1–N11，015 §1 逐條；W26 併 W18；TC-01-009/010 已移除）｜檔名：BUILD_16_W20_DEPOSIT_FIXUP_EVALUATE.md；sha256 3807fbe6fe492b02（16 碼）｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:22:01+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T21:49:46+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-13T21:50:15+08:00",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
@@ -285,14 +284,14 @@
    "substep": 18,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-13T20:22:19+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-13T21:50:35+08:00",
+   "completed_at": "2026-12-13T21:50:35+08:00",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。｜①渠道清單：六源 3通(S1/J1/C1)/1半(W1)/1真0(J2)/1缺檔(W2 1694)；S1 W21/Update Status/update status 皆0、狀態3條(I0217/I0220/I0402)無關；J1 L20逐字命中；J2 comments0/att0/link0(20:22實查)；W1 語義3chunks定位但RAG無endpoint/payload、全文取唔到(hash doc_id)；W2 1694缺檔(僅1669存在)；C1 updateStatus0/order/status0、唯一status=advancePickingStatus｜sha 14f95495 ②六源：S1 999條/23欄/202,899B sha8 5801e29d；J1 212行 sha8 ce74833c（L19–22 同族四行）；J2 0/0/0（014記29子單=記帳差異）；W1 doc 13f01fd8e54e 3chunks 審計欄EO/W21；W2 替代載體 W2F L86–98／W2S L76–88／TC34 L3552–3684，01/02/06/07截斷250字；C1 120path/outbound26 sha8 5142ae54 ③缺口：GAP-W21-W1高/-1694中/-TRC中/-DIR高/-C1中/-L2高/-28TC中/-SRC中/-S1高（9條）＋J2結案；017 waitPackUpdateStatus 記帳差異（append-only，未改）；交接019三句在檔§8｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:25:24+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-13T21:00:52+08:00｜【補 note 依 §2.5.4 修正 fail（只補 note，內容不重做）】檔名：BUILD_18_W21_UPDATE_STATUS_CHECK.md；sha256 14f954955cb6bbd0（16 碼；150 行／12,372 B；本轮 shasum 实算）。①渠道清單：见 BUILD_18 §1–§6（S1 §1 999 条/23 列/202,899 B sha 5801e29d…；J1 §2 L19 逐字；J2 §3 0/0/29 子单；W1 §4 半闭环 422；W2 §5 缺檔 1694 仅 1669 存在；C1 §6 120 path/fixup 0）②缺口与结论：见 §7 七条增减表（GAP-W20-W1 高/-TC26 中/-SUBCOUNT 低/-S1COUNT 低/-S1 高/-SRC 中，J2 改判结案；每条具名 owner＋补什么＋阻塞）③交接 019：见 §8 三句｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:22:54+08:00",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。｜①渠道清單：六源 3通(S1/J1/C1)/1半(W1)/1真0(J2)/1缺檔(W2 1694)；S1 W21/Update Status/update status 皆0、狀態3條(I0217/I0220/I0402)無關；J1 L20逐字命中；J2 comments0/att0/link0(20:22實查)；W1 語義3chunks定位但RAG無endpoint/payload、全文取唔到(hash doc_id)；W2 1694缺檔(僅1669存在)；C1 updateStatus0/order/status0、唯一status=advancePickingStatus｜sha 14f95495 ②六源：S1 999條/23欄/202,899B sha8 5801e29d；J1 212行 sha8 ce74833c（L19–22 同族四行）；J2 0/0/0（014記29子單=記帳差異）；W1 doc 13f01fd8e54e 3chunks 審計欄EO/W21；W2 替代載體 W2F L86–98／W2S L76–88／TC34 L3552–3684，01/02/06/07截斷250字；C1 120path/outbound26 sha8 5142ae54 ③缺口：GAP-W21-W1高/-1694中/-TRC中/-DIR高/-C1中/-L2高/-28TC中/-SRC中/-S1高（9條）＋J2結案；017 waitPackUpdateStatus 記帳差異（append-only，未改）；交接019三句在檔§8｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:25:24+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-13T21:00:52+08:00｜【補 note 依 §2.5.4 修正 fail（只補 note，內容不重做）】檔名：BUILD_18_W21_UPDATE_STATUS_CHECK.md；sha256 14f954955cb6bbd0（16 碼；150 行／12,372 B；本轮 shasum 实算）。①渠道清單：见 BUILD_18 §1–§6（S1 §1 999 条/23 列/202,899 B sha 5801e29d…；J1 §2 L19 逐字；J2 §3 0/0/29 子单；W1 §4 半闭环 422；W2 §5 缺檔 1694 仅 1669 存在；C1 §6 120 path/fixup 0）②缺口与结论：见 §7 七条增减表（GAP-W20-W1 高/-TC26 中/-SUBCOUNT 低/-S1COUNT 低/-S1 高/-SRC 中，J2 改判结案；每条具名 owner＋补什么＋阻塞）③交接 019：见 §8 三句｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:22:54+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T21:49:55+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-13T21:50:18+08:00",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
@@ -365,14 +364,14 @@
    "substep": 22,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-13T21:24:55+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-13T21:50:35+08:00",
+   "completed_at": "2026-12-13T21:50:35+08:00",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 sug=先按六源逐格開：SP CSV 本體 sha → Jira WIL-142 關鍵詞 → W2 doc 1694 → W1 BPD → C1 源碼；0 命中要寫查過咩詞，缺檔／缺渠道具名列缺口，唔好用新尺去量舊活。｜① 六源逐格（本輪實查）：S1 通＝999 條/23 欄/202,899 B/sha 5801e29d7cf84778，接口級 fixupInvoice/補單/DFU/Create Deposit/confirmDelivery/Refund Deposit/Void Deposit 全部 0，命中全 POS 側（I0009/I0451/I0456/I0136/I0215/I0201 及餘行，§1.2）；J1 通＝14,022 B/sha 1ba64946aa5f2070/desc 8,420 字/212 行，L21/L22/L27/L105/L106 逐字；J2 真空＝comments 0/attachment 0（len 查法）；W1 通＝91,700 B/sha 281839c874d918aa/1,045 行，L708-718/L799/L948/L950/L275/L252/L598 逐行，C17 未核實保留；W2 通＝W2F 216 行/sha 85420837e1be0bbf、W2S 194 行/sha 3c4c161f0d18b0ae，W22 首條 -12／W23 首條 -14，截斷 3 處、缺空格 3 行；C1 通＝13 份/2,191 path，refund 16/void 3/eshop 1 假命中/wilson-outbound 26 path×9 前綴，/wilson/outbound/eshop 0；6/6 可達。② 交付物：BUILD_22_W22W23_REFUND_VOID_CHECK.md（205 行／16,688 B／sha256 510e90480f902924…）。③ acceptance 對應：①六源逐格核可取性＝§0 6/6＋§1–§6 逐源；②命中寫 locator＝§1.2／§2／§4／§6 逐條；③0 命中寫查過咩詞＝§1.1 七詞 0＋§3 len 查法＋§6 json.load 逐 path 掃法；④缺渠道即列缺口＝無缺渠道，§7 缺口維持/結案。｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:27:10+08:00",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 sug=先按六源逐格開：SP CSV 本體 sha → Jira WIL-142 關鍵詞 → W2 doc 1694 → W1 BPD → C1 源碼；0 命中要寫查過咩詞，缺檔／缺渠道具名列缺口，唔好用新尺去量舊活。｜① 六源逐格（本輪實查）：S1 通＝999 條/23 欄/202,899 B/sha 5801e29d7cf84778，接口級 fixupInvoice/補單/DFU/Create Deposit/confirmDelivery/Refund Deposit/Void Deposit 全部 0，命中全 POS 側（I0009/I0451/I0456/I0136/I0215/I0201 及餘行，§1.2）；J1 通＝14,022 B/sha 1ba64946aa5f2070/desc 8,420 字/212 行，L21/L22/L27/L105/L106 逐字；J2 真空＝comments 0/attachment 0（len 查法）；W1 通＝91,700 B/sha 281839c874d918aa/1,045 行，L708-718/L799/L948/L950/L275/L252/L598 逐行，C17 未核實保留；W2 通＝W2F 216 行/sha 85420837e1be0bbf、W2S 194 行/sha 3c4c161f0d18b0ae，W22 首條 -12／W23 首條 -14，截斷 3 處、缺空格 3 行；C1 通＝13 份/2,191 path，refund 16/void 3/eshop 1 假命中/wilson-outbound 26 path×9 前綴，/wilson/outbound/eshop 0；6/6 可達。② 交付物：BUILD_22_W22W23_REFUND_VOID_CHECK.md（205 行／16,688 B／sha256 510e90480f902924…）。③ acceptance 對應：①六源逐格核可取性＝§0 6/6＋§1–§6 逐源；②命中寫 locator＝§1.2／§2／§4／§6 逐條；③0 命中寫查過咩詞＝§1.1 七詞 0＋§3 len 查法＋§6 json.load 逐 path 掃法；④缺渠道即列缺口＝無缺渠道，§7 缺口維持/結案。｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:27:10+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T21:49:55+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-13T21:50:20+08:00",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
@@ -445,15 +444,15 @@
    "substep": 26,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T18:27:59+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-13T21:50:35+08:00",
+   "completed_at": "2026-12-13T21:50:35+08:00",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜① 六源逐格（本輪實查）：S1 通＝999 條/23 欄/202,899 B/sha 5801e29d7cf84778，Confirm Delivery/confirmDelivery/送貨/送貨單確認 全部 0，Delivery 7 行＋delivery 4 行聯集 10 行（I0027/I0028/I0033/I0080/I0081/I0101/I0177/I0289/I0482/I0525）逐行實讀全 SAP 側；J1 通＝14,022 B/sha 1ba64946aa5f2070/desc 8,420 字/212 行，L23 逐字 W24、L25 係 W27 查詢族（陷阱）、L27 級別定義；J2 真空＝comments 0/attachment 0；W1 通＝91,700 B/sha 281839c874d918aa/1,045 行，L615-631 F-06 逐行（L619 簽名/L621 鏈/L622 前置/L625 副作用/L626 後置/L628 冪等/L630 AC-18/19/L631 未核實），L29/L30/L73/L253/L254/L279/L297/L229/L957/L958，DN 表未建 4 處、C18 未核實；W2 通＝W2F 216 行/sha 85420837e1be0bbf、W2S 193 行(wc; splitlines 194)/sha 3c4c161f0d18b0ae，W24 首條 -16、標題 -14，截斷 3 處、缺空格 3 行（L121/L133/L135 另 L138），TC 明見 L189/L191-193，L12 +2 條目 vs 8/26 口徑差；C1 通＝13 份/2,191 path，confirmDelivery 0/confirm 47（uxinventory 18/uxretail 9/uxwholesale 9/uxcrm 5/wholesale 2/wilson 2/DataUpgrade 1/uxmaster 1，全部非 eshop）/eshop 1 假命中/outbound 26×9 前綴、eshop 0；6/6 可達。② 交付物：BUILD_26_W24_CONFIRM_DELIVERY_CHECK.md（193 行／17,599 B／sha256 c19e3785f5400580…）。③ acceptance 對應：①六源逐格核可取性＝§0 6/6＋§1–§5 逐源；②命中 locator＝§1.2 10 行/§2 L23-L27/§4 逐行/§5 指標；③0 命中查詞＝§1.1 四詞 0＋§2 len 查法＋§5 json.load 逐 path 掃法；④缺渠道列缺口＝§6（無缺渠道，J2 結案、W1 不成立）。",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜① 六源逐格（本輪實查）：S1 通＝999 條/23 欄/202,899 B/sha 5801e29d7cf84778，Confirm Delivery/confirmDelivery/送貨/送貨單確認 全部 0，Delivery 7 行＋delivery 4 行聯集 10 行（I0027/I0028/I0033/I0080/I0081/I0101/I0177/I0289/I0482/I0525）逐行實讀全 SAP 側；J1 通＝14,022 B/sha 1ba64946aa5f2070/desc 8,420 字/212 行，L23 逐字 W24、L25 係 W27 查詢族（陷阱）、L27 級別定義；J2 真空＝comments 0/attachment 0；W1 通＝91,700 B/sha 281839c874d918aa/1,045 行，L615-631 F-06 逐行（L619 簽名/L621 鏈/L622 前置/L625 副作用/L626 後置/L628 冪等/L630 AC-18/19/L631 未核實），L29/L30/L73/L253/L254/L279/L297/L229/L957/L958，DN 表未建 4 處、C18 未核實；W2 通＝W2F 216 行/sha 85420837e1be0bbf、W2S 193 行(wc; splitlines 194)/sha 3c4c161f0d18b0ae，W24 首條 -16、標題 -14，截斷 3 處、缺空格 3 行（L121/L133/L135 另 L138），TC 明見 L189/L191-193，L12 +2 條目 vs 8/26 口徑差；C1 通＝13 份/2,191 path，confirmDelivery 0/confirm 47（uxinventory 18/uxretail 9/uxwholesale 9/uxcrm 5/wholesale 2/wilson 2/DataUpgrade 1/uxmaster 1，全部非 eshop）/eshop 1 假命中/outbound 26×9 前綴、eshop 0；6/6 可達。② 交付物：BUILD_26_W24_CONFIRM_DELIVERY_CHECK.md（193 行／17,599 B／sha256 c19e3785f5400580…）。③ acceptance 對應：①六源逐格核可取性＝§0 6/6＋§1–§5 逐源；②命中 locator＝§1.2 10 行/§2 L23-L27/§4 逐行/§5 指標；③0 命中查詞＝§1.1 四詞 0＋§2 len 查法＋§5 json.load 逐 path 掃法；④缺渠道列缺口＝§6（無缺渠道，J2 結案、W1 不成立）。｜SWARM:claim eta=2 sug=先按六源逐格開：SP CSV（4 個契約詞 0＋Delivery/delivery 10 行逐行分類）→ Jira L23/L25/L27 與 comments/attachment 0 → W1 F-06 與 DN 表未建 4 處 → W｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:29:45+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T21:50:04+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-13T21:50:28+08:00",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Done",
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-027",
@@ -2125,14 +2124,14 @@
    "substep": 53,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-13T21:13:27+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-13T21:50:35+08:00",
+   "completed_at": "2026-12-13T21:50:35+08:00",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先讀 Extract 框架 I-1~I-5 與同主題現存素材，邊界詞表先寫「唔屬本接口」反例詞，最易錯係只列正例、冇反例詞｜SWARM:note by=P-TCSIM-2 at=2026-12-13T21:20+08:00 ① EXTRACT_53_PS05-04_BUFFER_ORDER_COMMIT.md §1 邊界詞表：正 8／反 13 類／API 20 支（R1–R6·B1 逐群 C1–C6），sha 347c67735ec574e7｜② 同檔 §2 分層規則：A33／B595／C9／D5027＝5664、A∩B=A∩C=B∩C=0；B 逐族 128／433／33／1／−1 雙計；C 9 份具名，sha 同上｜③ 同檔 §3 統一 schema 8 欄（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）＋EXTRACT_53_materials.csv 33 行（表頭＋32 錨行，sha 2471215ebe2f8855）｜④ 同檔 §5 四件骨架＋EXTRACT_53_IFACE_CARD.md 58 行（sha db7c99128c5dd74f）＋EXTRACT_53_BACKLOG.md 61 行（sha b434fed0936dbcdf）｜實查：DEV swagger 20 支同名 0 屬 PS-05-04／真源樹 168 檔 commit 0；W27・IF-027・WIL-167 共用列 GAP-53-LBL/JIRA/DUP｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:21:05+08:00",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先讀 Extract 框架 I-1~I-5 與同主題現存素材，邊界詞表先寫「唔屬本接口」反例詞，最易錯係只列正例、冇反例詞｜SWARM:note by=P-TCSIM-2 at=2026-12-13T21:20+08:00 ① EXTRACT_53_PS05-04_BUFFER_ORDER_COMMIT.md §1 邊界詞表：正 8／反 13 類／API 20 支（R1–R6·B1 逐群 C1–C6），sha 347c67735ec574e7｜② 同檔 §2 分層規則：A33／B595／C9／D5027＝5664、A∩B=A∩C=B∩C=0；B 逐族 128／433／33／1／−1 雙計；C 9 份具名，sha 同上｜③ 同檔 §3 統一 schema 8 欄（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）＋EXTRACT_53_materials.csv 33 行（表頭＋32 錨行，sha 2471215ebe2f8855）｜④ 同檔 §5 四件骨架＋EXTRACT_53_IFACE_CARD.md 58 行（sha db7c99128c5dd74f）＋EXTRACT_53_BACKLOG.md 61 行（sha b434fed0936dbcdf）｜實查：DEV swagger 20 支同名 0 屬 PS-05-04／真源樹 168 檔 commit 0；W27・IF-027・WIL-167 共用列 GAP-53-LBL/JIRA/DUP｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:21:05+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-13T21:50:04+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-13T21:50:30+08:00",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
