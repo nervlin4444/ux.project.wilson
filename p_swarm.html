@@ -1,25 +1,80 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>P-Swarm Checklist</title><style>
-body{font:14px/1.6 -apple-system,"PingFang HK",sans-serif;margin:24px;color:#1c2430;background:#f7f8fa}
-h1{font-size:20px;margin:0 0 4px}.meta{color:#64748b;font-size:12px;margin-bottom:16px}
-.sum{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 18px}
-.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;min-width:100px}
-.card b{display:block;font-size:22px}.card span{font-size:12px;color:#64748b}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden}
-th,td{padding:8px 10px;border-bottom:1px solid #eef2f7;text-align:left}th{background:#f1f5f9;font-size:12px;color:#475569}
-a{color:#1d4ed8}.note{margin-top:14px;font-size:12px;color:#64748b}
-</style></head><body>
-<h1>P-Swarm Checklist — api-admission</h1>
-<div class="meta">最後更新 2026-12-13T02:22:20+08:00｜權威狀態＝planner 本機 state（183 條）</div>
-<div class="sum">
-<div class="card"><b>183</b><span>任務總數</span></div>
-<div class="card"><b>71</b><span>Done</span></div>
-<div class="card"><b>38.8%</b><span>完成率</span></div>
-<div class="card"><b>0</b><span>Doing</span></div>
-<div class="card"><b>110</b><span>Todo</span></div>
-<div class="card"><b>2</b><span>Return</span></div>
-</div>
-<table><thead><tr><th>閘</th><th>總數</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th></tr></thead><tbody><tr><td>Cycle</td><td>63</td><td>0</td><td>0</td><td>63</td><td>0</td></tr><tr><td>Build</td><td>60</td><td>55</td><td>0</td><td>4</td><td>1</td></tr><tr><td>Extract</td><td>60</td><td>55</td><td>0</td><td>4</td><td>1</td></tr></tbody></table>
-<div class="note">任務明細：<a href="build.html">build.html（Build 四階段 60 條）</a>｜機器總帳：<a href="p_swarm.json">p_swarm.json</a>。<br>
-本頁係 P-Swarm 專用路徑，避免與其他 automation 爭用 checklist.html。</div>
-</body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swarm Checklist</title>
+<style>
+:root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 20px 64px;background:var(--bg);color:var(--fg);
+font:15px/1.75 -apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:960px;margin:0 auto}
+header{max-width:960px;margin:0 auto 24px;border-bottom:1px solid var(--line);padding-bottom:14px}
+h1{margin:0 0 6px;font-size:26px;letter-spacing:.2px}
+.meta{margin:0;color:var(--muted);font-size:13px}
+h2{margin:32px 0 10px;font-size:19px;border-left:4px solid var(--accent);padding-left:10px}
+h3{margin:22px 0 8px;font-size:16px}
+p,li{color:var(--fg)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f8fa;font-weight:600}
+code{background:#f6f8fa;padding:2px 5px;border-radius:4px;font-size:13px}
+pre{background:#f6f8fa;padding:14px;border-radius:6px;overflow:auto}
+pre code{background:none;padding:0}
+blockquote{margin:12px 0;padding:6px 14px;color:var(--muted);border-left:3px solid var(--line)}
+footer{max-width:960px;margin:48px auto 0;padding-top:14px;border-top:1px solid var(--line);
+color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Swarm Checklist</h1>
+  <p class="meta">Generated 2026-12-13 15:52 HKT</p>
+</header>
+<main>
+<h2>Swarm Checklist</h2>
+<blockquote>更新時間：2026-12-13T15:52:27+08:00</blockquote>
+<h3>匯總</h3>
+<table><thead><tr><th>指標</th><th>數值</th></tr></thead><tbody>
+<tr><td>任務總數</td><td>1</td></tr>
+<tr><td>已完成（Done＋Deployed）</td><td>0</td></tr>
+<tr><td>完成率</td><td>0.0%</td></tr>
+<tr><td>進行中</td><td>0</td></tr>
+<tr><td>阻塞</td><td>0</td></tr>
+<tr><td>機械校驗</td><td>PASS（0 項）</td></tr>
+</tbody></table>
+<h3>狀態分佈</h3>
+<table><thead><tr><th>狀態</th><th>數量</th></tr></thead><tbody>
+<tr><td>Todo</td><td>1</td></tr>
+<tr><td>Doing</td><td>0</td></tr>
+<tr><td>QC</td><td>0</td></tr>
+<tr><td>Return</td><td>0</td></tr>
+<tr><td>Deployed</td><td>0</td></tr>
+<tr><td>Done</td><td>0</td></tr>
+<tr><td>Blocked</td><td>0</td></tr>
+</tbody></table>
+<h3>狀態釋義</h3>
+<table><thead><tr><th>狀態</th><th>含義</th></tr></thead><tbody>
+<tr><td>Todo</td><td>已登記，未開始</td></tr>
+<tr><td>Doing</td><td>執行中</td></tr>
+<tr><td>QC</td><td>已完成，待檢驗</td></tr>
+<tr><td>Return</td><td>檢驗未過，退回重做</td></tr>
+<tr><td>Deployed</td><td>完成檢驗，可交下游</td></tr>
+<tr><td>Done</td><td>全部收尾完成</td></tr>
+<tr><td>Blocked</td><td>受阻，等外部條件</td></tr>
+</tbody></table>
+<h3>數據說明</h3>
+<ul>
+<li>**更新頻率**：由記錄系統在每次狀態變更後重新發佈。</li>
+<li>**統計口徑**：「已完成」＝ `Done` ＋ `Deployed`；完成率 ＝ 已完成 ÷ 任務總數。</li>
+<li>**校驗**：每次發佈前跑機械校驗（欄位完整性、狀態值域、完成項必須有實證），結果見上表「機械校驗」一行。</li>
+<li>**明細去處**：任務名稱、負責人、實證與下一步**只留在內部記錄**，本頁不含任何個人或內部識別資料。</li>
+<li>**本頁可機械讀取**：所有數字皆由同一份記錄渲染，如需對賬請以上表六個指標為準。</li>
+</ul>
+<p>---</p>
+<blockquote>本頁只列**匯總數字**，不含任務明細。</blockquote>
+</main>
+<footer>Automated publication. Content owner is responsible for accuracy.</footer>
+</body>
+</html>
