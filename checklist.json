@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T03:39:02+08:00",
+ "generated_at": "2026-12-14T03:39:23+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -1149,7 +1149,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "遷移：原存於 agent-swarm-orchestrator/state/checklist.json（19 欄 aso-checklist@1.2.0，冇人讀得到）；2026-12-13 16:35 boundary_audit BA-10 揪出",
+   "note": "遷移：原存於 agent-swarm-orchestrator/state/checklist.json（19 欄 aso-checklist@1.2.0，冇人讀得到）；2026-12-13 16:35 boundary_audit BA-10 揪出｜planner 補 ledger 2026-12-14 03:37（p_swarm --seed，1 筆 todo，actor planner）；checklist 本欄原先零 ledger 事件。P-TCSIM-1 下輪可 claim。勘誤：035 REQ-PS-04-01-31 嘅 wiki:doc=1614 L67 出處有誤（真句在 tmp/ftp60789_20261201/tcskills/ux-testcase-simulator/references/REQ_PS04_SHOPPICKUP.md L66）；034 §1 W2 與 §4 GAP-DC 同源誤標一併更正；原文唔改只加勘誤段，BACKLOG 記舊 locator 作廢。",
    "acceptance": "①出勘誤段：035 REQ-PS-04-01-31 的 wiki:doc=1614 L67 出處有誤，主管 15:25 實查 1614 全 14 chunks 對不建佔位/不鎖貨/reserve_loc/reserve_pos 0 命中，真句在本機 tmp/ftp60789_20261201/tcskills/ux-testcase-simulator/references/REQ_PS04_SHOPPICKUP.md L66；②034 §1 W2 與 §4 GAP-DC 同源誤標一併更正；③原文不改只加勘誤段，BACKLOG 記一筆舊 locator 作廢；④勘誤段落 note（檔名+sha8+逐句對應）",
    "agent": "P-TCSIM-1",
    "status": "Todo",
