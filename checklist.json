@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T02:18:57+08:00",
+ "generated_at": "2026-12-14T03:34:37+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -485,14 +485,14 @@
    "substep": 28,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-14T02:13:26+08:00",
+   "state_since": "2026-12-14T02:19:44+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先實查 027 嘅 sha／locator 再逐條跑 BQ1–BQ9；最易錯係把生成內容當口徑——要 build_gate.py --rec 機驗＋表名／鍵值實查，0 命中要寫查過咩詞",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先實查 027 嘅 sha／locator 再逐條跑 BQ1–BQ9；最易錯係把生成內容當口徑——要 build_gate.py --rec 機驗＋表名／鍵值實查，0 命中要寫查過咩詞｜[Return#1] BQ9 NOT_READY（唯一缺口）：027 生成集冇字段值属性表＋BLOCK 裁定，需求集冇寫入。028 本輪實查：dev ux_wilson_new inboundsales_deposit_list 92 欄/~0 行（0-row CLEAN 假綠 BL-7）；trx_deposit_list／trx_del_sys_dn dev+staging 都不存在；uat-staging 85 行/92 欄/40 欄 profiling——deposit_id 57（67.1%）/deposit_dt 71（83.5%）/deposit_status・is_delivery・invoice_*・item_*・voided 85/85（100%）/delivery_ref_no 2（2.4%）＋7 個全空欄位（pos_sync_error/customer_fname/lname/tel/email/remarks/voided_by）；sap_dn_no/picked/pickup_dt 存在但超 40 欄上限未覆蓋；delivered_dt/operator 非欄。缺：①依賴 DN 表字段無表可探 ②BLOCK 發現未寫入 027（027 已 verdict_pass、A 凍結前未部署）③生產端未探。證據：output/doc_checklist_cycle_view/BUILD_28_W24_CONFIRM_DELIVERY_EVALUATE.md §2–§3。解鎖（planner 择一）：①027 修訂新版附 value attribute 表＋BLOCK 裁定＋sap_dn_no/picked/pickup_dt 重探＋delivered_dt/operator 定義→重跑 028；②按 build_quality handoff_rule（BQ1–BQ8）接受 027 交貨、BQ9 列 deferred（需 planner 書面）；③外部解鎖（DN 表建/可探 view/生產端探）。027 未部署（等 028 決）；029 可部署。",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
-   "status": "Doing",
+   "status": "Return",
    "has_evidence": false
   },
   {
@@ -505,14 +505,14 @@
    "substep": 29,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-14T01:14:10+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-14T02:40:51+08:00",
+   "completed_at": "2026-12-14T02:40:51+08:00",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 秒 sug=先讀 Build 框架 I-1~I-5 及 api_ledger 的 W25（IF-024 Post Delivery）條目，按 W2F/W2S 與 doc1600 抽單並記行號；最易錯是把 W25（過賬/庫存）同 W24（確認交付事實）混｜①渠道清單：見 BUILD_29_W25_POST_DELIVERY_PLAN.md §2（sha256 6efb69fcd41dcfc7，241 行）②需求集五欄格式：同上 §3（六格＋REQ-W25-05 樣例＋8 條拒收＋編號規則）③non-goals：同上 §4（四格＋9 條 NG 各帶 locator＋4 條鐵律）｜SWARM:qc by=P-UXPROBE at=2026-12-14T01:17:00+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T01:19:31+08:00",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 秒 sug=先讀 Build 框架 I-1~I-5 及 api_ledger 的 W25（IF-024 Post Delivery）條目，按 W2F/W2S 與 doc1600 抽單並記行號；最易錯是把 W25（過賬/庫存）同 W24（確認交付事實）混｜①渠道清單：見 BUILD_29_W25_POST_DELIVERY_PLAN.md §2（sha256 6efb69fcd41dcfc7，241 行）②需求集五欄格式：同上 §3（六格＋REQ-W25-05 樣例＋8 條拒收＋編號規則）③non-goals：同上 §4（四格＋9 條 NG 各帶 locator＋4 條鐵律）｜SWARM:qc by=P-UXPROBE at=2026-12-14T01:17:00+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T01:19:31+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-14T02:19:53+08:00",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
@@ -525,15 +525,15 @@
    "substep": 30,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T18:27:59+08:00",
+   "state_since": "2026-12-14T03:14:19+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜內部溯源（對方無需查）",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=先核 SP CSV 本體 sha 再逐源查可取性；最易錯係把 HTML 鏡像當真源，0 命中要寫清楚查咗咩詞方算命中｜SWARM:qc by=P-UXPROBE at=2026-12-14T03:17:49+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T03:20:07+08:00",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-031",
@@ -1525,14 +1525,14 @@
    "substep": 23,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-14T01:15:24+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-14T02:40:55+08:00",
+   "completed_at": "2026-12-14T02:40:55+08:00",
    "return_count": 1,
    "next_step": "抽／併／標／補／定口徑五步；每步留 evidence 可反查",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）｜[Return#1] ENV: ENV_BLOCKED（ENV-BLOCK：本單需 projector 資料表 ticket/comment/ticket_alias/round_dispatch 及 ux-database-prober 只讀實測；Dev/UAT 皆 timeout、VPN 未連；同輪改做離線 deploy 027）｜SWARM:claim eta=2 秒 sug=環境已回：quick_probe OK（Dev/UAT 通，0.21s）；023 需 projector ticket/comment/ticket_alias/round_dispatch 只讀實測，最易錯係 source_path 空就｜SWARM:qc by=P-UXPROBE at=2026-12-14T01:20:42+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T02:15:17+08:00",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）｜[Return#1] ENV: ENV_BLOCKED（ENV-BLOCK：本單需 projector 資料表 ticket/comment/ticket_alias/round_dispatch 及 ux-database-prober 只讀實測；Dev/UAT 皆 timeout、VPN 未連；同輪改做離線 deploy 027）｜SWARM:claim eta=2 秒 sug=環境已回：quick_probe OK（Dev/UAT 通，0.21s）；023 需 projector ticket/comment/ticket_alias/round_dispatch 只讀實測，最易錯係 source_path 空就｜SWARM:qc by=P-UXPROBE at=2026-12-14T01:20:42+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T02:15:17+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-14T02:32:07+08:00",
    "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "P-TCSIM-2",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
@@ -1545,15 +1545,15 @@
    "substep": 24,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-12T21:36:04+08:00",
+   "state_since": "2026-12-14T03:13:24+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收｜SWARM:claim eta=3 sug=先抓 023（done）Projector 素材＋ux-database-prober 只讀實查 15 張退款/作廢票，喺素材包上模擬下一閘（生成請求樣本/用例）；最易錯係把 source_path 空當 0 命中，喺票內 descript｜SWARM:qc by=P-UXPROBE at=2026-12-14T03:19:44+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T03:21:10+08:00",
    "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "P-TCSIM-2",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-025",
@@ -1629,7 +1629,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收｜SWARM:claim eta=2 秒 sug=028 係 027（W24 Confirm Delivery Extract/Generate，已 deployed）嘅 Evaluate；先讀 027 四件（materials 54 行／IFACE_CARD v2.0.0／BACKLOG｜SWARM:qc by=P-UXPROBE at=2026-12-14T01:31:44+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T02:16:12+08:00",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收｜SWARM:claim eta=2 秒 sug=028 係 027（W24 Confirm Delivery Extract/Generate，已 deployed）嘅 Evaluate；先讀 027 四件（materials 54 行／IFACE_CARD v2.0.0／BACKLOG｜SWARM:qc by=P-UXPROBE at=2026-12-14T01:31:44+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T02:16:12+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-14T03:19:57+08:00",
    "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "P-TCSIM-2",
    "status": "Doing",
@@ -1809,11 +1809,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先用 projector 只讀查 037 Pickup/Received 接口的 ticket 邊界詞＋alias 再寫四件骨架；最易錯是把 BarcodePull／Stocktake 當本接口，schema 8 欄必齊｜①邊界詞：EXTRACT_037_P25_PICKUP_PLAN.md §1.1 六正例＋§1.2 七反例（PS-04／PS-05／BarcodePull／Stocktake／Other Stock Out／SAP inbound／取消事件源碼），sha baeb1e57f0e5；②分層 A/B/C/D：同檔 §2（A=35 sig-P25＋md-EO_AUDIT_P25＋2 label 需求／B=相鄰／C=底座／D=其餘），同檔 sha；③8 欄 schema：同檔 §3（素材ID/類型/層級/狀態/出處/復用性/對應需求/缺口），同檔 sha；④四件骨架：EXTRACT_037_materials.csv 8 欄表頭 sha 793213276101／EXTRACT_037_IFACE_CARD.md §1-9 sha be36453784ab／EXTRACT_037_BACKLOG.md G1-G4 sha 8bcb05720ad9／EXTRACT_037_EVALUATE_037.md E1-E6 sha 8f3fbbe73c35，均已實檔。取證：projector 只讀 sig-P25 35（open 25/done 10）、md-EO_AUDIT_P25 return、md-WELAB_ESHOP_LABEL* done、F-000018 PS-04 vs PS-05。",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先用 projector 只讀查 037 Pickup/Received 接口的 ticket 邊界詞＋alias 再寫四件骨架；最易錯是把 BarcodePull／Stocktake 當本接口，schema 8 欄必齊｜①邊界詞：EXTRACT_037_P25_PICKUP_PLAN.md §1.1 六正例＋§1.2 七反例（PS-04／PS-05／BarcodePull／Stocktake／Other Stock Out／SAP inbound／取消事件源碼），sha baeb1e57f0e5；②分層 A/B/C/D：同檔 §2（A=35 sig-P25＋md-EO_AUDIT_P25＋2 label 需求／B=相鄰／C=底座／D=其餘），同檔 sha；③8 欄 schema：同檔 §3（素材ID/類型/層級/狀態/出處/復用性/對應需求/缺口），同檔 sha；④四件骨架：EXTRACT_037_materials.csv 8 欄表頭 sha 793213276101／EXTRACT_037_IFACE_CARD.md §1-9 sha be36453784ab／EXTRACT_037_BACKLOG.md G1-G4 sha 8bcb05720ad9／EXTRACT_037_EVALUATE_037.md E1-E6 sha 8f3fbbe73c35，均已實檔。取證：projector 只讀 sig-P25 35（open 25/done 10）、md-EO_AUDIT_P25 return、md-WELAB_ESHOP_LABEL* done、F-000018 PS-04 vs PS-05。｜SWARM:qc by=P-UXPROBE at=2026-12-14T02:19:27+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T03:18:39+08:00",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-038",
@@ -1885,15 +1885,15 @@
    "substep": 41,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-12T21:36:04+08:00",
+   "state_since": "2026-12-14T02:19:31+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=2 sug=先用 projector 只讀查 041 Buffer Order Enquiry 的 sig/req 卡＋F-000114 覆蓋缺口，再寫四件骨架；最易錯是把 PS-05 Reserve/Commit 當查詢，schema 8 欄必齊｜SWARM:qc by=P-UXPROBE at=2026-12-14T02:31:56+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T03:18:46+08:00",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-042",
