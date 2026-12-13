@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T06:29:12+08:00",
+ "generated_at": "2026-12-14T06:29:45+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -565,14 +565,14 @@
    "substep": 32,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T18:27:59+08:00",
+   "state_since": "2026-12-14T06:29:42+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜交付 output/doc_checklist_cycle_view/BUILD_032_W25_POST_DELIVERY_EVALUATE.md（129 行/15,090 B/sha256 31d0289b7533b7518a11aac3c8ca9179a6235f5c694a7d348f5089526bca0d61）；逐 BQ 對應：BQ1–BQ8→§1 表（各條 locator/sha；BQ1 六源：S1 5801e29d／J1 1ba64946／W1 281839c8／W2F 85420837／W2S 3c4c161f／C1 0 hits；doc1600 未落地列 GAP）／BQ9→§2 M1–M4（field_value_probe：uat-staging 85 行/14 關鍵欄，item_qty 5 負/item_price 2 負/item_amt 7 負 為 BLOCK；dev 0 行假綠；trx_deposit_list 找不到表）＋build_gate --rec BUILD_31 --ledger RETIRED_TC_LEDGER → BLOCKED 5/6（BG-COLUMN-COUNT L237 唯一 FAIL，否定敘述可能誤觸）→ §3 結論→ Return（BQ9 NOT_READY；031 需修訂新版附表+裁定，或 planner 書面 deferred/外部解鎖）。",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜交付 output/doc_checklist_cycle_view/BUILD_032_W25_POST_DELIVERY_EVALUATE.md（129 行/15,090 B/sha256 31d0289b7533b7518a11aac3c8ca9179a6235f5c694a7d348f5089526bca0d61）；逐 BQ 對應：BQ1–BQ8→§1 表（各條 locator/sha；BQ1 六源：S1 5801e29d／J1 1ba64946／W1 281839c8／W2F 85420837／W2S 3c4c161f／C1 0 hits；doc1600 未落地列 GAP）／BQ9→§2 M1–M4（field_value_probe：uat-staging 85 行/14 關鍵欄，item_qty 5 負/item_price 2 負/item_amt 7 負 為 BLOCK；dev 0 行假綠；trx_deposit_list 找不到表）＋build_gate --rec BUILD_31 --ledger RETIRED_TC_LEDGER → BLOCKED 5/6（BG-COLUMN-COUNT L237 唯一 FAIL，否定敘述可能誤觸）→ §3 結論→ Return（BQ9 NOT_READY；031 需修訂新版附表+裁定，或 planner 書面 deferred/外部解鎖）。｜[Return#1] BQ1✓BQ2✓BQ3✓BQ4✓BQ5✓BQ6✓BQ7✓BQ8✓；BQ9 NOT_READY→Return。被評件 BUILD_31_W25_POST_DELIVERY_GENERATE.md（327 行/42,901 B/sha cae77fc5b2654290046f2f84de5c8fe012fbf45f083612396ae9f80f8830254f；031 deployed 05:28:04/done 05:38:26，A 凍結）。BQ9 缺口：(1) 031 需求集冇字段值属性表/BLOCK 裁定（§6 自述本檔不重跑、实查由030/032负责；§9 预告 NOT_READY）；(2) 本轮 field_value_probe uat-staging inboundsales_deposit_list 85 行/14 关键栏：item_qty 5 行负(min -1)/item_price 2 行负(min -555)/item_amt 7 行负(min -5999) 均 BLOCK；deposit_id 28 空(32.9%)、sap_dn_no 85 空(100%)、delivery_ref_no 2/85(97.6% 空)；--all-numeric 31 数值栏/18 旗栏，另 6 列 100% 空；(3) dev trx_deposit_list 找不到表；dev inboundsales_deposit_list 0 行 CLEAN=假绿(BL-7)；trx_del_sys_dn/库存表未建；doc1600 未落地；C1 13 份/2191 path 0 postDelivery(结构性0)。build_gate --rec BUILD_31 --ledger RETIRED_TC_LEDGER → BLOCKED 5/6，唯一 FAIL BG-COLUMN-COUNT L237（否定叙述 8 栏 可能误触，需 031 新版澄清/例外）。交付 output/doc_checklist_cycle_view/BUILD_032_W25_POST_DELIVERY_EVALUATE.md（129 行/15,090 B/sha256 31d0289b7533b7518a11aac3c8ca9179a6235f5c694a7d348f5089526bca0d61）。影响：031 已 deployed/done 但 032 Evaluate BQ9 未过，W25 Build 出口阈现 NOT_READY；031 交 Extract 前按 handoff_rule 需 BQ1-BQ8+Done，BQ9 未过不算全过。给 planner 择一：①031 修订新版（附值属性表+BLOCK 裁定+补完探测/DN 表/doc1600/C1，澄清 L237）→ 重跑 032；②按 handoff_rule 接受 031、BQ9 deferred（需 planner 书面）；③外部解锁（建表/提供 doc1600/实现或 mock 端点/生产可探 view）→ 重跑 032。红线：未写 verdict/deployed/done；未改 031；未上 GitHub。",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
+   "status": "Return",
    "has_evidence": false
   },
   {
@@ -669,7 +669,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 sug=先讀 Build 框架 I-1~I-5 與 031 交件（BUILD_31），按 P1 Plan 三樣出渠道清單／五欄格式／non-goals；最易錯是漏查 Jira comment 或把 W2 兩版本當單一真源｜SWARM:qc by=P-UXPROBE at=2026-12-14T05:27:57+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-14T06:20:34+08:00",
+   "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 sug=先讀 Build 框架 I-1~I-5 與 031 交件（BUILD_31），按 P1 Plan 三樣出渠道清單／五欄格式／non-goals；最易錯是漏查 Jira comment 或把 W2 兩版本當單一真源｜SWARM:qc by=P-UXPROBE at=2026-12-14T05:27:57+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-14T06:20:34+08:00｜fix（照 P-UXPROBE fail_reason 06:20:34）：只補 note，檔本身未改。①交付 output/doc_checklist_cycle_view/BUILD_037_P25_PICKUP_PLAN.md（226 行/24,323 B/sha256 47a6c27edd8bdcb34c62444bd54fcecf628922dcbcddd74d417cb946de55e1aa）。②逐項對應：渠道清單→§2（六源框架＝SP CSV／Jira desc／Jira comment+附件／Wiki BPD／Wiki 技術規格／源碼；B6 為附加行，七行覆蓋六源）；需求集五欄格式→§3.1 六格定義＋§3.2 樣例（明標「樣例，非需求」）＋§3.3 八條拒收＋§3.4 編號/縮寫規則；non-goals→§4.1 四格格式＋§4.2 NG-A…NG-I 9 項＋§4.3 四條鐵律。③格式符合 contract §2.5.4（檔名＋sha≥8＋逐項段/條，缺一即 fail）。",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
    "status": "Doing",
