@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T20:24:22+08:00",
+ "generated_at": "2026-12-13T20:24:56+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -288,7 +288,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。｜①渠道清單：六源 3通(S1/J1/C1)/1半(W1)/1真0(J2)/1缺檔(W2 1694)；S1 W21/Update Status/update status 皆0、狀態3條(I0217/I0220/I0402)無關；J1 L20逐字命中；J2 comments0/att0/link0(20:22實查)；W1 語義3chunks定位但RAG無endpoint/payload、全文取唔到(hash doc_id)；W2 1694缺檔(僅1669存在)；C1 updateStatus0/order/status0、唯一status=advancePickingStatus｜sha 14f95495 ②六源：S1 999條/23欄/202,899B sha8 5801e29d；J1 212行 sha8 ce74833c（L19–22 同族四行）；J2 0/0/0（014記29子單=記帳差異）；W1 doc 13f01fd8e54e 3chunks 審計欄EO/W21；W2 替代載體 W2F L86–98／W2S L76–88／TC34 L3552–3684，01/02/06/07截斷250字；C1 120path/outbound26 sha8 5142ae54 ③缺口：GAP-W21-W1高/-1694中/-TRC中/-DIR高/-C1中/-L2高/-28TC中/-SRC中/-S1高（9條）＋J2結案；017 waitPackUpdateStatus 記帳差異（append-only，未改）；交接019三句在檔§8",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
    "status": "Doing",
@@ -1428,11 +1428,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 秒 sug=先按 W21 碼族（W21 本接口＋W22∪W23 相鄰）逐格重算 ticket／comment／alias／round_dispatch 並分層驗 A56／B469／C8，再與 017 audit 目標數比對；最易錯是把 descript｜檔案：EXTRACT_18_W21_UPDATE_STATUS_INVENTORY.md（sha256 c3baede87ceb8752225a9b88d1226accf41beaeffd215fbc812dae0483c18267；207 行／14,927 字元）\n①每類素材實查數量＋樣本：§1 ticket 56（rec 28 open 22/done 6、tc 27 return、eo 1，樣本 sig-W21.idx0／tc-TC-W21-01-1）、§2 comment 46（qc 45＋status_change 1，樣本 comment 286／6388）、§3 alias 7（樣本 REQ-W21-01→sig-W21.idx0）、§4 round_dispatch 50（樣本 dispatch 581）\n②分層計數（A／B／C）：§6 A56／B469／C8／D5,131，合計 5,664，A+B=525，互斥 0（W22∪W23 A102/B423 併列）\n③可達性（source_path）：§5 0/56（全庫 1 張非 W21）\n④0 命中查過咩詞：§7 IF-021→code 0/desc 36；Scope W21→0；eshopVoid/voidOrder→0；updateStatus 實作→.cs/.java 0（62 檔）；swagger 1/1/16/3 逐字\n⑤缺口即列：§8 GAP-W21-01–09＋3 項覆蓋缺口（code／owner／阻塞哪步）\n⑥acceptance 自檢：§11 含 GRAPHIFY 源碼票 0 張＋ux-database-prober 只讀實測（mode=ro）",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 秒 sug=先按 W21 碼族（W21 本接口＋W22∪W23 相鄰）逐格重算 ticket／comment／alias／round_dispatch 並分層驗 A56／B469／C8，再與 017 audit 目標數比對；最易錯是把 descript｜檔案：EXTRACT_18_W21_UPDATE_STATUS_INVENTORY.md（sha256 c3baede87ceb8752225a9b88d1226accf41beaeffd215fbc812dae0483c18267；207 行／14,927 字元）\n①每類素材實查數量＋樣本：§1 ticket 56（rec 28 open 22/done 6、tc 27 return、eo 1，樣本 sig-W21.idx0／tc-TC-W21-01-1）、§2 comment 46（qc 45＋status_change 1，樣本 comment 286／6388）、§3 alias 7（樣本 REQ-W21-01→sig-W21.idx0）、§4 round_dispatch 50（樣本 dispatch 581）\n②分層計數（A／B／C）：§6 A56／B469／C8／D5,131，合計 5,664，A+B=525，互斥 0（W22∪W23 A102/B423 併列）\n③可達性（source_path）：§5 0/56（全庫 1 張非 W21）\n④0 命中查過咩詞：§7 IF-021→code 0/desc 36；Scope W21→0；eshopVoid/voidOrder→0；updateStatus 實作→.cs/.java 0（62 檔）；swagger 1/1/16/3 逐字\n⑤缺口即列：§8 GAP-W21-01–09＋3 項覆蓋缺口（code／owner／阻塞哪步）\n⑥acceptance 自檢：§11 含 GRAPHIFY 源碼票 0 張＋ux-database-prober 只讀實測（mode=ro）｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:24:49+08:00",
    "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "P-TCSIM-2",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-019",
