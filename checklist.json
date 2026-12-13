@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T21:21:29+08:00",
+ "generated_at": "2026-12-13T21:22:21+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -249,11 +249,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先重讀 014／015 並自行重算關鍵數字（W2F／W2S 行號差 8 行、swagger 120 path、S1 7 行）；BQ9 直接在 uat.retailbilposinvoicefixup 跑 field_value_probe。｜①渠道清單：見 BUILD_16 §1 BQ1（六源逐格；S1 SP CSV 本體 sha 5801e29d…；J1 L19；J2 0/0/29；W1 半閉環 422；W2F L69–81／W2S L61–71；C1 120 path）②需求集 7 條＋locator：見 BUILD_16 §1 BQ2（W2F:L69–81／TC34 L3392／L3411／L3437／L3475／L3513–3517；W2S 前移 8 行）③non-goals：見 BUILD_16 §1 BQ4（N1–N11，015 §1 逐條；W26 併 W18；TC-01-009/010 已移除）｜檔名：BUILD_16_W20_DEPOSIT_FIXUP_EVALUATE.md；sha256 3807fbe6fe492b02（16 碼）",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先重讀 014／015 並自行重算關鍵數字（W2F／W2S 行號差 8 行、swagger 120 path、S1 7 行）；BQ9 直接在 uat.retailbilposinvoicefixup 跑 field_value_probe。｜①渠道清單：見 BUILD_16 §1 BQ1（六源逐格；S1 SP CSV 本體 sha 5801e29d…；J1 L19；J2 0/0/29；W1 半閉環 422；W2F L69–81／W2S L61–71；C1 120 path）②需求集 7 條＋locator：見 BUILD_16 §1 BQ2（W2F:L69–81／TC34 L3392／L3411／L3437／L3475／L3513–3517；W2S 前移 8 行）③non-goals：見 BUILD_16 §1 BQ4（N1–N11，015 §1 逐條；W26 併 W18；TC-01-009/010 已移除）｜檔名：BUILD_16_W20_DEPOSIT_FIXUP_EVALUATE.md；sha256 3807fbe6fe492b02（16 碼）｜SWARM:qc by=P-UXPROBE at=2026-12-13T21:22:01+08:00",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-017",
@@ -289,7 +289,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。｜①渠道清單：六源 3通(S1/J1/C1)/1半(W1)/1真0(J2)/1缺檔(W2 1694)；S1 W21/Update Status/update status 皆0、狀態3條(I0217/I0220/I0402)無關；J1 L20逐字命中；J2 comments0/att0/link0(20:22實查)；W1 語義3chunks定位但RAG無endpoint/payload、全文取唔到(hash doc_id)；W2 1694缺檔(僅1669存在)；C1 updateStatus0/order/status0、唯一status=advancePickingStatus｜sha 14f95495 ②六源：S1 999條/23欄/202,899B sha8 5801e29d；J1 212行 sha8 ce74833c（L19–22 同族四行）；J2 0/0/0（014記29子單=記帳差異）；W1 doc 13f01fd8e54e 3chunks 審計欄EO/W21；W2 替代載體 W2F L86–98／W2S L76–88／TC34 L3552–3684，01/02/06/07截斷250字；C1 120path/outbound26 sha8 5142ae54 ③缺口：GAP-W21-W1高/-1694中/-TRC中/-DIR高/-C1中/-L2高/-28TC中/-SRC中/-S1高（9條）＋J2結案；017 waitPackUpdateStatus 記帳差異（append-only，未改）；交接019三句在檔§8｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:25:24+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-13T21:00:52+08:00",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 秒 sug=六源逐格，先鎖 1694 是否本地存在（017 已記未落地，務實驗）；最易錯是把 W2F／W2S 行號互用——W21 段 W2F L86 起、W2S 約 L78 起，位移 8 行，對位前先定載體。｜①渠道清單：六源 3通(S1/J1/C1)/1半(W1)/1真0(J2)/1缺檔(W2 1694)；S1 W21/Update Status/update status 皆0、狀態3條(I0217/I0220/I0402)無關；J1 L20逐字命中；J2 comments0/att0/link0(20:22實查)；W1 語義3chunks定位但RAG無endpoint/payload、全文取唔到(hash doc_id)；W2 1694缺檔(僅1669存在)；C1 updateStatus0/order/status0、唯一status=advancePickingStatus｜sha 14f95495 ②六源：S1 999條/23欄/202,899B sha8 5801e29d；J1 212行 sha8 ce74833c（L19–22 同族四行）；J2 0/0/0（014記29子單=記帳差異）；W1 doc 13f01fd8e54e 3chunks 審計欄EO/W21；W2 替代載體 W2F L86–98／W2S L76–88／TC34 L3552–3684，01/02/06/07截斷250字；C1 120path/outbound26 sha8 5142ae54 ③缺口：GAP-W21-W1高/-1694中/-TRC中/-DIR高/-C1中/-L2高/-28TC中/-SRC中/-S1高（9條）＋J2結案；017 waitPackUpdateStatus 記帳差異（append-only，未改）；交接019三句在檔§8｜SWARM:qc by=P-UXPROBE at=2026-12-13T20:25:24+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-13T21:00:52+08:00｜【補 note 依 §2.5.4 修正 fail（只補 note，內容不重做）】檔名：BUILD_18_W21_UPDATE_STATUS_CHECK.md；sha256 14f954955cb6bbd0（16 碼；150 行／12,372 B；本轮 shasum 实算）。①渠道清單：见 BUILD_18 §1–§6（S1 §1 999 条/23 列/202,899 B sha 5801e29d…；J1 §2 L19 逐字；J2 §3 0/0/29 子单；W1 §4 半闭环 422；W2 §5 缺檔 1694 仅 1669 存在；C1 §6 120 path/fixup 0）②缺口与结论：见 §7 七条增减表（GAP-W20-W1 高/-TC26 中/-SUBCOUNT 低/-S1COUNT 低/-S1 高/-SRC 中，J2 改判结案；每条具名 owner＋补什么＋阻塞）③交接 019：见 §8 三句",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
    "status": "Doing",
