@@ -34,18 +34,16 @@ color:var(--muted);font-size:12px}
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-13T21:17:08+08:00　任務 184｜Doing 4｜Todo 73｜Done 107｜Return 0｜完成率 58.2%</blockquote>
+<blockquote>更新：2026-12-13T21:17:55+08:00　任務 184｜Doing 2｜Todo 73｜Done 107｜Return 2｜完成率 58.2%</blockquote>
 <h3>各 agent 現況</h3>
 <table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
 <tr><td>P-TCSIM-1</td><td>Build</td><td>AB-20261211-018 訂金／eShop 單狀態更新 Update Status：檢查渠道可達（六源逐格）（Build 1.18）</td><td>AB-20261211-016 訂金補差額開單 Deposit Fix-up Invoice：驗收 Build 出口質量閘（（Build 1.16）<br>AB-20261211-019 訂金／eShop 單狀態更新 Update Status：抽取合併（併／標衝突／補缺口／定口（Build 1.19）</td><td>20</td><td>0</td><td>訂金補差額開單 Deposit Fix-up Inv</td><td>2026-12-13 21:01</td></tr>
-<tr><td>P-TCSIM-2</td><td>Extract</td><td>AB-20261212-029 送貨單過帳 Post Delivery：編排 Extract（邊界詞／分層規則／schema（Extract 1.29）<br>AB-20261212-033 門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：編排 E（Extract 1.33）</td><td>AB-20261212-016 訂金補差額開單 Deposit Fix-up Invoice：驗收素材包（後續可消費）（Extract 1.16）<br>AB-20261212-019 訂金／eShop 單狀態更新 Update Status：抽取格式化（一素材一行／去重／標復（Extract 1.19）</td><td>16</td><td>0</td><td>訂金／eShop 單狀態更新 Update Stat</td><td>2026-12-13 21:01</td></tr>
+<tr><td>P-TCSIM-2</td><td>Extract</td><td>AB-20261212-053 庫存搶貨成交 Buffer Order Commit：編排 Extract（邊界詞／分層規則（Extract 1.53）</td><td>AB-20261212-016 訂金補差額開單 Deposit Fix-up Invoice：驗收素材包（後續可消費）（Extract 1.16）<br>AB-20261212-019 訂金／eShop 單狀態更新 Update Status：抽取格式化（一素材一行／去重／標復（Extract 1.19）</td><td>16</td><td>2</td><td>訂金／eShop 單狀態更新 Update Stat</td><td>2026-12-13 21:01</td></tr>
 <tr><td>planner</td><td>—</td><td>—</td><td>—</td><td>71</td><td>0</td><td>SIP API Wilson outbound：抽取</td><td>2026-12-12 21:40</td></tr>
 </tbody></table>
 <h3>進行中明細</h3>
 <table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>開工時間</th><th>優先</th></tr></thead><tbody>
 <tr><td>AB-20261211-018</td><td>訂金／eShop 單狀態更新 Update Status：檢查渠道可達（六源逐格）</td><td>Build 1.18</td><td>2026-12-13T20:22</td><td>Normal</td></tr>
-<tr><td>AB-20261212-029</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞／分層規則／schema）</td><td>Extract 1.29</td><td>2026-12-13T19:08</td><td>Normal</td></tr>
-<tr><td>AB-20261212-033</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：編排 Extract（邊界詞／分層規則／schema）</td><td>Extract 1.33</td><td>2026-12-13T19:08</td><td>High</td></tr>
 <tr><td>AB-20261212-053</td><td>庫存搶貨成交 Buffer Order Commit：編排 Extract（邊界詞／分層規則／schema）</td><td>Extract 1.53</td><td>2026-12-13T21:13</td><td>High</td></tr>
 </tbody></table>
 <h3>Todo 排隊</h3>
@@ -123,6 +121,11 @@ color:var(--muted);font-size:12px}
 <tr><td>AB-20261212-059</td><td>庫存搶貨取消 Buffer Order Cancel：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.59</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>AB-20261212-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收素材包（後續可消費）</td><td>Extract 1.60</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>T-20261213-244</td><td>Build 勘誤：034/035 的 locator 掛錯源（遷移自孤兒檔 T-20261213-001）</td><td>Build 1.1</td><td>P-TCSIM-1</td><td>High</td></tr>
+</tbody></table>
+<h3>退回（需處理）</h3>
+<table><thead><tr><th>id</th><th>內容</th><th>agent</th><th>原因</th></tr></thead><tbody>
+<tr><td>AB-20261212-029</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞／分層規則／schema）</td><td>P-TCSIM-2</td><td>projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHI</td></tr>
+<tr><td>AB-20261212-033</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：編排 Extract（邊界詞／分層規則／schema）</td><td>P-TCSIM-2</td><td>projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHI</td></tr>
 </tbody></table>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
