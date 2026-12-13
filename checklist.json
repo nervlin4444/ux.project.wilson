@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T03:38:41+08:00",
+ "generated_at": "2026-12-14T03:39:02+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -329,7 +329,7 @@
    "completed_at": "",
    "return_count": 1,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 秒 sug=先載 config/build_quality.json 逐項定義，再逐項實查 BQ1–BQ9；最易錯是把鏡像文件當真源，BQ2 反查要真實跑一次而非聲明｜[Return#1] BQ9 NOT_READY（唯一缺口）：DEV 無可探落表——trx_deposit_list 不存在（0 列）；inboundsales_deposit_list 僅 ux_wilson_new 0 行／ux_wilson_staging 17 行（deposit_status 1-10 全有；trace_id 17/17 NULL；picked/pickup_dt 15/17 NULL），且 field_value_probe 不能指 staging schema（schema-qualified→找不到表）；UAT/uat-staging 10.35.21.65 超時；DEV swagger updateStatus/order/status 0 命中，GAP-W21-C1/SRC 生產 repo 未取。0 行表 CLEAN 屬假綠（BL-7），不當過。解鎖：pin 落表＋欄位對應（deposit_id+deposit_dt=order#+datetime、deposit_status、picked、trace_id、pickup_dt）或提供 UAT/生產可探資料/可探 view，重跑 field_value_probe 取非空值屬性；補 doc 1694（7 欄 payload）或澄清缺失。BQ1-BQ8 8/8 過（BUILD_20 §1）；F-1（L238 7 欄加 locator 或移數字）待 1694 補完後出新版。交付：BUILD_20_W21_UPDATE_STATUS_EVALUATE.md（179 行，sha 094aba487b4047e0）。",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 秒 sug=先載 config/build_quality.json 逐項定義，再逐項實查 BQ1–BQ9；最易錯是把鏡像文件當真源，BQ2 反查要真實跑一次而非聲明｜[Return#1] BQ9 NOT_READY（唯一缺口）：DEV 無可探落表——trx_deposit_list 不存在（0 列）；inboundsales_deposit_list 僅 ux_wilson_new 0 行／ux_wilson_staging 17 行（deposit_status 1-10 全有；trace_id 17/17 NULL；picked/pickup_dt 15/17 NULL），且 field_value_probe 不能指 staging schema（schema-qualified→找不到表）；UAT/uat-staging 10.35.21.65 超時；DEV swagger updateStatus/order/status 0 命中，GAP-W21-C1/SRC 生產 repo 未取。0 行表 CLEAN 屬假綠（BL-7），不當過。解鎖：pin 落表＋欄位對應（deposit_id+deposit_dt=order#+datetime、deposit_status、picked、trace_id、pickup_dt）或提供 UAT/生產可探資料/可探 view，重跑 field_value_probe 取非空值屬性；補 doc 1694（7 欄 payload）或澄清缺失。BQ1-BQ8 8/8 過（BUILD_20 §1）；F-1（L238 7 欄加 locator 或移數字）待 1694 補完後出新版。交付：BUILD_20_W21_UPDATE_STATUS_EVALUATE.md（179 行，sha 094aba487b4047e0）。｜UX DB 核 2026-12-14 03:40（planner，ux-database-prober 只讀）：trx_deposit_list 存在 mssql-middle/SAP-D12-300，45 行／18 欄（deposit_id, deposit_dt, pos_sync_flag/time/error, sap_sync_flag/time/error, create_by, deposit_type, deposit_status, invoice_loc/no/dt/line, is_delivery, delivery_ref_no, customer_fname）。inboundsales_deposit_list：dev 0 行、uat-staging 85 行（deposit_id 28 空、deposit_dt 14 空、pos/sap flag 0 空、invoice_no 0 空、delivery_ref_no 83 空）、uat 冇此表。原 020 return 嘅「trx_deposit_list 不存在（0 列）」同「staging 17 行」均與實查不符：表冇缺，問題係資料完整性（delivery_ref_no/deposit_id/deposit_dt 空）同 UAT 連線／swagger／生產 repo。重-claim 020 只需用真表重做 BQ9；唔准再以「表冇」退回。",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
    "status": "Return",
