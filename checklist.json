@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-13T20:13:47+08:00",
+ "generated_at": "2026-12-13T20:20:16+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -224,14 +224,14 @@
    "substep": 15,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T18:27:59+08:00",
+   "state_since": "2026-12-13T20:19:27+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "抽／併／標／補／定口徑五步；每步留 evidence 可反查",
-   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）",
+   "note": "SP CSV／Jira WIL-142／W2 doc 1669／W1 BPD／C1 源碼｜衝突判法：同時段互斥＝衝突上呈；有先後＝演進取最新（§9.1.1）｜SWARM:claim eta=2 秒 sug=先用 014 交接三點定母本（W2F L69–L81；W2S 整段前移 8 行，唔好拿 L69 對位），七條逐條落七欄；最易錯是把 S1 七行 UI／Trade-In 字眼塞入需求集——它們只屬 non-goals 旁證。",
    "acceptance": "抽→併（去重留最早 locator）→標（同時段互斥上呈／先後取最新）→補（缺口 code＋owner）→定口徑（窗口＋時區＋版本）",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
@@ -1584,14 +1584,14 @@
    "substep": 26,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-12T21:36:04+08:00",
+   "state_since": "2026-12-13T20:17:16+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：只寫「已盤點」= 不合格，每格要有數字＋至少一個樣本 ticket_code｜SWARM:claim eta=2 秒 sug=先按 W24 碼族逐格重算 ticket／comment／alias／round_dispatch 並分層驗 A54／B471／C8、再與 025 audit 目標數比對；最易錯係把 /uxwholesale/bilDeliveryNote",
    "acceptance": "每類素材實查數量＋樣本：ticket（按 ticket_type）／comment（按 kind）／ticket_alias／round_dispatch；分層計數（A／B／C）；記錄可達性（source_path 有無值）；0 命中要寫查過咩詞；缺口即列",
    "agent": "P-TCSIM-2",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
