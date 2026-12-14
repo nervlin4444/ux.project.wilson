@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T11:31:07+08:00",
+ "generated_at": "2026-12-14T11:31:33+08:00",
  "contract": "skcg-checklist@4.0.0",
- "count": 186,
+ "count": 187,
  "agents": [
   "P-TCSIM-1",
   "P-TCSIM-2",
@@ -1171,6 +1171,26 @@
    "next_step": "",
    "note": "",
    "acceptance": "tksim/AB-20261211-056-S1__tc-field-level.md 存在且每欄 1 條 TC（欄名/型別/示例值/來源/可空/對應 acceptance）＋≥1 完整 JSON payload（真實值域）；證據含來源表名",
+   "agent": "P-TCSIM-1",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261214-247",
+   "title": "056-S3 GAP-53-E2 trace_id 寫入者定案（TKSIM 判定＋P-TCSIM-1 落規格）",
+   "creator": "planner",
+   "gate": "Extract",
+   "stage": "Evaluate",
+   "step": 4,
+   "substep": 0,
+   "priority": "High",
+   "parent_id": "",
+   "state_since": "2026-12-14T11:31:33+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "tksim/AB-20261211-056-S3__trace-id-writer.md：≥1 個實查樣本值（3 個）＋寫入點／格式／長度／重試沿用規則；判定寫入者（POS／SAP middleware／ETL）並寫理由；判不到要列兩個方案＋各自代價",
    "agent": "P-TCSIM-1",
    "status": "Todo",
    "has_evidence": false
