@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T09:17:44+08:00",
+ "generated_at": "2026-12-14T09:18:09+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -769,7 +769,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
-   "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 sug=先核 041 已 done 再按六源逐格核可取；最易錯是把 0 命中當未查、或 locator 寫本地行号而非 wiki chunk｜①六源：S1/J1/W1/W2 通（sha8 b42b655f/10bb7fa2/0220d25e/4427579c）；J2 缺（API dump 冇 comments/attachments 欄、kit 4 文書+2 PNG planning、zip 0 B）；C1 結構性 0（3 份 swagger 9031/available-stock 0 命中，5905 Enquiry 8 處 = /api/v1/order/enquiry 取貨單錯域）。②0 命中詞：§2 S1 9 詞、§3 C1 3 檔 3 詞。③缺口：GAP-042-J2/ENDPOINT/C1/S1/L1/7G（§6）。④7 格 NOT_PROBED（dev 10 張 buffer 補貨/配額表無 Buffer Order 表；mssql-middle 10.36.24.100:1433 login timeout；:1000 外部 200/726ms；:9031 未 build）。文件 BUILD_042_WIL166_BUFFER_ENQUIRY_CHECK.md 138 行 sha 7d8f2832。｜NOTE-TEST-042",
+   "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C1 源碼｜內部溯源（對方無需查）｜SWARM:claim eta=2 sug=先核 041 已 done 再按六源逐格核可取；最易錯是把 0 命中當未查、或 locator 寫本地行号而非 wiki chunk｜①六源：S1/J1/W1/W2 通（sha8 b42b655f/10bb7fa2/0220d25e/4427579c）；J2 缺（API dump 冇 comments/attachments 欄、kit 4 文書+2 PNG planning、zip 0 B）；C1 結構性 0（3 份 swagger 9031/available-stock 0 命中，5905 Enquiry 8 處 = /api/v1/order/enquiry 取貨單錯域）。②0 命中詞：§2 S1 9 詞、§3 C1 3 檔 3 詞。③缺口：GAP-042-J2/ENDPOINT/C1/S1/L1/7G（§6）。④7 格 NOT_PROBED（dev 10 張 buffer 補貨/配額表無 Buffer Order 表；mssql-middle 10.36.24.100:1433 login timeout；:1000 外部 200/726ms；:9031 未 build）。文件 BUILD_042_WIL166_BUFFER_ENQUIRY_CHECK.md 138 行 sha 7d8f2832。",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-1",
    "status": "Doing",
