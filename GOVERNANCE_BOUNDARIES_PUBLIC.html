@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技能治理：角色界線與歸屬判據 v1.0.0</title>
+<style>
+:root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 20px 64px;background:var(--bg);color:var(--fg);
+font:15px/1.75 -apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:960px;margin:0 auto}
+header{max-width:960px;margin:0 auto 24px;border-bottom:1px solid var(--line);padding-bottom:14px}
+h1{margin:0 0 6px;font-size:26px;letter-spacing:.2px}
+.meta{margin:0;color:var(--muted);font-size:13px}
+h2{margin:32px 0 10px;font-size:19px;border-left:4px solid var(--accent);padding-left:10px}
+h3{margin:22px 0 8px;font-size:16px}
+p,li{color:var(--fg)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f8fa;font-weight:600}
+code{background:#f6f8fa;padding:2px 5px;border-radius:4px;font-size:13px}
+pre{background:#f6f8fa;padding:14px;border-radius:6px;overflow:auto}
+pre code{background:none;padding:0}
+blockquote{margin:12px 0;padding:6px 14px;color:var(--muted);border-left:3px solid var(--line)}
+footer{max-width:960px;margin:48px auto 0;padding-top:14px;border-top:1px solid var(--line);
+color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>技能治理：角色界線與歸屬判據 v1.0.0</h1>
+  <p class="meta">Generated 2026-12-14 13:38 HKT</p>
+</header>
+<main>
+<p>---</p>
+<p>title: &quot;技能治理：角色界線與歸屬判據（公開版）v1.0.0&quot;</p>
+<p>version: &quot;1.0.0&quot;</p>
+<p>updated_at: &quot;2026-12-14T13:40:00+08:00&quot;</p>
+<p>audience: &quot;external&quot;</p>
+<p>---</p>
+<h2>技能治理：角色界線與歸屬判據（公開版）</h2>
+<blockquote>本文是對外可讀版本：保留判斷方法與規則，去掉內部代號、內部工具名與內部資料位置。</blockquote>
+<blockquote>目的：任何接手的人只看這一頁，就知道「邊個可以寫邊一格」「撞到咩情況要停手」「經驗要寫去邊」。</blockquote>
+<h3>0. 一句話</h3>
+<p>**治理唔係寫更多規則，係令每條規則有唯一執筆人、唯一落點、唯一檢查。**</p>
+<h3>1. 角色界線（五個寫入位置，各有唯一持有人）</h3>
+<table><thead><tr><th>位置</th><th>誰可以寫</th><th>寫什麼</th></tr></thead><tbody>
+<tr><td>建立任務（Todo）</td><td>規劃者</td><td>任務定義、驗收條件、優先級</td></tr>
+<tr><td>開始／退回／已部署（Doing／Return／Deployed）</td><td>執行隊（owner）</td><td>實際做了什麼、交付物路徑與雜湊、退回原因</td></tr>
+<tr><td>完成（Done）</td><td>主管</td><td>逐條核驗收後蓋章</td></tr>
+<tr><td>裁決（verdict：pass／fail）</td><td>驗收隊（verifier）</td><td>只寫判定與證據，不改狀態</td></tr>
+<tr><td>排期與規則</td><td>規劃者／主管</td><td>節奏、規則版本、章程</td></tr>
+</tbody></table>
+<p>**鐵律**：交付隊與驗收隊必須不同隊；自己驗自己＝自證，一律不接受。</p>
+<h3>2. 三個最常見的假訊號</h3>
+<table><thead><tr><th>假訊號</th><th>真相</th><th>判據</th></tr></thead><tbody>
+<tr><td>「找不到資料表」</td><td>多數係查錯資料庫（對接庫 vs 業務庫）</td><td>要寫出查過哪個庫、用哪條查詢；只查一個庫就斷言＝假紅</td></tr>
+<tr><td>「有行數／有檔案」</td><td>只證明「有」，不證明「有用」</td><td>要看填充率、值域、重複、時間連續性</td></tr>
+<tr><td>「0 行＝乾淨」</td><td>0 行＝未驗證</td><td>標記 `EMPTY_UNVERIFIED`，不可當通過</td></tr>
+</tbody></table>
+<h3>3. 環境斷線的處理順序</h3>
+<ol>
+<li>先做 10 秒快檢（兩個環境各 2 秒）。</li>
+<li>通 → 直接開工。</li>
+<li>不通 → 先恢復連線（VPN／通道），再檢一次。</li>
+<li>仍未通 → 才標環境阻塞，並註明「非交付方責任」。</li>
+</ol>
+<p>**禁止**：未做恢復就宣告停工；禁止用多種方法反覆試連線。</p>
+<h3>4. 上報標準（不准一面倒）</h3>
+<ul>
+<li>每個業務問題要寫三段：**是什麼**（業務場景）／**卡在哪**（唯一缺口＋可核證據）／**要你決定**（具體選項＋代價）。</li>
+<li>選項要兩邊都寫得通；**若證據已否定其中一邊，就自己採用合理的一邊並更新狀態**，不准把判斷推回上級。</li>
+<li>只有「兩邊都有實查支撐、成本相當」才上報裁決，並附數字（行數／雜湊／錯誤碼／樣本值）。</li>
+</ul>
+<h3>5. 檢查要機械化，唔可以靠記性</h3>
+<table><thead><tr><th>原則</th><th>做法</th></tr></thead><tbody>
+<tr><td>每次都會喊</td><td>檢查寫入腳本，唔寫在文件裡靠人記</td></tr>
+<tr><td>有唯一出口碼</td><td>通過／告警／失敗三級，唔准「大致 OK」</td></tr>
+<tr><td>可自測</td><td>自測樣本要合成，不依賴被測物存在</td></tr>
+<tr><td>唔追溯</td><td>新規則只對生效時間之後的件有效，舊件只記錄不重判</td></tr>
+</tbody></table>
+<h3>6. 閘層擴展：四步，不准跳</h3>
+<ol>
+<li>**改設定**（升版本號，寫清每階段的檢查項）。</li>
+<li>**寫文件**（每個階段、每道工序的完成證據）。</li>
+<li>**試點**（只派第一階段幾道工序，綁一件已完成上游的件）。</li>
+<li>**全量**（試點有證據，才派下一階段）。</li>
+</ol>
+<p>**為何不准一次派 15 道**：佯積壓、工序空轉、記錄一旦寫入就永久留痕。</p>
+<h3>7. 節奏自評（團隊自己決定下一次幾時跑）</h3>
+<table><thead><tr><th>工作量</th><th>下一次間隔</th></tr></thead><tbody>
+<tr><td>待辦 ≥ 10 或積壓 ≥ 4</td><td>15–25 分鐘</td></tr>
+<tr><td>待辦 4–9 或待驗 ≥ 2</td><td>25–45 分鐘</td></tr>
+<tr><td>待辦 ≤ 3</td><td>60–120 分鐘</td></tr>
+</tbody></table>
+<ul>
+<li>硬限 **15–120 分鐘**（太密會撞產能上限，太疏會斷鏈）。</li>
+<li>每次自評要留紀錄：工作量、決定、間隔、理由、是否已套用。</li>
+<li>可以改自己的排期與自己那段的營運說明；**不准**改寫入權限、紅線、別隊的東西。</li>
+</ul>
+<h3>8. 經驗沉澱（唔准只寫在對話裡）</h3>
+<ol>
+<li>真實發生過（有證據：表名／行數／雜湊／錯誤碼）。</li>
+<li>講得出根因（唔係「大意」）。</li>
+<li>講得出固化點（改邊條規則、邊個腳本、邊份文件）。</li>
+<li>收入館藏並寫入當日紀錄；三樣缺一，唔算沉澱。</li>
+</ol>
+<h3>9. 何時停手（紅線）</h3>
+<ul>
+<li>要覆蓋已有 LOCK 標記的規則文件。</li>
+<li>未經書面批准上載對外平台。</li>
+<li>未經批准新增自動化排程或新角色。</li>
+<li>交付物與宣告不符（宣告四件、實缺兩件）。</li>
+<li>衝突未裁決就硬合併（兩邊都改了同一份文件）。</li>
+</ul>
+</main>
+<footer>Automated publication. Content owner is responsible for accuracy.</footer>
+</body>
+</html>
