@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>技能治理：角色界線與歸屬判據 v1.16.0</title>
+<title>技能治理：角色界線與歸屬判據 v1.18.1</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,14 +29,14 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>技能治理：角色界線與歸屬判據 v1.16.0</h1>
-  <p class="meta">Generated 2026-12-13 22:21 HKT</p>
+  <h1>技能治理：角色界線與歸屬判據 v1.18.1</h1>
+  <p class="meta">Generated 2026-12-14 16:08 HKT</p>
 </header>
 <main>
 <p>---</p>
-<p>title: &quot;技能治理：角色界線與歸屬判據 v1.16.0&quot;</p>
-<p>version: &quot;1.16.0&quot;</p>
-<p>updated_at: &quot;2026-12-13T22:12:00+08:00&quot;</p>
+<p>title: &quot;技能治理：角色界線與歸屬判據 v1.18.1&quot;</p>
+<p>version: &quot;1.18.1&quot;</p>
+<p>updated_at: &quot;2026-12-14T00:20:00+08:00&quot;</p>
 <p>---</p>
 <h2>技能治理：角色界線與「歸屬」判據</h2>
 <blockquote>**一份給多技能並行團隊的方法筆記**</blockquote>
@@ -634,9 +634,112 @@ color:var(--muted);font-size:12px}
 <p>**判據一句話：配額的「輪」要對齊 automation 的節奏，唔係對齊 agent 自己嘅作業段。**</p>
 <h4>10.4 版本基線（本節生效後）</h4>
 <table><thead><tr><th>對象</th><th>版本</th></tr></thead><tbody>
-<tr><td>`skill-checklist-governor`</td><td>`1.0.34`（治理文 v1.16.0／`boundary_rules.json` v1.1.0：15 條）</td></tr>
-<tr><td>`ux-testkit-governor`</td><td>`1.32.13`（契約 v1.5.13：§2.13 小時桶＋§2.5.1 逐件列檔名；`p_swarm.py` v1.14.2）</td></tr>
-<tr><td>館藏</td><td>`K-20261213-c7d1`／`e4a2`／`a7f3`（governance）</td></tr>
+<tr><td>`skill-checklist-governor`</td><td>`1.0.37`（§4.5 十七條 BA-11–BA-17／§4.7 八崗位；`boundary_rules.json` v1.3.0：17 條；`boundary_audit.py` v1.2.0，自檢 17/17）</td></tr>
+<tr><td>`ux-testkit-governor`</td><td>`1.32.18`（契約 v1.5.18：§2.17.1 更正＋§2.18 兩主管／dispatch／status 兩車道；`p_swarm.py` v1.15.1；`assignments.json` v1.2.0＋`dispatch` 8 條）</td></tr>
+<tr><td>館藏</td><td>`K-20261213-c7d1`／`e4a2`／`a7f3`／`f9b2`（governance）＋`K-20261213-*`（本次 17 條規則／8 崗位）</td></tr>
+</tbody></table>
+<h3>11. 兩閘不對稱：一邊有閘，一邊冇閘（2026-12-13 22:52）</h3>
+<h4>11.1 事實</h4>
+<p>拆「Evaluate 卡住」時，先數兩邊各有幾支機檢：</p>
+<table><thead><tr><th>側</th><th>機檢腳本</th><th>真源 config</th></tr></thead><tbody>
+<tr><td>Build</td><td>`build_gate.py`／`build_quality.py`／`gate_progress.py`／`gate_runner.py`（**4 支**）</td><td>`build_quality.json`（BQ1–BQ9）</td></tr>
+<tr><td>Extract</td><td>**0 支**</td><td>**0 份**</td></tr>
+</tbody></table>
+<p>同一條 pipeline 的兩閘，一邊四支閘、一邊零。於是「Evaluate 卡住」發生的時候，</p>
+<p>Build 側可以一句 `rc=3` ＋逐支列出欠 BQ2–BQ9；Extract 側只能人手讀五條自然語言</p>
+<p>（四件齊／欄位無空／抽驗 3 行／缺口具名／模擬消費）。</p>
+<p>**通則：閘的密度取決於當初邊個寫得勤，唔係取決於風險。** 呢個係「局部完備冒充全局完備」的一種。</p>
+<h4>11.2 已補</h4>
+<p>`config/extract_quality.json`（EQ1–EQ5）＋`scripts/extract_quality.py`，對稱於 Build 側。</p>
+<p>其中 **EQ2 用 CSV 嚴解實算**（欄寬一致／空欄／待定／ID 重複），唔靠 evidence 自述。</p>
+<p>首跑即分離出兩個不同的結論：**素材包質量是綠的**（5 支抽查 8 欄／空欄 0），</p>
+<p>**出口判定是紅的**（14 支 LOCKED_BUILD）——呢兩件事以前永遠混成一句「Evaluate 卡住」。</p>
+<h4>11.3 順手抓到的兩個「自己造假」</h4>
+<table><thead><tr><th>現象</th><th>真因</th><th>修</th></tr></thead><tbody>
+<tr><td>全部 15 支 stream 都報同一個 `EXTRACT_05_materials.csv`</td><td>用**中文 stream 名**去比對路徑，過濾非字母數字後變空字串，於是回落到 `cands[0]`</td><td>只認**該件自己 evidence／note 內寫過的檔名**；抽唔到標 `unknown`，唔偽造</td></tr>
+<tr><td>8 欄文件顯示成「1 欄」</td><td>寫 `len(widths)`——數的是**欄寬種數**，不是欄數</td><td>改印 `widths` 的值本身</td></tr>
+</tbody></table>
+<p>**兩個都唔係「算錯」，係「顯示層講錯」。而顯示層講錯比冇顯示更危險——我自己都差啲據此判斷檔案是單列資料。**</p>
+<p>**教訓：儀錶嘅文案要當成結論嚟審，唔係當成裝飾。**</p>
+<h4>11.4 版本基線</h4>
+<table><thead><tr><th>對象</th><th>版本</th></tr></thead><tbody>
+<tr><td>`skill-checklist-governor`</td><td>`1.0.35`（治理文 v1.17.0／`boundary_rules.json` v1.2.0：16 條）</td></tr>
+<tr><td>`ux-testkit-governor`</td><td>`1.32.15`（契約 v1.5.15；`p_swarm.py` v1.15.0；新增 `extract_quality.json` v1.0.0＋`extract_quality.py`）</td></tr>
+<tr><td>館藏</td><td>＋`K-20261213-f9b2`（本節）</td></tr>
+</tbody></table>
+<h3>12. 問錯粒度：二選一的問題，兩個答案都錯（2026-12-13 22:54）</h3>
+<h4>12.1 事件</h4>
+<p>我向主人提問：「兩閘到底串行抑或並行？」並把兩個選項的後果都列清楚，等主人裁。</p>
+<p>主人的回答直接繞過咗我個框：「**①同一個 api 的需求情況下，只有 build 成功才可以 extract 串行；</p>
+<p>②不同的 API 需求中，build、extract 沒有關連的，可以並行。**」</p>
+<p>即：**答案唔係 A 亦唔係 B，而係「睇粒度」**——同一支之內串，支與支之間並。</p>
+<p>按我原先嘅全局粒度問，兩個選項都係錯嘅：</p>
+<table><thead><tr><th>我提的選項</th><th>若真按此執行</th><th>錯在哪</th></tr></thead><tbody>
+<tr><td>全局串行</td><td>所有隊要等最慢嗰支 Build</td><td>一支卡住＝全線停擺</td></tr>
+<tr><td>全局並行</td><td>等於冇任何約束</td><td>靶未定就抽，返工風險全放生</td></tr>
+</tbody></table>
+<h4>12.2 通則</h4>
+<blockquote>**當一個問題只剩二選一，而兩個選項的代價都唔可以接受，先檢查「粒度」係唔係錯，唔好急住揀。**</blockquote>
+<p>同族例子：</p>
+<ul>
+<li>「閘要嚴抑或鬆？」→ 問錯，應該問「邊一層要嚴」（判據層嚴、產能層鬆）</li>
+<li>「配額要大一抑或細？」→ 問錯，應該問「配額對齊邊個節奏」（對齊 hour bucket，唔係對齊 agent 作業段）</li>
+<li>「要唔要自動退回？」→ 問錯，應該問「邊個動作可以自動、邊個要留給人」（量出來、報出來、人嚟決定）</li>
+</ul>
+<h4>12.3 第二個教訓：同一現象要分得出「等」同「錯」</h4>
+<p>同一次拆解，我上輪報「Extract 14 支 LOCKED_BUILD」，聽落好嚴重。按 API 粒度重算之後：</p>
+<table><thead><tr><th>verdict</th><th>支數</th><th>性質</th></tr></thead><tbody>
+<tr><td>`LOCKED_BUILD`</td><td>9</td><td>**合規地等**（本支 Build 未完成、Extract 未開）——唔係問題</td></tr>
+<tr><td>`OUT_OF_ORDER`</td><td>4</td><td>**違規越序**（本支 Build 未完成，Extract 已做 7 件）——係問題</td></tr>
+<tr><td>`READY_TO_START`</td><td>1</td><td>**機會**（本支 Build 全 Done，Extract 從未開）——要催</td></tr>
+<tr><td>`NOT_READY`</td><td>1</td><td>出口已通但證據未寫</td></tr>
+</tbody></table>
+<p>「14 支卡住」同「9 支等在等、4 支真越序、1 支冇人開」係同一批數據，但**後者可行動，前者唔可行動**。</p>
+<p>**診斷嘅價值唔係數字大，係分得出邊個要動手。**</p>
+<h4>12.4 已落點</h4>
+<table><thead><tr><th>位置</th><th>內容</th></tr></thead><tbody>
+<tr><td>`config/extract_quality.json` v1.1.0</td><td>新增 `order_rule`（same_api／cross_api／why_granularity／violation／opportunity）</td></tr>
+<tr><td>`scripts/extract_quality.py` v1.1.0</td><td>四狀態機檢；越序時列出已完成的件 ID</td></tr>
+<tr><td>契約 §2.16</td><td>粒度裁定寫死＋首日實帳</td></tr>
+<tr><td>本節</td><td>粒度方法論＋「等／錯」區分</td></tr>
+</tbody></table>
+<p>---</p>
+<h3>13. 派工映射 vs clone_of／兩主管分工／status 兩車道（2026-12-14 00:20）</h3>
+<h4>13.1 三個東西，唔可以互相代替</h4>
+<table><thead><tr><th>機構</th><th>放喺</th><th>答嘅問題</th><th>錯嘅症狀</th></tr></thead><tbody>
+<tr><td>`assignee_map`（checklist）</td><td>checklist 身體</td><td>每支筆 gate 唔可以交邊個隊做（**隊層**）</td><td>只見 -1／-2，第二批隊永遠領唔到</td></tr>
+<tr><td>`dispatch`（assignments v1.2.0）</td><td>assignments 根</td><td>每隊 edge 開工唔可以、開做邊、境界喺邊（**隊層＋啟用**）</td><td>slot 開工但冇人知邊個 gate／stream → BA-17 攔（high）</td></tr>
+<tr><td>`clone_of`（assignments slot）</td><td>assignments slot</td><td>佢從邊個 clone 而嚟（**來歷**）</td><td>啟用後仍唔自動領到件——clone 唔係派工</td></tr>
+<tr><td>兩主管分工（contract §2.18）</td><td>契約</td><td>邊隻主管有權蓋 `done`（**權限**）</td><td>兩主管蓋同一件 → 雙簽／互相推</td></tr>
+</tbody></table>
+<p>**一句判據**：`clone_of` 解「佢係邊個 cloned」，`dispatch` 解「佢點先可以開工」、`assignee` 解「佢今次領到咗边个」。三者問嘅唔係同一件，唔可以用一個代替另一個。</p>
+<p>**常見錯**：第二批隊 `clone_of` 填埋、slot 開工，`-3` 唔領到件——因為 `_apply()` 只讀 `assignee_map`（Build→P-TCSIM-1／Extract→P-TCSIM-2），冇讀 `dispatch`／`clone_of`。這是**代碼未接**，唔係派工失敗；修法係 planner 先喺 `dispatch` 列 stream／gate，再逐隊派工（唔可以用 `clone_of` 假裝已派工）。</p>
+<h4>13.2 兩主管：權限要寫死，唔可以靠「都係主管」</h4>
+<ul>
+<li>`MAIN`：`P-TCSIM-1`／`P-TCSIM-3`／`P-UXPROBE`。</li>
+<li>`MAIN-2`：`P-TCSIM-2`／`P-TCSIM-4`／`P-UXPROBE-2`。</li>
+<li>**同一件 ticket 只可以一隻主管蓋。** 分流唔到位（兩隊同工）時，以 `assignee` 指向嘅隊為準；另一主管 `--done` 應回「唔係自己隊」，唔可以蓋。</li>
+<li>唔可以互相代對方隊蓋；要代 → 主人書面批准。</li>
+<li>實務上：主管輪先 `--status` 睇自己 jurisdiction 有冇 `doing`／`qc`，再 `--pull`／`--done`；唔可以拿全隊一覽當成自己隊一覽。</li>
+</ul>
+<h4>13.3 status 兩車道（2026-12-14 00:05 修，`p_swarm.py` v1.15.1）</h4>
+<table><thead><tr><th>lane</th><th>actor 格式</th><th>是否攔</th><th>容量</th></tr></thead><tbody>
+<tr><td>`team`</td><td>`&lt;team&gt;`</td><td>攔（超額即拒收）</td><td>`by_team[&lt;team&gt;]`（owner 4／verifier 6／lead 6）</td></tr>
+<tr><td>`acting`</td><td>`&lt;team&gt;@planner`</td><td>只計唔攔（`config.acting.block=false`）</td><td>`config.acting.capacity` = 12</td></tr>
+</tbody></table>
+<ul>
+<li>`--status`／`snapshot` 以前只出 team lane → 代行做咗會顯 `0/6`，等於冇帳。</li>
+<li>修後每隊四數：`used`／`capacity`／`used_planner`／`capacity_planner`。</li>
+<li>**別搞錯**：23:00 桶 `MAIN 8/6` 嘅 8 件**係 team lane 真做**（主管蓋 done／kick／record），唔係代行；代信用車道唔會令 team lane 超。23:37 開桶後桶轉 00:00，新桶 0/0。</li>
+<li>教訓：**兩車道必須同時出，否則「冇帳」同「做多」會搞亂人**；單一數字永遠有掠過。</li>
+</ul>
+<h4>13.4 已落點</h4>
+<table><thead><tr><th>位置</th><th>內容</th></tr></thead><tbody>
+<tr><td>`assignments.json` v1.2.0</td><td>8 slot＋`dispatch` 8 條（`enabled` 同 slot 一致；第二批 `enabled:false`、`split_from` 註 stream）</td></tr>
+<tr><td>`boundary_rules.json` v1.3.0／`boundary_audit.py` v1.2.0</td><td>BA-17（`enabled=true` 冇 dispatch → high）；自檢 17/17；全跑 **high=0 medium=0**（2026-12-14 00:30：BA-14 盲點以 `--upload`/`--agents` 落回執修掉，`doc_checklist.py` v1.2.0 加 `_receipt_for`）</td></tr>
+<tr><td>契約 v1.5.18 §2.18</td><td>兩主管表／dispatch 門檻／status 兩車道／為何唔即刻派</td></tr>
+<tr><td>`p_swarm.py` v1.15.1</td><td>`--status`／`snapshot` 出 `used_planner`／`capacity_planner`</td></tr>
+<tr><td>本節</td><td>判定：clone_of 唔係派工；兩主管權限寫死；兩車道同時出</td></tr>
 </tbody></table>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
