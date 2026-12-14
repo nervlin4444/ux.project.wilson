@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T14:57:42+08:00",
+ "generated_at": "2026-12-14T15:05:01+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 192,
  "agents": [
@@ -965,14 +965,14 @@
    "substep": 52,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-14T14:57:11+08:00",
+   "state_since": "2026-12-11T18:27:59+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
    "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
-   "status": "Doing",
+   "status": "Todo",
    "has_evidence": false
   },
   {
@@ -1205,14 +1205,14 @@
    "substep": 58,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-14T14:57:42+08:00",
+   "state_since": "2026-12-11T18:27:59+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "六源逐格查，命中寫 locator、0 命中寫查過咩詞；缺渠道即 return",
    "note": "SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜內部溯源（對方無需查）",
    "acceptance": "六源逐格核可取性；命中寫 locator；0 命中寫查咗咩詞；缺渠道即列缺口",
    "agent": "P-TCSIM-2",
-   "status": "Doing",
+   "status": "Todo",
    "has_evidence": false
   },
   {
