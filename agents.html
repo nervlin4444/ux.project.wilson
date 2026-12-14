@@ -30,20 +30,16 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-14 17:58 中國標準時間</p>
+  <p class="meta">Generated 2026-12-14 18:01 HKT</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-14T17:58:42+08:00　任務 221｜Doing 1｜Todo 43｜Done 166｜Return 11｜完成率 75.1%</blockquote>
+<blockquote>更新：2026-12-14T18:01:46+08:00　任務 210｜Doing 1｜Todo 40｜Done 157｜Return 12｜完成率 74.8%</blockquote>
 <h3>各 agent 現況</h3>
 <table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
-<tr><td>P-TCSIM-1</td><td>Build</td><td>AB-20261211-059 庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺口／定口徑）（Build 1.59）</td><td>AB-20261211-060 庫存搶貨取消 Buffer Order Cancel：驗收 Build 出口質量閘（BQ1–（Build 1.60）<br>T-20261214-245 056-S1 TC 深度挖掘（欄位級 TC＋payload；TKSIM 產出，P-TCSIM（Extract 2.0）</td><td>46</td><td>9</td><td>庫存搶貨取消 Buffer Order Cancel</td><td>2026-12-14 16:26</td></tr>
+<tr><td>P-TCSIM-1</td><td>Build</td><td>AB-20261211-059 庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺口／定口徑）（Build 1.59）</td><td>T-20261214-245 056-S1 TC 深度挖掘（欄位級 TC＋payload；TKSIM 產出，P-TCSIM（Extract 2.0）<br>T-20261214-247 056-S3 GAP-53-E2 trace_id 寫入者定案（TKSIM 判定＋P-TCS（Extract 4.0）</td><td>46</td><td>10</td><td>庫存搶貨取消 Buffer Order Cancel</td><td>2026-12-14 16:26</td></tr>
 <tr><td>P-TCSIM-2</td><td>待：Extract、Build +1</td><td>—</td><td>AB-20261212-030 送貨單過帳 Post Delivery：盤點 projector 素材（三域逐格）（Extract 1.30）<br>AB-20261212-031 送貨單過帳 Post Delivery：抽取格式化（一素材一行／去重／標復用）（Extract 1.31）</td><td>40</td><td>2</td><td>庫存搶貨預留 Buffer Order Reserv</td><td>2026-12-14 16:26</td></tr>
-<tr><td>auditor</td><td>—</td><td>—</td><td>—</td><td>1</td><td>0</td><td>獨立復跑審計：st_selftest 與契約 46</td><td>2026-12-10 18:47</td></tr>
-<tr><td>checker</td><td>—</td><td>—</td><td>—</td><td>2</td><td>0</td><td>驗工單夠料：unit_cost 判定門檻與單一批次規</td><td>2026-12-10 18:47</td></tr>
-<tr><td>evaluator</td><td>—</td><td>—</td><td>—</td><td>2</td><td>0</td><td>收尾封盤：舊版移 archive（只移不刪）＋ 素材</td><td>2026-12-10 18:47</td></tr>
-<tr><td>generator</td><td>—</td><td>—</td><td>—</td><td>2</td><td>0</td><td>產物落 staging：data/export 兩個</td><td>2026-12-10 18:47</td></tr>
-<tr><td>planner</td><td>待：Cycle、Build</td><td>—</td><td>T-20261210-022 R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）（Cycle 1.1）<br>T-20261210-023 複核素材：客戶回覆後 DDL 與樣本庫是否需加欄（Build 1.1）</td><td>73</td><td>0</td><td>SIP API Wilson outbound：抽取</td><td>2026-12-12 21:40</td></tr>
+<tr><td>planner</td><td>—</td><td>—</td><td>—</td><td>71</td><td>0</td><td>SIP API Wilson outbound：抽取</td><td>2026-12-12 21:40</td></tr>
 </tbody></table>
 <h3>進行中明細</h3>
 <table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>開工時間</th><th>優先</th></tr></thead><tbody>
@@ -51,7 +47,6 @@ color:var(--muted);font-size:12px}
 </tbody></table>
 <h3>Todo 排隊</h3>
 <table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>agent</th><th>優先</th></tr></thead><tbody>
-<tr><td>AB-20261211-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>Build 1.60</td><td>P-TCSIM-1</td><td>Normal</td></tr>
 <tr><td>AB-20261212-030</td><td>送貨單過帳 Post Delivery：盤點 projector 素材（三域逐格）</td><td>Extract 1.30</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>AB-20261212-031</td><td>送貨單過帳 Post Delivery：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.31</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>AB-20261212-032</td><td>送貨單過帳 Post Delivery：驗收素材包（後續可消費）</td><td>Extract 1.32</td><td>P-TCSIM-2</td><td>Normal</td></tr>
@@ -66,12 +61,10 @@ color:var(--muted);font-size:12px}
 <tr><td>AB-20261212-058</td><td>庫存搶貨取消 Buffer Order Cancel：盤點 projector 素材（三域逐格）</td><td>Extract 1.58</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>AB-20261212-059</td><td>庫存搶貨取消 Buffer Order Cancel：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.59</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>AB-20261212-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收素材包（後續可消費）</td><td>Extract 1.60</td><td>P-TCSIM-2</td><td>Normal</td></tr>
-<tr><td>T-20261210-022</td><td>R2 開輪：Stocktake 六支 API 客戶驗收後複核（含 batch 單一規則）</td><td>Cycle 1.1</td><td>planner</td><td>High</td></tr>
-<tr><td>T-20261210-023</td><td>複核素材：客戶回覆後 DDL 與樣本庫是否需加欄</td><td>Build 1.1</td><td>planner</td><td>High</td></tr>
 <tr><td>T-20261214-245</td><td>056-S1 TC 深度挖掘（欄位級 TC＋payload；TKSIM 產出，P-TCSIM-1 收貨）</td><td>Extract 2.0</td><td>P-TCSIM-1</td><td>High</td></tr>
+<tr><td>T-20261214-246</td><td>056-S2 GAP-53-LANDING 真表名釘死（TKSIM 實查＋需求解讀；P-UXPROBE 該件 recuse，P-HEAD-1 代裁）</td><td>Extract 3.0</td><td>P-TCSIM-2</td><td>High</td></tr>
 <tr><td>T-20261214-247</td><td>056-S3 GAP-53-E2 trace_id 寫入者定案（TKSIM 判定＋P-TCSIM-1 落規格）</td><td>Extract 4.0</td><td>P-TCSIM-1</td><td>High</td></tr>
 <tr><td>T-20261214-248</td><td>040-S1 上游完成後下游數據例子（TKSIM 自造可重跑 UAT 樣本，唔碰真 UAT 寫入）</td><td>Build 2.0</td><td>P-TCSIM-1</td><td>High</td></tr>
-<tr><td>T-20261214-246</td><td>056-S2 GAP-53-LANDING 真表名釘死（TKSIM 實查＋需求解讀；P-UXPROBE 該件 recuse，P-HEAD-1 代裁）</td><td>Extract 3.0</td><td>P-TCSIM-2</td><td>High</td></tr>
 <tr><td>T-20261214-249</td><td>040-S2 前台開單數據位置實證（現有數據在哪張表／哪個接口；P25 後台接口才可動工）</td><td>Build 3.0</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>T-20261214-250</td><td>055-V-P1 下游用途畫布（誰用／用嚟做什麼決策／最少必需欄位集）</td><td>Validate 1.0</td><td>P-TCSIM-2</td><td>High</td></tr>
 <tr><td>T-20261214-251</td><td>055-V-P2 垃圾門檻（逐欄 null%／distinct／值域／枚舉覆蓋）</td><td>Validate 2.0</td><td>P-TCSIM-2</td><td>High</td></tr>
@@ -106,6 +99,7 @@ color:var(--muted);font-size:12px}
 <tr><td>AB-20261211-048</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜質量閘：BQ1</td></tr>
 <tr><td>AB-20261211-052</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1</td></tr>
 <tr><td>AB-20261211-056</td><td>庫存搶貨成交 Buffer Order Commit：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／</td></tr>
+<tr><td>AB-20261211-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反</td></tr>
 <tr><td>AB-20261212-029</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞／分層規則／schema）</td><td>P-TCSIM-2</td><td>projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHI</td></tr>
 <tr><td>AB-20261212-033</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：編排 Extract（邊界詞／分層規則／schema）</td><td>P-TCSIM-2</td><td>projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHI</td></tr>
 </tbody></table>
