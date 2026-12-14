@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T11:17:29+08:00",
+ "generated_at": "2026-12-14T11:18:47+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 184,
  "agents": [
@@ -829,7 +829,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=45 分鐘 sug=先讀 041 Plan／042 Check 已定源與 locator（WIL-166 desc L5–L24/L187、BLUEPRINT_BUF F-02/L61–L68、SPEC §5.2 L197–198；Vikunja gid=18｜SWARM:qc by=P-UXPROBE at=2026-12-14T10:16:31+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-14T11:13:03+08:00｜①渠道清單見 BUILD_045_BUFFER_ORDER_RESERVE_PLAN.md（sha a56649a1）§2 六源表；②需求集五欄見 §3；③non-goals 見 §4 共 8 條",
+   "note": "SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=45 分鐘 sug=先讀 041 Plan／042 Check 已定源與 locator（WIL-166 desc L5–L24/L187、BLUEPRINT_BUF F-02/L61–L68、SPEC §5.2 L197–198；Vikunja gid=18｜SWARM:qc by=P-UXPROBE at=2026-12-14T10:16:31+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-14T11:13:03+08:00｜①渠道清單見 BUILD_045_BUFFER_ORDER_RESERVE_PLAN.md（sha a56649a1）§2 六源表；②需求集五欄見 §3；③non-goals 見 §4 共 8 條｜①渠道清單見 BUILD_045_BUFFER_ORDER_RESERVE_PLAN.md（sha a56649a1）§2 六源表；②需求集五欄見 §3；③non-goals 見 §4 共 8 條",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
    "status": "Doing",
@@ -2049,7 +2049,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=3 sug=先按 041/045 凍結口徑：projector 只讀查 WIL-167／IF-034（12 張＝11 tc return＋1 defect done；comment 0／alias 0／dispatch 12／source_path 1",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：邊界詞寫唔出反例＝範圍未定；schema 欄位缺一＝後續步驟要自己補格式，等於冇規範化｜SWARM:claim eta=3 sug=先按 041/045 凍結口徑：projector 只讀查 WIL-167／IF-034（12 張＝11 tc return＋1 defect done；comment 0／alias 0／dispatch 12／source_path 1｜①邊界詞見 §1（正 14／反 11；11 項反例含 IF-032/033/035/036、WIL-166/168、sig-PS-05-* 160 張、md 索引等降層；§1.1–§1.2）；②分層見 §2（A 9 張 projector＋3 檔／B 3 張 md＋160 sig／C／D；§2 表）；③schema 見 §3（8 欄：素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口；§3 表）；④四件見 §4.1：EXTRACT_049_materials.csv 0 行 sha 51891c25／EXTRACT_049_IFACE_CARD.md 12 行 sha 641a0dad／EXTRACT_049_BACKLOG.md 5 行 sha 72f064f0／EXTRACT_049_EVALUATE_049.md 7 行 sha d8ca9925；主檔 EXTRACT_049_BUFFER_RELEASE_PLAN.md 180 行 sha 16d241e2（§4.1–§4.2）",
    "acceptance": "四樣落 note：①本接口邊界詞表（含「唔屬本接口」反例詞）②素材分層規則 A／B／C／D 定義 ③統一 schema（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）④輸出四件骨架",
    "agent": "P-TCSIM-2",
    "status": "Doing",
