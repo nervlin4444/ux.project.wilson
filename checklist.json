@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T18:01:27+08:00",
+ "generated_at": "2026-12-14T18:01:55+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 210,
  "agents": [
@@ -2790,7 +2790,7 @@
    "return_count": 0,
    "next_step": "",
    "note": "",
-   "acceptance": "草稿 JSON 可被 config/metadata/_schema.json 驗過；每欄 source 寫 env／schema／table／column；枚舉未定義寫 null 並列 gap；下游用途講唔出即剔走該欄",
+   "acceptance": "逐欄一張卡（assets/metadata_field_inclusion.template.md）：T1 TC／T2 trueplay／T3 coding／T4 對賬／T5 錯誤路徑，任何一條過＝IN 並寫理由；排除寫 E1–E4 code 入 excluded[]；草稿可被 config/metadata/_schema.json v1.1.0 驗過；全表只過 T4＝重做",
    "agent": "P-TCSIM-2",
    "status": "Todo",
    "has_evidence": false
