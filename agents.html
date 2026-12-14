@@ -30,431 +30,53 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-14 18:52 HKT</p>
+  <p class="meta">Generated 2026-12-14 18:59 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-14T18:52:41+08:00　任務 433｜Doing 0｜Todo 408｜Done 24｜Return 1｜完成率 5.5%</blockquote>
-<h3>各 agent 現況</h3>
-<table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
-<tr><td>evaluator</td><td>待：Cycle、Build</td><td>—</td><td>T-20261211-026 PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.d（Cycle 1.22）<br>T-20261211-027 PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.d（Cycle 1.23）</td><td>24</td><td>1</td><td>逐項核對資料喺唔喺本机（存在性機械驗）</td><td>2026-12-11 19:41</td></tr>
+<blockquote>更新 2026-12-14 18:59｜任務 654｜未完成 464（Todo 451／Doing 1／Return 12）</blockquote>
+<h3>① 九閘 × 未完成</h3>
+<table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>Cycle</td><td>205</td><td>0</td><td>0</td><td>205</td></tr>
+<tr><td>Build</td><td>217</td><td>1</td><td>10</td><td>228</td></tr>
+<tr><td>Extract</td><td>17</td><td>0</td><td>2</td><td>19</td></tr>
+<tr><td>Validate</td><td>12</td><td>0</td><td>0</td><td>12</td></tr>
+<tr><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Audit</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Publish</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>合計</td><td>451</td><td>1</td><td>12</td><td>464</td></tr>
 </tbody></table>
-<h3>進行中明細</h3>
-<p>（目前冇 Doing；以下為 Todo 排隊）</p>
-<h3>Todo 排隊</h3>
-<table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>agent</th><th>優先</th></tr></thead><tbody>
-<tr><td>T-20261211-026</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.22</td><td>evaluator</td><td>Top</td></tr>
-<tr><td>T-20261211-027</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.23</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-028</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.24</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-029</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.25</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-030</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.5</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-031</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.6</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-032</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.7</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-033</td><td>PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.8</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-034</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.26</td><td>evaluator</td><td>Top</td></tr>
-<tr><td>T-20261211-035</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.27</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-036</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.28</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-037</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.29</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-038</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.9</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-039</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.10</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-040</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.11</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-041</td><td>PS-01（35 張未收口，樣本票 sig-PS-01-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.12</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-042</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.30</td><td>evaluator</td><td>Top</td></tr>
-<tr><td>T-20261211-043</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Cycle Check：真源可達性核對</td><td>Cycle 1.31</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-044</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Cycle Generate：逐票落判定</td><td>Cycle 1.32</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-045</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.33</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-046</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Build Plan：編排所需素材清單</td><td>Build 1.13</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-047</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Build Check：素材可達逐項機驗</td><td>Build 1.14</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-048</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.15</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-049</td><td>B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.16</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-050</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.34</td><td>evaluator</td><td>Top</td></tr>
-<tr><td>T-20261211-051</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.35</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-052</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.36</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-053</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.37</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-054</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.17</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-055</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.18</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-056</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.19</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-057</td><td>PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.20</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-058</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.38</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-059</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.39</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-060</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.40</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-061</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.41</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-062</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.21</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-063</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.22</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-064</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.23</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-065</td><td>PS-08（14 張未收口，樣本票 sig-PS-08-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.24</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-066</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.42</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-067</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.43</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-068</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.44</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-069</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.45</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-070</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.25</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-071</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.26</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-072</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.27</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-073</td><td>PS-02（12 張未收口，樣本票 sig-PS-02-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.28</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-074</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.46</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-075</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.47</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-076</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.48</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-077</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.49</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-078</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.29</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-079</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.30</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-080</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.31</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-081</td><td>PS-09（12 張未收口，樣本票 sig-PS-09-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.32</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-082</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.50</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-083</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.51</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-084</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.52</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-085</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.53</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-086</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.33</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-087</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.34</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-088</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.35</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-089</td><td>E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.36</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-090</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.54</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-091</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.55</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-092</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.56</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-093</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.57</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-094</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.37</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-095</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.38</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-096</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.39</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-097</td><td>P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.40</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-098</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.58</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-099</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.59</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-100</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.60</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-101</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.61</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-102</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.41</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-103</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.42</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-104</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.43</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-105</td><td>P26（11 張未收口，樣本票 sig-P26.idx14，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.44</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-106</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.62</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-107</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.63</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-108</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.64</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-109</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.65</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-110</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.45</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-111</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.46</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-112</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.47</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-113</td><td>E3（9 張未收口，樣本票 sig-E3.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.48</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-114</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.66</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-115</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.67</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-116</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.68</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-117</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.69</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-118</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.49</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-119</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.50</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-120</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.51</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-121</td><td>S09（7 張未收口，樣本票 sig-S09.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.52</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-122</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.70</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-123</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.71</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-124</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.72</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-125</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.73</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-126</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.53</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-127</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.54</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-128</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.55</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-129</td><td>AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.56</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-130</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.74</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-131</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.75</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-132</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.76</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-133</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.77</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-134</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.57</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-135</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.58</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-136</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.59</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-137</td><td>S01（6 張未收口，樣本票 sig-S01.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.60</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-138</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.78</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-139</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.79</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-140</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.80</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-141</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.81</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-142</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.61</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-143</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.62</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-144</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.63</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-145</td><td>S03A（6 張未收口，樣本票 sig-S03a.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.64</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-146</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.82</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-147</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.83</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-148</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.84</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-149</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.85</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-150</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.65</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-151</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.66</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-152</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.67</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-153</td><td>S03B（6 張未收口，樣本票 sig-S03b.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.68</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-154</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.86</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-155</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.87</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-156</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.88</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-157</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.89</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-158</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.69</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-159</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.70</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-160</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.71</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-161</td><td>S03C（6 張未收口，樣本票 sig-S03c.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.72</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-162</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.90</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-163</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.91</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-164</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.92</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-165</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.93</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-166</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.73</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-167</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.74</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-168</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.75</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-169</td><td>S04（6 張未收口，樣本票 sig-S04.idx27，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.76</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-170</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.94</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-171</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.95</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-172</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.96</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-173</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.97</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-174</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.77</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-175</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.78</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-176</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.79</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-177</td><td>S05（6 張未收口，樣本票 sig-S05.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.80</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-178</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.98</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-179</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.99</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-180</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.100</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-181</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.101</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-182</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.81</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-183</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.82</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-184</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.83</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-185</td><td>S15（6 張未收口，樣本票 sig-S15.idx21，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.84</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-186</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.102</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-187</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.103</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-188</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.104</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-189</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.105</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-190</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.85</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-191</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.86</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-192</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.87</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-193</td><td>S16（6 張未收口，樣本票 sig-S16.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.88</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-194</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.106</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-195</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.107</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-196</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.108</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-197</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.109</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-198</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.89</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-199</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.90</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-200</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.91</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-201</td><td>S17（6 張未收口，樣本票 sig-S17.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.92</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-202</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.110</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-203</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.111</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-204</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.112</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-205</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.113</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-206</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.93</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-207</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.94</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-208</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.95</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-209</td><td>W02（6 張未收口，樣本票 sig-W02.idx15，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.96</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-210</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.114</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-211</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.115</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-212</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.116</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-213</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.117</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-214</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.97</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-215</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.98</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-216</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.99</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-217</td><td>W18（6 張未收口，樣本票 sig-W18.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.100</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-218</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.118</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-219</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.119</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-220</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.120</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-221</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.121</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-222</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.101</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-223</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.102</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-224</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.103</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-225</td><td>W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.104</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-226</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.122</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-227</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.123</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-228</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.124</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-229</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.125</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-230</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.105</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-231</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.106</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-232</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.107</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-233</td><td>W20（6 張未收口，樣本票 sig-W20.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.108</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-234</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.126</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-235</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.127</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-236</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.128</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-237</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.129</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-238</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.109</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-239</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.110</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-240</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.111</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-241</td><td>W21（6 張未收口，樣本票 sig-W21.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.112</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-242</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.130</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-243</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.131</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-244</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.132</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-245</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.133</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-246</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.113</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-247</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.114</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-248</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.115</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-249</td><td>W22（6 張未收口，樣本票 sig-W22.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.116</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-250</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.134</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-251</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.135</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-252</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.136</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-253</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.137</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-254</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.117</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-255</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.118</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-256</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.119</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-257</td><td>W23（6 張未收口，樣本票 sig-W23.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.120</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-258</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.138</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-259</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.139</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-260</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.140</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-261</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.141</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-262</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.121</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-263</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.122</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-264</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.123</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-265</td><td>W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.124</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-266</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.142</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-267</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.143</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-268</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.144</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-269</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.145</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-270</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.125</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-271</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.126</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-272</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.127</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-273</td><td>W25（6 張未收口，樣本票 sig-W25.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.128</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-274</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.146</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-275</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.147</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-276</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.148</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-277</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.149</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-278</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.129</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-279</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.130</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-280</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.131</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-281</td><td>W26（6 張未收口，樣本票 sig-W26.idx10，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.132</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-282</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.150</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-283</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Cycle Check：真源可達性核對</td><td>Cycle 1.151</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-284</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Cycle Generate：逐票落判定</td><td>Cycle 1.152</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-285</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.153</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-286</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Build Plan：編排所需素材清單</td><td>Build 1.133</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-287</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Build Check：素材可達逐項機驗</td><td>Build 1.134</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-288</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.135</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-289</td><td>FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.136</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-290</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.154</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-291</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.155</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-292</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.156</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-293</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.157</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-294</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.137</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-295</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.138</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-296</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.139</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-297</td><td>PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.140</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-298</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.158</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-299</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.159</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-300</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.160</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-301</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.161</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-302</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.141</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-303</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.142</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-304</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.143</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-305</td><td>PS-07（5 張未收口，樣本票 sig-PS-07-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.144</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-306</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.162</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-307</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.163</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-308</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.164</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-309</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.165</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-310</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.145</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-311</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.146</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-312</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.147</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-313</td><td>PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.148</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-314</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.166</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-315</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.167</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-316</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.168</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-317</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.169</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-318</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.149</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-319</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.150</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-320</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.151</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-321</td><td>S10（5 張未收口，樣本票 sig-S10.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.152</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-322</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.170</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-323</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.171</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-324</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.172</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-325</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.173</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-326</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.153</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-327</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.154</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-328</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.155</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-329</td><td>S13（5 張未收口，樣本票 sig-S13.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.156</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-330</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.174</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-331</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.175</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-332</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.176</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-333</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.177</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-334</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.157</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-335</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.158</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-336</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.159</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-337</td><td>S14（5 張未收口，樣本票 sig-S14.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.160</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-338</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.178</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-339</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.179</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-340</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.180</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-341</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.181</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-342</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.161</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-343</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.162</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-344</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.163</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-345</td><td>PS-XX-05（4 張未收口，樣本票 sig-PS-XX-05.idx8，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.164</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-346</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.182</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-347</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.183</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-348</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.184</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-349</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.185</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-350</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.165</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-351</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.166</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-352</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.167</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-353</td><td>S08（4 張未收口，樣本票 sig-S08.idx19，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.168</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-354</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.186</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-355</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.187</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-356</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.188</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-357</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.189</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-358</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.169</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-359</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.170</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-360</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.171</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-361</td><td>S12（4 張未收口，樣本票 sig-S12.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.172</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-362</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.190</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-363</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.191</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-364</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.192</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-365</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.193</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-366</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.173</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-367</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.174</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-368</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.175</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-369</td><td>E2（3 張未收口，樣本票 sig-E2.idx16，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.176</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-370</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.194</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-371</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.195</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-372</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.196</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-373</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.197</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-374</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.177</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-375</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.178</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-376</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.179</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-377</td><td>PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.180</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-378</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.198</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-379</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.199</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-380</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.200</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-381</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.201</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-382</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.181</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-383</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.182</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-384</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.183</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-385</td><td>PS-10（2 張未收口，樣本票 sig-PS-10-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.184</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-386</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.202</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-387</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.203</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-388</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.204</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-389</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.205</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-390</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.185</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-391</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.186</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-392</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.187</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-393</td><td>PS-12（2 張未收口，樣本票 sig-PS-12-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.188</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-394</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.206</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-395</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.207</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-396</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.208</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-397</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.209</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-398</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.189</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-399</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.190</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-400</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.191</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-401</td><td>PS-XX-04（2 張未收口，樣本票 sig-PS-XX-04.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.192</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-402</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.210</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-403</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.211</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-404</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.212</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-405</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.213</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-406</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.193</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-407</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.194</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-408</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.195</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-409</td><td>PS-11（1 張未收口，樣本票 sig-PS-11-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.196</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-410</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.214</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-411</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.215</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-412</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.216</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-413</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.217</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-414</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.197</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-415</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.198</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-416</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.199</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-417</td><td>PS-XX-01（1 張未收口，樣本票 sig-PS-XX-01.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.200</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-418</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.218</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-419</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.219</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-420</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.220</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-421</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.221</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-422</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.201</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-423</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.202</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-424</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.203</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-425</td><td>PS-XX-02（1 張未收口，樣本票 sig-PS-XX-02.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.204</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-426</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Cycle Plan：收集本單元全部 evaluator 票</td><td>Cycle 1.222</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-427</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Cycle Check：真源可達性核對</td><td>Cycle 1.223</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-428</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Cycle Generate：逐票落判定</td><td>Cycle 1.224</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-429</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Cycle Evaluate：本單元 rollup 驗收</td><td>Cycle 1.225</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-430</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單</td><td>Build 1.205</td><td>evaluator</td><td>High</td></tr>
-<tr><td>T-20261211-431</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗</td><td>Build 1.206</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-432</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照</td><td>Build 1.207</td><td>evaluator</td><td>Normal</td></tr>
-<tr><td>T-20261211-433</td><td>PS-XX-03（1 張未收口，樣本票 sig-PS-XX-03.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證</td><td>Build 1.208</td><td>evaluator</td><td>Normal</td></tr>
+<h3>② 角色／agent × 未完成</h3>
+<table><thead><tr><th>角色／agent</th><th>Todo</th><th>Doing</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>planner</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>checker</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>generator</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>evaluator</td><td>408</td><td>0</td><td>1</td><td>409</td></tr>
+<tr><td>auditor</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P-TCSIM-2</td><td>28</td><td>0</td><td>2</td><td>30</td></tr>
+<tr><td>P-TCSIM-1</td><td>13</td><td>1</td><td>9</td><td>23</td></tr>
+<tr><td>合計</td><td>451</td><td>1</td><td>12</td><td>464</td></tr>
 </tbody></table>
-<h3>退回（需處理）</h3>
-<table><thead><tr><th>id</th><th>內容</th><th>agent</th><th>原因</th></tr></thead><tbody>
-<tr><td>T-20261211-025</td><td>判定 Build 出口：材料齊定缺</td><td>evaluator</td><td>[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（ux-database-prober/as</td></tr>
+<h3>③ 進行中（Doing）</h3>
+<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
+<tr><td>Build 1.59</td><td>P-TCSIM-1</td><td>庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺</td><td>2026-12-14 16:55</td></tr>
+</tbody></table>
+<h3>④ 退回（需處理）</h3>
+<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>退回時間</th><th>原因</th></tr></thead><tbody>
+<tr><td>Build 1.20</td><td>P-TCSIM-1</td><td>訂金／eShop 單狀態更新 Update Status：驗收 Bu</td><td>2026-12-13 23:27</td><td>SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 pay</td></tr>
+<tr><td>Build 1.24</td><td>P-TCSIM-1</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up</td><td>2026-12-14 00:19</td><td>SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B2</td></tr>
+<tr><td>Build 1.28</td><td>P-TCSIM-1</td><td>送貨單確認 Confirm Delivery：驗收 Build 出口</td><td>2026-12-14 02:19</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
+<tr><td>Build 1.32</td><td>P-TCSIM-1</td><td>送貨單過帳 Post Delivery：驗收 Build 出口質量閘</td><td>2026-12-14 06:29</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
+<tr><td>Build 1.40</td><td>P-TCSIM-1</td><td>門店取貨通知 Received eShop／Welab Shop P</td><td>2026-12-14 10:47</td><td>SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-0</td></tr>
+<tr><td>Build 1.44</td><td>P-TCSIM-1</td><td>庫存搶貨查詢 Buffer Order Enquiry：驗收 Bui</td><td>2026-12-14 11:17</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.48</td><td>P-TCSIM-1</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收</td><td>2026-12-14 14:26</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.52</td><td>P-TCSIM-1</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收</td><td>2026-12-14 15:21</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.56</td><td>P-TCSIM-1</td><td>庫存搶貨成交 Buffer Order Commit：驗收 Buil</td><td>2026-12-14 11:24</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
+<tr><td>Extract 1.29</td><td>P-TCSIM-2</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
+<tr><td>Extract 1.33</td><td>P-TCSIM-2</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
+<tr><td>Build 1.4</td><td>evaluator</td><td>判定 Build 出口：材料齊定缺</td><td>2026-12-11 19:41</td><td>[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（u</td></tr>
 </tbody></table>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
