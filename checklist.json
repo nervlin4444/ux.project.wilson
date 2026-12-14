@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T18:15:00+08:00",
+ "generated_at": "2026-12-14T18:15:22+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 19,
  "agents": [
@@ -344,14 +344,14 @@
    "substep": 2,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-14T14:56:25+08:00",
+   "state_since": "2026-12-14T18:15:22+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "",
-   "note": "",
+   "note": "[Return#1] superseded：被 R2（T-20261214-014）取代——R2 含 stock_type 貫穿與 warehouse=storeroom 兩情形",
    "acceptance": "三問齊：資料=五支接口前置清單（empty 0 行限制、sample 118 行）；檢查=每條缺口標 owner＋期限，自建 vs 外部（等 dev／等客戶）分開寫；輸出=blockers 清單（REQ-CHK 編號）",
    "agent": "planner",
-   "status": "Todo",
+   "status": "Return",
    "has_evidence": false
   },
   {
