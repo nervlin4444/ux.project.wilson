@@ -30,18 +30,54 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-14 20:30 HKT</p>
+  <p class="meta">Generated 2026-12-14 19:59 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-14T20:30:43+08:00　任務 0｜Doing 0｜Todo 0｜Done 0｜Return 0｜完成率 0.0%</blockquote>
-<h3>各 agent 現況</h3>
-<table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
+<blockquote>更新 2026-12-14 19:59｜任務 654｜Done 190｜未完成 464（Todo 451／Doing 1／Return 12）</blockquote>
+<h3>① 九閘 × 狀態</h3>
+<table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>Cycle</td><td>205</td><td>0</td><td>85</td><td>0</td><td>205</td></tr>
+<tr><td>Build</td><td>217</td><td>1</td><td>54</td><td>10</td><td>228</td></tr>
+<tr><td>Extract</td><td>17</td><td>0</td><td>45</td><td>2</td><td>19</td></tr>
+<tr><td>Validate</td><td>12</td><td>0</td><td>1</td><td>0</td><td>12</td></tr>
+<tr><td>Transform</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Stage</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Audit</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Publish</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Archive</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>合計</td><td>451</td><td>1</td><td>190</td><td>12</td><td>464</td></tr>
 </tbody></table>
-<h3>進行中明細</h3>
-<p>（目前冇 Doing；以下為 Todo 排隊）</p>
-<h3>Todo 排隊</h3>
-<p>（冇排隊任務）</p>
+<h3>② 角色／agent × 狀態</h3>
+<table><thead><tr><th>角色／agent</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>planner</td><td>2</td><td>0</td><td>73</td><td>0</td><td>2</td></tr>
+<tr><td>checker</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>generator</td><td>0</td><td>0</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>evaluator</td><td>408</td><td>0</td><td>26</td><td>1</td><td>409</td></tr>
+<tr><td>auditor</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>P-TCSIM-2</td><td>28</td><td>0</td><td>40</td><td>2</td><td>30</td></tr>
+<tr><td>P-TCSIM-1</td><td>13</td><td>1</td><td>46</td><td>9</td><td>23</td></tr>
+<tr><td>合計</td><td>451</td><td>1</td><td>190</td><td>12</td><td>464</td></tr>
+</tbody></table>
+<h3>③ 進行中（Doing）</h3>
+<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
+<tr><td>Build 1.59</td><td>P-TCSIM-1</td><td>庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺</td><td>2026-12-14 16:55</td></tr>
+</tbody></table>
+<h3>④ 退回（需處理）</h3>
+<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>退回時間</th><th>原因</th></tr></thead><tbody>
+<tr><td>Build 1.20</td><td>P-TCSIM-1</td><td>訂金／eShop 單狀態更新 Update Status：驗收 Bu</td><td>2026-12-13 23:27</td><td>SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 pay</td></tr>
+<tr><td>Build 1.24</td><td>P-TCSIM-1</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up</td><td>2026-12-14 00:19</td><td>SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B2</td></tr>
+<tr><td>Build 1.28</td><td>P-TCSIM-1</td><td>送貨單確認 Confirm Delivery：驗收 Build 出口</td><td>2026-12-14 02:19</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
+<tr><td>Build 1.32</td><td>P-TCSIM-1</td><td>送貨單過帳 Post Delivery：驗收 Build 出口質量閘</td><td>2026-12-14 06:29</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
+<tr><td>Build 1.40</td><td>P-TCSIM-1</td><td>門店取貨通知 Received eShop／Welab Shop P</td><td>2026-12-14 10:47</td><td>SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-0</td></tr>
+<tr><td>Build 1.44</td><td>P-TCSIM-1</td><td>庫存搶貨查詢 Buffer Order Enquiry：驗收 Bui</td><td>2026-12-14 11:17</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.48</td><td>P-TCSIM-1</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收</td><td>2026-12-14 14:26</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.52</td><td>P-TCSIM-1</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收</td><td>2026-12-14 15:21</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.56</td><td>P-TCSIM-1</td><td>庫存搶貨成交 Buffer Order Commit：驗收 Buil</td><td>2026-12-14 11:24</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
+<tr><td>Extract 1.29</td><td>P-TCSIM-2</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
+<tr><td>Extract 1.33</td><td>P-TCSIM-2</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
+<tr><td>Build 1.4</td><td>evaluator</td><td>判定 Build 出口：材料齊定缺</td><td>2026-12-11 19:41</td><td>[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（u</td></tr>
+</tbody></table>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
