@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T18:34:16+08:00",
+ "generated_at": "2026-12-14T19:17:38+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 210,
  "agents": [
@@ -9,7 +9,6 @@
   "planner"
  ],
  "statuses": [
-  "Doing",
   "Done",
   "Return",
   "Todo"
@@ -2245,14 +2244,14 @@
    "substep": 47,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-14T18:07:27+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-14T18:56:21+08:00",
+   "completed_at": "2026-12-14T18:56:21+08:00",
    "return_count": 0,
    "next_step": "抽／併／標／補／定口徑五步；每步留 evidence 可反查",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）｜SWARM:claim eta=2 秒 sug=先讀 046 已 qc 嘅素材盤點同 W27 六條 TC 基線，按 046 出嘅素材清單逐行生成；最易錯係複用性四值照抄、冇逐行判定｜SWARM:qc by=P-UXPROBE at=2026-12-14T18:14:28+08:00",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）｜SWARM:claim eta=2 秒 sug=先讀 046 已 qc 嘅素材盤點同 W27 六條 TC 基線，按 046 出嘅素材清單逐行生成；最易錯係複用性四值照抄、冇逐行判定｜SWARM:qc by=P-UXPROBE at=2026-12-14T18:14:28+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-14T18:50:22+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-14T18:53:12+08:00",
    "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "P-TCSIM-2",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
