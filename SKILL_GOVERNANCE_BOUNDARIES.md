@@ -1,7 +1,7 @@
 ---
-title: "技能治理：角色界線與歸屬判據 v1.16.0"
-version: "1.16.0"
-updated_at: "2026-12-13T22:12:00+08:00"
+title: "技能治理：角色界線與歸屬判據 v1.18.1"
+version: "1.18.1"
+updated_at: "2026-12-14T00:20:00+08:00"
 ---
 
 # 技能治理：角色界線與「歸屬」判據
@@ -812,7 +812,145 @@ runtime_state——**叫唔出**（20:21–20:25 那段無對應運行記錄，�
 
 | 對象 | 版本 |
 |---|---|
-| `skill-checklist-governor` | `1.0.34`（治理文 v1.16.0／`boundary_rules.json` v1.1.0：15 條） |
-| `ux-testkit-governor` | `1.32.13`（契約 v1.5.13：§2.13 小時桶＋§2.5.1 逐件列檔名；`p_swarm.py` v1.14.2） |
-| 館藏 | `K-20261213-c7d1`／`e4a2`／`a7f3`（governance） |
+| `skill-checklist-governor` | `1.0.37`（§4.5 十七條 BA-11–BA-17／§4.7 八崗位；`boundary_rules.json` v1.3.0：17 條；`boundary_audit.py` v1.2.0，自檢 17/17） |
+| `ux-testkit-governor` | `1.32.18`（契約 v1.5.18：§2.17.1 更正＋§2.18 兩主管／dispatch／status 兩車道；`p_swarm.py` v1.15.1；`assignments.json` v1.2.0＋`dispatch` 8 條） |
+| 館藏 | `K-20261213-c7d1`／`e4a2`／`a7f3`／`f9b2`（governance）＋`K-20261213-*`（本次 17 條規則／8 崗位） |
 
+
+## 11. 兩閘不對稱：一邊有閘，一邊冇閘（2026-12-13 22:52）
+
+### 11.1 事實
+
+拆「Evaluate 卡住」時，先數兩邊各有幾支機檢：
+
+| 側 | 機檢腳本 | 真源 config |
+|---|---|---|
+| Build | `build_gate.py`／`build_quality.py`／`gate_progress.py`／`gate_runner.py`（**4 支**） | `build_quality.json`（BQ1–BQ9） |
+| Extract | **0 支** | **0 份** |
+
+同一條 pipeline 的兩閘，一邊四支閘、一邊零。於是「Evaluate 卡住」發生的時候，
+Build 側可以一句 `rc=3` ＋逐支列出欠 BQ2–BQ9；Extract 側只能人手讀五條自然語言
+（四件齊／欄位無空／抽驗 3 行／缺口具名／模擬消費）。
+
+**通則：閘的密度取決於當初邊個寫得勤，唔係取決於風險。** 呢個係「局部完備冒充全局完備」的一種。
+
+### 11.2 已補
+
+`config/extract_quality.json`（EQ1–EQ5）＋`scripts/extract_quality.py`，對稱於 Build 側。
+其中 **EQ2 用 CSV 嚴解實算**（欄寬一致／空欄／待定／ID 重複），唔靠 evidence 自述。
+首跑即分離出兩個不同的結論：**素材包質量是綠的**（5 支抽查 8 欄／空欄 0），
+**出口判定是紅的**（14 支 LOCKED_BUILD）——呢兩件事以前永遠混成一句「Evaluate 卡住」。
+
+### 11.3 順手抓到的兩個「自己造假」
+
+| 現象 | 真因 | 修 |
+|---|---|---|
+| 全部 15 支 stream 都報同一個 `EXTRACT_05_materials.csv` | 用**中文 stream 名**去比對路徑，過濾非字母數字後變空字串，於是回落到 `cands[0]` | 只認**該件自己 evidence／note 內寫過的檔名**；抽唔到標 `unknown`，唔偽造 |
+| 8 欄文件顯示成「1 欄」 | 寫 `len(widths)`——數的是**欄寬種數**，不是欄數 | 改印 `widths` 的值本身 |
+
+**兩個都唔係「算錯」，係「顯示層講錯」。而顯示層講錯比冇顯示更危險——我自己都差啲據此判斷檔案是單列資料。**
+**教訓：儀錶嘅文案要當成結論嚟審，唔係當成裝飾。**
+
+### 11.4 版本基線
+
+| 對象 | 版本 |
+|---|---|
+| `skill-checklist-governor` | `1.0.35`（治理文 v1.17.0／`boundary_rules.json` v1.2.0：16 條） |
+| `ux-testkit-governor` | `1.32.15`（契約 v1.5.15；`p_swarm.py` v1.15.0；新增 `extract_quality.json` v1.0.0＋`extract_quality.py`） |
+| 館藏 | ＋`K-20261213-f9b2`（本節） |
+
+## 12. 問錯粒度：二選一的問題，兩個答案都錯（2026-12-13 22:54）
+
+### 12.1 事件
+
+我向主人提問：「兩閘到底串行抑或並行？」並把兩個選項的後果都列清楚，等主人裁。
+
+主人的回答直接繞過咗我個框：「**①同一個 api 的需求情況下，只有 build 成功才可以 extract 串行；
+②不同的 API 需求中，build、extract 沒有關連的，可以並行。**」
+
+即：**答案唔係 A 亦唔係 B，而係「睇粒度」**——同一支之內串，支與支之間並。
+按我原先嘅全局粒度問，兩個選項都係錯嘅：
+
+| 我提的選項 | 若真按此執行 | 錯在哪 |
+|---|---|---|
+| 全局串行 | 所有隊要等最慢嗰支 Build | 一支卡住＝全線停擺 |
+| 全局並行 | 等於冇任何約束 | 靶未定就抽，返工風險全放生 |
+
+### 12.2 通則
+
+> **當一個問題只剩二選一，而兩個選項的代價都唔可以接受，先檢查「粒度」係唔係錯，唔好急住揀。**
+
+同族例子：
+- 「閘要嚴抑或鬆？」→ 問錯，應該問「邊一層要嚴」（判據層嚴、產能層鬆）
+- 「配額要大一抑或細？」→ 問錯，應該問「配額對齊邊個節奏」（對齊 hour bucket，唔係對齊 agent 作業段）
+- 「要唔要自動退回？」→ 問錯，應該問「邊個動作可以自動、邊個要留給人」（量出來、報出來、人嚟決定）
+
+### 12.3 第二個教訓：同一現象要分得出「等」同「錯」
+
+同一次拆解，我上輪報「Extract 14 支 LOCKED_BUILD」，聽落好嚴重。按 API 粒度重算之後：
+
+| verdict | 支數 | 性質 |
+|---|---|---|
+| `LOCKED_BUILD` | 9 | **合規地等**（本支 Build 未完成、Extract 未開）——唔係問題 |
+| `OUT_OF_ORDER` | 4 | **違規越序**（本支 Build 未完成，Extract 已做 7 件）——係問題 |
+| `READY_TO_START` | 1 | **機會**（本支 Build 全 Done，Extract 從未開）——要催 |
+| `NOT_READY` | 1 | 出口已通但證據未寫 |
+
+「14 支卡住」同「9 支等在等、4 支真越序、1 支冇人開」係同一批數據，但**後者可行動，前者唔可行動**。
+**診斷嘅價值唔係數字大，係分得出邊個要動手。**
+
+### 12.4 已落點
+
+| 位置 | 內容 |
+|---|---|
+| `config/extract_quality.json` v1.1.0 | 新增 `order_rule`（same_api／cross_api／why_granularity／violation／opportunity） |
+| `scripts/extract_quality.py` v1.1.0 | 四狀態機檢；越序時列出已完成的件 ID |
+| 契約 §2.16 | 粒度裁定寫死＋首日實帳 |
+| 本節 | 粒度方法論＋「等／錯」區分 |
+
+---
+
+## 13. 派工映射 vs clone_of／兩主管分工／status 兩車道（2026-12-14 00:20）
+
+### 13.1 三個東西，唔可以互相代替
+
+| 機構 | 放喺 | 答嘅問題 | 錯嘅症狀 |
+|---|---|---|---|
+| `assignee_map`（checklist） | checklist 身體 | 每支筆 gate 唔可以交邊個隊做（**隊層**） | 只見 -1／-2，第二批隊永遠領唔到 |
+| `dispatch`（assignments v1.2.0） | assignments 根 | 每隊 edge 開工唔可以、開做邊、境界喺邊（**隊層＋啟用**） | slot 開工但冇人知邊個 gate／stream → BA-17 攔（high） |
+| `clone_of`（assignments slot） | assignments slot | 佢從邊個 clone 而嚟（**來歷**） | 啟用後仍唔自動領到件——clone 唔係派工 |
+| 兩主管分工（contract §2.18） | 契約 | 邊隻主管有權蓋 `done`（**權限**） | 兩主管蓋同一件 → 雙簽／互相推 |
+
+**一句判據**：`clone_of` 解「佢係邊個 cloned」，`dispatch` 解「佢點先可以開工」、`assignee` 解「佢今次領到咗边个」。三者問嘅唔係同一件，唔可以用一個代替另一個。
+
+**常見錯**：第二批隊 `clone_of` 填埋、slot 開工，`-3` 唔領到件——因為 `_apply()` 只讀 `assignee_map`（Build→P-TCSIM-1／Extract→P-TCSIM-2），冇讀 `dispatch`／`clone_of`。這是**代碼未接**，唔係派工失敗；修法係 planner 先喺 `dispatch` 列 stream／gate，再逐隊派工（唔可以用 `clone_of` 假裝已派工）。
+
+### 13.2 兩主管：權限要寫死，唔可以靠「都係主管」
+
+- `MAIN`：`P-TCSIM-1`／`P-TCSIM-3`／`P-UXPROBE`。
+- `MAIN-2`：`P-TCSIM-2`／`P-TCSIM-4`／`P-UXPROBE-2`。
+- **同一件 ticket 只可以一隻主管蓋。** 分流唔到位（兩隊同工）時，以 `assignee` 指向嘅隊為準；另一主管 `--done` 應回「唔係自己隊」，唔可以蓋。
+- 唔可以互相代對方隊蓋；要代 → 主人書面批准。
+- 實務上：主管輪先 `--status` 睇自己 jurisdiction 有冇 `doing`／`qc`，再 `--pull`／`--done`；唔可以拿全隊一覽當成自己隊一覽。
+
+### 13.3 status 兩車道（2026-12-14 00:05 修，`p_swarm.py` v1.15.1）
+
+| lane | actor 格式 | 是否攔 | 容量 |
+|---|---|---|---|
+| `team` | `<team>` | 攔（超額即拒收） | `by_team[<team>]`（owner 4／verifier 6／lead 6） |
+| `acting` | `<team>@planner` | 只計唔攔（`config.acting.block=false`） | `config.acting.capacity` = 12 |
+
+- `--status`／`snapshot` 以前只出 team lane → 代行做咗會顯 `0/6`，等於冇帳。
+- 修後每隊四數：`used`／`capacity`／`used_planner`／`capacity_planner`。
+- **別搞錯**：23:00 桶 `MAIN 8/6` 嘅 8 件**係 team lane 真做**（主管蓋 done／kick／record），唔係代行；代信用車道唔會令 team lane 超。23:37 開桶後桶轉 00:00，新桶 0/0。
+- 教訓：**兩車道必須同時出，否則「冇帳」同「做多」會搞亂人**；單一數字永遠有掠過。
+
+### 13.4 已落點
+
+| 位置 | 內容 |
+|---|---|
+| `assignments.json` v1.2.0 | 8 slot＋`dispatch` 8 條（`enabled` 同 slot 一致；第二批 `enabled:false`、`split_from` 註 stream） |
+| `boundary_rules.json` v1.3.0／`boundary_audit.py` v1.2.0 | BA-17（`enabled=true` 冇 dispatch → high）；自檢 17/17；全跑 **high=0 medium=0**（2026-12-14 00:30：BA-14 盲點以 `--upload`/`--agents` 落回執修掉，`doc_checklist.py` v1.2.0 加 `_receipt_for`） |
+| 契約 v1.5.18 §2.18 | 兩主管表／dispatch 門檻／status 兩車道／為何唔即刻派 |
+| `p_swarm.py` v1.15.1 | `--status`／`snapshot` 出 `used_planner`／`capacity_planner` |
+| 本節 | 判定：clone_of 唔係派工；兩主管權限寫死；兩車道同時出 |
