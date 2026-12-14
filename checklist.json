@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T11:30:20+08:00",
+ "generated_at": "2026-12-14T11:31:07+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 186,
  "agents": [
@@ -909,7 +909,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "先 download 領工，再讀 Build 框架 I-1~I-5；缺輸入即 return 並具名",
-   "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 sug=先讀 WIL-167 reverse/049 輸入與 Build 框架 I-1~I-5，六源清單＋五欄需求集；最易錯是 reverse 端點/釋放語義與 055 F-04 commit 的分界（release 30 vs commit 20",
+   "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1 源碼｜Build 三問：①要求做什麼＝合併六源鬆散需求成需求集；②怎樣做＝抽／併／標衝突／補缺口／定口徑；③輸出＝需求集＋缺口清單＋時間線＋口徑表（交 Extract）｜SWARM:claim eta=2 sug=先讀 WIL-167 reverse/049 輸入與 Build 框架 I-1~I-5，六源清單＋五欄需求集；最易錯是 reverse 端點/釋放語義與 055 F-04 commit 的分界（release 30 vs commit 20｜BUILD_049_BUFFER_ORDER_REVERSE_PLAN.md 224 行/sha8 a972e9a2 — Plan 三樣：①渠道清單六源（S1 2,066/b42b655f 0 契約+2 錯域；J1 174/7e39dcba AC-11/12 流程；J2 live comments 2＋attachments 0＋kit 2 PNG；W1 861/0220d25e §F-03 L483/B11 L585-588/UC-07 L250/S4 L304；W2 455/4427579c §5.3 X-08/09/10；C1 3 份 0 命中 :9031）；②需求集五欄格式（六格定義＋REQ-BUF-03-00 樣例＋8 拒收＋編號/縮寫）；③non-goals 要求（四格＋12 NG 各 locator＋3 鐵律）。gap 8（ENDPOINT/J2/S1/TERM/B9/VER/ACRENUM/GATE）。050 釘 :9031/:1000 層，051 逐格，052 BQ9。紅線：未改 045/053/054/055，未上 GitHub。",
    "acceptance": "渠道清單（六源）＋需求集五欄格式（locator／真假判法／範圍／口徑／時間線）＋non-goals 要求，三項落 note",
    "agent": "P-TCSIM-1",
    "status": "Doing",
