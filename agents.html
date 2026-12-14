@@ -34,11 +34,11 @@ color:var(--muted);font-size:12px}
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-14T14:57:31+08:00　任務 192｜Doing 4｜Todo 27｜Done 151｜Return 10｜完成率 78.6%</blockquote>
+<blockquote>更新：2026-12-14T14:57:58+08:00　任務 192｜Doing 5｜Todo 26｜Done 151｜Return 10｜完成率 78.6%</blockquote>
 <h3>各 agent 現況</h3>
 <table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
-<tr><td>P-TCSIM-1</td><td>Build</td><td>AB-20261211-051 庫存搶貨釋放 Buffer Order Reverse Qty：抽取合併（併／標衝突／補缺口（Build 1.51）<br>AB-20261211-052 庫存搶貨釋放 Buffer Order Reverse Qty：驗收 Build 出口質量閘（Build 1.52）</td><td>AB-20261211-058 庫存搶貨取消 Buffer Order Cancel：檢查渠道可達（六源逐格）（Build 1.58）<br>AB-20261211-059 庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺口／定口徑）（Build 1.59）</td><td>43</td><td>8</td><td>庫存搶貨釋放 Buffer Order Revers</td><td>2026-12-14 14:55</td></tr>
-<tr><td>P-TCSIM-2</td><td>Extract</td><td>AB-20261212-043 庫存搶貨查詢 Buffer Order Enquiry：抽取格式化（一素材一行／去重／標復用（Extract 1.43）</td><td>AB-20261212-030 送貨單過帳 Post Delivery：盤點 projector 素材（三域逐格）（Extract 1.30）<br>AB-20261212-031 送貨單過帳 Post Delivery：抽取格式化（一素材一行／去重／標復用）（Extract 1.31）</td><td>37</td><td>2</td><td>庫存搶貨預留 Buffer Order Reserv</td><td>2026-12-14 14:55</td></tr>
+<tr><td>P-TCSIM-1</td><td>Build</td><td>AB-20261211-051 庫存搶貨釋放 Buffer Order Reverse Qty：抽取合併（併／標衝突／補缺口（Build 1.51）<br>AB-20261211-052 庫存搶貨釋放 Buffer Order Reverse Qty：驗收 Build 出口質量閘（Build 1.52）</td><td>AB-20261211-059 庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺口／定口徑）（Build 1.59）<br>AB-20261211-060 庫存搶貨取消 Buffer Order Cancel：驗收 Build 出口質量閘（BQ1–（Build 1.60）</td><td>43</td><td>8</td><td>庫存搶貨釋放 Buffer Order Revers</td><td>2026-12-14 14:55</td></tr>
+<tr><td>P-TCSIM-2</td><td>Build、Extract</td><td>AB-20261211-058 庫存搶貨取消 Buffer Order Cancel：檢查渠道可達（六源逐格）（Build 1.58）<br>AB-20261212-043 庫存搶貨查詢 Buffer Order Enquiry：抽取格式化（一素材一行／去重／標復用（Extract 1.43）</td><td>AB-20261212-030 送貨單過帳 Post Delivery：盤點 projector 素材（三域逐格）（Extract 1.30）<br>AB-20261212-031 送貨單過帳 Post Delivery：抽取格式化（一素材一行／去重／標復用）（Extract 1.31）</td><td>37</td><td>2</td><td>庫存搶貨預留 Buffer Order Reserv</td><td>2026-12-14 14:55</td></tr>
 <tr><td>planner</td><td>—</td><td>—</td><td>—</td><td>71</td><td>0</td><td>SIP API Wilson outbound：抽取</td><td>2026-12-12 21:40</td></tr>
 </tbody></table>
 <h3>進行中明細</h3>
@@ -46,11 +46,11 @@ color:var(--muted);font-size:12px}
 <tr><td>AB-20261211-051</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：抽取合併（併／標衝突／補缺口／定口徑）</td><td>Build 1.51</td><td>2026-12-14T14:26</td><td>Normal</td></tr>
 <tr><td>AB-20261211-052</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>Build 1.52</td><td>2026-12-14T14:57</td><td>Normal</td></tr>
 <tr><td>AB-20261211-057</td><td>庫存搶貨取消 Buffer Order Cancel：編排 Build（渠道清單／需求集五欄格式）</td><td>Build 1.57</td><td>2026-12-14T13:28</td><td>Normal</td></tr>
+<tr><td>AB-20261211-058</td><td>庫存搶貨取消 Buffer Order Cancel：檢查渠道可達（六源逐格）</td><td>Build 1.58</td><td>2026-12-14T14:57</td><td>Normal</td></tr>
 <tr><td>AB-20261212-043</td><td>庫存搶貨查詢 Buffer Order Enquiry：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.43</td><td>2026-12-14T14:18</td><td>Normal</td></tr>
 </tbody></table>
 <h3>Todo 排隊</h3>
 <table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>agent</th><th>優先</th></tr></thead><tbody>
-<tr><td>AB-20261211-058</td><td>庫存搶貨取消 Buffer Order Cancel：檢查渠道可達（六源逐格）</td><td>Build 1.58</td><td>P-TCSIM-1</td><td>Normal</td></tr>
 <tr><td>AB-20261211-059</td><td>庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺口／定口徑）</td><td>Build 1.59</td><td>P-TCSIM-1</td><td>Normal</td></tr>
 <tr><td>AB-20261211-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>Build 1.60</td><td>P-TCSIM-1</td><td>Normal</td></tr>
 <tr><td>AB-20261212-030</td><td>送貨單過帳 Post Delivery：盤點 projector 素材（三域逐格）</td><td>Extract 1.30</td><td>P-TCSIM-2</td><td>Normal</td></tr>
