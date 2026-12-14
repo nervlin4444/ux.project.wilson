@@ -30,65 +30,43 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-14 21:59 中國標準時間</p>
+  <p class="meta">Generated 2026-12-14 22:21 HKT</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新 2026-12-14 21:59｜任務 673｜Done 191｜未完成 482（Todo 457／Doing 1／Return 24）</blockquote>
-<h3>① 九閘 × 狀態</h3>
-<table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
-<tr><td>Cycle</td><td>211</td><td>0</td><td>86</td><td>12</td><td>223</td></tr>
-<tr><td>Build</td><td>217</td><td>1</td><td>54</td><td>10</td><td>228</td></tr>
-<tr><td>Extract</td><td>17</td><td>0</td><td>45</td><td>2</td><td>19</td></tr>
-<tr><td>Validate</td><td>12</td><td>0</td><td>1</td><td>0</td><td>12</td></tr>
-<tr><td>Transform</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>Stage</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>Audit</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>Publish</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>Archive</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>合計</td><td>457</td><td>1</td><td>191</td><td>24</td><td>482</td></tr>
+<blockquote>更新：2026-12-14T22:21:38+08:00　任務 19｜Doing 0｜Todo 5｜Done 1｜Return 13｜完成率 5.3%</blockquote>
+<h3>各 agent 現況</h3>
+<table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
+<tr><td>auditor</td><td>待：Cycle</td><td>—</td><td>T-20261214-019 [STK-CYC-R7] auditor：驗收 rollup 與裁決（CQ token 全過（Cycle 1.7）</td><td>0</td><td>1</td><td>—</td><td>—</td></tr>
+<tr><td>checker</td><td>待：Cycle</td><td>—</td><td>T-20261214-015 [STK-CYC-R3] checker：驗收判準先行（A6 三條硬規則＋Var Qty 兩（Cycle 1.3）<br>T-20261214-016 [STK-CYC-R4] checker：重盤認定＋財務批核邊界（batch_seq_no＋（Cycle 1.4）</td><td>0</td><td>1</td><td>—</td><td>—</td></tr>
+<tr><td>generator</td><td>—</td><td>—</td><td>—</td><td>1</td><td>9</td><td>[STK-CYC-R5] generator：環境與</td><td>2026-12-14 21:22</td></tr>
+<tr><td>planner</td><td>待：Cycle</td><td>—</td><td>T-20261214-013 [STK-CYC-R1] planner：七支端點工單對齊（A1–A7 定義／Method／（Cycle 1.1）<br>T-20261214-014 [STK-CYC-R2] planner：stock_type 貫穿＋範圍配對（SOH/DO（Cycle 1.2）</td><td>0</td><td>2</td><td>—</td><td>—</td></tr>
 </tbody></table>
-<h3>② 角色／agent × 狀態</h3>
-<table><thead><tr><th>角色／agent</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
-<tr><td>planner</td><td>4</td><td>0</td><td>73</td><td>2</td><td>6</td></tr>
-<tr><td>checker</td><td>2</td><td>0</td><td>2</td><td>1</td><td>3</td></tr>
-<tr><td>generator</td><td>1</td><td>0</td><td>3</td><td>8</td><td>9</td></tr>
-<tr><td>evaluator</td><td>408</td><td>0</td><td>26</td><td>1</td><td>409</td></tr>
-<tr><td>auditor</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td></tr>
-<tr><td>P-TCSIM-2</td><td>28</td><td>0</td><td>40</td><td>2</td><td>30</td></tr>
-<tr><td>P-TCSIM-1</td><td>13</td><td>1</td><td>46</td><td>9</td><td>23</td></tr>
-<tr><td>合計</td><td>457</td><td>1</td><td>191</td><td>24</td><td>482</td></tr>
+<h3>進行中明細</h3>
+<p>（目前冇 Doing；以下為 Todo 排隊）</p>
+<h3>Todo 排隊</h3>
+<table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>agent</th><th>優先</th></tr></thead><tbody>
+<tr><td>T-20261214-013</td><td>[STK-CYC-R1] planner：七支端點工單對齊（A1–A7 定義／Method／呼叫時機；A7 新增確認）</td><td>Cycle 1.1</td><td>planner</td><td>High</td></tr>
+<tr><td>T-20261214-014</td><td>[STK-CYC-R2] planner：stock_type 貫穿＋範圍配對（SOH/DOA 分單；warehouse=storeroom 整店 vs 分貨架）</td><td>Cycle 1.2</td><td>planner</td><td>High</td></tr>
+<tr><td>T-20261214-015</td><td>[STK-CYC-R3] checker：驗收判準先行（A6 三條硬規則＋Var Qty 兩種基準＋四類貨品 I/S/A/U）</td><td>Cycle 1.3</td><td>checker</td><td>High</td></tr>
+<tr><td>T-20261214-016</td><td>[STK-CYC-R4] checker：重盤認定＋財務批核邊界（batch_seq_no＋count_seq_no＋revise_no；批核在後台 WIL-111 不在接口層）</td><td>Cycle 1.4</td><td>checker</td><td>High</td></tr>
+<tr><td>T-20261214-019</td><td>[STK-CYC-R7] auditor：驗收 rollup 與裁決（CQ token 全過；時間軸骨架 §9.4）</td><td>Cycle 1.7</td><td>auditor</td><td>High</td></tr>
 </tbody></table>
-<h3>③ 進行中（Doing）</h3>
-<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
-<tr><td>Build 1.59</td><td>P-TCSIM-1</td><td>庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺</td><td>2026-12-14 16:55</td></tr>
-</tbody></table>
-<h3>④ 退回（需處理）</h3>
-<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>退回時間</th><th>原因</th></tr></thead><tbody>
-<tr><td>Build 1.20</td><td>P-TCSIM-1</td><td>訂金／eShop 單狀態更新 Update Status：驗收 Bu</td><td>2026-12-13 23:27</td><td>SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 pay</td></tr>
-<tr><td>Build 1.24</td><td>P-TCSIM-1</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up</td><td>2026-12-14 00:19</td><td>SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B2</td></tr>
-<tr><td>Build 1.28</td><td>P-TCSIM-1</td><td>送貨單確認 Confirm Delivery：驗收 Build 出口</td><td>2026-12-14 02:19</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
-<tr><td>Build 1.32</td><td>P-TCSIM-1</td><td>送貨單過帳 Post Delivery：驗收 Build 出口質量閘</td><td>2026-12-14 06:29</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
-<tr><td>Build 1.40</td><td>P-TCSIM-1</td><td>門店取貨通知 Received eShop／Welab Shop P</td><td>2026-12-14 10:47</td><td>SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-0</td></tr>
-<tr><td>Build 1.44</td><td>P-TCSIM-1</td><td>庫存搶貨查詢 Buffer Order Enquiry：驗收 Bui</td><td>2026-12-14 11:17</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
-<tr><td>Build 1.48</td><td>P-TCSIM-1</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收</td><td>2026-12-14 14:26</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
-<tr><td>Build 1.52</td><td>P-TCSIM-1</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收</td><td>2026-12-14 15:21</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
-<tr><td>Build 1.56</td><td>P-TCSIM-1</td><td>庫存搶貨成交 Buffer Order Commit：驗收 Buil</td><td>2026-12-14 11:24</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
-<tr><td>Extract 1.29</td><td>P-TCSIM-2</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
-<tr><td>Extract 1.33</td><td>P-TCSIM-2</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
-<tr><td>Build 1.4</td><td>evaluator</td><td>判定 Build 出口：材料齊定缺</td><td>2026-12-11 19:41</td><td>[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（u</td></tr>
-<tr><td>Cycle 1.6</td><td>auditor</td><td>[STK-CYC6] auditor：驗收 rollup 與裁決（C</td><td>2026-12-14 15:38</td><td>[Return#1] 未讀接口契約原文（A1–A7）即建節點；改由 STOCKT</td></tr>
-<tr><td>Cycle 1.3</td><td>checker</td><td>[STK-CYC3] checker：驗收標準先行（每支 API ≥</td><td>2026-12-14 18:15</td><td>[Return#1] superseded：被 R3＋R4（T-20261214</td></tr>
-<tr><td>Cycle 1.1</td><td>generator</td><td>[STOCKTAKE] Cycle/P1 環境＋前置：範圍與鎖</td><td>2026-12-14 14:54</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合</td></tr>
-<tr><td>Cycle 1.1</td><td>generator</td><td>[STOCKTAKE] Cycle/P2 六源盤點（projecto</td><td>2026-12-14 14:54</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合</td></tr>
-<tr><td>Cycle 1.2</td><td>generator</td><td>[STOCKTAKE] Cycle/C1 接口盤點：PS-08-01</td><td>2026-12-14 14:54</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合</td></tr>
-<tr><td>Cycle 1.2</td><td>generator</td><td>[STOCKTAKE] Cycle/C2 缺口判定（契約/前置/樣本</td><td>2026-12-14 14:54</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合</td></tr>
-<tr><td>Cycle 1.2</td><td>generator</td><td>[STOCKTAKE] Cycle/G1 產出 cycle json</td><td>2026-12-14 14:54</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合</td></tr>
-<tr><td>Cycle 1.2</td><td>generator</td><td>[STOCKTAKE] Cycle/Ev1 驗收 rollup 與裁</td><td>2026-12-14 14:54</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合</td></tr>
-<tr><td>Cycle 1.4</td><td>generator</td><td>[STK-CYC4] generator：環境與鎖（VPN/DB 可</td><td>2026-12-14 15:38</td><td>[Return#1] 未讀接口契約原文（A1–A7）即建節點；改由 STOCKT</td></tr>
-<tr><td>Cycle 1.5</td><td>generator</td><td>[STK-CYC5] generator：輸出 cycle_stoc</td><td>2026-12-14 15:38</td><td>[Return#1] 未讀接口契約原文（A1–A7）即建節點；改由 STOCKT</td></tr>
-<tr><td>Cycle 1.1</td><td>planner</td><td>[STK-CYC1] planner：六源抽取與工單對齊（WIL-1</td><td>2026-12-14 18:15</td><td>[Return#1] superseded：被 R1（T-20261214-01</td></tr>
-<tr><td>Cycle 1.2</td><td>planner</td><td>[STK-CYC2] planner：缺口與前置盤點（三選一規則／r</td><td>2026-12-14 18:15</td><td>[Return#1] superseded：被 R2（T-20261214-01</td></tr>
+<h3>退回（需處理）</h3>
+<table><thead><tr><th>id</th><th>內容</th><th>agent</th><th>原因</th></tr></thead><tbody>
+<tr><td>T-20261214-001</td><td>[STOCKTAKE] Cycle/P1 環境＋前置：範圍與鎖</td><td>generator</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合 planner/checker 工單要</td></tr>
+<tr><td>T-20261214-002</td><td>[STOCKTAKE] Cycle/P2 六源盤點（projector 卡＋SIGNOFF＋source）</td><td>generator</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合 planner/checker 工單要</td></tr>
+<tr><td>T-20261214-003</td><td>[STOCKTAKE] Cycle/C1 接口盤點：PS-08-01/02/03＋SW-05/06</td><td>generator</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合 planner/checker 工單要</td></tr>
+<tr><td>T-20261214-004</td><td>[STOCKTAKE] Cycle/C2 缺口判定（契約/前置/樣本）</td><td>generator</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合 planner/checker 工單要</td></tr>
+<tr><td>T-20261214-005</td><td>[STOCKTAKE] Cycle/G1 產出 cycle json＋per-interface 判點</td><td>generator</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合 planner/checker 工單要</td></tr>
+<tr><td>T-20261214-006</td><td>[STOCKTAKE] Cycle/Ev1 驗收 rollup 與裁決</td><td>generator</td><td>[Return#1] checklist 過於簡單：直接搬主人字眼當閘位，未切合 planner/checker 工單要</td></tr>
+<tr><td>T-20261214-007</td><td>[STK-CYC1] planner：六源抽取與工單對齊（WIL-109/111＋A1–A6）</td><td>planner</td><td>[Return#1] superseded：被 R1（T-20261214-013）取代——R1 由契約 v2.0 A1</td></tr>
+<tr><td>T-20261214-008</td><td>[STK-CYC2] planner：缺口與前置盤點（三選一規則／resp_code／unit_cost 門檻／登入 token／單據種子）</td><td>planner</td><td>[Return#1] superseded：被 R2（T-20261214-014）取代——R2 含 stock_typ</td></tr>
+<tr><td>T-20261214-009</td><td>[STK-CYC3] checker：驗收標準先行（每支 API ≥3 條 TC；批次來源／入參／unit_cost 門檻判準寫死）</td><td>checker</td><td>[Return#1] superseded：被 R3＋R4（T-20261214-015／016）取代——R3/R4 由</td></tr>
+<tr><td>T-20261214-010</td><td>[STK-CYC4] generator：環境與鎖（VPN/DB 可達、指紋一致、round_lock）</td><td>generator</td><td>[Return#1] 未讀接口契約原文（A1–A7）即建節點；改由 STOCKTAKE_API_CONTRACT v2.</td></tr>
+<tr><td>T-20261214-011</td><td>[STK-CYC5] generator：輸出 cycle_stocktake.json（五支 verdict／returned_to／reason）</td><td>generator</td><td>[Return#1] 未讀接口契約原文（A1–A7）即建節點；改由 STOCKTAKE_API_CONTRACT v2.</td></tr>
+<tr><td>T-20261214-012</td><td>[STK-CYC6] auditor：驗收 rollup 與裁決（CQ token 全過）</td><td>auditor</td><td>[Return#1] 未讀接口契約原文（A1–A7）即建節點；改由 STOCKTAKE_API_CONTRACT v2.</td></tr>
+<tr><td>T-20261214-018</td><td>[STK-CYC-R6] generator：輸出 cycle_stocktake.json（A1–A7 逐支 verdict＋returned_to＋reason）</td><td>generator</td><td>blocker: 資料=R1–R4 紀錄未 Done（T-20261214-013/014 planner、015/01</td></tr>
 </tbody></table>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
