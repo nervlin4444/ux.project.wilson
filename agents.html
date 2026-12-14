@@ -30,29 +30,40 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-14 18:19 中國標準時間</p>
+  <p class="meta">Generated 2026-12-14 18:42 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新 2026-12-14 18:19｜任務 221｜Doing 1｜Todo 43｜Done 166｜Return 11｜完成率 75.1%</blockquote>
-<h3>① 九閘 × 狀態</h3>
-<table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>合計</th><th>Done %</th></tr></thead><tbody>
-<tr><td>Cycle</td><td>1</td><td>0</td><td>64</td><td>0</td><td>65</td><td>98%</td></tr>
-<tr><td>Build</td><td>13</td><td>1</td><td>51</td><td>9</td><td>74</td><td>69%</td></tr>
-<tr><td>Extract</td><td>17</td><td>0</td><td>45</td><td>2</td><td>64</td><td>70%</td></tr>
-<tr><td>Validate</td><td>12</td><td>0</td><td>1</td><td>0</td><td>13</td><td>8%</td></tr>
-<tr><td>Transform</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>100%</td></tr>
-<tr><td>Stage</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>100%</td></tr>
-<tr><td>Audit</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>100%</td></tr>
-<tr><td>Publish</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>100%</td></tr>
-<tr><td>Archive</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>100%</td></tr>
-<tr><td>合計</td><td>43</td><td>1</td><td>166</td><td>11</td><td>221</td><td>75%</td></tr>
+<blockquote>更新 2026-12-14 18:42｜任務 221｜未完成 55（Todo 43／Doing 1／Return 11）</blockquote>
+<h3>① 九閘 × 未完成</h3>
+<table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>Cycle</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>Build</td><td>13</td><td>1</td><td>9</td><td>23</td></tr>
+<tr><td>Extract</td><td>17</td><td>0</td><td>2</td><td>19</td></tr>
+<tr><td>Validate</td><td>12</td><td>0</td><td>0</td><td>12</td></tr>
+<tr><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Audit</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Publish</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>合計</td><td>43</td><td>1</td><td>11</td><td>55</td></tr>
 </tbody></table>
-<h3>② 進行中（Doing）</h3>
+<h3>② 角色／agent × 未完成</h3>
+<table><thead><tr><th>角色／agent</th><th>Todo</th><th>Doing</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>planner</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>checker</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>generator</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>evaluator</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>auditor</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P-TCSIM-2</td><td>28</td><td>0</td><td>2</td><td>30</td></tr>
+<tr><td>P-TCSIM-1</td><td>13</td><td>1</td><td>9</td><td>23</td></tr>
+<tr><td>合計</td><td>43</td><td>1</td><td>11</td><td>55</td></tr>
+</tbody></table>
+<h3>③ 進行中（Doing）</h3>
 <table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
 <tr><td>Build 1.59</td><td>P-TCSIM-1</td><td>庫存搶貨取消 Buffer Order Cancel：抽取合併（併／標衝突／補缺</td><td>2026-12-14 16:55</td></tr>
 </tbody></table>
-<h3>③ 退回（需處理）</h3>
+<h3>④ 退回（需處理）</h3>
 <table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>退回時間</th><th>原因</th></tr></thead><tbody>
 <tr><td>Build 1.20</td><td>P-TCSIM-1</td><td>訂金／eShop 單狀態更新 Update Status：驗收 Bu</td><td>2026-12-13 23:27</td><td>SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 pay</td></tr>
 <tr><td>Build 1.24</td><td>P-TCSIM-1</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up</td><td>2026-12-14 00:19</td><td>SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B2</td></tr>
