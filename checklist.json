@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-14T17:07:00+08:00",
+ "generated_at": "2026-12-15T01:06:50+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 725,
  "agents": [
@@ -13499,7 +13499,7 @@
    "note": "[Plan] 逐項有號：validate problems=0／verdict=pass／檔名+sha16；缺邊個就寫邊個（Return planner）｜",
    "acceptance": "機檢：①validate=0 problems；②ledger cycle verdict=pass；③Validate 3 條（T-250/251/252：下游用途畫布／垃圾門檻 null%·distinct·值域／as-of·時區·baseline_rows）完成後交 TC+REC 對應嘅 REC/TC 檔存在（REC_01 R1–R8／TC_01 20 條）且 sha16 已記；④055；ledger 055-V-P1/P2/P3 對得上",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-002",
@@ -13520,7 +13520,7 @@
    "note": "[Check] 覆蓋率 20/20；GAP-01/02 狀態更新；唔合格清單逐條出具體條號｜",
    "acceptance": "機檢：TC 20 條逐條有 REC locator；8+4 欄（8 欄原文／4 欄 GAP-01）；limit 10/50＋cursor；serial_no 優先；任何一條無 locator 即 FAIL",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-003",
@@ -13541,7 +13541,7 @@
    "note": "[Generate] 兩份清單行數與 TC/REC 對齊；冇主嘅行＝0｜",
    "acceptance": "ledger cycle 判定寫入；EO 開發清單→C-TKSIM（每條帶接口代號）；TC 執行清單→C-TCSIM（每條帶 ticket_code）",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-004",
@@ -13562,7 +13562,7 @@
    "note": "[Evaluate] ADVANCE 先交 Build；否則 Return｜",
    "acceptance": "gate_progress --json：Cycle ADVANCE；validate ok；audit PASS；三問與四段紀錄齊（1P/1C/1G/1Ev 各有具體內容）",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-005",
@@ -13583,7 +13583,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.37–1.40（編排/渠道可達/抽取合併/BQ 驗收） 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-006",
@@ -13604,7 +13604,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-007",
@@ -13625,7 +13625,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-008",
@@ -13646,7 +13646,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-009",
@@ -13667,7 +13667,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.41–1.44 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-010",
@@ -13688,7 +13688,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-011",
@@ -13709,7 +13709,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-012",
@@ -13730,7 +13730,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-013",
@@ -13751,7 +13751,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.45–1.48 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-014",
@@ -13772,7 +13772,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-015",
@@ -13793,7 +13793,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-016",
@@ -13814,7 +13814,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-017",
@@ -13835,7 +13835,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.49–1.52 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-018",
@@ -13856,7 +13856,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-019",
@@ -13877,7 +13877,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-020",
@@ -13898,7 +13898,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-021",
@@ -13919,7 +13919,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.55–1.56 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-022",
@@ -13940,7 +13940,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-023",
@@ -13961,7 +13961,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-024",
@@ -13982,7 +13982,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-025",
@@ -14003,7 +14003,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.57–1.60 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-026",
@@ -14024,7 +14024,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-027",
@@ -14045,7 +14045,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-028",
@@ -14066,7 +14066,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-029",
@@ -14087,7 +14087,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.30–1.32／Extract 已排 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-030",
@@ -14108,7 +14108,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-031",
@@ -14129,7 +14129,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-032",
@@ -14150,7 +14150,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-033",
@@ -14171,7 +14171,7 @@
    "note": "[Plan] 逐項有號；缺即 Return planner 並具名｜",
    "acceptance": "機檢：validate=0；ledger cycle verdict=pass；Build 1.34–1.36（High） 對應需求集（渠道清單／五欄格式）與口徑表存在且 sha16 已記",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-034",
@@ -14192,7 +14192,7 @@
    "note": "[Check] 覆蓋率以 ledger 該行 note 數字為準；唔一致即 FAIL｜",
    "acceptance": "機檢：需求集五欄（topic/真源/交付種類/缺口/時間線）逐欄有值；六源逐格結論齊；缺口清單與 ledger 一致",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-035",
@@ -14213,7 +14213,7 @@
    "note": "[Generate] 兩清單行數=需求集行數｜",
    "acceptance": "ledger cycle 判定寫入；EO→C-TKSIM／TC→C-TCSIM 清單各帶接口代號與 ticket_code",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-036",
@@ -14234,7 +14234,7 @@
    "note": "[Evaluate] ADVANCE 才放行｜",
    "acceptance": "gate_progress：Cycle ADVANCE；validate ok；audit PASS",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-037",
@@ -14255,7 +14255,7 @@
    "note": "[Plan] 分批 34 批 × 20 張；live rc=1 → Return-ENV｜",
    "acceptance": "機檢：池清單 SQL（lower(assignee)='checker'＋status 條件）行數=682；CSV+sha16；快照 2026-12-06（live 3306/1433 rc=1）",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-038",
@@ -14276,7 +14276,7 @@
    "note": "[Check] 數字與 ledger/快照對得上｜",
    "acceptance": "機檢：面 sha16/size/ino 兩次同值；三元組（status/assignee/count(kind=qc)）可算；判據版本 G115/G118 釘入",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-039",
@@ -14297,7 +14297,7 @@
    "note": "[Generate] scripts/cycle_gate.py exit 0；ENV→Return-ENV 唔佔鎖｜",
    "acceptance": "三件互指（round md／claim／cycle.json）；gate_ledger 一行 gate=G1",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-040",
@@ -14318,7 +14318,7 @@
    "note": "[Evaluate] PASS 才入 Build｜",
    "acceptance": "gate_progress Cycle ADVANCE；缺項逐條 reason；唔准 Blocked 詞",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-041",
@@ -14339,7 +14339,7 @@
    "note": "[Plan] 分批 按 20 張/批｜",
    "acceptance": "機檢：池清單 SQL（lower(assignee)='checker'＋status 條件）行數=92；CSV+sha16；快照 2026-12-06（live 3306/1433 rc=1）",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-042",
@@ -14360,7 +14360,7 @@
    "note": "[Check] 數字與 ledger/快照對得上｜",
    "acceptance": "機檢：面 sha16/size/ino 兩次同值；三元組（status/assignee/count(kind=qc)）可算；判據版本 G115/G118 釘入",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-043",
@@ -14381,7 +14381,7 @@
    "note": "[Generate] scripts/cycle_gate.py exit 0；ENV→Return-ENV 唔佔鎖｜",
    "acceptance": "三件互指（round md／claim／cycle.json）；gate_ledger 一行 gate=G1",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-044",
@@ -14402,7 +14402,7 @@
    "note": "[Evaluate] PASS 才入 Build｜",
    "acceptance": "gate_progress Cycle ADVANCE；缺項逐條 reason；唔准 Blocked 詞",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-045",
@@ -14423,7 +14423,7 @@
    "note": "[Plan] 分批 按 20 張/批｜",
    "acceptance": "機檢：池清單 SQL（lower(assignee)='checker'＋status 條件）行數=185；CSV+sha16；快照 2026-12-06（live 3306/1433 rc=1）",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-046",
@@ -14444,7 +14444,7 @@
    "note": "[Check] 數字與 ledger/快照對得上｜",
    "acceptance": "機檢：面 sha16/size/ino 兩次同值；三元組（status/assignee/count(kind=qc)）可算；判據版本 G115/G118 釘入",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-047",
@@ -14465,7 +14465,7 @@
    "note": "[Generate] scripts/cycle_gate.py exit 0；ENV→Return-ENV 唔佔鎖｜",
    "acceptance": "三件互指（round md／claim／cycle.json）；gate_ledger 一行 gate=G1",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-048",
@@ -14486,7 +14486,7 @@
    "note": "[Evaluate] PASS 才入 Build｜",
    "acceptance": "gate_progress Cycle ADVANCE；缺項逐條 reason；唔准 Blocked 詞",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-049",
@@ -14507,7 +14507,7 @@
    "note": "[Plan] 分批 按 20 張/批｜",
    "acceptance": "機檢：池清單 SQL（lower(assignee)='checker'＋status 條件）行數=17；CSV+sha16；快照 2026-12-06（live 3306/1433 rc=1）",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-050",
@@ -14528,7 +14528,7 @@
    "note": "[Check] 數字與 ledger/快照對得上｜",
    "acceptance": "機檢：面 sha16/size/ino 兩次同值；三元組（status/assignee/count(kind=qc)）可算；判據版本 G115/G118 釘入",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-051",
@@ -14549,7 +14549,7 @@
    "note": "[Generate] scripts/cycle_gate.py exit 0；ENV→Return-ENV 唔佔鎖｜",
    "acceptance": "三件互指（round md／claim／cycle.json）；gate_ledger 一行 gate=G1",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   },
   {
    "id": "CY-20261214-052",
@@ -14570,7 +14570,7 @@
    "note": "[Evaluate] PASS 才入 Build｜",
    "acceptance": "gate_progress Cycle ADVANCE；缺項逐條 reason；唔准 Blocked 詞",
    "has_evidence": false,
-   "meta": "checker Cycle 兩批；前置＝planner TC/REC 投放"
+   "meta": "checker Cycle 兩批（Batch A TC/REC 收件 8 工單；Batch B 積壓池）；前置＝planner TC/REC 投放"
   }
  ]
 }
