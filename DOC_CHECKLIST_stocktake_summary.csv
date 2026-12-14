@@ -1,0 +1,20 @@
+﻿stream,gate,substep_range,records,Plan,Check,Execute(Gen),Evaluate,整體,未完紀錄
+[STOCKTAKE] Cycle/P1 環境＋前置,Cycle,1–1,1,1（1 Return）,—,—,—,進行中,T-20261214-001 Plan/Return
+[STOCKTAKE] Cycle/P2 六源盤點（projector 卡＋SIGNOFF＋source）,Cycle,1–1,1,1（1 Return）,—,—,—,進行中,T-20261214-002 Plan/Return
+[STOCKTAKE] Cycle/C1 接口盤點,Cycle,2–2,1,—,1（1 Return）,—,—,進行中,T-20261214-003 Check/Return
+[STOCKTAKE] Cycle/C2 缺口判定（契約/前置/樣本）,Cycle,2–2,1,—,1（1 Return）,—,—,進行中,T-20261214-004 Check/Return
+[STOCKTAKE] Cycle/G1 產出 cycle json＋per-interface 判點,Cycle,2–2,1,—,—,1（1 Return）,—,進行中,T-20261214-005 Execute(Gen)/Return
+[STOCKTAKE] Cycle/Ev1 驗收 rollup 與裁決,Cycle,2–2,1,—,—,—,1（1 Return）,進行中,T-20261214-006 Evaluate/Return
+[STK-CYC1] planner,Cycle,1–1,1,1（1 Todo）,—,—,—,進行中,T-20261214-007 Plan/Todo
+[STK-CYC2] planner,Cycle,2–2,1,1（1 Todo）,—,—,—,進行中,T-20261214-008 Plan/Todo
+[STK-CYC3] checker,Cycle,3–3,1,—,1（1 Todo）,—,—,進行中,T-20261214-009 Check/Todo
+[STK-CYC4] generator,Cycle,4–4,1,—,—,1（1 Return）,—,進行中,T-20261214-010 Execute(Gen)/Return
+[STK-CYC5] generator,Cycle,5–5,1,—,—,1（1 Return）,—,進行中,T-20261214-011 Execute(Gen)/Return
+[STK-CYC6] auditor,Cycle,6–6,1,—,—,—,1（1 Return）,進行中,T-20261214-012 Evaluate/Return
+[STK-CYC-R1] planner,Cycle,1–1,1,1（1 Todo）,—,—,—,進行中,T-20261214-013 Plan/Todo
+[STK-CYC-R2] planner,Cycle,2–2,1,1（1 Todo）,—,—,—,進行中,T-20261214-014 Plan/Todo
+[STK-CYC-R3] checker,Cycle,3–3,1,—,1（1 Todo）,—,—,進行中,T-20261214-015 Check/Todo
+[STK-CYC-R4] checker,Cycle,4–4,1,—,1（1 Todo）,—,—,進行中,T-20261214-016 Check/Todo
+[STK-CYC-R5] generator,Cycle,5–5,1,—,—,1（1 Todo）,—,進行中,T-20261214-017 Execute(Gen)/Todo
+[STK-CYC-R6] generator,Cycle,6–6,1,—,—,1（1 Todo）,—,進行中,T-20261214-018 Execute(Gen)/Todo
+[STK-CYC-R7] auditor,Cycle,7–7,1,—,—,—,1（1 Todo）,進行中,T-20261214-019 Evaluate/Todo
