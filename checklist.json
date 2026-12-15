@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-15T10:44:39+08:00",
+ "generated_at": "2026-12-15T11:08:34+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 303,
  "agents": [
@@ -490,7 +490,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "缺環境即寫 blocking gap，唔准當完成",
+   "note": "缺環境即寫 blocking gap，唔准當完成｜2026-12-15 11:0x 環境條件確認（見 docs/STOCKTAKE_STAGE_ENV_CONFIRMATION_20261215.md）：①testkit mock 可起（pos_sim_stocktake_http.py sha256 edd52145…，A1–A7 七路由全命中；限 127.0.0.1；要用 bundled Python；SAP-D12-300 現時 0 張 trx_stocktake*，須先 --ddl 建 9 張表）；②UAT 8100 直連 ENV_BLOCKED：四台僅 172.17.54.103:8100 TCP 通但係 .NET Remoting（非 HTTP JSON），.102/.134/.168 8100 拒絕；規格書 10.35.21.36:1000 全 404、:8100 502；待 Wilson 確認 UAT host/port/base path 同部署。",
    "acceptance": "四項環境逐項實測（成功／ENV_BLOCKED＋證據）；fixture／seed 腳本路徑＋可重跑；真打環境 host:port 記錄",
    "agent": "P-HEAD-1",
    "status": "Todo",
@@ -1630,7 +1630,7 @@
    "completed_at": "",
    "return_count": 1,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=3 sug=先照 039 §2 六條 REQ 對 build_quality 九條逐條取證，BQ9 用 field_value_probe 實查 trx_order_shoppickup/_line，唔准把 F-01–03（:5905 系統內）當 P2｜[Return#1] BQ9 缺實查載體（唯一阻塞）：dev 120.79.28.117 information_schema 只搵到 wilb2bshoppickuplink(0 行)，無 trx_order_shoppickup／_line；uat 10.35.21.65:3306 同 mssql-middle 10.36.24.100:1433 皆 timeout（quick_probe 10:44:08 uat tcp timeout 2.0s，dev OK 55ms）。→ 要 DB 方／開發開 uat 可達或 dev 建 P25 兩表後重探；或 planner 書面裁定 BQ9 延後（P25 只做文件驗收）。BQ1–BQ8 本輪已逐條核：BQ1 六源（J1 212 行 sha ce74833c／J2 comments0 attach0／W1 1045 行 sha 281839c8／signoff v3／S1 CSV 999 行 sha b42b655f／C1 3 檔 15 path 0 shopPickup 命中）；BQ2–BQ8 見 039 §2 每條 ①–⑥＋§1 NG-A–I 九條＋§4 C-P25-01..08＋§5 GAP-039-* 具名。另發現：039 首段寫「038，sha 7d8f2832…，138 行」實為 BUILD_042_WIL166_BUFFER_ENQUIRY_CHECK.md 的 sha（038 實檔 176 行 sha 7adbdf42…）→ 要 P-TCSIM-1 出 errata（039 已 done，按 §2.8 唔准原地改）。｜SWARM:claim eta=2 sug=先用 uxsoft_sql_query --env mssql-middle 描述 trx_order_shoppickup/_line（行數＋pickup_status 分佈），再把 BQ1–BQ9 逐條寫回 evidence；最易錯係把｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:32:35+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T10:41:41+08:00",
+   "note": "SP CSV／Jira WIL-142(P25)／W2 doc 1694 D-03／B6／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=3 sug=先照 039 §2 六條 REQ 對 build_quality 九條逐條取證，BQ9 用 field_value_probe 實查 trx_order_shoppickup/_line，唔准把 F-01–03（:5905 系統內）當 P2｜[Return#1] BQ9 缺實查載體（唯一阻塞）：dev 120.79.28.117 information_schema 只搵到 wilb2bshoppickuplink(0 行)，無 trx_order_shoppickup／_line；uat 10.35.21.65:3306 同 mssql-middle 10.36.24.100:1433 皆 timeout（quick_probe 10:44:08 uat tcp timeout 2.0s，dev OK 55ms）。→ 要 DB 方／開發開 uat 可達或 dev 建 P25 兩表後重探；或 planner 書面裁定 BQ9 延後（P25 只做文件驗收）。BQ1–BQ8 本輪已逐條核：BQ1 六源（J1 212 行 sha ce74833c／J2 comments0 attach0／W1 1045 行 sha 281839c8／signoff v3／S1 CSV 999 行 sha b42b655f／C1 3 檔 15 path 0 shopPickup 命中）；BQ2–BQ8 見 039 §2 每條 ①–⑥＋§1 NG-A–I 九條＋§4 C-P25-01..08＋§5 GAP-039-* 具名。另發現：039 首段寫「038，sha 7d8f2832…，138 行」實為 BUILD_042_WIL166_BUFFER_ENQUIRY_CHECK.md 的 sha（038 實檔 176 行 sha 7adbdf42…）→ 要 P-TCSIM-1 出 errata（039 已 done，按 §2.8 唔准原地改）。｜SWARM:claim eta=2 sug=先用 uxsoft_sql_query --env mssql-middle 描述 trx_order_shoppickup/_line（行數＋pickup_status 分佈），再把 BQ1–BQ9 逐條寫回 evidence；最易錯係把｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:32:35+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T10:41:41+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-15T10:58:03+08:00",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
    "status": "Doing",
@@ -1950,7 +1950,7 @@
    "completed_at": "",
    "return_count": 1,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先讀 055 生成件 309 行與 build_quality.json BQ1–BQ9，逐項找 locator/實查；最易錯是 BQ9 字段值表缺失會被 0 行 CLEAN 假綠（BL-7）蒙過，probe 只用技能工具，不撞 uat 超｜[Return#1] BQ1✓BQ2✓BQ3✓BQ4✓BQ5✓BQ6✓BQ7✓BQ8✓（055 309 行/35,161 B/sha 42a3d02c…；§1 六源逐格：J1 desc 226 行、J2 comments[1]、SPEC canonical 455 行/sha 4427579c…、amendment 581 行/sha 6451502f…、W1 L3/L4、S1 CSV 2,082 行 L224/L278/L324/L394/L882/L1615、C1 0 實作命中；§2 10 合併組、§3 5 情況＋舊 AC 號映射、§4 8 缺口 code/owner/阻塞、§5.1 as-of/HKT/版本、§7 8 版時間線、§9 NG-A–H）；BQ9 NOT_READY→Return：055 §5.4 O-7 6 項全部 NOT_PROBED（表 trx_buffer_order_reserve dev/uat 均不可探：dev「找不到表……列信息」結構性，非 0 行 CLEAN 假綠 BL-7；uat 10.35.21.65:3306 timeout）；GAP-BUF04-TBL；build_gate BUILD_READY 6/6 但 BG-VALUE-PROFILE 只判有 O-7、不等於 BQ9 實查；handoff_rule 下 055 Done＋BQ1–BQ8 ⇒ HANDOFF_READY（BQ9 非 handoff 條件）。交付 BUILD_056_BUFFER_ORDER_COMMIT_EVALUATE.md（BQ1–BQ9 逐條＋M1–M3＋§4 三選）。給 planner 擇一：①055 修訂新版（解鎖建表/可探 view 後補 O-7 值屬性＋BLOCK 裁定，v1.0.1）→ 重跑 056（055 done 凍結，修訂需 planner 決）；②按 handoff_rule 接受 055、BQ9＋BG-VALUE-PROFILE 列 deferred（需 planner 書面）；③外部解鎖（建表/可探 view/UAT 可達）→ 補表後重跑 056（055 凍結前提需 planner 裁）。紅線：未寫 verdict/deployed/done；未改 055/053/054；未上 GitHub；probe 只用技能工具。｜SWARM:claim eta=2 sug=用 uxsoft_sql_query --env mssql-middle 描述 trx_buffer_order_reserve（30 欄/3 行）逐欄取 nulls/distincts/min/max，照 12:20 口徑抄 trace｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:40:24+08:00",
+   "note": "SP CSV／Jira WIL-167／Vikunja gid=18374 F-04／Q13(v1)＋主人 v2 裁定／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反查／BQ3 可判／BQ4 non-goals／BQ5 窗口／BQ6 缺口具名／BQ7 時間線／BQ8 一致｜SWARM:claim eta=2 sug=先讀 055 生成件 309 行與 build_quality.json BQ1–BQ9，逐項找 locator/實查；最易錯是 BQ9 字段值表缺失會被 0 行 CLEAN 假綠（BL-7）蒙過，probe 只用技能工具，不撞 uat 超｜[Return#1] BQ1✓BQ2✓BQ3✓BQ4✓BQ5✓BQ6✓BQ7✓BQ8✓（055 309 行/35,161 B/sha 42a3d02c…；§1 六源逐格：J1 desc 226 行、J2 comments[1]、SPEC canonical 455 行/sha 4427579c…、amendment 581 行/sha 6451502f…、W1 L3/L4、S1 CSV 2,082 行 L224/L278/L324/L394/L882/L1615、C1 0 實作命中；§2 10 合併組、§3 5 情況＋舊 AC 號映射、§4 8 缺口 code/owner/阻塞、§5.1 as-of/HKT/版本、§7 8 版時間線、§9 NG-A–H）；BQ9 NOT_READY→Return：055 §5.4 O-7 6 項全部 NOT_PROBED（表 trx_buffer_order_reserve dev/uat 均不可探：dev「找不到表……列信息」結構性，非 0 行 CLEAN 假綠 BL-7；uat 10.35.21.65:3306 timeout）；GAP-BUF04-TBL；build_gate BUILD_READY 6/6 但 BG-VALUE-PROFILE 只判有 O-7、不等於 BQ9 實查；handoff_rule 下 055 Done＋BQ1–BQ8 ⇒ HANDOFF_READY（BQ9 非 handoff 條件）。交付 BUILD_056_BUFFER_ORDER_COMMIT_EVALUATE.md（BQ1–BQ9 逐條＋M1–M3＋§4 三選）。給 planner 擇一：①055 修訂新版（解鎖建表/可探 view 後補 O-7 值屬性＋BLOCK 裁定，v1.0.1）→ 重跑 056（055 done 凍結，修訂需 planner 決）；②按 handoff_rule 接受 055、BQ9＋BG-VALUE-PROFILE 列 deferred（需 planner 書面）；③外部解鎖（建表/可探 view/UAT 可達）→ 補表後重跑 056（055 凍結前提需 planner 裁）。紅線：未寫 verdict/deployed/done；未改 055/053/054；未上 GitHub；probe 只用技能工具。｜SWARM:claim eta=2 sug=用 uxsoft_sql_query --env mssql-middle 描述 trx_buffer_order_reserve（30 欄/3 行）逐欄取 nulls/distincts/min/max，照 12:20 口徑抄 trace｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:40:24+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T10:46:45+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-15T10:58:11+08:00",
    "acceptance": "evidence 逐條寫 BQ1✓–BQ9✓＋具體依據；全過才 Done；缺一即 Return（真源 config/build_quality.json）",
    "agent": "P-TCSIM-1",
    "status": "Doing",
@@ -3610,11 +3610,11 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收｜SWARM:claim eta=2 sug=先逐項核 059 四檔（CSV 83 資料行／IFACE 9 節／BACKLOG 4 组／GENERATE acceptance ①–⑤），再抽 3 行回 projector DB 反查；最易錯係把 051 的 637 行（PS-05-03",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收｜SWARM:claim eta=2 sug=先逐項核 059 四檔（CSV 83 資料行／IFACE 9 節／BACKLOG 4 组／GENERATE acceptance ①–⑤），再抽 3 行回 projector DB 反查；最易錯係把 051 的 637 行（PS-05-03｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:48:21+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T10:59:21+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-15T11:06:08+08:00",
    "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
    "agent": "P-TCSIM-2",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261214-246",
