@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-15T16:43:17+08:00",
+ "generated_at": "2026-12-15T16:58:16+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 319,
  "agents": [
@@ -3691,7 +3691,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "以「下一閘能否直接用」為驗收｜SWARM:claim eta=2 sug=以 EXTRACT_301 四件（materials/IFACE_CARD/REUSE_JUDGMENT/BACKLOG）為素材包：先列 7 條 non-blocking gap 的 code／owner／block，再做 Validate｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:38:11+08:00",
+   "note": "以「下一閘能否直接用」為驗收｜SWARM:claim eta=2 sug=以 EXTRACT_301 四件（materials/IFACE_CARD/REUSE_JUDGMENT/BACKLOG）為素材包：先列 7 條 non-blocking gap 的 code／owner／block，再做 Validate｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:38:11+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T16:51:12+08:00",
    "acceptance": "缺口清單 code／owner／阻塞哪步；模擬 Validate 拿素材包可填 metadata 表，答得出＝過",
    "agent": "P-TCSIM-2",
    "status": "Doing",
@@ -3967,15 +3967,15 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T09:17:19+08:00",
+   "state_since": "2026-12-15T16:48:40+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "三問：要求做什麼＝造 projector 收得嘅 REC/TC 工單；怎樣做＝Check＋Generate；輸出＝兩份 md＋manifest。出處：projector SKILL §5B、§5H",
+   "note": "三問：要求做什麼＝造 projector 收得嘅 REC/TC 工單；怎樣做＝Check＋Generate；輸出＝兩份 md＋manifest。出處：projector SKILL §5B、§5H｜SWARM:claim eta=2 sug=先核兩個 template sha256（fe1d68ea…/5d6bf073…）與 I-1~I-4 輸入；最易錯係把 §2.2 必填欄範圍（7 欄＋身分）寫成 8 欄，唔要漏 ticket_code/source_ref｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:53:44+08:00",
    "acceptance": "一頁列：消費方＝projector `ticket` 表（`doc_db_ticket_upsert`）；兩張票類型 `rec`／`tc`；必填 7 欄 name／ticket_type／status／source_system／assignee／priority／creator ＋ ticket_code／source_ref；枚舉逐值對 `config/db.json`",
    "agent": "P-TCSIM-3",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-320",
@@ -3987,15 +3987,15 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T09:17:19+08:00",
+   "state_since": "2026-12-15T16:50:30+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "出處：docs/STOCKTAKE_TRANSFORM_REQUIREMENT_20261215.md §3",
+   "note": "出處：docs/STOCKTAKE_TRANSFORM_REQUIREMENT_20261215.md §3｜SWARM:claim eta=2 sug=先實算兩份 template sha256 比 TRF-02 acceptance 值，再列 17/18 個佔位符，逐個標「有 metadata 來源／否則是缺口」；0 個自由文本佔位符要 grep 證明｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:51:17+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T16:55:22+08:00",
    "acceptance": "兩份模板路徑＋sha256 記錄：`assets/projector_REC.template.md` `fe1d68ea…`／`assets/projector_TC.template.md` `5d6bf073…`；佔位符清單逐個列；0 個自由文本佔位符",
    "agent": "P-TCSIM-3",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-321",
@@ -4007,15 +4007,15 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T09:17:19+08:00",
+   "state_since": "2026-12-15T16:51:25+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "出處：Transform requirement §4",
+   "note": "出處：Transform requirement §4｜SWARM:claim eta=2 sug=M-1..M-8 逐類列去向（REC R-n／TC 用例區／gaps），每條可判真假；最易錯係 M-5 15 AC→13 TC 覆蓋表用「≥1 條」口径，唔准寫 1:1｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:52:32+08:00",
    "acceptance": "映射表逐類列（M-1..M-8）：接口身份／契約欄／錯誤碼／不變量／15 AC／13 TC／10 樣本／gaps 各有去 REC 或 TC 的規則；每條規則可判真假",
    "agent": "P-TCSIM-3",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-322",
@@ -4027,15 +4027,15 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T09:17:19+08:00",
+   "state_since": "2026-12-15T16:52:42+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "出處：Transform requirement §2.3、§5.2",
+   "note": "出處：Transform requirement §2.3、§5.2｜SWARM:claim eta=2 sug=把 §5.2 S-1..S-8 写死成 8 条可机检规则；最易错係 S-3 决定性要含「同输入+同模板」两变量，唔准只说重跑｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:52:58+08:00",
    "acceptance": "規則寫死：同 metadata＋同模板→同 sha；缺輸入即 fail；輸出 `output/stocktake/REC_STOCKTAKE_<date>.md`＋`TC_STOCKTAKE_<date>.md`＋`workorder_manifest.json`；Transform 唔寫 wilson.db",
    "agent": "P-TCSIM-3",
-   "status": "Todo",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-323",
@@ -4047,14 +4047,14 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T09:17:19+08:00",
+   "state_since": "2026-12-15T16:54:57+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "",
-   "note": "I-1～I-4 入口條件",
+   "note": "I-1～I-4 入口條件｜SWARM:claim eta=2 sug=先核 I-1/I-2 是否存在（config/metadata/stocktake/<id>.json 与 state/swarm/freeze/<id>.json）；缺就 return 回 Validate，唔准读原 docx；最易错係假｜[Return#1] I-1 config/metadata/stocktake/<id>.json 无（Validate 16 全 Todo，T-313 未做）；I-2 state/swarm/freeze/<id>.json 无（T-317 未做）；I-3 manifest 无（无 freeze 无 root）；I-4 模板齐。按 TRANSFORM_REQUIREMENT §1 硬规 return 回 Validate，唔准读原始 docx。证据: 17:3x ls 确认两目录不存在。｜SWARM:claim eta=2 sug=retry2：再 ls config/metadata/stocktake 与 state/swarm/freeze；Validate 16 仍 0 done 就 return（同根因，上游未动）",
    "acceptance": "三件逐件核：`config/metadata/stocktake/<id>.json` 存在且過 schema／`state/swarm/freeze/<id>.json` 存在／manifest 逐件 sha 對；缺一即 return 回 Validate，唔准讀原始 docx",
    "agent": "P-TCSIM-3",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
@@ -4307,15 +4307,15 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T14:18:53+08:00",
+   "state_since": "2026-12-15T16:49:22+08:00",
    "completed_at": "",
    "return_count": 1,
    "next_step": "",
-   "note": "出處：ch13、§8｜SWARM:claim eta=2 sug=先按 requirements §8/§8.1 列 13 條 TC 的 AC 映射（TC-10 §7 隱藏點／TC-13 §9 R5 均非 AC）與 15 條 AC 的 TC 對應，逐格成矩陣；最易錯是硬塞 AC-14／TC-10／TC-1｜[Return#1] ②③ acceptance 條在源層不成立：14/15 AC 有 TC（AC-14 UI 七欄四按鈕 0 條 TC）、11/13 TC 有 AC（TC-10 §7 隱藏點／TC-13 §9 R5 決策點 非 AC）。矩陣已存 output/doc_checklist_cycle_view/SKT_296_AC_TC_MATRIX_20261215.md（13 TC/15 AC 逐列，0 偽對應；①滿足 ②14/15 ③11/13）。待 planner 決：(a) 增 TC-SKT-14 覆蓋 AC-14 或 (b) 書面例外（AC-14 人工 UI）；TC-10/13 口徑（非 AC 是否算孤兒）亦需定。決後我補矩陣重交 qc。T-287（Build 側）13:37 同根因 return，請同一次決同步。｜2026-12-15 16:45 planner 裁定 R7–R9：AC-14 書面例外（不設 TC-SKT-14）、TC-10/13 非 AC；T-296 改交 P-TCSIM-4 接手重產（與 SKT-EXT-12 同交付）；按裁定加註後重交 qc。",
+   "note": "出處：ch13、§8｜SWARM:claim eta=2 sug=先按 requirements §8/§8.1 列 13 條 TC 的 AC 映射（TC-10 §7 隱藏點／TC-13 §9 R5 均非 AC）與 15 條 AC 的 TC 對應，逐格成矩陣；最易錯是硬塞 AC-14／TC-10／TC-1｜[Return#1] ②③ acceptance 條在源層不成立：14/15 AC 有 TC（AC-14 UI 七欄四按鈕 0 條 TC）、11/13 TC 有 AC（TC-10 §7 隱藏點／TC-13 §9 R5 決策點 非 AC）。矩陣已存 output/doc_checklist_cycle_view/SKT_296_AC_TC_MATRIX_20261215.md（13 TC/15 AC 逐列，0 偽對應；①滿足 ②14/15 ③11/13）。待 planner 決：(a) 增 TC-SKT-14 覆蓋 AC-14 或 (b) 書面例外（AC-14 人工 UI）；TC-10/13 口徑（非 AC 是否算孤兒）亦需定。決後我補矩陣重交 qc。T-287（Build 側）13:37 同根因 return，請同一次決同步。｜2026-12-15 16:45 planner 裁定 R7–R9：AC-14 書面例外（不設 TC-SKT-14）、TC-10/13 非 AC；T-296 改交 P-TCSIM-4 接手重產（與 SKT-EXT-12 同交付）；按裁定加註後重交 qc。｜SWARM:claim eta=2 sug=按 R7–R9 補矩陣：AC-14 寫書面例外（人工 UI，不設 TC-SKT-14）、TC-10/TC-13 標非 AC（隱藏點／決策點），先核 R7–R9 裁定文件＋既有 SKT_296 矩陣，改後重交 qc｜SWARM:qc by=P-UXPROBE at=2026-12-15T16:56:21+08:00",
    "acceptance": "AC×TC 矩陣逐格有對應或明寫 gap；15 AC 每條 ≥1 TC；13 TC 每條有對應 AC",
    "agent": "P-TCSIM-4",
-   "status": "Return",
-   "has_evidence": false
+   "status": "Doing",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-303",
