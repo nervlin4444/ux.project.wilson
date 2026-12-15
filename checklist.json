@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-15T10:43:51+08:00",
+ "generated_at": "2026-12-15T10:44:39+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 303,
  "agents": [
@@ -3590,7 +3590,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "抽／併／標／補／定口徑五步；每步留 evidence 可反查",
-   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）｜SWARM:claim eta=2 sug=先核 058 Check 落實素材清單與 2026-12-13 凍結的 A/B/C 分層口徑，再落 059 Generate；最易錯係把 projector 空 source_path 當缺源、實際應以票內 description 文本為準｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:34:22+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T10:41:45+08:00",
+   "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：復用性四選一，唔准寫「待定」；不可用的要寫原因（缺本體／接口不同／已作廢）｜SWARM:claim eta=2 sug=先核 058 Check 落實素材清單與 2026-12-13 凍結的 A/B/C 分層口徑，再落 059 Generate；最易錯係把 projector 空 source_path 當缺源、實際應以票內 description 文本為準｜SWARM:qc by=P-UXPROBE at=2026-12-15T10:34:22+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T10:41:45+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-15T10:43:52+08:00",
    "acceptance": "按 schema 逐素材落一行；同票多別名合併去重；標狀態（done／open／return）；判復用性（可直接用／需改造／僅參照／不可用）；抽參數級驗收點（原骨架動作）",
    "agent": "P-TCSIM-2",
    "status": "Doing",
