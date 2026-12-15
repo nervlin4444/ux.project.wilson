@@ -30,11 +30,11 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-15 09:05 HKT</p>
+  <p class="meta">Generated 2026-12-15 09:17 HKT</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-15T09:05:11+08:00　任務 258｜Doing 9｜Todo 53｜Done 184｜Return 12｜完成率 71.3%</blockquote>
+<blockquote>更新：2026-12-15T09:17:41+08:00　任務 275｜Doing 9｜Todo 70｜Done 184｜Return 12｜完成率 66.9%</blockquote>
 <h3>各 agent 現況</h3>
 <table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
 <tr><td>P-TCSIM-1</td><td>Build</td><td>T-20261214-267 AB-20261211-056 BQ9 範圍查證（5 源＋projector 工單＋prob（Build 2.0）</td><td>T-20261215-282 SKT-BLD-01 樣本數據清單（10 樣本：I/S/A/U、未收貨、有貨架、整店、SOH（Build 1.0）<br>T-20261215-283 SKT-BLD-02 基準值域表（item_type I/S/A/U；stock_type （Build 2.0）</td><td>58</td><td>10</td><td>AB-20261211-052 BQ9 範圍查證（5</td><td>2026-12-15 02:11</td></tr>
@@ -108,6 +108,23 @@ color:var(--muted);font-size:12px}
 <tr><td>T-20261215-316</td><td>SKT-VAL-14 三態放行判定（M-E1：可轉 Transform／有條件／不可）</td><td>Validate 14.0</td><td>P-TCSIM-2</td><td>High</td></tr>
 <tr><td>T-20261215-317</td><td>SKT-VAL-15 freeze record（M-E2：state/swarm/freeze/&lt;id&gt;.json）</td><td>Validate 15.0</td><td>P-TCSIM-2</td><td>Normal</td></tr>
 <tr><td>T-20261215-318</td><td>SKT-VAL-16 回寫與交下一閘（V-E3：note＋下一閘入口條件）</td><td>Validate 16.0</td><td>P-TCSIM-2</td><td>High</td></tr>
+<tr><td>T-20261215-319</td><td>SKT-TRF-01 下游用途與工單定義（projector doc_db_ticket_upsert：REC 1 張＋TC 1 張、必填欄位表）</td><td>Transform 1.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-320</td><td>SKT-TRF-02 格式釘死（模板兩份＋sha256＋佔位符白名單）</td><td>Transform 2.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-321</td><td>SKT-TRF-03 欄位映射表（metadata→REC R-n→TC 用例）</td><td>Transform 3.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-322</td><td>SKT-TRF-04 轉換規則（決定性／fail-closed／輸出位置）</td><td>Transform 4.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-323</td><td>SKT-TRF-05 輸入齊（metadata＋freeze＋manifest 存在＋sha 對）</td><td>Transform 5.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-324</td><td>SKT-TRF-06 模板齊與佔位符對應（每佔位符有來源，無未覆蓋／未使用）</td><td>Transform 6.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-325</td><td>SKT-TRF-07 工單身分合法（ticket_type rec/tc；白名單值；ticket_code 唔撞號）</td><td>Transform 7.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-326</td><td>SKT-TRF-08 覆蓋（15 AC→13 TC→REC 逐條有去處，0 漏）</td><td>Transform 8.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-327</td><td>SKT-TRF-09 防任意書寫（模板外 0 段落；script-only；手改即 fail）</td><td>Transform 9.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-328</td><td>SKT-TRF-10 產 REC 工單（script 執行，模板 projector_REC）</td><td>Transform 10.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-329</td><td>SKT-TRF-11 產 TC 工單（script 執行，模板 projector_TC）</td><td>Transform 11.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-330</td><td>SKT-TRF-12 產 workorder_manifest.json（2 票、12 欄齊、枚舉合法）</td><td>Transform 12.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-331</td><td>SKT-TRF-13 輸出 sha＋模板 diff 自檢（0 殘留佔位符）</td><td>Transform 13.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-332</td><td>SKT-TRF-14 格式驗收（逐節對模板）</td><td>Transform 14.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-333</td><td>SKT-TRF-15 內容驗收（抽 3 條 TC 反查 metadata／sample；0 虛構）</td><td>Transform 15.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-334</td><td>SKT-TRF-16 projector 接收乾跑（payload 對白名單；唔寫 DB）</td><td>Transform 16.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
+<tr><td>T-20261215-335</td><td>SKT-TRF-17 放行／return＋回寫 note（路徑＋sha8）</td><td>Transform 17.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
 </tbody></table>
 <h3>退回（需處理）</h3>
 <table><thead><tr><th>id</th><th>內容</th><th>agent</th><th>原因</th></tr></thead><tbody>
