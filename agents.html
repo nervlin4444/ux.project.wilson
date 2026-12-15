@@ -30,145 +30,66 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-15 11:08 HKT</p>
+  <p class="meta">Generated 2026-12-15 11:19 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新：2026-12-15T11:08:50+08:00　任務 303｜Doing 13｜Todo 96｜Done 184｜Return 10｜完成率 60.7%</blockquote>
-<h3>各 agent 現況</h3>
-<table><thead><tr><th>agent</th><th>當前閘（九閘）</th><th>現在做（Doing）</th><th>下一件（Todo）</th><th>Done</th><th>Return</th><th>最近完成</th><th>完成日期</th></tr></thead><tbody>
-<tr><td>P-TCSIM-1</td><td>Build</td><td>AB-20261211-040 門店取貨通知 Received eShop／Welab Shop Pickup：驗收 Bui（Build 1.40）<br>AB-20261211-056 庫存搶貨成交 Buffer Order Commit：驗收 Build 出口質量閘（BQ1–（Build 1.56）</td><td>T-20261215-282 SKT-BLD-01 樣本數據清單（10 樣本：I/S/A/U、未收貨、有貨架、整店、SOH（Build 1.0）<br>T-20261215-283 SKT-BLD-02 基準值域表（item_type I/S/A/U；stock_type （Build 2.0）</td><td>58</td><td>8</td><td>AB-20261211-052 BQ9 範圍查證（5</td><td>2026-12-15 02:11</td></tr>
-<tr><td>P-TCSIM-2</td><td>Extract、Validate</td><td>AB-20261212-032 送貨單過帳 Post Delivery：驗收素材包（後續可消費）（Extract 1.32）<br>AB-20261212-048 庫存搶貨預留 Buffer Order Reserve Qty：驗收素材包（後續可消費）（Extract 1.48）</td><td>AB-20261212-034 門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：盤點 p（Extract 1.34）<br>AB-20261212-035 門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：抽取格式（Extract 1.35）</td><td>55</td><td>2</td><td>055-V-C1 結構驗證（表欄存在／型別／PK 對</td><td>2026-12-15 02:11</td></tr>
-<tr><td>P-HEAD-1</td><td>待：Transform、Stage +1</td><td>—</td><td>T-20261215-319 SKT-TRF-01 下游用途與工單定義（projector doc_db_ticket_u（Transform 1.0）<br>T-20261215-320 SKT-TRF-02 格式釘死（模板兩份＋sha256＋佔位符白名單）（Transform 2.0）</td><td>0</td><td>0</td><td>—</td><td>—</td></tr>
-<tr><td>planner</td><td>待：Cycle</td><td>—</td><td>T-20261215-271 SKT-CYC-01 界定本輪範圍（A1–A7 七支、SOH/DOA 雙倉、I/S/A/U （Cycle 1.0）<br>T-20261215-272 SKT-CYC-02 靈魂三問（為何做／如何防錯／幾時唔用）（Cycle 2.0）</td><td>71</td><td>0</td><td>SIP API Wilson outbound：抽取</td><td>2026-12-12 21:40</td></tr>
+<blockquote>更新 2026-12-15 11:19｜任務 818｜Done 553｜未完成 265（Todo 241／Doing 13／Return 11）</blockquote>
+<h3>① 九閘 × 狀態</h3>
+<table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>Cycle</td><td>11</td><td>0</td><td>361</td><td>0</td><td>11</td></tr>
+<tr><td>Build</td><td>155</td><td>3</td><td>125</td><td>9</td><td>167</td></tr>
+<tr><td>Extract</td><td>14</td><td>9</td><td>50</td><td>2</td><td>25</td></tr>
+<tr><td>Validate</td><td>16</td><td>1</td><td>12</td><td>0</td><td>17</td></tr>
+<tr><td>Transform</td><td>17</td><td>0</td><td>1</td><td>0</td><td>17</td></tr>
+<tr><td>Stage</td><td>15</td><td>0</td><td>1</td><td>0</td><td>15</td></tr>
+<tr><td>Audit</td><td>13</td><td>0</td><td>1</td><td>0</td><td>13</td></tr>
+<tr><td>Publish</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Archive</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>合計</td><td>241</td><td>13</td><td>553</td><td>11</td><td>265</td></tr>
 </tbody></table>
-<h3>進行中明細</h3>
-<table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>開工時間</th><th>優先</th></tr></thead><tbody>
-<tr><td>AB-20261211-040</td><td>門店取貨通知 Received eShop／Welab Shop Pickup：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>Build 1.40</td><td>2026-12-15T10:27</td><td>Normal</td></tr>
-<tr><td>AB-20261211-056</td><td>庫存搶貨成交 Buffer Order Commit：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>Build 1.56</td><td>2026-12-15T10:32</td><td>High</td></tr>
-<tr><td>AB-20261212-032</td><td>送貨單過帳 Post Delivery：驗收素材包（後續可消費）</td><td>Extract 1.32</td><td>2026-12-15T02:18</td><td>Normal</td></tr>
-<tr><td>AB-20261212-048</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收素材包（後續可消費）</td><td>Extract 1.48</td><td>2026-12-15T02:23</td><td>Normal</td></tr>
-<tr><td>AB-20261212-050</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：盤點 projector 素材（三域逐格）</td><td>Extract 1.50</td><td>2026-12-15T02:29</td><td>Normal</td></tr>
-<tr><td>AB-20261212-051</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.51</td><td>2026-12-15T03:07</td><td>Normal</td></tr>
-<tr><td>AB-20261212-052</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收素材包（後續可消費）</td><td>Extract 1.52</td><td>2026-12-15T03:37</td><td>Normal</td></tr>
-<tr><td>AB-20261212-058</td><td>庫存搶貨取消 Buffer Order Cancel：盤點 projector 素材（三域逐格）</td><td>Extract 1.58</td><td>2026-12-15T03:44</td><td>Normal</td></tr>
-<tr><td>AB-20261212-059</td><td>庫存搶貨取消 Buffer Order Cancel：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.59</td><td>2026-12-15T10:26</td><td>Normal</td></tr>
-<tr><td>AB-20261212-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收素材包（後續可消費）</td><td>Extract 1.60</td><td>2026-12-15T10:43</td><td>Normal</td></tr>
-<tr><td>T-20261214-246</td><td>056-S2 GAP-53-LANDING 真表名釘死（TKSIM 實查＋需求解讀；P-UXPROBE 該件 recuse，P-HEAD-1 代裁）</td><td>Extract 3.0</td><td>2026-12-14T19:58</td><td>High</td></tr>
-<tr><td>T-20261214-254</td><td>055-V-C2 填充率逐欄（null% 對門檻）</td><td>Validate 5.0</td><td>2026-12-15T01:43</td><td>High</td></tr>
-<tr><td>T-20261214-267</td><td>AB-20261211-056 BQ9 範圍查證（5 源＋projector 工單＋prober 三庫；範圍定咗才寫判據）</td><td>Build 2.0</td><td>2026-12-15T01:21</td><td>High</td></tr>
+<h3>② 角色／agent × 狀態</h3>
+<table><thead><tr><th>角色／agent</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
+<tr><td>planner</td><td>12</td><td>0</td><td>78</td><td>0</td><td>12</td></tr>
+<tr><td>checker</td><td>0</td><td>0</td><td>5</td><td>0</td><td>0</td></tr>
+<tr><td>generator</td><td>0</td><td>0</td><td>12</td><td>0</td><td>0</td></tr>
+<tr><td>evaluator</td><td>144</td><td>0</td><td>290</td><td>1</td><td>145</td></tr>
+<tr><td>auditor</td><td>0</td><td>0</td><td>3</td><td>0</td><td>0</td></tr>
+<tr><td>P-TCSIM-2</td><td>47</td><td>10</td><td>55</td><td>2</td><td>59</td></tr>
+<tr><td>P-HEAD-1</td><td>28</td><td>0</td><td>0</td><td>0</td><td>28</td></tr>
+<tr><td>P-TCSIM-1</td><td>10</td><td>3</td><td>58</td><td>8</td><td>21</td></tr>
+<tr><td>C-團隊主管</td><td>0</td><td>0</td><td>52</td><td>0</td><td>0</td></tr>
+<tr><td>合計</td><td>241</td><td>13</td><td>553</td><td>11</td><td>265</td></tr>
 </tbody></table>
-<h3>Todo 排隊</h3>
-<table><thead><tr><th>id</th><th>內容</th><th>位置</th><th>agent</th><th>優先</th></tr></thead><tbody>
-<tr><td>AB-20261212-034</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：盤點 projector 素材（三域逐格）</td><td>Extract 1.34</td><td>P-TCSIM-2</td><td>High</td></tr>
-<tr><td>AB-20261212-035</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：抽取格式化（一素材一行／去重／標復用）</td><td>Extract 1.35</td><td>P-TCSIM-2</td><td>High</td></tr>
-<tr><td>AB-20261212-036</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：驗收素材包（後續可消費）</td><td>Extract 1.36</td><td>P-TCSIM-2</td><td>High</td></tr>
-<tr><td>T-20261215-271</td><td>SKT-CYC-01 界定本輪範圍（A1–A7 七支、SOH/DOA 雙倉、I/S/A/U 四類、Q1–Q6 裁決）</td><td>Cycle 1.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-272</td><td>SKT-CYC-02 靈魂三問（為何做／如何防錯／幾時唔用）</td><td>Cycle 2.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-273</td><td>SKT-CYC-03 真源清單與版本（docx v1.0＋需求第二版＋clarification closure）</td><td>Cycle 3.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-274</td><td>SKT-CYC-04 非目標與邊界（Non-goals：trueplay 並發不包；A7 stock_type 可選；-997 只 Refresh；-996 只 Create）</td><td>Cycle 4.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-275</td><td>SKT-CYC-05 核實真源可讀（第 6/7/10/11/12/13 章逐章有內容）</td><td>Cycle 5.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-276</td><td>SKT-CYC-06 核實裁決已收斂（R1–R6 六題全結案、殘留 4 條非阻斷）</td><td>Cycle 6.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-277</td><td>SKT-CYC-07 核實上一輪與 pipeline 版本（stocktake v1.0.0 → 升 v2.0.0；無未結 row）</td><td>Cycle 7.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-278</td><td>SKT-CYC-08 建本輪帳（checklist state＋cycle note＋本輪工序骨架 48 條）</td><td>Cycle 8.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-279</td><td>SKT-CYC-09 更新 config/gates/stocktake.json 至 v2.0.0（記 change note）</td><td>Cycle 9.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-280</td><td>SKT-CYC-10 開輪放行判定（三問全答＋真源可驗 → ADVANCE；否則 return）</td><td>Cycle 10.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-281</td><td>SKT-CYC-11 帳實核對（cycle note 路徑＋sha8；state 條數與實際一致）</td><td>Cycle 11.0</td><td>planner</td><td>Top</td></tr>
-<tr><td>T-20261215-282</td><td>SKT-BLD-01 樣本數據清單（10 樣本：I/S/A/U、未收貨、有貨架、整店、SOH/DOA、可售出、單價&gt;HK$500）</td><td>Build 1.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-283</td><td>SKT-BLD-02 基準值域表（item_type I/S/A/U；stock_type SOH/DOA；key_type×key_scan；not_counted_reason 四值）</td><td>Build 2.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-284</td><td>SKT-BLD-03 參考數據 schema（sample_manifest：sample_id／fields／expected／ac／reproduce）</td><td>Build 3.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-285</td><td>SKT-BLD-04 核實每樣本有造法（UAT 可造／腳本可造），無造法即 gap</td><td>Build 4.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-286</td><td>SKT-BLD-05 核實環境前置（UAT 可改庫存、跨日時鐘、兩 device session、VPN）</td><td>Build 5.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-287</td><td>SKT-BLD-06 核實 13 條 TC-SKT × 15 條 AC × 10 樣本互相對得上（無孤兒）</td><td>Build 6.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-288</td><td>SKT-BLD-07 產 sample_manifest.json（含 10 樣本）＋seed/fixture 腳本（含 reproduce）</td><td>Build 7.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-289</td><td>SKT-BLD-08 產契約斷言素材（A6 請求最小欄位／回應 13 欄；A7 三路徑）</td><td>Build 8.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-290</td><td>SKT-BLD-09 抽 3 樣本反查 manifest×實檔（MATCH 表）</td><td>Build 9.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-291</td><td>SKT-BLD-10 Build 放行/return（缺料具名：樣本／環境／腳本）</td><td>Build 10.0</td><td>P-TCSIM-1</td><td>Top</td></tr>
-<tr><td>T-20261215-292</td><td>SKT-EXT-01 編排 Extract（邊界詞表＋分層規則 A/B/C/D＋統一 schema）</td><td>Extract 1.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-293</td><td>SKT-EXT-02 來源清單與章節範圍（docx ch6/7/10/11/12/13＋客戶郵件＋手冊＋R1–R6）</td><td>Extract 2.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-294</td><td>SKT-EXT-03 輸出四件骨架（素材清單／接口身份卡／可復用判定／Backlog）</td><td>Extract 3.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-295</td><td>SKT-EXT-04 盤點 A1–A7 契約（請求必填／回應欄／呼叫時機）</td><td>Extract 4.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-296</td><td>SKT-EXT-05 盤點 15 AC → 13 TC-SKT 覆蓋矩陣</td><td>Extract 5.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-297</td><td>SKT-EXT-06 盤點四類判定與錯誤碼（I/S/A/U；-999/-998/-997/-996＋400/404/409/500）</td><td>Extract 6.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-298</td><td>SKT-EXT-07 素材逐行落表（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口）</td><td>Extract 7.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-299</td><td>SKT-EXT-08 抽參數級驗收點（AC→TC→payload／assert）</td><td>Extract 8.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-300</td><td>SKT-EXT-09 產接口身份卡 A1–A7（request／response／對應畫面）</td><td>Extract 9.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-301</td><td>SKT-EXT-10 四件齊＋欄位無空＋抽驗 3 行可反查</td><td>Extract 10.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-302</td><td>SKT-EXT-11 缺口具名＋判定下一閘可消費（Validate 可直接讀）</td><td>Extract 11.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-303</td><td>SKT-VAL-01 靈魂三問（為何 validate／如何防錯／幾時唔用）＋下游用途畫布（V-P1）</td><td>Validate 1.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-304</td><td>SKT-VAL-02 垃圾門檻（逐素材：acceptance 可機檢／欄位無空／枚舉有定義／0 條「待定」）</td><td>Validate 2.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-305</td><td>SKT-VAL-03 窗口與基線（as_of 2026-12-15／tz +08:00／baseline 條數）</td><td>Validate 3.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-306</td><td>SKT-VAL-04 素材清單與範圍（M-P1：邊幾件、邊個產生、run_tag）</td><td>Validate 4.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-307</td><td>SKT-VAL-05 manifest × 實檔（M-C1）</td><td>Validate 5.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-308</td><td>SKT-VAL-06 可重現＋純淨（M-C2）</td><td>Validate 6.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-309</td><td>SKT-VAL-07 無漂移（M-C3）</td><td>Validate 7.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-310</td><td>SKT-VAL-08 三件事實／跨表一致（M-C4：TC↔AC↔樣本↔契約）</td><td>Validate 8.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-311</td><td>SKT-VAL-09 值域與枚舉（V-C3：item_type／stock_type／not_counted_reason／error codes）</td><td>Validate 9.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-312</td><td>SKT-VAL-10 時間邊界（-997 只 Refresh、-996 只 Create、並發同 count_seq_no 判據）</td><td>Validate 10.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-313</td><td>SKT-VAL-11 產 metadata（M-G1：config/metadata/stocktake/…json 依 _schema）</td><td>Validate 11.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-314</td><td>SKT-VAL-12 版本與 superseded（M-G2）</td><td>Validate 12.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-315</td><td>SKT-VAL-13 更新索引（M-G3：config/metadata/index.json 加一行）</td><td>Validate 13.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-316</td><td>SKT-VAL-14 三態放行判定（M-E1：可轉 Transform／有條件／不可）</td><td>Validate 14.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-317</td><td>SKT-VAL-15 freeze record（M-E2：state/swarm/freeze/&lt;id&gt;.json）</td><td>Validate 15.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-318</td><td>SKT-VAL-16 回寫與交下一閘（V-E3：note＋下一閘入口條件）</td><td>Validate 16.0</td><td>P-TCSIM-2</td><td>Top</td></tr>
-<tr><td>T-20261215-319</td><td>SKT-TRF-01 下游用途與工單定義（projector doc_db_ticket_upsert：REC 1 張＋TC 1 張、必填欄位表）</td><td>Transform 1.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-320</td><td>SKT-TRF-02 格式釘死（模板兩份＋sha256＋佔位符白名單）</td><td>Transform 2.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-321</td><td>SKT-TRF-03 欄位映射表（metadata→REC R-n→TC 用例）</td><td>Transform 3.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-322</td><td>SKT-TRF-04 轉換規則（決定性／fail-closed／輸出位置）</td><td>Transform 4.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-323</td><td>SKT-TRF-05 輸入齊（metadata＋freeze＋manifest 存在＋sha 對）</td><td>Transform 5.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-324</td><td>SKT-TRF-06 模板齊與佔位符對應（每佔位符有來源，無未覆蓋／未使用）</td><td>Transform 6.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-325</td><td>SKT-TRF-07 工單身分合法（ticket_type rec/tc；白名單值；ticket_code 唔撞號）</td><td>Transform 7.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-326</td><td>SKT-TRF-08 覆蓋（15 AC→13 TC→REC 逐條有去處，0 漏）</td><td>Transform 8.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-327</td><td>SKT-TRF-09 防任意書寫（模板外 0 段落；script-only；手改即 fail）</td><td>Transform 9.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-328</td><td>SKT-TRF-10 產 REC 工單（script 執行，模板 projector_REC）</td><td>Transform 10.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-329</td><td>SKT-TRF-11 產 TC 工單（script 執行，模板 projector_TC）</td><td>Transform 11.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-330</td><td>SKT-TRF-12 產 workorder_manifest.json（2 票、12 欄齊、枚舉合法）</td><td>Transform 12.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-331</td><td>SKT-TRF-13 輸出 sha＋模板 diff 自檢（0 殘留佔位符）</td><td>Transform 13.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-332</td><td>SKT-TRF-14 格式驗收（逐節對模板）</td><td>Transform 14.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-333</td><td>SKT-TRF-15 內容驗收（抽 3 條 TC 反查 metadata／sample；0 虛構）</td><td>Transform 15.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-334</td><td>SKT-TRF-16 projector 接收乾跑（payload 對白名單；唔寫 DB）</td><td>Transform 16.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-335</td><td>SKT-TRF-17 放行／return＋回寫 note（路徑＋sha8）</td><td>Transform 17.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-336</td><td>SKT-STG-01 素材清單與真打範圍（A1–A7／13 TC-SKT／10 樣本）</td><td>Stage 1.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-337</td><td>SKT-STG-02 確認 testkit 既有先行成果（stocktake DDL 6 檔＋既有 trueplay code；逐檔 sha，沿用唔重造）</td><td>Stage 2.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-338</td><td>SKT-STG-03 代碼修改計劃（TKSIM 獨立改：改動清單／不動清單／滾回方式）</td><td>Stage 3.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-339</td><td>SKT-STG-04 真打腳本計劃（python drive：request 構造／assert／log 格式）</td><td>Stage 4.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-340</td><td>SKT-STG-05 核實既有代碼（讀 6 張 DDL＋相關 script，diff 後才改）</td><td>Stage 5.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-341</td><td>SKT-STG-06 覆蓋矩陣（13 TC → drive case → assert；A6 13 欄／A7 optional／-997／-996）</td><td>Stage 6.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-342</td><td>SKT-STG-07 環境＋fixture（UAT 可改庫存、跨日時鐘、兩 device session、VPN；seed）</td><td>Stage 7.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-343</td><td>SKT-STG-08 基線跑（改代碼前：逐 case expected／actual／pass／fail）</td><td>Stage 8.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-344</td><td>SKT-STG-09 執行代碼修改（TKSIM 獨立完成；自身測試 rc0）</td><td>Stage 9.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-345</td><td>SKT-STG-10 跑 python drive 真打（全部 case；逐 case log）</td><td>Stage 10.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-346</td><td>SKT-STG-11 自測報告（總數／通過／失敗；『真打成功』只認 script PASS）</td><td>Stage 11.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-347</td><td>SKT-STG-12 交 Audit 互相確認（交付包：log＋sha8＋逐 TC case 表）</td><td>Stage 12.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-348</td><td>SKT-STG-13 真打結果判定（逐 TC pass/fail；fail 寫缺什麼、誰補、何時補）</td><td>Stage 13.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-349</td><td>SKT-STG-14 與 Audit 互相確認（log sha8 = report 引用 sha；唔一致＝fail）</td><td>Stage 14.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-350</td><td>SKT-STG-15 回寫 note＋return／放行（fail 走 Loop）</td><td>Stage 15.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-351</td><td>SKT-AUD-01 接收素材（Validate metadata／freeze＋Stage 真打 log＋sha8）</td><td>Audit 1.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-352</td><td>SKT-AUD-02 固定模板確認（assets/trueplay_report.template.md：6 節＋互相確認；98% 一致只填 {}）</td><td>Audit 2.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-353</td><td>SKT-AUD-03 報表範圍與檔名（state/swarm/trueplay/&lt;API-ID&gt;__&lt;gate&gt;.md，每 API／每閘一份）</td><td>Audit 3.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-354</td><td>SKT-AUD-04 素材真值（逐節有來源 sha；0 無出處數字）</td><td>Audit 4.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-355</td><td>SKT-AUD-05 checking＝testkit 現在完成效果（13 TC 逐條對真打結果）</td><td>Audit 5.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-356</td><td>SKT-AUD-06 L1–L4 逐級判定（BQ9 §四；✗ 要寫缺什麼、誰補、何時補）</td><td>Audit 6.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-357</td><td>SKT-AUD-07 缺口與補數據（seed 腳本／ticket／下次重跑時間）</td><td>Audit 7.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-358</td><td>SKT-AUD-08 script 渲染報表（render_trueplay_report.py；模板 diff MATCH；0 殘留 {}）</td><td>Audit 8.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-359</td><td>SKT-AUD-09 檢查摘要表（case｜expected｜actual｜verdict｜sha8）</td><td>Audit 9.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-360</td><td>SKT-AUD-10 簽署欄（團隊主任-1／TKSIM／TCSIM）</td><td>Audit 10.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-361</td><td>SKT-AUD-11 總判定＋對稱確認（同 Stage 判定一致；唔一致開 Loop）</td><td>Audit 11.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-362</td><td>SKT-AUD-12 FAIL → 退回 planner 開 Loop（寫清要新增嘅 checklist 工序）</td><td>Audit 12.0</td><td>P-HEAD-1</td><td>Top</td></tr>
-<tr><td>T-20261215-363</td><td>SKT-AUD-13 回寫 note（報表路徑＋sha8）＋ PASS 放行</td><td>Audit 13.0</td><td>P-HEAD-1</td><td>Top</td></tr>
+<h3>③ 進行中（Doing）</h3>
+<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
+<tr><td>Build 2.0</td><td>P-TCSIM-1</td><td>AB-20261211-056 BQ9 範圍查證（5 源＋projector 工</td><td>2026-12-15 01:21</td></tr>
+<tr><td>Build 1.40</td><td>P-TCSIM-1</td><td>門店取貨通知 Received eShop／Welab Shop Pickup：</td><td>2026-12-15 10:27</td></tr>
+<tr><td>Build 1.56</td><td>P-TCSIM-1</td><td>庫存搶貨成交 Buffer Order Commit：驗收 Build 出口質量</td><td>2026-12-15 10:32</td></tr>
+<tr><td>Extract 3.0</td><td>P-TCSIM-2</td><td>056-S2 GAP-53-LANDING 真表名釘死（TKSIM 實查＋需求解</td><td>2026-12-14 19:58</td></tr>
+<tr><td>Extract 1.32</td><td>P-TCSIM-2</td><td>送貨單過帳 Post Delivery：驗收素材包（後續可消費）</td><td>2026-12-15 02:18</td></tr>
+<tr><td>Extract 1.48</td><td>P-TCSIM-2</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收素材包（後續</td><td>2026-12-15 02:23</td></tr>
+<tr><td>Extract 1.50</td><td>P-TCSIM-2</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：盤點 proje</td><td>2026-12-15 02:29</td></tr>
+<tr><td>Extract 1.51</td><td>P-TCSIM-2</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：抽取格式化（一素</td><td>2026-12-15 03:07</td></tr>
+<tr><td>Extract 1.52</td><td>P-TCSIM-2</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收素材包（後續</td><td>2026-12-15 03:37</td></tr>
+<tr><td>Extract 1.58</td><td>P-TCSIM-2</td><td>庫存搶貨取消 Buffer Order Cancel：盤點 projector</td><td>2026-12-15 03:44</td></tr>
+<tr><td>Extract 1.59</td><td>P-TCSIM-2</td><td>庫存搶貨取消 Buffer Order Cancel：抽取格式化（一素材一行／去</td><td>2026-12-15 10:26</td></tr>
+<tr><td>Extract 1.60</td><td>P-TCSIM-2</td><td>庫存搶貨取消 Buffer Order Cancel：驗收素材包（後續可消費）</td><td>2026-12-15 10:43</td></tr>
+<tr><td>Validate 5.0</td><td>P-TCSIM-2</td><td>055-V-C2 填充率逐欄（null% 對門檻）</td><td>2026-12-15 01:43</td></tr>
 </tbody></table>
-<h3>退回（需處理）</h3>
-<table><thead><tr><th>id</th><th>內容</th><th>agent</th><th>原因</th></tr></thead><tbody>
-<tr><td>AB-20261211-020</td><td>訂金／eShop 單狀態更新 Update Status：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 payload 7 欄)／W1 BPD／C1</td></tr>
-<tr><td>AB-20261211-024</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B25)／W1 BPD／C1 源碼｜質量閘：</td></tr>
-<tr><td>AB-20261211-028</td><td>送貨單確認 Confirm Delivery：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2</td></tr>
-<tr><td>AB-20261211-032</td><td>送貨單過帳 Post Delivery：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C1 源碼｜質量閘：BQ1 六源／BQ2</td></tr>
-<tr><td>AB-20261211-044</td><td>庫存搶貨查詢 Buffer Order Enquiry：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-01＋gid=18375 A6／W2／C</td></tr>
-<tr><td>AB-20261211-048</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-02／W2／C1 源碼｜質量閘：BQ1</td></tr>
-<tr><td>AB-20261211-052</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-03(A1／A3 已裁定)／W2／C1</td></tr>
-<tr><td>AB-20261211-060</td><td>庫存搶貨取消 Buffer Order Cancel：驗收 Build 出口質量閘（BQ1–BQ8）</td><td>P-TCSIM-1</td><td>SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1 源碼｜質量閘：BQ1 六源／BQ2 反</td></tr>
-<tr><td>AB-20261212-029</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞／分層規則／schema）</td><td>P-TCSIM-2</td><td>projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHI</td></tr>
-<tr><td>AB-20261212-033</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order Enquiry：編排 Extract（邊界詞／分層規則／schema）</td><td>P-TCSIM-2</td><td>projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHI</td></tr>
+<h3>④ 退回（需處理）</h3>
+<table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>退回時間</th><th>原因</th></tr></thead><tbody>
+<tr><td>Build 1.20</td><td>P-TCSIM-1</td><td>訂金／eShop 單狀態更新 Update Status：驗收 Bu</td><td>2026-12-13 23:27</td><td>SP CSV／Jira WIL-142／W2 doc 1694(狀態回寫 pay</td></tr>
+<tr><td>Build 1.24</td><td>P-TCSIM-1</td><td>訂金退款與作廢 Refund／Void Deposit Fix Up</td><td>2026-12-14 00:19</td><td>SP CSV／Jira WIL-142／W2 doc 1694(信用單歸屬 B2</td></tr>
+<tr><td>Build 1.28</td><td>P-TCSIM-1</td><td>送貨單確認 Confirm Delivery：驗收 Build 出口</td><td>2026-12-14 02:19</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
+<tr><td>Build 1.32</td><td>P-TCSIM-1</td><td>送貨單過帳 Post Delivery：驗收 Build 出口質量閘</td><td>2026-12-14 06:29</td><td>SP CSV／Jira WIL-142／W2 doc 1600／W1 BPD／C</td></tr>
+<tr><td>Build 1.44</td><td>P-TCSIM-1</td><td>庫存搶貨查詢 Buffer Order Enquiry：驗收 Bui</td><td>2026-12-14 11:17</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.48</td><td>P-TCSIM-1</td><td>庫存搶貨預留 Buffer Order Reserve Qty：驗收</td><td>2026-12-14 14:26</td><td>SP CSV／Jira WIL-166／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.52</td><td>P-TCSIM-1</td><td>庫存搶貨釋放 Buffer Order Reverse Qty：驗收</td><td>2026-12-14 15:21</td><td>SP CSV／Jira WIL-167／Vikunja gid=18374 F-</td></tr>
+<tr><td>Build 1.60</td><td>P-TCSIM-1</td><td>庫存搶貨取消 Buffer Order Cancel：驗收 Buil</td><td>2026-12-14 17:40</td><td>SP CSV／Jira WIL-168／Vikunja 裁定冊 A8／W2／C1</td></tr>
+<tr><td>Extract 1.29</td><td>P-TCSIM-2</td><td>送貨單過帳 Post Delivery：編排 Extract（邊界詞</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
+<tr><td>Extract 1.33</td><td>P-TCSIM-2</td><td>門店訂單查詢 B2B／eShop／Welab Shop Order</td><td>2026-12-13 21:17</td><td>projector: ticket／comment／ticket_alias／r</td></tr>
+<tr><td>Build 1.4</td><td>evaluator</td><td>判定 Build 出口：材料齊定缺</td><td>2026-12-11 19:41</td><td>[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（u</td></tr>
 </tbody></table>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
