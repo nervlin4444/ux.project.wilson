@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-15T11:21:40+08:00",
+ "generated_at": "2026-12-15T11:22:14+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 312,
  "agents": [
@@ -490,7 +490,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "缺環境即寫 blocking gap，唔准當完成｜2026-12-15 11:0x 環境條件確認（見 docs/STOCKTAKE_STAGE_ENV_CONFIRMATION_20261215.md）：①testkit mock 可起（pos_sim_stocktake_http.py sha256 edd52145…，A1–A7 七路由全命中；限 127.0.0.1；要用 bundled Python；SAP-D12-300 現時 0 張 trx_stocktake*，須先 --ddl 建 9 張表）；②UAT 8100 直連 ENV_BLOCKED：四台僅 172.17.54.103:8100 TCP 通但係 .NET Remoting（非 HTTP JSON），.102/.134/.168 8100 拒絕；規格書 10.35.21.36:1000 全 404、:8100 502；待 Wilson 確認 UAT host/port/base path 同部署。",
+   "note": "缺環境即寫 blocking gap，唔准當完成｜2026-12-15 11:0x 環境條件確認（見 docs/STOCKTAKE_STAGE_ENV_CONFIRMATION_20261215.md）：①testkit mock 可起（pos_sim_stocktake_http.py sha256 edd52145…，A1–A7 七路由全命中；限 127.0.0.1；要用 bundled Python；SAP-D12-300 現時 0 張 trx_stocktake*，須先 --ddl 建 9 張表）；②UAT 8100 直連 ENV_BLOCKED：四台僅 172.17.54.103:8100 TCP 通但係 .NET Remoting（非 HTTP JSON），.102/.134/.168 8100 拒絕；規格書 10.35.21.36:1000 全 404、:8100 502；待 Wilson 確認 UAT host/port/base path 同部署。｜【11:20 更正】真 UAT API 已定位：http://172.17.54.102:11300（TPSync.WebApi；Swagger /swagger/docs/v1），6 支 /api/v1/pos/*（A1–A6）存在但未帶 Bearer 全 401；A7 GetUncountedItems 404 未部署；8100 仍係 .NET Remoting（門店設定 PosserverAddress tcp://）；planner 已實跑完整 --run 32/32 PASS（output/STOCKTAKE_SIM_HTTP_RUN_20261215.json sha256 154d9acc…，DB=SAP-D12，因 SAP-D12-300 無 CREATE 權）；新 Stage 工序 16–24（T-20261215-364..372）已入 checklist，見 docs/STOCKTAKE_STAGE_REALPLAY_SQLITE_BACKEND_REQUIREMENT_20261215.md。",
    "acceptance": "四項環境逐項實測（成功／ENV_BLOCKED＋證據）；fixture／seed 腳本路徑＋可重跑；真打環境 host:port 記錄",
    "agent": "P-HEAD-1",
    "status": "Todo",
