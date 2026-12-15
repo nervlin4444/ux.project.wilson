@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-15T18:01:22+08:00",
+ "generated_at": "2026-12-15T18:02:11+08:00",
  "contract": "skcg-checklist@4.0.0",
  "count": 834,
  "agents": [
@@ -2716,7 +2716,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "python drive『真打』；唔准只 mock 唔打｜SWARM:claim eta=2 sug=先定 python drive 的 CLI 介面（argparse／位置參數）、輸出 JSON 欄（request／response code／payload sha8／latency ms）與 log 路徑；最易錯是把 13 TC 的 a｜SWARM:qc by=P-UXPROBE at=2026-12-15T17:57:24+08:00",
+   "note": "python drive『真打』；唔准只 mock 唔打｜SWARM:claim eta=2 sug=先定 python drive 的 CLI 介面（argparse／位置參數）、輸出 JSON 欄（request／response code／payload sha8／latency ms）與 log 路徑；最易錯是把 13 TC 的 a｜SWARM:qc by=P-UXPROBE at=2026-12-15T17:57:24+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T18:02:05+08:00",
    "acceptance": "script CLI＋輸出格式（request／response code／payload sha8／延遲 ms）＋逐 case assert 對應 13 TC；log 路徑固定",
    "agent": "P-TCSIM-1",
    "status": "Doing",
