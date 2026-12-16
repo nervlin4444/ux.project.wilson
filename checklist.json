@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:17:37+08:00",
+ "generated_at": "2026-12-17T01:18:08+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -6265,7 +6265,7 @@
    "title": "SKT-VAL-17 補料回收：testkit／POS server API 現況取證（metadata／freeze 來源）｜主任方向：逐項查 testkit 既有素材（DDL／trueplay／HTTP run 輸出）同 POS server API 現況，記路徑＋sha8＋行數／筆數；冇資料就寫『查過邊度＋0 筆』證據，唔准自造；清單交 T-313／T-317 當 metadata／freeze 來源。",
    "agent": "P-TCSIM-4",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Validate",
    "stage": "Evaluate",
@@ -6273,8 +6273,8 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T20:31:15+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:18:02+08:00",
+   "completed_at": "2026-12-17T01:18:02+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
