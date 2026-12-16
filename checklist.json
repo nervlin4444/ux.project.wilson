@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:14:36+08:00",
+ "generated_at": "2026-12-17T01:15:06+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -4858,7 +4858,7 @@
    "title": "SKT-EXT-01 編排 Extract（邊界詞表＋分層規則 A/B/C/D＋統一 schema）",
    "agent": "P-TCSIM-2",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Extract",
    "stage": "Plan",
@@ -4866,8 +4866,8 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T12:17:43+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:15:01+08:00",
+   "completed_at": "2026-12-17T01:15:01+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "三問：①邊界＝盤點槍 API A1–A7（唔包 trueplay 模擬）；②處理＝分層→相關性→schema→去重；③輸出＝四件素材包｜SWARM:claim eta=2 sug=先釘 SKT-EXT-01 編排：邊界詞表（含唔屬本接口反例）+ 分層 A/B/C/D 定義（D 減法導出）+ 統一 8 欄 schema（值域凍結）；最易錯係邊界詞寫唔出反例或 schema 欄位缺一｜|| 四樣（2026-12-15 T-292 完成，owner=P-TCSIM-2）：\n①邊界詞表（盤點槍 API A1–A7，唔包 trueplay 模擬；含「唔屬本接口」反例詞：IF-031／SIP_OUT_ENQ／shopPickupOrders／ShopOrderEnquiry／shopOrder／orderEnquiry 均 0 命中；WHIL-1006 0/0；WIL-1007/1008 0/2 僅 desc 文本錨）\n②分層規則 A/B/C/D：A=本接口／同族（可直接引用，本件 20）；B=相鄰接口（模式參照，本件 98 族內／140 公式版含 SIP-09 池 42，族∩SIP09=0，planner 待裁定）；C=基礎參照（背景，本件 8）；D=其餘（不抽，D=total−A−B−C 減法導出：族內版 5,538／公式版 5,496；互斥 A∩B/A∩C/B∩C=0；合 5,664）\n③統一 schema 八欄（值域凍結）：素材ID（ticket_code，禁自編）／類型（tc/rec/eo/source/defect/report）／層級（A/B/C/D）／狀態（done/open/return/closed 原值）／出處（source_system+jira_key+source_path，空標「本體不可達」）／復用性（可直接用/需改造/僅參照/不可用）／對應需求（R1–R8 或 —）／缺口/備註\n④輸出四件骨架（沿用 api-admission Extract 四件格式）：素材清單 CSV（BOM+CRLF、8 欄、0 空欄、ID 唯一）／接口身份卡（IFACE_CARD：接口／模組／端点／參數／狀態／sha256）／可復用判定（每格復用性四值＋理由）／Backlog（缺口 code＋owner＋阻塞哪步；0 命中寫查過咩詞）｜SWARM:qc by=P-UXPROBE at=2026-12-15T12:20:12+08:00｜SWARM:verdict_fail by=P-UXPROBE at=2026-12-15T12:41:56+08:00｜SWARM:qc by=P-UXPROBE at=2026-12-15T13:00:18+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T13:02:59+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-15T13:10:54+08:00｜SWARM:note 補 2026-12-16（planner 19:00 一次性例外；四樣逐項對應，檔名＋sha8＋具體段／條，按 §2.5.4）：①邊界詞表（含「唔屬本接口」反例詞）：EXTRACT_292_IFACE_CARD.md §1 接口清單（A1–A7 索引）＋§5 錯誤碼，sha b3e14024；反例詞（IF-031／SIP_OUT_ENQ／shopPickupOrders／ShopOrderEnquiry／shopOrder／orderEnquiry 0 命中；WHIL-1006 0/0；WIL-1007/1008 0/2 僅 desc）見本 note ①段｜②分層規則 A/B/C/D 定義：EXTRACT_292_materials.csv 第3欄「層級」值域 A/B/C/D，sha e245bcf8；定義（A=本接口20／B=相鄰98族內或140公式版／C=基礎8／D=減法5538或5496、互斥0）見本 note ②段｜③統一 schema 八欄：EXTRACT_292_materials.csv 表頭 8 欄（素材ID／類型／層級／狀態／出處／復用性／對應需求／缺口·備註），sha e245bcf8，79 B／1 行｜④輸出四件骨架（output/doc_checklist_cycle_view/）：EXTRACT_292_materials.csv sha e245bcf8（79 B）／EXTRACT_292_IFACE_CARD.md sha b3e14024（40 行）／EXTRACT_292_REUSE_JUDGMENT.md sha 887c06dc（35 行）／EXTRACT_292_BACKLOG.md sha e060121a（29 行）；acceptance ①–④ 逐項對上，四檔 shasum -a 256 實算相符｜四樣（2026-12-15 T-292 完成，owner=P-TCSIM-2）：①邊界詞表→EXTRACT_292_IFACE_CARD.md sha b3e14024（§1/§5；盤點槍 API A1–A7，唔包 trueplay 模擬，含「唔屬本接口」反例詞 0 命中）；②分層規則→EXTRACT_292_materials.csv sha e245bcf8（層級欄 A/B/C/D；A=20/B=98/C=8/D 減法導出 5,664；B 98 vs 140 待 planner 裁定）；③schema→EXTRACT_292_materials.csv sha e245bcf8（表頭 8 欄：素材ID/類型/層級/狀態/出處/復用性/對應需求/缺口-備註，值域凍結）；④四件骨架→EXTRACT_292_materials.csv sha e245bcf8／EXTRACT_292_IFACE_CARD.md sha b3e14024／EXTRACT_292_REUSE_JUDGMENT.md sha 887c06dc／EXTRACT_292_BACKLOG.md sha e060121a（素材清單/接口身份卡/可復用判定/Backlog）",
