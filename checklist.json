@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:08:38+08:00",
+ "generated_at": "2026-12-17T01:09:07+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -2604,7 +2604,7 @@
    "next_step": "",
    "note": "SWARM:claim eta=2 sug=先讀 055 生成件 309 行、056 退回 11:24:31 的 BQ9 缺口清單與 16:48 四級判據；再照 052 報告方法重跑 5 源＋projector sig-/tc-TC- 前綴＋prober 三庫（mssql-middl｜SWARM:qc by=P-UXPROBE at=2026-12-15T01:35:34+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T01:50:16+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-15T02:09:19+08:00",
    "acceptance": "範圍查證報告（trueplay 前置）：① 5 源逐條命中（api_ledger 的 wo/codes.if/endpoint、USECASE_*、wiki doc、SP CSV、Jira）② ux-testkit-projector 工單比對（ticket／comment／alias 有無此 API 的既有需求與樣本）③ ux-database-prober 三庫原文（mssql-middle／dev／uat-staging；「找不到表」要貼 sys.tables 查詢與結果）④ 寫出真值範圍（行數／狀態分佈／枚舉值域）＋建議判據（交主管核，唔准自己定數字）",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261215-282",
