@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:10:03+08:00",
+ "generated_at": "2026-12-17T01:10:35+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -2800,7 +2800,7 @@
    "title": "SKT-BLD-10 Build 放行/return（缺料具名：樣本／環境／腳本）",
    "agent": "P-TCSIM-1",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Build",
    "stage": "Evaluate",
@@ -2808,8 +2808,8 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T17:36:48+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:10:28+08:00",
+   "completed_at": "2026-12-17T01:10:28+08:00",
    "return_count": 1,
    "next_step": "",
    "note": "gate_progress verdict=ADVANCE 才准開 Extract｜SWARM:claim eta=2 sug=先逐項對 10 道 Build 工序（282–290）核 ledger 現態＋實檔 sha/行數，聚焦 T-287 矩陣（AC-14 無 TC／TC-10-13 非 AC）與 T-286 3 項 ENV_BLOCKED；最易錯是把 depl｜[Return#1] RETURN — Build 10 步 7/10 齊備或已交（282–285 done；288–290 deployed/verdict_pass；290 本輪 deploy 積壓）、286 已交但 3 項 ENV_BLOCKED、287 acceptance 未達（13 TC 覆蓋 14/15 AC；AC-14 孤兒；TC-10/13 非 AC；3 嚴格孤兒）。GAP-291-01 T-287（owner planner；blocking yes；增 TC-SKT-14 或書面例外；T-296 同根因 14:18:53 return）／GAP-291-02 T-286（owner planner/MAIN；blocking yes for Validate、no for Extract；TPSync UAT 帳號/ticket+Q6+營業日）／GAP-291-03 T-285 4 樣本需環境支援（owner P-TCSIM-1；blocking yes for Validate）。blocking 缺口存在 → 唔准進 Extract；重跑 287/286/285 後重跑 291 才可 ADVANCE。詳：output/doc_checklist_cycle_view/SKT_291_BUILD_RELEASE_20261215.md｜2026-12-15 16:45 更新：GAP-291-01 已裁定（R7–R9，as T-287 note）；GAP-291-02 部分解除：TPSync UAT admin 登入成功（見 connections.json#tpsync.uat），A1–A5 200、A6 500 Company not exist、WTESTSSU01 有營業日（2026-12-09）；跨日／Q6 仍待 Wilson。T-291 待 287/296 重交後再放行。｜SWARM:claim eta=2 sug=先逐項核 282–290 嘅 ledger 現態＋實檔 sha/行，聚焦 287 v1.1.0（R7–R9 書面例外）同 286/285 已交；最易錯係沿用 14:26 嘅舊 RETURN 口徑重返，而唔重新對照現 ledger。｜SWARM:qc by=P-UXPROBE at=2026-12-16T17:38:02+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-16T18:09:25+08:00",
