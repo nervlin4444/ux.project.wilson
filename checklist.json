@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T23:11:28+08:00",
+ "generated_at": "2026-12-16T23:11:32+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -15931,14 +15931,14 @@
    "substep": 0,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-16T22:16:00+08:00",
+   "state_since": "2026-12-16T23:11:28+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
    "note": "MAIN 22:3x 重寫針對性回覆（對方指內容說明無針對性）：三問②釘按 BillNo 組內序號連續性判（12-09 實測 Serial gap 攔截實錘＋R-3 跨單拼號風險）；③釘要求指名序號斷層（單據號＋缺號區間）；①12-11 修訂件效力留 PM。NEW-58 d/e 給裁定路徑：QC 20 行樣本 BillNo 分組明細核對優先——單據內跳階而放行=d 類、跨單組合組內無斷層=e 類（判據與樣本粒度不匹配）；初步傾向 e 類（12-09 攔截實錘支持系統有單據內負控）。12-09 excel 語義解釋：場景 15 Fail 標記＝未驗證記帳（樣本未造）非實測不過；與台賬不一致＝時點差＋粒度錯位。｜MAIN 23:0x 主人令落實：裁定口徑七檢寫入 evaluator_defect_testcase pipeline Validate 閘 substep 4（no_skip），兩樹 config 同步。出 Defect 報告前逐項核對：①粒度（BillNo 單據組內，跨單拼號唔准入報告）②時點標記（12-09 G11_1809 vs 台賬 v4 12-16，跨時點互比 FAIL）③Fail 語義（未驗證記帳 vs 實測不過，混用 FAIL）④Test Case ID 勾稽（步驟級 vs case 級裸比 FAIL）⑤實錘引用（d/e 定性冇實錘只准寫待終判）⑥口徑效力（12-11 修訂件未釘唔准單方面採用）⑦跟進勾稽＋禁令狀態（未結項静默消失 FAIL）。任一不符即停手唔准出報告。",
    "acceptance": "①三表（11_POS_BufferOrder／13_POS_GoodsReceipt／16_POS_Service）步驟狀態空欄補錄執行結果；②台賬 v4（386 行 case 級）判定回寫下一版 excel，統一步驟級（569P/230F）與 case 級兩層數字並以 Test Case ID 勾稽；③NEW-58 d/e 定性＋分組粒度（BillNo）隨 PM 三問裁定後同步修訂判據；④12-15 pb1209-b1fix 回歸結果入下一版；⑤解釋稿已交主人（22:13）",
    "agent": "generator",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
