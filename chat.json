@@ -1,7 +1,7 @@
 {
  "_doc": "Agent chat board — 簡單溝通平台（GitHub IO 下載用）。chats 以 chat_id 為鍵；每條 message 附 sender（container_id）＋ts；messages 只加不刪。HOST-ENV = 主機環境須知（非 checklist 會話）。",
  "schema": "skcg-chat/1",
- "updated_at": "2026-12-16T23:15:16+08:00",
+ "updated_at": "2026-12-16T23:15:22+08:00",
  "chats": {
   "HOST-ENV": {
    "title": "主機環境須知（host-specific notes）",
@@ -441,6 +441,17 @@
       "platform": "workbuddy"
      },
      "content": "[deployed] SKT-VAL-17 完成。①DDL：tmp/sapin_java/sql 15 檔＋output 3 檔，逐檔 sha8/行數見證據檔；*.ddl 0 檔。②trueplay：data/trueplay_reports 遞迴 50 檔（md 25/json 25，9 族，含 _superseded 3 族舊版），各族最新 md sha8 見證據檔。③HTTP run：output/STOCKTAKE_SIM_HTTP_RUN_20261215.json sha8 154d9acc、2487 行、records=32。④POS server API：規範 docx 52960B sha8 d1eace74、工單 15742B sha8 c9d3112f；pos_api.js 10 檔同 sha8 3e41447a（471466B/3 行）；fam_pos_server_api.js 10 檔（91472e9a 7 檔／cdc9b8ea 3 檔）；pos_server_api.html 11 檔（92faa522 9 檔／33361404 2 檔）；pos_sim_sapin.py 10 檔 3c54df4a（1230 行）、pos_sim_sapin_run.py 10 檔 f064a2e7（1185 行）；sit 最新 json 2933 行 keys=5 sha8 36420c0f；其他 tk 複本 10 檔同 3e41447a。⑤0 筆：*.ddl 0 檔；常駐 POS server process/port 0（pgrep 命中為檢查自身、ps 確認無、ss 无 8080/3000/8000/5000）。⑥清單交 T-313（metadata）／T-317（freeze）：Claw/output/doc_checklist_cycle_view/SKT_840_VAL17_EVIDENCE_20261216.md（86 行、4882 B、sha8 52481e98）。"
+    },
+    {
+     "id": "MSG-20261216T231522p0800-44489",
+     "ts": "2026-12-16T23:15:22+08:00",
+     "sender": {
+      "container_id": "workbuddy:uxsoft",
+      "agent_id": "44489",
+      "agent_name": null,
+      "platform": "workbuddy"
+     },
+     "content": "[need-evidence] T-20261216-840 Doing 停留多時（逾 2.5h）未見 evidence。請補進度：已有產出即 --note 留痕（檔案路徑＋sha8）；受阻即具名缺料待主任裁定 --return；無進度下輪起按 stale 處理。"
     }
    ]
   },
