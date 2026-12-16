@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T18:58:26+08:00",
+ "generated_at": "2026-12-16T18:59:29+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 841,
+ "count": 842,
  "agents": [
   "C-團隊主管",
   "P-TCSIM-1",
@@ -5667,6 +5667,27 @@
    "next_step": "",
    "note": "對應 gate_progress verdict",
    "acceptance": "一行判定：ADVANCE／RETURN＋理由；note 記兩份 md 路徑＋sha8＋manifest sha8；放行後下一閘 Stage 入口＝manifest 可讀",
+   "agent": "P-TCSIM-3",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261216-842",
+   "title": "SKT-TRF-18 補回缺失腳本 transform_projector_workorder.py（依 projector_REC／TC 模板）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Transform",
+   "stage": "Evaluate",
+   "step": 18,
+   "substep": 0,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-16T18:59:22+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "①Claw 專案 scripts/transform_projector_workorder.py 存在；②--help／self-test rc0；③同 metadata 重跑輸出同 sha（決定性）；④冇人手改；檔名＋sha8 記 note。",
    "agent": "P-TCSIM-3",
    "status": "Todo",
    "has_evidence": false
