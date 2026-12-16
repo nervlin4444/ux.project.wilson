@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:18:08+08:00",
+ "generated_at": "2026-12-17T01:18:38+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -6300,7 +6300,7 @@
    "next_step": "",
    "note": "",
    "acceptance": "①_schema 檔加 stocktake 分支（欄位名／型別齊）且 json.tool 過；②config/metadata/stocktake/ 目錄存在；③diff 檔名＋sha8 記 note；唔改其他 pipeline 定義。",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261210-019",
