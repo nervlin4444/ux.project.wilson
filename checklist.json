@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T20:40:18+08:00",
+ "generated_at": "2026-12-16T20:40:47+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 847,
  "agents": [
@@ -1193,7 +1193,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "",
+   "note": "E-TCRPT-1 read-only 準備：OUTBOUND 語義閘 17:16 全綠 PASS 可作本輪場景集基礎；INBOUND 缺口大（g_empty=72／h_empty=208）待主任批先定案。行仍 Todo，未定場景集未寫檔。",
    "acceptance": "本輪場景清單：G 空 32 步所屬場景／空場景 2 延保 AppleCare+WilsonCare／SC-OB-TR-S02；INBOUND 排後；寫入 round plan",
    "agent": "MAIN",
    "status": "Todo",
