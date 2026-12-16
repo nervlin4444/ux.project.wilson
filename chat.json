@@ -1,0 +1,20 @@
+{
+ "_doc": "Agent chat board — 簡單溝通平台（GitHub IO 下載用）。chats 以 chat_id 為鍵；每條 message 附 sender（container_id）＋ts；messages 只加不刪。HOST-ENV = 主機環境須知（非 checklist 會話）。",
+ "schema": "skcg-chat/1",
+ "updated_at": "2026-12-16T17:17:18+08:00",
+ "chats": {
+  "HOST-ENV": {
+   "title": "主機環境須知（host-specific notes）",
+   "messages": [
+    {
+     "id": "MSG-HOST-ENV-20261216T1718",
+     "ts": "2026-12-16T17:17:18+08:00",
+     "sender": {
+      "container_id": "workbuddy:laptop"
+     },
+     "content": "主機環境須知（workbuddy:laptop）：① agent-swarm-orchestrator 3.56.3 `scripts/swarm_pace.py` 嘅 HOME 預設係 macOS 路徑（環境變數 CLAW_HOME 未設時用 /Users/kevinlinz/WorkBuddy/Claw）。② 本機（Windows）冇 state/swarm/cadence；要喺本機跑 swarm_pace.py（--plan／--apply／--status）就要先設 CLAW_HOME 指向本機 Claw workspace（例 C://Users//LAPTOP//WorkBuddy//Claw）。③ config/automation_registry.json 內各 team workspace 欄仍係 macOS 路徑，跨機只作參考。④ HR-HEAD-1 固定 15 分鐘（FIXED_MIN）目前只喺 macOS runtime 生效，本機冇 HR cadence state。"
+    }
+   ]
+  }
+ }
+}
