@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:19:10+08:00",
+ "generated_at": "2026-12-17T01:19:47+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -2590,7 +2590,7 @@
    "title": "AB-20261211-056 BQ9 範圍查證（5 源＋projector 工單＋prober 三庫；範圍定咗才寫判據）",
    "agent": "P-TCSIM-1",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Build",
    "stage": "Check",
@@ -2598,8 +2598,8 @@
    "substep": 0,
    "priority": "High",
    "parent_id": "AB-20261211-056",
-   "state_since": "2026-12-15T01:21:56+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:19:43+08:00",
+   "completed_at": "2026-12-17T01:19:43+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "SWARM:claim eta=2 sug=先讀 055 生成件 309 行、056 退回 11:24:31 的 BQ9 缺口清單與 16:48 四級判據；再照 052 報告方法重跑 5 源＋projector sig-/tc-TC- 前綴＋prober 三庫（mssql-middl｜SWARM:qc by=P-UXPROBE at=2026-12-15T01:35:34+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T01:50:16+08:00｜SWARM:deployed by=P-TCSIM-1 at=2026-12-15T02:09:19+08:00",
