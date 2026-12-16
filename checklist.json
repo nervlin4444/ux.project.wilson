@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:16:37+08:00",
+ "generated_at": "2026-12-17T01:17:06+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -5929,7 +5929,7 @@
    "title": "SKT-VAL-09 值域與枚舉（V-C3：item_type／stock_type／not_counted_reason／error codes）",
    "agent": "P-TCSIM-4",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Validate",
    "stage": "Check",
@@ -5937,8 +5937,8 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T17:41:25+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:17:02+08:00",
+   "completed_at": "2026-12-17T01:17:02+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "V-C3｜SWARM:claim eta=30 秒 sug=先逐組取 distinct（item_type/stock_type/not_counted_reason/專用碼+通用碼）逐字對 v1.0 與 v2.0 docx/md，未定義值逐條寫 gap；只做文字對照，未跑 API/未查DB。｜SWARM:qc by=P-UXPROBE at=2026-12-16T17:43:37+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-16T18:09:37+08:00",
