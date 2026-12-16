@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:10:35+08:00",
+ "generated_at": "2026-12-17T01:11:05+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -2940,7 +2940,7 @@
    "next_step": "",
    "note": "對應 TC-SKT-01..13",
    "acceptance": "矩陣逐格：13 TC 每條有 drive case＋assert；A6 13 欄、A7 三路徑、-997／-996、並發 unhappy 全覆蓋；0 漏",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261215-342",
