@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T23:07:04+08:00",
+ "generated_at": "2026-12-16T23:07:34+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -17710,7 +17710,7 @@
    "title": "SKT-CYC-06 核實裁決已收斂（R1–R6 六題全結案、殘留 4 條非阻斷）",
    "agent": "planner",
    "pic": "",
-   "status": "Todo",
+   "status": "Doing",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Check",
@@ -17718,7 +17718,7 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-15T09:04:56+08:00",
+   "state_since": "2026-12-16T23:07:29+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
