@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:11:38+08:00",
+ "generated_at": "2026-12-17T01:12:14+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -3969,7 +3969,7 @@
    "next_step": "逐條寫 BQ1–BQ9✓＋依據（表名＋鍵值／locator），機驗 build_gate.py",
    "note": "projector: ticket／comment／ticket_alias／round_dispatch＋GRAPHIFY 源碼票＋票內 description 文本；路徑本體（source_path）可能為空＝不可達，一律以票內文本為準；另加 ux-database-prober 只讀實測｜判據：以「下一閘能否直接用」為驗收，不以「文件寫得齊」為驗收｜SWARM:claim eta=2 秒 sug=先逐格盤點 ticket／comment／alias／round_dispatch（0 命中要寫查過咩詞＋樣本），再以 031 凍結四件骨架組素材包；最易錯是把 projector 取不到的 source_path 當真源、以票內 text｜SWARM:qc by=P-UXPROBE at=2026-12-15T02:22:08+08:00｜SWARM:verdict_pass by=P-UXPROBE at=2026-12-15T02:33:40+08:00｜SWARM:deployed by=P-TCSIM-2 at=2026-12-15T02:51:13+08:00",
    "acceptance": "四件齊＋欄位無空＋抽驗 3 行可反查＋缺口具名（code／owner／阻塞哪步）；模擬下一閘消費：拿素材包能否直接生成請求樣本／用例，答得出就算過",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261212-033",
