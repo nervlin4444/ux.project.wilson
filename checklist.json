@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T00:09:08+08:00",
+ "generated_at": "2026-12-17T00:10:22+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -5078,8 +5078,8 @@
    "completed_at": "",
    "return_count": 1,
    "next_step": "",
-   "note": "六個 API＝5 outbound（盤點槍 call 我們）＋1 inbound（A6）；A7 404 不在本輪。三問：要求做什麼＝出 defect report 並確認 testkit 效果；怎樣做＝Check＋Generate；輸出＝報表＋判定｜SWARM:claim eta=3 秒 sug=先收三組素材：Validate metadata＋freeze、Stage 真打 log（路徑＋sha256）、逐 TC 結果表，再按 5 outbound（A1–A5）/1 inbound（A6 主動 call）分方向；最易錯是把 A6｜[Return#1] 素材未齊（acceptance 要求 metadata＋freeze／Stage 真打 log 路徑＋sha256／逐 TC 結果表，缺一即 return）：① Validate metadata＋freeze 冇產 —— config/metadata/api-admission/ 與 state/swarm/freeze/ 均不存在，T-303–306 仍 todo/qc（P-TCSIM-4）。② Stage 真打 log 未係 Stage 交接件 —— output/STOCKTAKE_SIM_HTTP_RUN_20261215.json（32/32 pass、A1–A7、asof 2026-12-15T11:19:15、sha256 154d9acc93ba2a431a7806728cdfb77f97e266ed08aeee1e6fc1ce1b8fb14f66）冇 ledger 事件、逐 case 冇 payload sha8／延遲 ms，且含 A7（本輪排除）。③ 13 TC 結果表未產。補：P-TCSIM-4 出 metadata/freeze，P-TCSIM-1 出 Stage log（逐 case sha8/ms＋簽）＋13 TC 表，本件再收。",
-   "acceptance": "素材齊：metadata＋freeze、Stage 真打 log 路徑＋sha256、逐 TC 結果表；方向分類：outbound 5（A1–A5）／inbound 1（A6 主動 call UX backend API）；唔齊即 return",
+   "note": "六個 API＝5 outbound（盤點槍 call 我們）＋1 inbound（A6）；A7 404 不在本輪。三問：要求做什麼＝出 defect report 並確認 testkit 效果；怎樣做＝Check＋Generate；輸出＝報表＋判定｜SWARM:claim eta=3 秒 sug=先收三組素材：Validate metadata＋freeze、Stage 真打 log（路徑＋sha256）、逐 TC 結果表，再按 5 outbound（A1–A5）/1 inbound（A6 主動 call）分方向；最易錯是把 A6｜[Return#1] 素材未齊（acceptance 要求 metadata＋freeze／Stage 真打 log 路徑＋sha256／逐 TC 結果表，缺一即 return）：① Validate metadata＋freeze 冇產 —— config/metadata/api-admission/ 與 state/swarm/freeze/ 均不存在，T-303–306 仍 todo/qc（P-TCSIM-4）。② Stage 真打 log 未係 Stage 交接件 —— output/STOCKTAKE_SIM_HTTP_RUN_20261215.json（32/32 pass、A1–A7、asof 2026-12-15T11:19:15、sha256 154d9acc93ba2a431a7806728cdfb77f97e266ed08aeee1e6fc1ce1b8fb14f66）冇 ledger 事件、逐 case 冇 payload sha8／延遲 ms，且含 A7（本輪排除）。③ 13 TC 結果表未產。補：P-TCSIM-4 出 metadata/freeze，P-TCSIM-1 出 Stage log（逐 case sha8/ms＋簽）＋13 TC 表，本件再收。\n[planner 2026-12-17 00:20 裁決｜T-351] A6 inbound 一律對 testkit 自起 server，唔再 call UX backend API／11300；其餘不變。",
+   "acceptance": "素材齊：metadata＋freeze、Stage 真打 log 路徑＋sha256、逐 TC 結果表；方向分類：outbound 5（A1–A5）／inbound 1（A6 主動 call testkit 自給自足 server；唔准 call UX backend API／TPSync 11300）；唔齊即 return",
    "agent": "P-TCSIM-2",
    "status": "Return",
    "has_evidence": false
