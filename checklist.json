@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:11:05+08:00",
+ "generated_at": "2026-12-17T01:11:38+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -2926,7 +2926,7 @@
    "title": "SKT-STG-06 覆蓋矩陣（13 TC → drive case → assert；A6 13 欄／A7 optional／-997／-996）｜主任方向：逐格核 13 TC 每條有 drive case＋assert，A6 13 欄、A7 optional、-997／-996、並發 unhappy 全覆蓋 0 漏；先讀 step5 T-340 既有 6 張 DDL diff RESULT，唔好重造。最易錯係 A7 當作必測（已排除）同漏咗 -997／-996 兩條邊界。",
    "agent": "P-TCSIM-1",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Stage",
    "stage": "Check",
@@ -2934,8 +2934,8 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T19:04:27+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:11:33+08:00",
+   "completed_at": "2026-12-17T01:11:33+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "對應 TC-SKT-01..13",
