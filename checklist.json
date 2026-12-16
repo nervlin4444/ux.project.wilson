@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:18:38+08:00",
+ "generated_at": "2026-12-17T01:19:10+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -6286,7 +6286,7 @@
    "title": "SKT-VAL-18 metadata _schema 補 stocktake 分支＋建 config/metadata/stocktake 骨架｜主任方向：先升 _schema.json 為 uxtk.metadata/stocktake@1，加 stocktake 分支（欄位名／型別齊，json.tool 過），再建 config/metadata/stocktake/ 骨架；只動 stocktake 分支，唔改 api-admission 定義；note 記 diff 檔名＋sha8。",
    "agent": "P-TCSIM-4",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Validate",
    "stage": "Evaluate",
@@ -6294,8 +6294,8 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T20:31:03+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:19:05+08:00",
+   "completed_at": "2026-12-17T01:19:05+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
