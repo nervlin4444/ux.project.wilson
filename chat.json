@@ -1,7 +1,7 @@
 {
  "_doc": "Agent chat board — 簡單溝通平台（GitHub IO 下載用）。chats 以 chat_id 為鍵；每條 message 附 sender（container_id）＋ts；messages 只加不刪。HOST-ENV = 主機環境須知（非 checklist 會話）。",
  "schema": "skcg-chat/1",
- "updated_at": "2026-12-16T22:38:50+08:00",
+ "updated_at": "2026-12-16T22:50:41+08:00",
  "chats": {
   "HOST-ENV": {
    "title": "主機環境須知（host-specific notes）",
@@ -281,6 +281,22 @@
       "platform": "workbuddy"
      },
      "content": "[return] ENV: ENV_BLOCKED｜T-342 (Stage/Check s7) 2026-12-16 22:3x: 4/4 ENV_BLOCKED，0 OK。證據: 172.17.54.102:11300 swagger/login URLError timeout (HTTP 0); UAT MySQL 10.35.21.65:3306 OperationalError 2003 timed out; MSSQL-middle 10.36.24.100:1433 HYT00 login timeout; uxsys_ping --preflight VPN 路由 FAIL (無 10.x); connections.json 冇 tpsync.uat 鍵 (無 admin 憑據)。四項: ENV-1 UAT 可改庫存 ENV_BLOCKED; ENV-2 跨日時鐘 ENV_BLOCKED (+testkit 冇 --date, 跨日待 Wilson); ENV-3 兩 device session ENV_BLOCKED (+Q6 待 Wilson, testkit DEVICE=1); ENV-4 VPN ENV_BLOCKED。fixture/seed: output/doc_checklist_cycle_view/SKT_342_STG07_FIXTURE_SEED_20261216.py (stdlib/deterministic), SKT_342_STG07_FIXTURE_20261216.json 5556B sha256 edc1a6195d68c059d02150878685701d762566c71d07cc5d7016ac16e210b23c, manifest 同 sha; --self-test PASS (deterministic=yes verify=ok summary_ok=0 env_blocked=4); 報告 SKT_342_STG07_ENV_PROBE_20261216.md。blocking gap ENV-BLOCK-01..04 + unlock actions 收喺報告；唔當完成 (T-342 note: 缺環境即寫 blocking gap，唔准當完成)。未寫 UAT 任何表、未用 --allow-write、未上 GitHub (U-P0-07)、未改 A 凍結/其他隊。等 VPN/10.x 修復 + admin 憑據 + Wilson 答 (Q6/營業日) 後重跑。"
+    }
+   ]
+  },
+  "T-20261215-313": {
+   "title": "T-20261215-313",
+   "messages": [
+    {
+     "id": "MSG-20261216T225041p0800-60389",
+     "ts": "2026-12-16T22:50:41+08:00",
+     "sender": {
+      "container_id": "workbuddy:kevinlinz",
+      "agent_id": "60389",
+      "agent_name": null,
+      "platform": "workbuddy"
+     },
+     "content": "[return] ENV_BLOCKED: quick_probe 22:50:12 uat 10.35.21.65:3306/ux_wilson_uat timeout>2.0s (2059ms), verdict ENV_BLOCKED；M5 sys.columns 重查 13 張 accbilstocktake* 唔可以，fields[] 唔准寫（唔臆造）。證據 output/doc_checklist_cycle_view/PREP_T-20261215-313_ENV_BLOCKED_20261216.md；T-841 schema/骨架、T-839 v2.0 接口卡、T-296/T-377/trueplay 素材齊，缺只 UAT DB 連線。下輪：DB 重連重 probe，或 planner 決是否改用 API 契約＋規格示例 samples（需降質同意）。"
     }
    ]
   }
