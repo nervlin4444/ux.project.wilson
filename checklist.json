@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:03:11+08:00",
+ "generated_at": "2026-12-17T01:03:45+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -15910,14 +15910,14 @@
    "substep": 3,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-16T20:54:21+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T01:03:40+08:00",
+   "completed_at": "2026-12-17T01:03:40+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "E-TCRPT-1 read-only 準備：round plan 落 data/phase_testcase/_rounds/ 需 003/004 先獲主任批准；本輪未寫檔（唔跳級）。出貨閘現況 FAIL 7 內容級待裁定，證據 INSPECT-202612162035-patrol.md。",
    "acceptance": "data/phase_testcase/_rounds/round_<n>_plan.md 存在＋本閘三行台賬 evidence 齊（gate_progress ADVANCE 判定）",
    "agent": "generator",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
