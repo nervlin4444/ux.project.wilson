@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T18:57:36+08:00",
+ "generated_at": "2026-12-16T18:58:26+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 840,
+ "count": 841,
  "agents": [
   "C-團隊主管",
   "P-TCSIM-1",
@@ -6213,6 +6213,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "①逐項查 testkit 既有素材（DDL／trueplay／HTTP run 輸出）同 POS server API 現況，記路徑＋sha8＋行數／筆數；②冇資料要留『查過邊度＋0 筆』證據，唔准自造；③清單交 T-313／T-317 用（metadata／freeze 來源）。",
+   "agent": "P-TCSIM-4",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261216-841",
+   "title": "SKT-VAL-18 metadata _schema 補 stocktake 分支＋建 config/metadata/stocktake 骨架",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Validate",
+   "stage": "Evaluate",
+   "step": 18,
+   "substep": 0,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-16T18:58:12+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "①_schema 檔加 stocktake 分支（欄位名／型別齊）且 json.tool 過；②config/metadata/stocktake/ 目錄存在；③diff 檔名＋sha8 記 note；唔改其他 pipeline 定義。",
    "agent": "P-TCSIM-4",
    "status": "Todo",
    "has_evidence": false
