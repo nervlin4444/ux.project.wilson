@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T01:17:06+08:00",
+ "generated_at": "2026-12-17T01:17:37+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 848,
  "agents": [
@@ -6279,7 +6279,7 @@
    "next_step": "",
    "note": "",
    "acceptance": "①逐項查 testkit 既有素材（DDL／trueplay／HTTP run 輸出）同 POS server API 現況，記路徑＋sha8＋行數／筆數；②冇資料要留『查過邊度＋0 筆』證據，唔准自造；③清單交 T-313／T-317 用（metadata／freeze 來源）。",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261216-841",
