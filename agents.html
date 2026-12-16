@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SKT-VAL-17 補料回收：testkit／POS server API 現況取證（metadata／freeze 來源）</title>
+<title>SKT-VAL-18 metadata _schema 補 stocktake 分支＋建 config/metadata/stocktake 骨架</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,24 +29,24 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>SKT-VAL-17 補料回收：testkit／POS server API 現況取證（metadata／freeze 來源）</h1>
-  <p class="meta">Generated 2026-12-16 18:57 HKT</p>
+  <h1>SKT-VAL-18 metadata _schema 補 stocktake 分支＋建 config/metadata/stocktake 骨架</h1>
+  <p class="meta">Generated 2026-12-16 18:59 HKT</p>
 </header>
 <main>
-<h2>SKT-VAL-17 補料回收：testkit／POS server API 現況取證（metadata／freeze 來源）</h2>
-<blockquote>更新 2026-12-16 18:57｜任務 840｜Done 621｜未完成 219（Todo 197／Doing 7／Return 15）</blockquote>
+<h2>SKT-VAL-18 metadata _schema 補 stocktake 分支＋建 config/metadata/stocktake 骨架</h2>
+<blockquote>更新 2026-12-16 18:59｜任務 841｜Done 621｜未完成 220（Todo 198／Doing 7／Return 15）</blockquote>
 <h3>① 九閘 × 狀態</h3>
 <table><thead><tr><th>閘</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
 <tr><td>Cycle</td><td>11</td><td>0</td><td>361</td><td>0</td><td>11</td></tr>
 <tr><td>Build</td><td>145</td><td>2</td><td>136</td><td>9</td><td>156</td></tr>
 <tr><td>Extract</td><td>0</td><td>3</td><td>78</td><td>2</td><td>5</td></tr>
-<tr><td>Validate</td><td>8</td><td>2</td><td>20</td><td>0</td><td>10</td></tr>
+<tr><td>Validate</td><td>9</td><td>2</td><td>20</td><td>0</td><td>11</td></tr>
 <tr><td>Transform</td><td>7</td><td>0</td><td>9</td><td>2</td><td>9</td></tr>
 <tr><td>Stage</td><td>20</td><td>0</td><td>8</td><td>0</td><td>20</td></tr>
 <tr><td>Audit</td><td>6</td><td>0</td><td>7</td><td>2</td><td>8</td></tr>
 <tr><td>Publish</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td>Archive</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
-<tr><td>合計</td><td>197</td><td>7</td><td>621</td><td>15</td><td>219</td></tr>
+<tr><td>合計</td><td>198</td><td>7</td><td>621</td><td>15</td><td>220</td></tr>
 </tbody></table>
 <h3>② 角色／agent × 狀態</h3>
 <table><thead><tr><th>角色／agent</th><th>Todo</th><th>Doing</th><th>Done</th><th>Return</th><th>未完成</th></tr></thead><tbody>
@@ -57,10 +57,10 @@ color:var(--muted);font-size:12px}
 <tr><td>auditor</td><td>0</td><td>0</td><td>3</td><td>0</td><td>0</td></tr>
 <tr><td>P-TCSIM-1</td><td>20</td><td>2</td><td>76</td><td>8</td><td>30</td></tr>
 <tr><td>P-TCSIM-2</td><td>6</td><td>3</td><td>81</td><td>4</td><td>13</td></tr>
-<tr><td>P-TCSIM-4</td><td>8</td><td>2</td><td>16</td><td>0</td><td>10</td></tr>
+<tr><td>P-TCSIM-4</td><td>9</td><td>2</td><td>16</td><td>0</td><td>11</td></tr>
 <tr><td>P-TCSIM-3</td><td>7</td><td>0</td><td>8</td><td>2</td><td>9</td></tr>
 <tr><td>C-團隊主管</td><td>0</td><td>0</td><td>52</td><td>0</td><td>0</td></tr>
-<tr><td>合計</td><td>197</td><td>7</td><td>621</td><td>15</td><td>219</td></tr>
+<tr><td>合計</td><td>198</td><td>7</td><td>621</td><td>15</td><td>220</td></tr>
 </tbody></table>
 <h3>③ 進行中（Doing）</h3>
 <table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
