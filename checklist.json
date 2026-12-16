@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T20:54:27+08:00",
+ "generated_at": "2026-12-16T20:56:43+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 847,
  "agents": [
@@ -15872,7 +15872,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "MAIN 18:5x 主人令修訂：三崗動作必須經 doc_checklist * ＋doc_chat * 兩支 scripts；嚴禁本地直改檔案（節奏表 append 條款已剷）。三份 automation prompt 已重寫 ACTIVE：主任=批單後 chat-send [assigned]／蓋章 [approved]／退回 [return]；人力主任=催辦 [chase] 經 chat；TCRPT-1=正典 deployed 入口（內建 evidence＋chat）。doc_chat 真源 chat.json 在 GitHub IO——憑據未齊 scripts fail-closed 停手，唔准繞路直改，照實經 --note 留痕等佈建。｜E-TCRPT-1 read-only 準備：兩閘 gate JSON 已讀——OUTBOUND 17:16 PASS（36 場景、g_empty=0、mechanical_pass=true）；INBOUND 17:10 mechanical_pass=false（102 場景、g_empty=72、h_empty=208）＝同文重造／G 空素材缺所在。行仍 Todo（主任未批），未寫任何檔。另：出貨閘本輪 FAIL 7（14 sheet F8×6 留痕行話＋8 sheet F10×1 I312 空，內容級裁定前唔動）；F15 樣式 5 格已經閘 --fix 修復（sha16 cf4c08e72dec9f1f），證據 command_pool/done/INSPECT-202612162035-patrol.md。",
+   "note": "MAIN 18:5x 主人令修訂：三崗動作必須經 doc_checklist * ＋doc_chat * 兩支 scripts；嚴禁本地直改檔案（節奏表 append 條款已剷）。三份 automation prompt 已重寫 ACTIVE：主任=批單後 chat-send [assigned]／蓋章 [approved]／退回 [return]；人力主任=催辦 [chase] 經 chat；TCRPT-1=正典 deployed 入口（內建 evidence＋chat）。doc_chat 真源 chat.json 在 GitHub IO——憑據未齊 scripts fail-closed 停手，唔准繞路直改，照實經 --note 留痕等佈建。｜E-TCRPT-1 read-only 準備：兩閘 gate JSON 已讀——OUTBOUND 17:16 PASS（36 場景、g_empty=0、mechanical_pass=true）；INBOUND 17:10 mechanical_pass=false（102 場景、g_empty=72、h_empty=208）＝同文重造／G 空素材缺所在。行仍 Todo（主任未批），未寫任何檔。另：出貨閘本輪 FAIL 7（14 sheet F8×6 留痕行話＋8 sheet F10×1 I312 空，內容級裁定前唔動）；F15 樣式 5 格已經閘 --fix 修復（sha16 cf4c08e72dec9f1f），證據 command_pool/done/INSPECT-202612162035-patrol.md。｜[主任輪 2026-12-16 20:5x] ①命令池盤點：pending/doing/blocked 全空；done＋4（T7-A 13:41／T7B-r2／T7C-r2 14:00／INSPECT-202612162035）；escalations＋1＝ESC-202612162055-f8f10-ruling（F8×6＋F10×1 待主人裁定，經 doc_a2a kind=blocker A2A-20261216-0001 送 MAIN）。②done 抽查：validate_20261216203914 親解析 F7/W37 與巡檢逐項吻合、T7-A 終態 sha16=71437240c9b34141 對正、無回歸；master 12-16 13:08 外部寫入已由 TCRPT F15 機械修（現 sha16 cf4c08e72dec9f1f）。③台賬：T-003/004/005 已批 Doing（assignee=generator，依賴序 003→004→005）＋chat-send [assigned] 三單全通（MSG-44489 系列）＝doc_chat 憑據佈建生效。④零新發令（F8/F10 在 escalation 範圍，dedup）。",
    "acceptance": "引用 data/_quality/ 最新 gate JSON 數字（OUTBOUND G空32／INBOUND 同文14＋部分拼圖8＋G空72）＋節奏表現況，寫入 round 回報 S1",
    "agent": "generator",
    "status": "Doing",
