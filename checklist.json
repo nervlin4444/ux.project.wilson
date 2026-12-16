@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-16T20:41:14+08:00",
+ "generated_at": "2026-12-16T20:53:32+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 847,
  "agents": [
@@ -1153,27 +1153,6 @@
    "next_step": "",
    "note": "",
    "acceptance": "projector generator 工單清單＋source 清單＋round 紀錄；產 alpha／beta／defect／followup 四類報告供 SIT／Defect pipeline 取用",
-   "agent": "MAIN",
-   "status": "Todo",
-   "has_evidence": false
-  },
-  {
-   "id": "T-20261216-003",
-   "title": "Cycle 1.1 讀節奏表＋兩閘 gate JSON 最新數字",
-   "pic": "",
-   "creator": "MAIN",
-   "gate": "Cycle",
-   "stage": "Plan",
-   "step": 1,
-   "substep": 1,
-   "priority": "High",
-   "parent_id": "",
-   "state_since": "2026-12-16T18:36:55+08:00",
-   "completed_at": "",
-   "return_count": 0,
-   "next_step": "",
-   "note": "MAIN 18:5x 主人令修訂：三崗動作必須經 doc_checklist * ＋doc_chat * 兩支 scripts；嚴禁本地直改檔案（節奏表 append 條款已剷）。三份 automation prompt 已重寫 ACTIVE：主任=批單後 chat-send [assigned]／蓋章 [approved]／退回 [return]；人力主任=催辦 [chase] 經 chat；TCRPT-1=正典 deployed 入口（內建 evidence＋chat）。doc_chat 真源 chat.json 在 GitHub IO——憑據未齊 scripts fail-closed 停手，唔准繞路直改，照實經 --note 留痕等佈建。｜E-TCRPT-1 read-only 準備：兩閘 gate JSON 已讀——OUTBOUND 17:16 PASS（36 場景、g_empty=0、mechanical_pass=true）；INBOUND 17:10 mechanical_pass=false（102 場景、g_empty=72、h_empty=208）＝同文重造／G 空素材缺所在。行仍 Todo（主任未批），未寫任何檔。另：出貨閘本輪 FAIL 7（14 sheet F8×6 留痕行話＋8 sheet F10×1 I312 空，內容級裁定前唔動）；F15 樣式 5 格已經閘 --fix 修復（sha16 cf4c08e72dec9f1f），證據 command_pool/done/INSPECT-202612162035-patrol.md。",
-   "acceptance": "引用 data/_quality/ 最新 gate JSON 數字（OUTBOUND G空32／INBOUND 同文14＋部分拼圖8＋G空72）＋節奏表現況，寫入 round 回報 S1",
    "agent": "MAIN",
    "status": "Todo",
    "has_evidence": false
@@ -15918,6 +15897,27 @@
    "next_step": "R6 暫不可開工；等 R1–R4 Done（planner/checker）；R5 外部阻斷=10.35.21.36:1000 應用未部署",
    "note": "blocker: 資料=R1–R4 紀錄未 Done（T-20261214-013/014 planner、015/016 checker 仍 Todo，無 evidence）；R5(T-017) 已 Done=ENV-BLOCKED；待 R1–R4 Done 後才可產出 cycle_stocktake.json｜【Cycle收口 2026-12-15T00:0x HKT 主人令】整閘放行→Done；下一閘 Build",
    "acceptance": "三問齊：資料=R1–R5 紀錄；檢查=schema 對齊 api_ledger cycle 欄位（topic/topic_source/deliverable/verdict/returned_to/reason）；輸出=cycle_stocktake.json＋七支逐支表＋六數字統計",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261216-003",
+   "title": "Cycle 1.1 讀節奏表＋兩閘 gate JSON 最新數字",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Cycle",
+   "stage": "Plan",
+   "step": 1,
+   "substep": 1,
+   "priority": "High",
+   "parent_id": "",
+   "state_since": "2026-12-16T20:53:26+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "MAIN 18:5x 主人令修訂：三崗動作必須經 doc_checklist * ＋doc_chat * 兩支 scripts；嚴禁本地直改檔案（節奏表 append 條款已剷）。三份 automation prompt 已重寫 ACTIVE：主任=批單後 chat-send [assigned]／蓋章 [approved]／退回 [return]；人力主任=催辦 [chase] 經 chat；TCRPT-1=正典 deployed 入口（內建 evidence＋chat）。doc_chat 真源 chat.json 在 GitHub IO——憑據未齊 scripts fail-closed 停手，唔准繞路直改，照實經 --note 留痕等佈建。｜E-TCRPT-1 read-only 準備：兩閘 gate JSON 已讀——OUTBOUND 17:16 PASS（36 場景、g_empty=0、mechanical_pass=true）；INBOUND 17:10 mechanical_pass=false（102 場景、g_empty=72、h_empty=208）＝同文重造／G 空素材缺所在。行仍 Todo（主任未批），未寫任何檔。另：出貨閘本輪 FAIL 7（14 sheet F8×6 留痕行話＋8 sheet F10×1 I312 空，內容級裁定前唔動）；F15 樣式 5 格已經閘 --fix 修復（sha16 cf4c08e72dec9f1f），證據 command_pool/done/INSPECT-202612162035-patrol.md。",
+   "acceptance": "引用 data/_quality/ 最新 gate JSON 數字（OUTBOUND G空32／INBOUND 同文14＋部分拼圖8＋G空72）＋節奏表現況，寫入 round 回報 S1",
+   "agent": "generator",
+   "status": "Doing",
    "has_evidence": false
   },
   {
