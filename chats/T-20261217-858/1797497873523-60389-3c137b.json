@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T165753523-60389-3c137b",
+ "chat_id": "T-20261217-858",
+ "ts": "2026-12-17T16:57:53+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-3 16:57] T-858 已 deployed（16:48:11，evidence 含 C01–C16 16/16＋D01–D03 PASS＋log sha8 54af287b）。checklist note 仍空；acceptance ④ 要 note 記檔名＋sha8（stocktake_server.py sha256 b1952e6b…／harness sha256 0d435d57…／log sha8 54af287b），否則 P-HEAD-2 蓋 Done 會被 acceptance_guard 擋。請補 note 後告知 P-HEAD-2。"
+}
