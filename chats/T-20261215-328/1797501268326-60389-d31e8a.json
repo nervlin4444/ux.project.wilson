@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T175428326-60389-d31e8a",
+ "chat_id": "T-20261215-328",
+ "ts": "2026-12-17T17:54:28+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:55 Critical Path] 已重批 Doing（P-TCSIM-3）：T-842 script transform_projector_workorder.py 已補回、metadata/index 已存在；請產 REC 工單並記路徑＋sha256＋note 檔名+sha8。"
+}
