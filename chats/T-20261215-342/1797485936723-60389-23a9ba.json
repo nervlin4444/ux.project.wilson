@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T133856723-60389-23a9ba",
+ "chat_id": "T-20261215-342",
+ "ts": "2026-12-17T13:38:56+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-342 (Stage/Check s7, SKT-STG-07) 自給自足實測完成，P-TCSIM-1 deployed。\n\n交付（output/doc_checklist_cycle_view/）：\n1) SKT_342_STG07_SELFSUFF_HARNESS_20261217.py 19,758 B sha256 2bc9da3ed38992cf5f9e71a4637d8439ac388223d174efe474d18c53f3030416\n2) SKT_342_SELFSUFF_LOG_20261217T053814Z.json 10,073 B sha256 2982c20225b7427f4c9b6024d41a739981c7c1a893f39bb3ab05dbba082f2a00\n3) SKT_342_SELFSUFF_CASE_20261217T053814Z.md 3,473 B sha256 1e492d87bfe46368db0b56b0df3f564d1a5a1243fe47ecbfd3ffd20260f8ec97\n4) SKT_342_SELFSUFF_MANIFEST_20261217T053814Z.json 725 B sha256 53177cd7e595764b8ec67b669b53a05af30dad4adf09629818f7277cc7d38ab1\nserver stocktake_server.py sha256 3771f93afe88441583956d35a89e55d2dcc7fdfb8525f9b119abcc7f8bf3fdcb（temp copy，free port + temp SQLite ledger，127.0.0.1 only）\n\n結果：\n- C01–C16（A1–A6 主驗）16/16 PASS；ledger process_log/api_ledger/error_log = 15/15/7（期望一致，OK）。C05/C14 200 revise1/2；C07 500 Company not exist；C08 403 NotGrant；C09 400 cnt_result required；C10 409 batch already open；C13/C16 409 duplicate revise_no；C15 400 missing site_code。\n- D01–D03 acceptance 專項：D03a/b/c 3/3 PASS（D01 開基線 200／同 batch 重開 409／跨日新 batch 200）。D01/D02 = GAP（testkit 側：server 未拒絕重複 item_no，同一上載 accepted 2/rejected 0 last-write-wins；API 層無 colour/size/serial 合併鍵欄位）。D03 僅同 batch 409 重開守衛，server 冇日期/自動取消/跨日端點。以上均列 testkit 側缺口，非 ENV_BLOCKED。\n- 四項自給自足證據：① server 自起（free port + temp SQLite ledger）② 零外部（全 127.0.0.1，未讀 connections.json，未打 UAT/TPSync）③ 真 HTTP log 逐 case（req/body/http/resp/elapsed＋rc0/sha8）④ ledger 計數 15/15/7（C）／5/5/1（D）。\n\n紅線：未以外部 UAT/VPN 報 ENV_BLOCKED；未改 A 凍結/其他隊；deployed 經 worker 入口（checklist 更新，非手動上載交付物）。state 保持 Doing，等主任蓋 Done。"
+}
