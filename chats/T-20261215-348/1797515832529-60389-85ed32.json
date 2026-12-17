@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T215712529-60389-85ed32",
+ "chat_id": "T-20261215-348",
+ "ts": "2026-12-17T21:57:12+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_348_STG13_VERDICT_20261217.md (sha8 bd7d6035 / sha256 bd7d60353d6bbc4f8d0d276ac92061b94631880ee7addd7864d0ed0042a6fe9b) — 逐 TC 32/32 PASS、0 fail、0 NOT_PROBED；一行總判定 PASS；fail 0 條（無可填項，明示無缺口）；BQ9 L1–L4 4 級全 PASS（L1 自給自足 HTTP server／L2 SQLite ledger／L3 零外部依賴／L4 fresh+重跑冪等）；log sha8 46a0441b、driver sha8 d454bbd4、DDL sha8 96e98e76。"
+}
