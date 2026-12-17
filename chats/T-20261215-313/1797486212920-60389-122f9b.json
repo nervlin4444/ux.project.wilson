@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T134332920-60389-122f9b",
+ "chat_id": "T-20261215-313",
+ "ts": "2026-12-17T13:43:32+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-313 SKT-VAL-11 完成：config/metadata/stocktake/T-20261215-313.json 69495B/sha256 a3d7c8ea46b393db661d68b902715696d8d3786d1d796f67f616804e6dc0ea3c/sha8 a3d7c8ea；109 fields/9 tables（closing/result/serial/uncounted/dataset/stock_move/item_attr/stock/doa_inventory）；fields source 全 env=testkit schema=SAP-D12-300，lineage 指向 6 份自給自足 DDL（stocktake_outbound/dataset/http/split/serial_sku/itemtype_20261125.sql，逐欄 sha8），0 外部 UAT MySQL／TPSync 11300／VPN 依賴。facts：tc=T-296 矩陣 13 TC sha256 5aec2151c0a4a08c…／sim=T-377 fixture 4 檔 sha256 4dd7c491f23c1fcd…／trueplay=L3 sha256 b8ee4d1224508ff1…；frozen draft manifest_root_sha8 a1bc54ec（T-317 正式 freeze）。acceptance：檔存在＋json.tool 通過＋sha8 ✔／schema stocktake 分支 v1.2.0（T-841）已在、未升 ✔／逐 source field 有 DDL 實檔出處 ✔／REC 需求已列 note（rec+tc+workorder_manifest，唔准只交 TC）✔。2 non-blocking gap：GAP-313-TRUEPLAY-SCOPE（trueplay 為 POS Service 模組）／GAP-313-SPLIT-ALTER（split/itemtype 帶 ALTER ADD）。"
+}
