@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T23:11:34+08:00",
+ "generated_at": "2026-12-17T23:12:08+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -1353,7 +1353,7 @@
    "id": "T-20261217-866",
    "title": "Stage 3.6 準備：sheet 13/17 staging 落位（inboundsales_ist_* 唯一合法；stock_transfer_* 凍結）",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Stage",
    "stage": "Generate",
@@ -1361,14 +1361,14 @@
    "substep": 1,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T23:11:28+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T23:12:03+08:00",
+   "completed_at": "2026-12-17T23:12:03+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "等 Transform Done；收貨分流 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13",
    "agent": "MAIN",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-005",
