@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T13:44:26+08:00",
+ "generated_at": "2026-12-17T13:44:55+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -16084,7 +16084,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "",
+   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
    "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
    "agent": "generator-3",
    "status": "Todo",
