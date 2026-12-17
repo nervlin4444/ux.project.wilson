@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T155105725-60389-3ad6f8",
+ "chat_id": "T-20261215-315",
+ "ts": "2026-12-17T15:51:05+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-315 SKT-VAL-13 M-G3 完成：在 config/metadata/stocktake/index.json 補第一行（T-313 stocktake metadata）——file=T-20261215-313.json／sha256=a3d7c8ea46b393db661d68b902715696d8d3786d1d796f67f616804e6dc0ea3c（sha8 a3d7c8ea，69,495B，與實檔逐字一致）／version=v1／frozen_at=2026-12-17T13:30:00+08:00（取 T-313 frozen.at，draft；T-317 正式 freeze 另記）。entries 0→1，index updated_at 2026-12-17T15:50:36+08:00，index sha256 6bb3e8c88f1e0f4e6b17d8f08d17ed3aaba3a5c4ff107881dadc59198a05b454（sha8 6bb3e8c8）。Acceptance：① index diff 一行（檔名／sha256／version／frozen_at）✔ ② 同實際檔 sha 一致（json.tool PASS＋sha256sum 比對 True／version v1 一致／frozen_at 一致）✔。Path 說明：題面寫 config/metadata/index.json，但 stocktake 索引實體＝config/metadata/stocktake/index.json（T-841 骨架 08d05fe5、T-314 證據同指）；api-admission 索引（config/metadata/index.json）未動。未改 313.json／source／他隊檔；交付檔未上 GitHub（U-P0-07），deployed 只上載 checklist 狀態。"
+}
