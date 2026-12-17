@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T11:27:06+08:00",
+ "generated_at": "2026-12-17T11:27:38+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 851,
+ "count": 852,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -16000,6 +16000,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "產線索清單落 data/phase_testcase/_rounds/：每條帶工單編號＋對應場景＋來源檔＋sha16；零命中場景都要寫明，唔准空白略過",
+   "agent": "generator",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-852",
+   "title": "Build 2.3 defect 實錘引用（phase2_defect_reports/＋defect_reports_src/）",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Build",
+   "stage": "Plan",
+   "step": 1,
+   "substep": 3,
+   "priority": "Normal",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:27:33+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "產實錘引用表落 _rounds/：Fail 行必帶 SQL＋來源檔＋sha16；機驗＝引用行數對得上 phase2 報告 Fail 行數",
    "agent": "generator",
    "status": "Todo",
    "has_evidence": false
