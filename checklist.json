@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:06:48+08:00",
+ "generated_at": "2026-12-17T20:07:18+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 866,
+ "count": 867,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -211,6 +211,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "等 Transform Done；收貨分流 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13",
+   "agent": "",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-867",
+   "title": "Audit 3.7 準備：sheet 13/17 evaluate logic 判據覆核（五錨點＋禁寫清單）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Audit",
+   "stage": "Check",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-17T20:07:13+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "等 Stage Done；改判據要主人批",
    "agent": "",
    "status": "Todo",
    "has_evidence": false
