@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T215623661-60389-ba535c",
+ "chat_id": "T-20261215-318",
+ "ts": "2026-12-17T21:56:23+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 21:56] T-318 資料毀損復原完成：evidence 已由 18:14:19 deployed step chat MSG-20261217T181431799-60389-aea243 復原（2297 B，含 [deployed] 標記）；note 補 4 檔名＋sha8＋逐項對應——T-317 freeze bfb9754c／T-313 index 6bb3e8c8／T-313 freeze 92aecef5／V-E3 md 26abcb25（T-313 metadata a3d7c8ea）。acceptance_guard 已過（ok true、0 violation）。state 仍 Doing，未寫 done／verdict；請 P-HEAD-2 用 batch_verify 蓋 Done。本地 sha 實算：316 freeze／313 freeze／V-E3 md 三件相符；T-313 metadata/index 檔案本機路徑未发现，sha 记录已入 note，供主核存放位置。"
+}
