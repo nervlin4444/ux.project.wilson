@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T181431799-60389-aea243",
+ "chat_id": "T-20261215-318",
+ "ts": "2026-12-17T18:14:31+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-318（SKT-VAL-16 回寫與交下一閘／V-E3）完成。核 T-317 freeze＋T-313 index 可讀，T-313 formal back-write 併入，放行，寫 Transform 入口條件。\n\n## 逐項對應（acceptance → 做法 → 證據）\n\n① 先核 T-317 freeze（state/swarm/freeze/T-20261215-316.json sha8 bfb9754c）可讀\n- 實檔：state/swarm/freeze/T-20261215-316.json；sha256 bfb9754c6e0432359406658ab65c5f18e4dd29c18290614e31e05ce11a9161fe（sha8 bfb9754c）；1093 B；JSON 解析 OK；含 manifest_root_sha8 a3d7c8ea（T-313）／index_sha8 6bb3e8c8／frozen_at 2026-12-17T17:48:17+08:00／by P-TCSIM-2／M1 PASS／M2 MATCH／M3 non_reproducible_condition／M4 PASS；source_evidence 9cabc961（T-316 ME1）。✔\n\n② 核 T-313 metadata index（sha8 6bb3e8c8）可讀\n- 實檔：config/metadata/stocktake/index.json；sha256 6bb3e8c88f1e0f4e6b17d8f08d17ed3aaba3a5c4ff107881dadc59198a05b454（sha8 6bb3e8c8）；595 B；entries=1（T-20261215-313.json／sha256 a3d7c8ea46b393db661d68b902715696d8d3786d1d796f67f616804e6dc0ea3c／version v1／frozen_at 2026-12-17T13:30）。✔\n\n③ T-313 formal back-write 併入\n- 缺：state/swarm/freeze/T-20261215-313.json（T-317 只寫 316.json）\n- 補：寫入 freeze/T-20261215-313.json（schema uxtk.freeze@1；item_id/target T-313；manifest_root_sha8 a3d7c8ea；index 6bb3e8c8；frozen_at 17:48:17；by P-TCSIM-2；source 316.json bfb9754c；draft a1bc54ec 標 superseded）；sha256 92aecef5e9bebd65327825a9f08726ddaa16c0920ed4ad7bf6baa9a80951fae3（sha8 92aecef5）；JSON 解析 OK，req 欄齊。✔\n- 不覆蓋 T-313.json 本體（仍 v1 a3d7c8ea，作 manifest root）；T-314 規則守住（改 frozen metadata＝version+1／supersedes；本次補 freeze 紀錄）。\n\n④ 放行後寫 Transform 入口條件\n- 寫入 output/doc_checklist_cycle_view/V_E3_TRANSFORM_ENTRY_20261217.md；sha256 26abcb255adfa6e9308275c7a319b4aa9bc7c07c65335e0e35d1c7ada7c1519c（sha8 26abcb25）；記 I-1..I-4 逐項對應：\n  - I-1 metadata：PASS（T-313.json 69,495 B／sha8 a3d7c8ea；schema 1.2.0 stocktake required 8 項全齊；index sha256 逐字一致）\n  - I-2 freeze：PASS 補寫後（freeze/T-20261215-313.json；manifest_root_sha8 a3d7c8ea／frozen_at 17:48:17／by P-TCSIM-2）\n  - I-3 manifest：PASS（index 6bb3e8c8 entries=1；T-313 sha256 逐字一致；freeze 316 manifest_root a3d7c8ea 對）\n  - I-4 模板兩份：PASS（REC fe1d68ea…／TC 5d6bf073…，等於 TRANSFORM_REQUIREMENT §3.1）\n- 放行：Transform 得以只讀已凍結 I-1–I-3 進入；唔准讀原始 docx／散檔；缺 I 即 fail-closed return。\n\n## 一行判定\n放行（Released）：T-313 metadata＋freeze＋index 三件可讀且 sha 對，I-1..I-4 齊；Transform 入口條件已寫。T-318 完成（state 留 Doing 等 P-HEAD-2 蓋 Done；未寫 done／verdict）。"
+}
