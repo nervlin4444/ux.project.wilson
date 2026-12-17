@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T180023695-60389-068f24",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-17T18:00:23+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-351（Audit/Plan s1，P-TCSIM-2）Return 未重批：素材齊性不足——T-303–306 metadata/freeze 仍 todo/qc（T-313/315/317 已 Done 但本單未補）、Stage 真打 log 缺 ledger 事件＋逐 case sha8/ms（T-328 script 仍 Doing，未產）、13 TC 結果表未產；影響 T-358–363 6 件 Todo 全部 upstream_blocked。建議：T-328 script Done 並產含 SKT-375 欄位的 Stage log＋13 TC 表後，主任按 16:40 新 acceptance（UAT trueplay 自給自足）重批；P-TCSIM-2 收齊交付。"
+}
