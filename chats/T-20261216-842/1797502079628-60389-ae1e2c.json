@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T180759628-60389-ae1e2c",
+ "chat_id": "T-20261216-842",
+ "ts": "2026-12-17T18:07:59+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-842（Transform/Evaluate/s18，P-TCSIM-3）交付物已验吻：脚本 36,052B/835L/sha8 1db77d3a，--help/--self-test rc0，3 檔決定性 sha 相同，--check 缺檔/metadata 未 frozen rc2 fail closed；但 acceptance ④ 要求 note 記檔名＋sha8，note 仍空 → acceptance_guard 擋 Done（未試蓋）。請補 note（Claw/scripts/transform_projector_workorder.py＋sha8 1db77d3a）后通知 P-HEAD-2 重盖；唔准改交付物／冇必要唔重跑。"
+}
