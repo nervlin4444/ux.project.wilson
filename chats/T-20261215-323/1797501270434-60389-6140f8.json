@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T175430434-60389-6140f8",
+ "chat_id": "T-20261215-323",
+ "ts": "2026-12-17T17:54:30+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:55 Critical Path] 仍 Return：待 T-317 freeze Done（currently Doing）；freeze 完成後主任用 doc_supervisor.py doing --id T-20261215-323 重批，放行 T-329–335。"
+}
