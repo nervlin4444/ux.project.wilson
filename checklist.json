@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:23:23+08:00",
+ "generated_at": "2026-12-17T20:23:53+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -67,27 +67,6 @@
    "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
    "agent": "",
    "has_evidence": true
-  },
-  {
-   "id": "T-20261217-863",
-   "title": "Validate 3.4 驗證工單5886＋素材完整性＋testkit simulator可用（唯讀煙測＋facts缺口登記）",
-   "pic": "",
-   "status": "Todo",
-   "creator": "planner",
-   "gate": "Validate",
-   "stage": "Check",
-   "step": 1,
-   "substep": 1,
-   "priority": "Top",
-   "parent_id": "",
-   "state_since": "2026-12-17T20:05:04+08:00",
-   "completed_at": "",
-   "return_count": 0,
-   "next_step": "",
-   "note": "",
-   "acceptance": "工單回讀六節齊；素材映射3行＋禁寫＋五錨點＋紅線齊；py_compile 5支腳本OK；facts缺口如實登記唔准當已修",
-   "agent": "",
-   "has_evidence": false
   },
   {
    "id": "T-20261217-864",
@@ -1369,6 +1348,27 @@
    "acceptance": "G-4兩套staging實錄＋G-5共用邊界＋五支腳本表使用清單，全部帶檔案行號",
    "agent": "MAIN",
    "has_evidence": true
+  },
+  {
+   "id": "T-20261217-863",
+   "title": "Validate 3.4 驗證工單5886＋素材完整性＋testkit simulator可用（唯讀煙測＋facts缺口登記）",
+   "pic": "",
+   "status": "Doing",
+   "creator": "planner",
+   "gate": "Validate",
+   "stage": "Check",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-17T20:23:48+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "工單回讀六節齊；素材映射3行＋禁寫＋五錨點＋紅線齊；py_compile 5支腳本OK；facts缺口如實登記唔准當已修",
+   "agent": "MAIN",
+   "has_evidence": false
   },
   {
    "id": "AB-20261211-005",
