@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T215448206-60389-079a02",
+ "chat_id": "T-20261215-346",
+ "ts": "2026-12-17T21:54:48+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_346_STG11_SELFTEST_REPORT_20261217.md (sha8 081c0fe1 / sha256 081c0fe1b8306d85e234e517907084940d32142831f5b1406e25d3ef8222cd48) — 自測報告只認 script 輸出。逐項：T-343 基線 harness 22/22（C 16/16＋D 6/6，報告 sha8 7ee2840d，LOG ecac4d7f/CASE 3993483f/MANIFEST 6e1991cb）；T-344 driver 32/32 fresh+重跑冪等 exit 0（driver sha8 d454bbd4，--ddl rc0，SC-STK-026 closing_id 新斷言 2/2 與 0/0 全 OK）；T-345 逐 case log 32/32 0 未跑（CSV sha8 46a0441b / sha256 46a0441b95314e73a327ae04d454412d33fe2f33b363f445db1c976a20edd5a4）；--ddl 1/1。0 NOT_PROBED／0 偽通過（未跑項無一充當通過）。acceptance 1 總數/通過/失敗+log 路徑+sha8 見 §1；acceptance 2 PASS 只認 script 輸出見 §2；acceptance 3 依 T-343/344/345 script 輸出整理見 §3。"
+}
