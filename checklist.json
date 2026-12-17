@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:06:18+08:00",
+ "generated_at": "2026-12-17T20:06:48+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 865,
+ "count": 866,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -190,6 +190,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告",
+   "agent": "",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-866",
+   "title": "Stage 3.6 準備：sheet 13/17 staging 落位（inboundsales_ist_* 唯一合法；stock_transfer_* 凍結）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Stage",
+   "stage": "Generate",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-17T20:06:43+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "等 Transform Done；收貨分流 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13",
    "agent": "",
    "status": "Todo",
    "has_evidence": false
