@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T19:57:06+08:00",
+ "generated_at": "2026-12-17T19:57:33+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 858,
  "agents": [
@@ -17899,7 +17899,7 @@
   },
   {
    "id": "T-20261215-275",
-   "title": "SKT-CYC-05 核實真源可讀（第 6/7/10/11/12/13 章逐章有內容）",
+   "title": "SKT-CYC-05 核實定版可讀（第 6/7/10/11/12/13 章逐章有內容）",
    "agent": "planner",
    "pic": "",
    "status": "Doing",
