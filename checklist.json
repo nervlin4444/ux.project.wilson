@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T11:28:09+08:00",
+ "generated_at": "2026-12-17T11:28:33+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 853,
+ "count": 854,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -16042,6 +16042,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "registry 對稱檢查通（機驗零缺漏）；每場景 wiki 章節 locator 落映射表",
+   "agent": "generator",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-854",
+   "title": "Build 2.5 缺料清單→上游台賬 Todo（唔准自己編素材）",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Build",
+   "stage": "Plan",
+   "step": 1,
+   "substep": 5,
+   "priority": "High",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:28:28+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "缺料單落 _rounds/＋上游 evaluation report 台賬有對應 Todo id；零缺料都要出「零缺料」聲明行",
    "agent": "generator",
    "status": "Todo",
    "has_evidence": false
