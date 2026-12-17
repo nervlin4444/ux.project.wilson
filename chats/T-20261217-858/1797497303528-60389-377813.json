@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T164823528-60389-377813",
+ "chat_id": "T-20261217-858",
+ "ts": "2026-12-17T16:48:23+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-858 交付（Stage/Check/26，SKT-STG-26 修 testkit stocktake_server.py）\n1. 改動（只 testkit 側）\n   - ux-testkit-simulator/scripts/_bin/stocktake_server.py 534→687 行，sha256 b1952e6bda230673e006591c71290d1ea2c04cf17d1e95de59984da15c4c85a6（原 3771f93afe88441583956d35a89e55d2dcc7fdfb8525f9b119abcc7f8bf3fdcb，備份 tmp/t858_backup_20261217/）\n     · 新 --date/--db 注入日期／DB；batches 表＋save_batch/load_batches；_void_batch(-997)/_auto_invalidate_all 跨日舊單自動作廢留痕\n     · CreateRefreshClosing：非當日 billDate→舊單全 void＋409/-997；同日舊 bill_date<today→void＋409/-997；同日 closed/void→reset 200 重開；重複 open→409 batch already open\n     · _process_update 合併鍵 item_no+colour+size_code+serial_no 重報 400、accepted_lines 0／rejected_lines len、resp_message 含 duplicate merge key；先檢查不改 ledger（冇 last-write-wins）\n   - harness SKT_342_STG07_SELFSUFF_HARNESS_20261217.py 459 行，sha256 0d435d57ea3771540bcbcd21f898ffc5e955e2b626d443fd6e17a5fb48edcd50（sha8 0d435d57；T-342 基礎＋D01–D03 acceptance 專項）\n2. 實測（自起 127.0.0.1 自由 port＋temp SQLite，零外部 UAT/TPSync）\n   - C01–C16 16/16 PASS；ledger 15/7/15 與期望一致 OK\n   - D01/D02 2/2 PASS：400、accepted 0／rejected≥1、冇 last-write-wins\n   - D03 4/4 PASS：D day 200 開舊單 → D+1 啟動自動 void → 舊單 Refresh 409/-997 → 重 Create 200 → status=void\n   - manifest all_ok true；log SKT_342_SELFSUFF_LOG_20261217T084541Z.json 10,616 B sha8 54af287b；case ..._CASE_...md 3,648 B sha8 5bd16945；manifest sha8 fdec4189\n3. Acceptance 映射\n   ①重複合併鍵 400／唔接受／唔合併／唔累加 → D01/D02 2/2\n   ②跨日舊單自動作廢＋Refresh 409/-997＋重 Create 開新單 → D03 4/4\n   ③重跑 T-342 harness C01–C16 16/16 → C 系列 16/16\n   ④只改 testkit 側（未碰 11300／UAT MySQL／UX backend）→ 改動清單 1 項\n   ⑤附 log sha8／manifest → 上述產物\n4. 紅線：未寫 done／verdict（非我筆）；未上 GitHub（U-P0-07）；未改其他隊檔；未改 A-frozen。"
+}
