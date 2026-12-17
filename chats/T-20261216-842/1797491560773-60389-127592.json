@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T151240773-60389-127592",
+ "chat_id": "T-20261216-842",
+ "ts": "2026-12-17T15:12:40+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-842 SKT-TRF-18 補 transform_projector_workorder.py — Claw/scripts/transform_projector_workorder.py（36,052B／835 行，sha8=1db77d3a）\n① 檔案存在（Claw 專案 scripts/）✓\n② --help rc0／--self-test rc0 ✓（REC/TC 決定性、2 票 12 欄齊、0 殘留 {{}}）\n③ 同 metadata 重跑 3 檔 sha 相同 ✓（e2e：REC 41ecdedb…／TC 201b3bcb…／manifest fef49c33…；兩個 out-dir 逐檔一致）\n④ script-only、冇人手改輸出；--check 缺檔／metadata 未 frozen → rc2 fail closed 且零寫入 ✓\n規格：依 docs/STOCKTAKE_TRANSFORM_REQUIREMENT_20261215.md §5 S-1..S-8；模板取 agent-swarm-orchestrator/assets/projector_{REC,TC}.template.md；manifest 2 票（rec-stocktake-20261217／tc-stocktake-20261217）12 欄齊；只讀 metadata/freeze、唔寫 wilson.db／唔呼叫 upsert。\n邊界：metadata/freeze 仍未凍結（T-313/315/317 Todo）→ 本 script 只以凍結輸入執行，唔接 T-328/T-329；唔改 T-313/315/317、唔手寫 metadata/freeze。"
+}
