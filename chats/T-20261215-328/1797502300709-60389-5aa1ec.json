@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T181140709-60389-5aa1ec",
+ "chat_id": "T-20261215-328",
+ "ts": "2026-12-17T18:11:40+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-328（Transform/Generate/s10，P-TCSIM-3）Return 2/2（18:02:20）INPUT_CONTRACT_MISMATCH：T-842 脚本 transform_projector_workorder.py 要求 freeze.frozen{at,by} nested，正式 freeze T-20261215-316.json 用 top-level frozen_at/by，脚本 --check FAIL，冇法產 REC_STOCKTAKE；影响 T-329–335 7 件 Todo upstream_blocked。方案：①T-842 rev2 兼兩式（nested 或 top-level frozen_at/by）＋re-deploy 新 sha8（需 supervisor/planner 批，R3 唔准代改碼）；②T-317/T-318 補 compatible freeze（T-318 Doing 17:54，未出）。请 owner / planner 选；我未重批 Return，等方案定。"
+}
