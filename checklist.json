@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T15:54:42+08:00",
+ "generated_at": "2026-12-17T15:55:10+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -16000,7 +16000,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
+   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜[prep] read-only 準備（行仍 Todo，前置 T-20261217-849 Done 後先做）：CK1 客戶檢查＝checker 只讀復核素材映射，意見經 doc chat 留痕唔改檔。等 849 映射表落地＋批 Doing。",
    "acceptance": "CK1 紀錄已回（doc chat 或紙面 verdict）；意見經 supervisor 落 Return，checker 唔改檔",
    "agent": "generator",
    "status": "Todo",
