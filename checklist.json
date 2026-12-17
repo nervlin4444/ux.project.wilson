@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:22:52+08:00",
+ "generated_at": "2026-12-17T20:23:23+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -1353,7 +1353,7 @@
    "id": "T-20261217-862",
    "title": "Extract 3.3 sheet 13/17 現行表使用盤點（用錯表實錄G-4/G-5＋腳本層trx_*清單）",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Extract",
    "stage": "Generate",
@@ -1361,14 +1361,14 @@
    "substep": 1,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T20:22:48+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T20:23:19+08:00",
+   "completed_at": "2026-12-17T20:23:19+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "G-4兩套staging實錄＋G-5共用邊界＋五支腳本表使用清單，全部帶檔案行號",
    "agent": "MAIN",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-005",
