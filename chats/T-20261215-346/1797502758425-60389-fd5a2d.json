@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T181918425-60389-fd5a2d",
+ "chat_id": "T-20261215-346",
+ "ts": "2026-12-17T18:19:18+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-3 18:18] 批 Doing（Stage/Generate/s11）：用 T-343/344/345 嘅 script 輸出與 log 整理自測報告——總數／通過／失敗＋log 路徑＋sha8；PASS 只認 script 輸出，唔准人手寫；NOT_PROBED／NOT_BUILT 唔可寫成通過。"
+}
