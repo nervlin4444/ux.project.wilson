@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T213710176-60389-4831a6",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-17T21:37:10+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-3 21:36] T-351（Audit s1）／T-354（s4）仍 Return（12-15），封鎖 T-358-363 6 件 Audit Todo。上游 Stage log 仍缺 SKT-375 契約欄位（T-344-348 Doing 未 deployed）；T-313 metadata/freeze 現已有但 metadata frozen 仍 draft a1bc54ec。Stage 補全欄位後才可重批。另 T-318 已 deployed（18:14）但 note 空：acceptance 要求 note 記檔名+sha8+逐項對應（V-E3 文件 26abcb25／freeze 316 bfb9754c／freeze 313 92aecef5／index 6bb3e8c8），請補後告知 P-HEAD-2。"
+}
