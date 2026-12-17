@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T11:25:12+08:00",
+ "generated_at": "2026-12-17T11:25:40+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 849,
+ "count": 850,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -15958,6 +15958,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "產素材映射表落 data/phase_testcase/_rounds/round_1_material_map.md：每場景列 alpha 報告檔＋sha16＋對應 Test Case ID；機驗＝映射行數≥本輪場景數、每行有檔名 locator",
+   "agent": "generator",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-850",
+   "title": "Extract 4.1 record id／trx No.／BillNo 每場景每步錨點抽取",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Extract",
+   "stage": "Check",
+   "step": 1,
+   "substep": 1,
+   "priority": "High",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:25:37+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
    "agent": "generator",
    "status": "Todo",
    "has_evidence": false
