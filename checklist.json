@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T23:12:51+08:00",
+ "generated_at": "2026-12-17T23:13:23+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -1353,7 +1353,7 @@
    "id": "T-20261217-867",
    "title": "Audit 3.7 準備：sheet 13/17 evaluate logic 判據覆核（五錨點＋禁寫清單）",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Audit",
    "stage": "Check",
@@ -1361,14 +1361,14 @@
    "substep": 1,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T23:12:42+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T23:13:18+08:00",
+   "completed_at": "2026-12-17T23:13:18+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "等 Stage Done；改判據要主人批",
    "agent": "MAIN",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-005",
