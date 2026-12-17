@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T16:01:47+08:00",
+ "generated_at": "2026-12-17T16:02:46+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -16122,14 +16122,14 @@
    "substep": 3,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T11:30:27+08:00",
+   "state_since": "2026-12-17T16:02:13+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
    "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
    "acceptance": "2_SAP_BaseData 延保兩場景素材齊（每步專屬證據，唔准共用一段文）",
    "agent": "generator-3",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
