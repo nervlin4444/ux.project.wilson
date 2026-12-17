@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T15:58:11+08:00",
+ "generated_at": "2026-12-17T15:58:52+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -15975,14 +15975,14 @@
    "substep": 2,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T11:27:01+08:00",
+   "state_since": "2026-12-17T15:58:46+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
    "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；依賴：T-20261217-849（alpha映射）先行。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；依賴：T-20261217-849（alpha映射）先行。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜[prep] read-only 準備（行仍 Todo，依賴 T-20261217-849 alpha 映射先行）：①FOLLOWUP_S##* 全 skill 樹 0 檔（find 實證）——執行時零命中場景會逐條寫明唔略過；②輸出擬落 data/phase_testcase/_rounds/ 線索清單（工單編號＋場景＋來源檔＋sha16）。等批 Doing。",
    "acceptance": "產線索清單落 data/phase_testcase/_rounds/：每條帶工單編號＋對應場景＋來源檔＋sha16；零命中場景都要寫明，唔准空白略過",
    "agent": "generator",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
