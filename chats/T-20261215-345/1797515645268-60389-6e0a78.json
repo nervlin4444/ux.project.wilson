@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T215405268-60389-6e0a78",
+ "chat_id": "T-20261215-345",
+ "ts": "2026-12-17T21:54:05+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_345_STG10_DRIVE_LOG_20261217.csv (sha8 46a0441b / sha256 46a0441b95314e73a327ae04d454412d33fe2f33b363f445db1c976a20edd5a4) — python drive 真打全 case：32/32 PASS、0 未跑（NOT_PROBED 0）。逐 case 欄：request_L1／response code（L3）／payload sha8+sha256（canonical JSON）／ms（L2）／result。樣例：SC-STK-005 A2 CreateRefreshClosing HTTP 200 code=0 payload_sha8 14aff624 ms=1 pass；SC-STK-026 A4/A6 盤點期間交易 HTTP 200 pass（含 closing_id=m26 2/2、無 NULL 殘留 0/0）。run：STOCKTAKE_BACKEND=sqlite STOCKTAKE_SQLITE=/tmp/tkstg03_final.sqlite python3 scripts/pos_sim_stocktake_http.py --run --json /tmp/tkstg03_final.json（driver sha8 d454bbd4）；fresh 32/32 exit 0。log 檔 sha256 46a0441b95314e73a327ae04d454412d33fe2f33b363f445db1c976a20edd5a4。"
+}
