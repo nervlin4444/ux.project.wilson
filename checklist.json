@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:19:25+08:00",
+ "generated_at": "2026-12-17T20:20:03+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -26,27 +26,6 @@
   "Todo"
  ],
  "rows": [
-  {
-   "id": "T-20261217-858",
-   "title": "Cycle 3.1 sheet 13/17 表映射週期確認（工單5886↔simulator真源v4↔素材v1 三向對齊）",
-   "pic": "",
-   "status": "Todo",
-   "creator": "planner",
-   "gate": "Cycle",
-   "stage": "Plan",
-   "step": 1,
-   "substep": 1,
-   "priority": "Top",
-   "parent_id": "",
-   "state_since": "2026-12-17T19:53:15+08:00",
-   "completed_at": "",
-   "return_count": 0,
-   "next_step": "",
-   "note": "",
-   "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
-   "agent": "",
-   "has_evidence": false
-  },
   {
    "id": "T-20261217-859",
    "title": "Cycle 3.1 sheet 13/17 表映射週期確認（工單5886↔simulator定版v4↔素材v1 三向對齊）",
@@ -1368,6 +1347,27 @@
    "acceptance": "projector generator 工單清單＋source 清單＋round 紀錄；產 alpha／beta／defect／followup 四類報告供 SIT／Defect pipeline 取用",
    "agent": "MAIN",
    "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-858",
+   "title": "Cycle 3.1 sheet 13/17 表映射週期確認（工單5886↔simulator真源v4↔素材v1 三向對齊）",
+   "pic": "",
+   "status": "Doing",
+   "creator": "planner",
+   "gate": "Cycle",
+   "stage": "Plan",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-17T20:19:58+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
+   "agent": "MAIN",
    "has_evidence": false
   },
   {
