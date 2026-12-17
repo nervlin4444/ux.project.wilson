@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:05:09+08:00",
+ "generated_at": "2026-12-17T20:05:38+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 863,
+ "count": 864,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -148,6 +148,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "工單回讀六節齊；素材映射3行＋禁寫＋五錨點＋紅線齊；py_compile 5支腳本OK；facts缺口如實登記唔准當已修",
+   "agent": "",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-864",
+   "title": "Transform 3.5 準備：sheet 13/17 素材→測試報告轉換（四族報告 evaluate logic 嵌入；facts probe 後開）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Transform",
+   "stage": "Generate",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-17T20:05:34+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告",
    "agent": "",
    "status": "Todo",
    "has_evidence": false
