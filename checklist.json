@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:03:14+08:00",
+ "generated_at": "2026-12-17T20:04:09+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 860,
+ "count": 861,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -85,6 +85,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
+   "agent": "",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-861",
+   "title": "Build 3.2 sheet 13/17 用素材完成 testkit simulator 全部工作（映射v4定版＋素材v1＋腳本層表落點對齊）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Build",
+   "stage": "Generate",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-17T20:04:04+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "映射定版文檔＋素材檔就位；腳本層表落點與映射一致；deployer 零業務代碼（錯位檔已移除）",
    "agent": "",
    "status": "Todo",
    "has_evidence": false
