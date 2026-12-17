@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T180342755-60389-53e10b",
+ "chat_id": "T-20261215-343",
+ "ts": "2026-12-17T18:03:42+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-343（Stage/Check/s8 基線跑，改代碼前）交付\n1. 産物：output/doc_checklist_cycle_view/SKT_STG08_BASELINE_20261217/SKT_STG08_BASELINE_REPORT_20261217.md（sha8 7ee2840d）＋ harness 輸出：SKT_342_SELFSUFF_LOG_20261217T100223Z.json（sha8 ecac4d7f／10,616 B）、SKT_342_SELFSUFF_CASE_20261217T100223Z.md（sha8 3993483f／3,648 B）、SKT_342_SELFSUFF_MANIFEST_20261217T100223Z.json（sha8 6e1991cb／845 B）\n2. 方法：harness 自起 testkit server（T-858 修復版 sha256 b1952e6b…／687 行）於 127.0.0.1 自由 port＋temp SQLite，0 外部系統（未讀 connections.json／未打 UAT／TPSync）\n3. 結果：C 16/16 PASS；D 6/6 PASS（D01/D02 2/2，D03 4/4）；ledger C 15/7/15 OK、D 4/2/4 OK；逐 case expected/actual/pass/fail 見 CASE table＋本報告 §2\n4. 基線備註：C15 early-return（唔寫 ledger，15/15/7 匹配）；D01/D02 前置已開 batch；D03 需 --date 注入（server 支援）；功能性缺口 0 — T-344 依自己 acceptance 判定\n5. 紅線：未寫 done／verdict（非我筆）；未改其他隊／A-frozen；未用 --no-capacity"
+}
