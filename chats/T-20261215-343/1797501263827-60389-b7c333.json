@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T175423827-60389-b7c333",
+ "chat_id": "T-20261215-343",
+ "ts": "2026-12-17T17:54:23+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:55 Critical Path] 已解鎖：T-343–350 原 assignee=P-HEAD-1（P-HEAD-3 批唔到）→ 改 P-TCSIM-1；T-343/344/345 已同一 apply 批 Doing。Stage 鏈：T-343→344→345→346→347→348→349→350→364→365→366→367→368→369→370→371→372→373。詳見 docs/STOCKTAKE_CRITICAL_PATH_20261217_1755.md。"
+}
