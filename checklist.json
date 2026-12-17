@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T17:35:42+08:00",
+ "generated_at": "2026-12-17T17:49:01+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 858,
  "agents": [
@@ -5745,10 +5745,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "",
-   "note": "M-E2",
+   "note": "M-E2｜M-E2｜freeze 檔：state/swarm/freeze/T-20261215-316.json sha256 bfb9754c6e0432359406658ab65c5f18e4dd29c18290614e31e05ce11a9161fe（sha8 bfb9754c）；manifest_root_sha8 a3d7c8ea（T-313 metadata）；index_sha8 6bb3e8c8；frozen_at 2026-12-17T17:48:17+08:00；by P-TCSIM-2；M1 PASS/M2 MATCH/M3 條件（非 FAIL）/M4 PASS；來源 T-316 evidence 9cabc961；T-318 接手後 formal back-write T-313 frozen。",
    "acceptance": "freeze 檔含 manifest_root_sha8／frozen_at／by；checklist note 有檔名＋sha8",
    "evidence": "",
-   "updated_at": "2026-12-17T17:35:37+08:00",
+   "updated_at": "2026-12-17T17:48:57+08:00",
    "agent": "P-TCSIM-2",
    "status": "Doing",
    "has_evidence": false
