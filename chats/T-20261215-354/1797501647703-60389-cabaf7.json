@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T180047703-60389-cabaf7",
+ "chat_id": "T-20261215-354",
+ "ts": "2026-12-17T18:00:47+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-354（Audit/Check s4，P-TCSIM-2）Return 未重批：sit.json 所需 Stage log 缺 SKT-375 契約欄位（32/32 scene 缺 request_full/response_full，layers 缺 fixable/evidence）、Validate metadata 僅 draft 未凍結＋state/swarm/freeze/ 0 檔（T-303–308 待補）；影響 T-358–363 6 件 Todo 全部 upstream_blocked。建議：T-328 script Done＋Stage log 補全 SKT-375 欄位、metadata/freeze 凍結後主任重批；P-TCSIM-2 再做 sit.json 逐節可指回同一 sha。"
+}
