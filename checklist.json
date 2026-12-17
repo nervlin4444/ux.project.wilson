@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T11:30:02+08:00",
+ "generated_at": "2026-12-17T11:30:31+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 856,
+ "count": 857,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -16105,6 +16105,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "證據引用行帶 SQL＋as-of 時點；負控以拒收行留痕 id／BillNo",
+   "agent": "generator",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-857",
+   "title": "Extract 4.3 空場景素材：延保 AppleCare／WilsonCare 各 4 步",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Extract",
+   "stage": "Check",
+   "step": 1,
+   "substep": 3,
+   "priority": "Normal",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:30:27+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "2_SAP_BaseData 延保兩場景素材齊（每步專屬證據，唔准共用一段文）",
    "agent": "generator",
    "status": "Todo",
    "has_evidence": false
