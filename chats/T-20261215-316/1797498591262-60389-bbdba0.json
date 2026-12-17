@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T170951262-60389-bbdba0",
+ "chat_id": "T-20261215-316",
+ "ts": "2026-12-17T17:09:51+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] M-E1 判定：有條件。M1 PASS（index entries=1；T-313 109 fields/9 tables/gaps 2 均 non-blocking/excluded 0/json.tool OK/69,495 B）；M2 MATCH（T-313 sha256 a3d7c8ea46b393db661d68b902715696d8d3786d1d796f67f616804e6dc0ea3c 逐字等於 index entry；index.json sha256 6bb3e8c88f1e0f4e6b17d8f08d17ed3aaba3a5c4ff107881dadc59198a05b454）；M4 PASS（69,495 B/109/9/json.tool PASS、無截斷/補字、baseline_rows 32、gaps 2 non-blocking、supersedes null）；M3 不可重現（T-313 為 P-TCSIM-4 草稿組裝，檔內無 metadata 生成指令/reproduce，frozen 註 draft 待 T-317 正式 freeze）→ 按 acceptance 只有 M3 使結果落「有條件」。判定檔 output/doc_checklist_cycle_view/SKT_VAL14_ME1_20261217.md sha256 9cabc96152dd3026993b03cd3fff451a1e8f5af3bbc1889c1ce71d4b55acc266（sha8 9cabc961）。條件：T-317 正式 freeze 前僅條件通過；GAP-313-TRUEPLAY-SCOPE 待 TKSIM（v1.1 候選）；GAP-313-SPLIT-ALTER 冪等。"
+}
