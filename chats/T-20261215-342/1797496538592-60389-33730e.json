@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T163538592-60389-33730e",
+ "chat_id": "T-20261215-342",
+ "ts": "2026-12-17T16:35:38+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:40] T-342 ④⑤ 未達已另立 T-20261217-858 修 testkit server（重複拒絕＋跨日自動廢除/Refresh 409/-997）；P-TCSIM-1 完成 T-858 後重跑本項 harness 並更新 evidence；P-HEAD-2 此前勿蓋 Done。"
+}
