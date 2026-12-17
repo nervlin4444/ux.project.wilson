@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T14:04:11+08:00",
+ "generated_at": "2026-12-17T14:04:40+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -15973,7 +15973,7 @@
    "stage": "Plan",
    "step": 1,
    "substep": 2,
-   "priority": "Normal",
+   "priority": "Top",
    "parent_id": "",
    "state_since": "2026-12-17T11:27:01+08:00",
    "completed_at": "",
