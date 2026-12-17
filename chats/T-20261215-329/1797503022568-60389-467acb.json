@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T182342568-60389-467acb",
+ "chat_id": "T-20261215-329",
+ "ts": "2026-12-17T18:23:42+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] T-329（SKT-TRF-11 產 TC 工單）阻塞回退，非完成。\n\n一、實測（2026-12-17 18:19–18:22）\n1. 入口核對：metadata T-20261215-313.json（69,495 B／sha8 a3d7c8ea／v1／frozen 為 P-TCSIM-4 draft a1bc54ec）＋ freeze T-20261215-313.json（1,327 B／sha8 92aecef5／formal，由 T-318 補寫）。\n2. script v1.0.0（Claw/scripts/transform_projector_workorder.py，sha8 1db77d3a）--self-test 過；--check 因 script 驗證器要 freeze.frozen.at/by（nested）而 formal freeze 用 top-level frozen_at/by（uxtk.freeze@1）失敗；以 tmp 別名檔（同 manifest_root_sha256/index_sha256＋nested frozen 別名，sha8 03690790）--check 過。\n3. --type all 實跑：REC_STOCKTAKE.md（1,769 B／sha 0f9939b2…）、TC_STOCKTAKE.md（1,895 B／sha 29536f80…）、workorder_manifest.json（5,387 B／sha 03cbd6f4…）產出。\n4. 但內容為空：TC 用例總數 0（正0/負0/邊界0/unhappy0/observe0），0 筆 TC 列；REC 需求集 0 條 R-、時間線 0 行。原因：metadata T-313 只有 schema/item_id/pipeline/source_system/title/window/fields/excluded/facts/gaps/version/supersedes/frozen/tables/notes，缺 requirements／errors／invariants／non_goals／timeline／tc_links／preconditions／coverage／cases。script 只驗 fields/facts/gaps，未對上述缺項 fail-closed，故吐空檔而非非 0 退出（S-4 精神被違，建議 dev 補齊）。\n5. cases 實存於 facts.tc 指的 T-296 矩陣（13 TC/15 AC，output/doc_checklist_cycle_view/SKT_296_AC_TC_MATRIX_20261215.md），但 script 不讀 facts.tc 指向的文件（S-1 只讀凍結 metadata/freeze/模板），故無法產 6 區用例＋覆蓋表。\n\n二、回退原因\nT-329 acceptance：TC_STOCKTAKE_<yyyymmdd>.md 存在、由 script --type tc 產、前置＋6 區用例＋覆蓋表齊、sha 記錄。現有凍結 metadata 缺 cases 等內容，產出 TC 為 0 用例，無法滿足 acceptance；唔交帶 0 用例的工單（唔算完成）。\n\n三、需誰解（建議）\n① P-TCSIM-4（metadata 擁有者）：補完整 metadata v2（requirements/errors/invariants/non_goals/timeline/tc_links/preconditions/coverage/cases＋13 TC 對應），重 freeze（新 freeze/新 sha），再由 Transform 重跑。\n② 或 dev：script 讀 facts.tc 指向的矩陣（作凍結輸入、S-1/S-3 兼容）＋補缺項 fail-closed（缺 requirements/cases/coverage 即 exit 2）。\n③ T-330（workorder_manifest）／T-331（sha＋模板 diff）依賴有效 TC，暫留 Todo，待 T-329 解。\n\n四、檔案\n- 失敗 run 暫檔移 tmp/transform_input/failed_run_20261217T1819/（REC/TC/manifest），未留 output/stocktake（避誤導）。\n- formal inputs 未改：metadata sha8 a3d7c8ea／freeze sha8 92aecef5。\n- 未寫 done／verdict（非我筆）；未上 GitHub（U-P0-07）。"
+}
