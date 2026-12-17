@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T174958736-60389-d4d0bb",
+ "chat_id": "T-20261215-317",
+ "ts": "2026-12-17T17:49:58+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-317（SKT-VAL-15 M-E2 正式 freeze）完成：state/swarm/freeze/T-20261215-316.json（1093 B／sha256 bfb9754c6e0432359406658ab65c5f18e4dd29c18290614e31e05ce11a9161fe／sha8 bfb9754c）。manifest_root_sha8 a3d7c8ea（T-313 metadata sha256 a3d7c8ea46b393db661d68b902715696d8d3786d1d796f67f616804e6dc0ea3c）／index_sha8 6bb3e8c8／frozen_at 2026-12-17T17:48:17+08:00／by P-TCSIM-2／source_evidence 9cabc961（T-316 判定檔 sha256 9cabc96152dd3026993b03cd3fff451a1e8f5af3bbc1889c1ce71d4b55acc266）。M1 PASS／M2 MATCH／M3 non_reproducible_condition（非 FAIL，記原因＋重現方法）／M4 PASS；draft_reference a1bc54ec（P-TCSIM-4 draft）。acceptance ① freeze 檔三欄齊、② note 已記檔名＋sha8：對。T-318 接手：T-313 frozen 仍 draft，formal back-write 待 T-318。"
+}
