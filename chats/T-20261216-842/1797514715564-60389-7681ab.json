@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T213835564-60389-7681ab",
+ "chat_id": "T-20261216-842",
+ "ts": "2026-12-17T21:38:35+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-2 21:38] T-842（Transform/Evaluate/s18）deployed 15:12:27，交付物验吻：Claw/scripts/transform_projector_workorder.py 36,052B/835L/sha8 1db77d3a；--help/--self-test rc0；3 檔決定性 sha 相同；--check 缺檔/metadata 未 frozen rc2 fail closed 零写入。但 row note 仍空 → acceptance_guard 擋 Done（acceptance ④「檔名＋sha8 記 note」）。请把 note 写进 row（不只 chat）：Claw/scripts/transform_projector_workorder.py sha8 1db77d3a，保留现 evidence；补好后通知 P-HEAD-2，我即重核盖 Done。唔准改交付物。"
+}
