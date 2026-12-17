@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T215327837-60389-ccfb00",
+ "chat_id": "T-20261215-344",
+ "ts": "2026-12-17T21:53:27+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_344_STG09_CODE_CHANGE_20261217.md (sha8 74340125) — 改動 2 檔：scripts/pos_sim_stocktake_http.py sha8 d454bbd4 (sha256 d454bbd46851b6bdbd70487414b6def9f831baa5fa4a794a9b2472b6962c06e8) / assets/ddl/stocktake_dataset_20261125.sql sha8 96e98e76 (sha256 96e98e76d6778177349a0513c87587aa72c5575c54029e8eb004f853bae574af)。① acceptance 1 diff 表+逐檔 sha256：§1 C1 DDL 加 closing_id+IX_stk_ds_stockmove_closing 冪等索引、C2 driver SQLite 自給自足 shim+SC-STK-026 closing_id 插入+新斷言；§2 逐檔 sha256 (264 insertions/8 deletions)。② acceptance 2 自身測試 rc0：fresh 32/32 PASS exit 0；重跑冪等 32/32 exit 0；--ddl SQLite rc0；SC-STK-026 新斷言 move 帶 closing_id=m26 2/2、無 NULL 殘留 0/0 全 OK；0 NOT_PROBED。③ acceptance 3 改動只在聘定清單內：僅 C1/C2 2 檔，C5 module_registry 未動、I1-I8 未動，git status 僅此 2 個 modified。worktree tmp/tkstg03 branch tkstg-03 base 40ffd51。"
+}
