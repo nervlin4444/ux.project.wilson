@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T13:38:57+08:00",
+ "generated_at": "2026-12-17T13:39:25+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -15,6 +15,7 @@
   "evaluator",
   "generator",
   "generator-2",
+  "generator-3",
   "planner"
  ],
  "statuses": [
@@ -15964,27 +15965,6 @@
    "has_evidence": false
   },
   {
-   "id": "T-20261217-850",
-   "title": "Extract 4.1 record id／trx No.／BillNo 每場景每步錨點抽取",
-   "pic": "",
-   "creator": "MAIN",
-   "gate": "Extract",
-   "stage": "Check",
-   "step": 1,
-   "substep": 1,
-   "priority": "High",
-   "parent_id": "",
-   "state_since": "2026-12-17T11:25:37+08:00",
-   "completed_at": "",
-   "return_count": 0,
-   "next_step": "",
-   "note": "",
-   "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
-   "agent": "generator",
-   "status": "Todo",
-   "has_evidence": false
-  },
-  {
    "id": "T-20261217-851",
    "title": "Build 2.2 followup 工單線索（FOLLOWUP_S##*）",
    "pic": "",
@@ -16128,6 +16108,27 @@
    "note": "",
    "acceptance": "缺料單落 _rounds/＋上游 evaluation report 台賬有對應 Todo id；零缺料都要出「零缺料」聲明行",
    "agent": "generator-2",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-850",
+   "title": "Extract 4.1 record id／trx No.／BillNo 每場景每步錨點抽取",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Extract",
+   "stage": "Check",
+   "step": 1,
+   "substep": 1,
+   "priority": "High",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:25:37+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
+   "agent": "generator-3",
    "status": "Todo",
    "has_evidence": false
   },
