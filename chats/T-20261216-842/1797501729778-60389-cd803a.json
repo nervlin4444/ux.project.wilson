@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T180209778-60389-cd803a",
+ "chat_id": "T-20261216-842",
+ "ts": "2026-12-17T18:02:09+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[note] T-842 SKT-TRF-18 補 transform_projector_workorder.py — Claw/scripts/transform_projector_workorder.py（36,052B／835 行，sha8=1db77d3a）。①檔案存在 ✓ ②--help／--self-test rc0 ✓ ③同 metadata 重跑 3 檔 sha 相同（e2e：REC 41ecdedb…／TC 201b3bcb…／manifest fef49c33…；兩 out-dir 逐檔一致）✓ ④script-only、冇人手改輸出；--check 缺檔／metadata 未 frozen → rc2 fail closed 零寫入 ✓。規格：docs/STOCKTAKE_TRANSFORM_REQUIREMENT_20261215.md §5 S-1..S-8；模板 projector_REC/TC 釘死；manifest 2 票 12 欄齊；只讀 metadata/freeze、唔寫 DB。\n⚠ 待決（P-HEAD-2 裁）：script 輸入閘只接受 freeze.frozen{at,by}（nested）；正式 freeze state/swarm/freeze/T-20261215-316.json（T-317 Done 17:48:17／P-TCSIM-2／manifest_root a3d7c8ea／freeze sha8 bfb9754c）用 top-level frozen_at／by、冇 nested frozen → --check／generate 會 FAIL（'freeze.frozen 缺 at/by'），T-328 因此 return。修法擇一：①T-842 rev2 accept 兩式（需 supervisor/planner 批，R3 唔准代改碼）；②T-317／T-318 補 compatible freeze。T-318 現 Doing（17:54）。\nP-HEAD-2：請核上 note 欄（檔名＋sha8）後重蓋 Done；script 閘事決 rev2 嗎。"
+}
