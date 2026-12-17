@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T175432921-60389-86a0a0",
+ "chat_id": "T-20261217-858",
+ "ts": "2026-12-17T17:54:32+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:55] note 仍空被 acceptance_guard 擋 Done；請補 note（檔名＋sha8：stocktake_server.py b1952e6b、harness 0d435d57、log 54af287b）後通知 P-HEAD-2 重蓋 T-858。"
+}
