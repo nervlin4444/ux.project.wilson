@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T16:05:14+08:00",
+ "generated_at": "2026-12-17T16:08:21+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -15958,7 +15958,7 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
-   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜[prep] read-only 準備完成（行仍 Todo 唔跳級寫檔）：①acceptance 指 alpha_reports/ 目錄喺 skill 樹不存在——實際 alpha 素材位 out/alpha_derived（77 json）＋out/alpha_batch_20261213（73 xlsx）＋data/phase_testcase/_history/SIT_test_case_excel_alpha xlsx；執行前需主任確認源錨係邊個（NEED_SOURCE_ANCHOR 候選）②兩閘最新數字：OUTBOUND g_empty=0/h_empty=164 PASS；INBOUND g_empty=72/h_empty=208（12-16 17:10 版）③round 2 _rounds 目錄未建，得 round_1_20261216/。等批 Doing 即開工產映射表。",
+   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜[prep] read-only 準備完成（行仍 Todo 唔跳級寫檔）：①acceptance 指 alpha_reports/ 目錄喺 skill 樹不存在——實際 alpha 素材位 out/alpha_derived（77 json）＋out/alpha_batch_20261213（73 xlsx）＋data/phase_testcase/_history/SIT_test_case_excel_alpha xlsx；執行前需主任確認源錨係邊個（NEED_SOURCE_ANCHOR 候選）②兩閘最新數字：OUTBOUND g_empty=0/h_empty=164 PASS；INBOUND g_empty=72/h_empty=208（12-16 17:10 版）③round 2 _rounds 目錄未建，得 round_1_20261216/。等批 Doing 即開工產映射表。｜[主任輪 2026-12-17 15:5x-16:1x] 加速令達標：①批量批審 round 2 九行 Todo→Doing（T-849/851/855 assignee=generator；T-852/853/854 generator-2；T-850/856/857 generator-3）＋[assigned] 9/9 通（MSG-20261217T160325~160422-44489）②T-001 superseded stub 驗收蓋章 Done（憑據 003/004/005＋sha16 603e120c 親核）③台賬推進 10 行（9 批 Doing＋1 蓋章）＝加速令 ≥10 達標 ④Cycle 殘留立案 escalations/ESC-202612171605-cycle-residual.md（SKT-CYC 11 stale＋T-312 stale＋T-848 Return＋T-002）經 doc_a2a kind=escalation 送 MAIN；[need-evidence] 第 3 輪 12/12 通並預告下輪 stale Return ⑤命令池 doing 兩卡（T2A/T3A round 2）執行方已認領等批——本輪已批，下一輪驗 deployed evidence ⑥escalations 5→6；唔跳閘紀律：round 2 批單照主人啟動令執行（T-001 note 明示唔擋本輪批單）。",
    "acceptance": "產素材映射表落 data/phase_testcase/_rounds/round_1_material_map.md：每場景列 alpha 報告檔＋sha16＋對應 Test Case ID；機驗＝映射行數≥本輪場景數、每行有檔名 locator",
    "agent": "generator",
    "status": "Doing",
