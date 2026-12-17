@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T214855493-60389-19405e",
+ "chat_id": "T-20261215-323",
+ "ts": "2026-12-17T21:48:55+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-323 重跑 SKT-TRF-05 通過 I-1/I-2/I-3（metadata 13:42／index 15:50／freeze 316 17:48）\nI-1 config/metadata/stocktake/T-20261215-313.json：69,495B／sha256 a3d7c8ea46b393db661d68b902715696d8d3786d1d796f67f616804e6dc0ea3c（sha8 a3d7c8ea）／json.tool PASS／schema uxtk.metadata/stocktake@1 v1.0.0 required 8 項＋const/pattern 齊／fields 109 逐欄 name+type+nullable+source(env/schema/table/column)+lineage(run_tag/sha8 8hex)+samples(≥1)+downstream_use 全齊／facts tc+sim+trueplay（path/sha256 64hex/reproduce≥10，sim fixtures≥1，level 枚舉）齊／gaps 2（code/owner/blocking）／frozen(at/by/manifest_root_sha8) 齊 → PASS\nI-2 state/swarm/freeze/T-20261215-316.json：1,093B／sha256 bfb9754c6e0432359406658ab65c5f18e4dd29c18290614e31e05ce11a9161fe（sha8 bfb9754c）／frozen_at 2026-12-17T17:48:17+08:00／by P-TCSIM-2／manifest_root_sha8 a3d7c8ea／index_sha8 6bb3e8c8 → 存在且完整；另 freeze/T-20261215-313.json（T-318 formal，1,327B／sha8 92aecef5）同 root/index → 兩記一致\nI-3 manifest 逐件 sha 對：metadata sha8 a3d7c8ea == freeze manifest_root_sha8 a3d7c8ea（MATCH）；index sha8 6bb3e8c8 == freeze index_sha8 6bb3e8c8（MATCH）；逐件 2/2 MATCH（metadata／index），freeze 316/313 兩記 root/index 一致。備註（非缺口）：metadata 內 frozen 係 T-313 原草稿 a1bc54ec（13:30／by P-TCSIM-4 draft），T-317/T-318 正式 freeze 以 a3d7c8ea 正式化（現行以正式 freeze 為準）；index 條 frozen_at 13:30 亦為草稿時點，sha256 仍對。冇讀原始 docx。\n備註（非 I-1/I-2/I-3 缺口）：T-842 script --check 只吃 freeze.frozen nested{at,by}，316.json 係 top-level frozen_at/by → 該 script 待 rev2（T-328 路徑），唔影響 TRF-05 三檢。\n結果：I-1 PASS／I-2 PASS／I-3 PASS → T-323 放行；T-329–335 仍鎖 T-328（script rev2 需 supervisor/planner 批 R3，或 T-317/318 補兼容 freeze）。"
+}
