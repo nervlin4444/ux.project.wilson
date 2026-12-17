@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T11:25:40+08:00",
+ "generated_at": "2026-12-17T11:27:06+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 850,
+ "count": 851,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -15979,6 +15979,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
+   "agent": "generator",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-851",
+   "title": "Build 2.2 followup 工單線索（FOLLOWUP_S##*）",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Build",
+   "stage": "Plan",
+   "step": 1,
+   "substep": 2,
+   "priority": "Normal",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:27:01+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "產線索清單落 data/phase_testcase/_rounds/：每條帶工單編號＋對應場景＋來源檔＋sha16；零命中場景都要寫明，唔准空白略過",
    "agent": "generator",
    "status": "Todo",
    "has_evidence": false
