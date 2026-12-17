@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:18:54+08:00",
+ "generated_at": "2026-12-17T20:19:25+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -192,7 +192,7 @@
    "note": "",
    "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告",
    "agent": "",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261217-866",
