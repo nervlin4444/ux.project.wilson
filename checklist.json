@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T16:02:46+08:00",
+ "generated_at": "2026-12-17T16:04:46+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -1136,7 +1136,7 @@
    "acceptance": "寫出本輪場景集＋round 紀錄（先讀 Claw/SIT_PIPELINE_CHECKLIST.md 節奏表＋reporter data/_quality/semantic_gate_*.json 兩閘最新數字）；LLM model 未設定正確前不開工（主人令 2026-12-16 17:4x）",
    "agent": "MAIN",
    "status": "Doing",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261216-002",
