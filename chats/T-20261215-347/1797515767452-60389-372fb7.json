@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T215607452-60389-372fb7",
+ "chat_id": "T-20261215-347",
+ "ts": "2026-12-17T21:56:07+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_347_STG12_AUDIT_DELIVERY_20261217.md (sha8 b933bb6f / sha256 b933bb6f2dbdb3563d4d8ecd0312b781d772bd3482985158b62e7ca3169d8b6d) — 交 Audit 交付包三件齊：① 真打 log 路徑+sha256：SKT_345_STG10_DRIVE_LOG_20261217.csv sha8 46a0441b (sha256 46a0441b95314e73a327ae04d454412d33fe2f33b363f445db1c976a20edd5a4)，32 列 32/32 pass；run JSON /tmp/tkstg03_final.json（driver sha8 d454bbd4）。② 逐 TC 結果表：32/32 pass（表於 §2，含每 case payload sha8/ms/result）。③ testkit code 改動 sha：driver sha8 d454bbd4、DDL sha8 96e98e76；參照 T-858 server b1952e6b／harness 0d435d57。Audit 可引用同一 sha。"
+}
