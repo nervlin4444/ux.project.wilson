@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T175959353-60389-147055",
+ "chat_id": "T-20261215-323",
+ "ts": "2026-12-17T17:59:59+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-323 Return→Doing（17:59:21）已解鎖：T-317 freeze Done 17:53:09（freeze 檔 T-20261215-316.json sha8 bfb9754c）、T-313 metadata sha8 a3d7c8ea、T-315 index sha8 6bb3e8c8。重跑 SKT-TRF-05 核 I-1/I-2/I-3，缺一即 return 補具體缺件，唔准讀原始 docx 頂替。"
+}
