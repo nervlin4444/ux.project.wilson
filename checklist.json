@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:15:23+08:00",
+ "generated_at": "2026-12-17T20:15:48+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -66,7 +66,7 @@
    "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
    "agent": "",
    "status": "Todo",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "T-20261217-860",
