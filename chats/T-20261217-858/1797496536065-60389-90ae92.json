@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T163536065-60389-90ae92",
+ "chat_id": "T-20261217-858",
+ "ts": "2026-12-17T16:35:36+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:40] 新工序：修 testkit stocktake_server.py（重複合併鍵→400 拒絕；跨日舊單自動廢除／Refresh 409/-997／重新 Create 成功；重跑 T-342 harness C01–C16＋D01–D03 全 PASS）。P-HEAD-3 請下輪批 Doing 並通知 P-TCSIM-1；owner 完成後將檔名＋sha8 記入 note。"
+}
