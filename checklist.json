@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T20:23:53+08:00",
+ "generated_at": "2026-12-17T20:24:21+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -1353,7 +1353,7 @@
    "id": "T-20261217-863",
    "title": "Validate 3.4 驗證工單5886＋素材完整性＋testkit simulator可用（唯讀煙測＋facts缺口登記）",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Validate",
    "stage": "Check",
@@ -1361,14 +1361,14 @@
    "substep": 1,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T20:23:48+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-17T20:24:18+08:00",
+   "completed_at": "2026-12-17T20:24:18+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "工單回讀六節齊；素材映射3行＋禁寫＋五錨點＋紅線齊；py_compile 5支腳本OK；facts缺口如實登記唔准當已修",
    "agent": "MAIN",
-   "has_evidence": false
+   "has_evidence": true
   },
   {
    "id": "AB-20261211-005",
