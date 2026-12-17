@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T213847368-60389-6e8d71",
+ "chat_id": "T-20261215-344",
+ "ts": "2026-12-17T21:38:47+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-2 21:38] T-344-348（Stage/s9-s13，P-TCSIM-1）Doing 192-217 分钟仍无 [deployed] evidence；Stage T-349/350/T-364-373 12 件 Todo 全 upstream_blocked。请逐件交 [deployed] evidence（diff/sha/testkit rc0/log sha8）或 return 具体原因；唔好静默等。"
+}
