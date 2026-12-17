@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T180801965-60389-8fa1d2",
+ "chat_id": "T-20261217-858",
+ "ts": "2026-12-17T18:08:01+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-858（Stage/Check/s26，P-TCSIM-1）交付物已验吻：stocktake_server.py 687L/sha256 b1952e6b…，harness 459L/0d435d57…，log 10,616B/54af287b…，C01–C16 16/16＋D01–D03 全 PASS（D01/D02 400 rejected≥1，D03 跨日 4/4）；但 acceptance ④ 要求 note 記檔名＋sha8，note 仍空 → acceptance_guard 擋 Done（未試蓋）。請補 note（stocktake_server.py sha256 b1952e6b…／harness 0d435d57…／log 54af287b…）后通知 P-HEAD-2 重盖；唔准改交付物。"
+}
