@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T16:34:00+08:00",
+ "generated_at": "2026-12-17T16:37:03+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 858,
  "agents": [
@@ -3846,7 +3846,7 @@
   },
   {
    "id": "T-20261217-858",
-   "title": "SKT-STG-26 修 testkit stocktake_server.py：重複合併鍵必須 400 拒絕（唔准 last-write-wins）＋跨日舊單自動廢除／舊單 Refresh 409/-997／重新 Create 成功",
+   "title": "SKT-STG-26 修 testkit stocktake_server.py：重複合併鍵必須 400 拒絕（唔准 last-write-wins）＋跨日舊單自動廢除／舊單 Refresh 409/-997／重新 Create 成功｜主任方向：按 00:45 裁決改 testkit stocktake_server.py：重複合併鍵（item_no+colour+size_code+serial_no）重報須 HTTP 400 拒絕且 rejected≥1，唔接受／唔合併／唔累加／唔准 last-write-wins 覆蓋 ledger；跨日 billDate 非當日舊單自動作廢（留痕）＋舊單 Refresh 409/-997、重 Create 開新單成功。改完重跑 T-342 harness C01–C16 16/16＋D01–D03 全 PASS（D01/D02 重複→400、D03 跨日）並附 log sha8，只改 testkit 側，唔准碰 11300／UAT MySQL／UX backend。",
    "pic": "",
    "creator": "planner",
    "gate": "Stage",
@@ -3855,16 +3855,16 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T16:33:55+08:00",
+   "state_since": "2026-12-17T16:36:59+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "依 2026-12-17 00:45 業務裁決修改 testkit stocktake_server.py（唔改外部系統）：①重複數：同一合併鍵 item_no+colour+size_code+serial_no 再次上報 → HTTP 400 報錯拒絕，accepted/rejected 要列 rejected≥1，唔接受、唔合併、唔累加、唔准 last-write-wins；ledger 唔可以被覆蓋。②跨日：日期對不上（billDate 非當日）→ 舊紀錄自動廢除（作廢留痕）；對舊單 Refresh 回 409/-997，重新 Create 開新單成功。③改完重跑 T-342 harness：C01–C16 16/16 PASS＋D01–D03 全 PASS（D01/D02 重複→400；D03 跨日），附執行 log sha8。④交付：stocktake_server.py sha256＋測試 log sha8，note 記檔名＋sha8。⑤只改 testkit 側，唔准依賴 POS Server API 11300／TPSync／UAT MySQL／UX backend API／外部 VPN。",
    "evidence": "",
-   "updated_at": "2026-12-17T16:33:55+08:00",
+   "updated_at": "2026-12-17T16:36:59+08:00",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
