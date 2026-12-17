@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T19:57:33+08:00",
+ "generated_at": "2026-12-17T19:58:02+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 858,
  "agents": [
@@ -18004,7 +18004,7 @@
   },
   {
    "id": "T-20261215-280",
-   "title": "SKT-CYC-10 開輪放行判定（三問全答＋真源可驗 → ADVANCE；否則 return）",
+   "title": "SKT-CYC-10 開輪放行判定（三問全答＋定版可驗 → ADVANCE；否則 return）",
    "agent": "planner",
    "pic": "",
    "status": "Doing",
