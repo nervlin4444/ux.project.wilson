@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T214904867-60389-2361e6",
+ "chat_id": "T-20261216-842",
+ "ts": "2026-12-17T21:49:04+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[note] T-842 SKT-TRF-18 補 transform_projector_workorder.py — Claw/scripts/transform_projector_workorder.py（36,052B／835 行，sha8 1db77d3a）。①檔案存在（Claw 專案 scripts/）✓ ②--help／--self-test rc0 ✓（REC/TC 決定性、2 票 12 欄齊、0 殘留）③同 metadata 重跑 3 檔 sha 相同 ✓（REC 41ecdedb…／TC 201b3bcb…／manifest fef49c33…；兩 out-dir 逐檔一致）④script-only、冇人手改；--check 缺檔／metadata 未 frozen → rc2 fail closed 零寫入 ✓。P-HEAD-2 知會：worker 六入口（github/download/deployed/return/chat）冇 note 寫入，以上文字喺 step chat 等 supervisor 記入 T-842 note 後蓋 Done；唔准 governor／p_swarm 代改 state。"
+}
