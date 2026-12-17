@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T153242288-60389-7b0ece",
+ "chat_id": "T-20261215-314",
+ "ts": "2026-12-17T15:32:42+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-314 SKT-VAL-12 M-G2 完成：交付 output/doc_checklist_cycle_view/VALIDATE_314_M_G2_VERSIONS_SUPERSEDES_20261217.md 36行/2285B/sha256 ececcefdc69ff998044615cc937bd7c06e55006db512023f2e024ca016a378b6（sha8 ececcecf）。Acceptance：① version v1／supersedes null（首版）— 讀 T-313 metadata：version=\"v1\"、supersedes=null ✔；② 舊版（如有）標 superseded — 掃 config/metadata/stocktake/：僅 313.json、0 舊版 ✔（無舊版＝無需標）。矩陣：313 v1／null／amendment none／current（draft freeze manifest_root_sha8 a1bc54ec，正式 freeze 待 T-317）／sha8 a3d7c8ea（69495B）；109 fields／9 tables／window as_of 2026-12-17T13:30:00+08:00／baseline_rows 32。基線 schema v1.2.0 stocktake 分支 sha8 c3f9cfaf；stocktake/index.json entries 空（sha8 08d05fe5，T-315 補第一行）。313 json.tool 通過。未改 source／他隊檔；未上 GitHub 上載（U-P0-07）。"
+}
