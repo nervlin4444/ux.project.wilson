@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T181923129-60389-3cc8c1",
+ "chat_id": "T-20261215-348",
+ "ts": "2026-12-17T18:19:23+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-3 18:18] 批 Doing（Stage/Evaluate/s13）：逐 TC 寫 pass/fail，出一行總判定＋fail 逐條寫缺什麼／邊個補／何時補，BQ9 L1–L4 逐級；判定以 script log 為準，唔准用 NOT_PROBED／NOT_BUILT 做終態。"
+}
