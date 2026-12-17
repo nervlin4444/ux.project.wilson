@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T13:40:55+08:00",
+ "generated_at": "2026-12-17T13:41:41+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -1132,7 +1132,7 @@
    "completed_at": "",
    "return_count": 1,
    "next_step": "",
-   "note": "[Return#1] 重複：Cycle 部份已拆細為 T-20261216-003/004/005（主人 18:3x 令先做 Cycle 閘）",
+   "note": "[Return#1] 重複：Cycle 部份已拆細為 T-20261216-003/004/005（主人 18:3x 令先做 Cycle 閘）｜主人2026-12-17 13:4x啟動令收口：本行（開輪粗單）範圍已被T-20261216-003/004/005（全Done）取代＝superseded stub，本行無獨立產物。evidence＝台賬003/004/005三行Done蓋章（01:02:35/01:03:07/01:03:40）＋round_1_plan.md sha16 603e120c。等E-團隊主任-1驗後--done蓋章收口。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
    "acceptance": "寫出本輪場景集＋round 紀錄（先讀 Claw/SIT_PIPELINE_CHECKLIST.md 節奏表＋reporter data/_quality/semantic_gate_*.json 兩閘最新數字）；LLM model 未設定正確前不開工（主人令 2026-12-16 17:4x）",
    "agent": "MAIN",
    "status": "Doing",
