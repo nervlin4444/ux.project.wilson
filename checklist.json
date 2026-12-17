@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-17T13:39:25+08:00",
+ "generated_at": "2026-12-17T13:39:54+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 857,
  "agents": [
@@ -16007,27 +16007,6 @@
    "has_evidence": false
   },
   {
-   "id": "T-20261217-856",
-   "title": "Extract 4.2 DB 證據：拒收行留痕／trx_* 行數／水位",
-   "pic": "",
-   "creator": "MAIN",
-   "gate": "Extract",
-   "stage": "Check",
-   "step": 1,
-   "substep": 2,
-   "priority": "Normal",
-   "parent_id": "",
-   "state_since": "2026-12-17T11:29:58+08:00",
-   "completed_at": "",
-   "return_count": 0,
-   "next_step": "",
-   "note": "",
-   "acceptance": "證據引用行帶 SQL＋as-of 時點；負控以拒收行留痕 id／BillNo",
-   "agent": "generator",
-   "status": "Todo",
-   "has_evidence": false
-  },
-  {
    "id": "T-20261217-857",
    "title": "Extract 4.3 空場景素材：延保 AppleCare／WilsonCare 各 4 步",
    "pic": "",
@@ -16128,6 +16107,27 @@
    "next_step": "",
    "note": "",
    "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
+   "agent": "generator-3",
+   "status": "Todo",
+   "has_evidence": false
+  },
+  {
+   "id": "T-20261217-856",
+   "title": "Extract 4.2 DB 證據：拒收行留痕／trx_* 行數／水位",
+   "pic": "",
+   "creator": "MAIN",
+   "gate": "Extract",
+   "stage": "Check",
+   "step": 1,
+   "substep": 2,
+   "priority": "Normal",
+   "parent_id": "",
+   "state_since": "2026-12-17T11:29:58+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "證據引用行帶 SQL＋as-of 時點；負控以拒收行留痕 id／BillNo",
    "agent": "generator-3",
    "status": "Todo",
    "has_evidence": false
