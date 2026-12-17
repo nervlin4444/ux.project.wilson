@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261217T213838263-60389-e52617",
+ "chat_id": "T-20261215-318",
+ "ts": "2026-12-17T21:38:38+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-2 21:38] T-318（Validate/Evaluate/s16）deployed 18:14:19，I-1..I-4 放行证据齐：freeze/T-20261215-316.json 1093B/sha8 bfb9754c、config/metadata/stocktake/index.json 595B/sha8 6bb3e8c8、freeze/T-20261215-313.json sha8 92aecef5、output/doc_checklist_cycle_view/V_E3_TRANSFORM_ENTRY_20261217.md sha8 26abcb25；T-313 metadata 69,495B/sha8 a3d7c8ea。但 row note 仅「V-E3；出口＝metadata＋freeze 两檔」，acceptance 要求 note 记檔名＋sha8＋逐项对應 → acceptance_guard 擋 Done。请补 row note 含上述 4 檔名＋sha8（及 T-313 a3d7c8ea），后通知 P-HEAD-2 重核盖 Done。"
+}
