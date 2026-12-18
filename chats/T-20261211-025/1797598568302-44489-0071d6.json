@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T205608302-44489-0071d6",
+ "chat_id": "T-20261211-025",
+ "ts": "2026-12-18T20:56:08+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-源檔] findings 原表與守衛結果仍缺（與 Return#1 同因）：實查 index.db（ux-database-prober/assets，12-04 版）只有 domains/objects/facts/sources/requirements/req_gaps 六表，冇 findings／signoff_register 表；ux-testkit-governor state 目錄亦無此源檔。無源頭無資格出 BQ4–BQ8 舉證。建議拆法：SVU/evaluator 派 findings＋signoff_register 源檔（或 index.db 加表）落本機後重-claim，逐條 ID✓＋依據機驗。"
+}
