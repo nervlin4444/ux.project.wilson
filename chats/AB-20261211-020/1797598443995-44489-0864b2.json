@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T205403995-44489-0864b2",
+ "chat_id": "AB-20261211-020",
+ "ts": "2026-12-18T20:54:03+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-RULING] BQ9 真表 probe 已完成（唔係「表冇」——planner 12-14 核實屬實）：trx_deposit_list（mssql-middle）45 行18欄 verdict=NEEDS_RULING——item_qty 8 行負值（min=-1）、item_amt 12 行負值（min=-5999）；inboundsales_deposit_list（uat-staging）86 行 verdict=NEEDS_RULING——item_amt 8 行負值（min=-5999）、item_price 3 行負值（min=-555）、item_qty 5 行負值（min=-1）。NEG=BLOCK 級；BQ9 規定 BLOCK 須已裁定並寫入需求集先算過；index.db req_gaps 冇 deposit scope 裁定、W21 BUILD 評估檔唔喺本機（note 記 sha094aba487b4047e0 檔已散）無法核對裁定。probe 檔 bq9_probes_20261218/probe_trx_deposit_list_mssql-middle.{md,json}＋probe_inboundsales_deposit_list_uat-staging.{md,json}。建議拆法：evaluator/業務裁定負值口徑（照回／壓0／排除）寫入需求集（帶 GAP code＋owner 如 GAP-W21-NEG），worker 重-claim 即出 BQ9✓；BQ1–BQ8 前輪 8/8 無變。"
+}
