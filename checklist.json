@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:34:30+08:00",
+ "generated_at": "2026-12-19T02:35:57+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -19928,7 +19928,7 @@
    "title": "SKT-CYC-10 開輪放行判定（三問全答＋真源可驗 → ADVANCE；否則 return）",
    "agent": "planner",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Evaluate",
@@ -19936,14 +19936,14 @@
    "substep": "0",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T23:09:33+08:00",
+   "state_since": "2026-12-19T02:35:44+08:00",
    "completed_at": "",
-   "return_count": "0",
+   "return_count": 1,
    "next_step": "",
-   "note": "對應 gate_progress 的閘完成＝過靈魂三問",
+   "note": "對應 gate_progress 的閘完成＝過靈魂三問｜[Return#1] stale 退回：12-16 23:05 批 Doing 後逾 50h 無 evidence 無回應（[need-evidence] 三輪 12/12 通無人接）；planner 未產出，退回待重新批派或裁決",
    "acceptance": "一行判定：ADVANCE／RETURN＋理由；ADVANCE 條件＝CYC-01..09 全 Done 且無 blocking gap",
    "evidence": "",
-   "updated_at": "2026-12-16T23:09:33+08:00",
+   "updated_at": "2026-12-19T02:35:44+08:00",
    "has_evidence": false
   },
   {
