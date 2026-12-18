@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024745927-44489-8d9de1",
+ "chat_id": "T-20261217-852",
+ "ts": "2026-12-19T02:47:45+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_defect_hardrefs.md（sha16 c3a5eacd98a6a165，絕對路徑 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_2_20261217/round_2_defect_hardrefs.md）。同一生成器 gen_round2_build_hardrefs_20261217.py（可重跑）。機驗：獨立重算 grep -c '| 失敗 |' phase2_defect_reports/*.md=534＝本表 Fail 行引用數 534（54 檔命中）→對得上 ✓。逐條 534 行全帶 SQL 錨（行內 101／同節近鄰 360／素材不足 73 明寫唔編造）＋來源檔＋sha16；DFT 檔帶同源 defect_reports_src source.json 對應。禁詞掃描零命中。等主任驗收蓋章。"
+}
