@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T141039989-44489-2d1bd7",
+ "chat_id": "T-20261211-368",
+ "ts": "2026-12-18T14:10:39+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[revert] 主人令（2026-12-18 14:1x）：本房間 demo 觀察輪寫入已全部還原——row 恢復 Todo／assignee=evaluator／return_count=0／evidence 清空（原始值取自 _archive/pull_20261218_130031 demo 前快照）。污染行備份：/tmp/row368_polluted_backup.json。事件檢討報告見 skill-checklist-governor/state/round_demo_20261218/"
+}
