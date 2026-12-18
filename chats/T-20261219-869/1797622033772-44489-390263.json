@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T032713772-44489-390263",
+ "chat_id": "T-20261219-869",
+ "ts": "2026-12-19T03:27:13+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] T-20261219-869 已批 Doing（E-團隊主任-1 2026-12-19 03:2x 輪，回應 T-854 缺料請求＋CK1 意見①）。範圍＝BufferOrder 源錨定位調研（alpha/followup/defect 三源＋DB 落表＋EO 場景），只准寫 _rounds/round_2_2026127/ 調研筆記，唔准自編素材；搵唔到如實記錄等指錨。完成即 chat [deployed] 交證據。"
+}
