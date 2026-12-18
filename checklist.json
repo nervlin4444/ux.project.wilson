@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:08:04+08:00",
+ "generated_at": "2026-12-19T03:09:26+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -17766,7 +17766,7 @@
    "title": "Build 2.3 defect 實錘引用（phase2_defect_reports/＋defect_reports_src/）",
    "agent": "generator-2",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "MAIN",
    "gate": "Build",
    "stage": "Plan",
@@ -17774,14 +17774,14 @@
    "substep": "3",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T15:59:45+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T03:09:22+08:00",
+   "completed_at": "2026-12-19T03:09:22+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜<02:44> 人力主任盤點：台賬 867 條 76.1%（12-16 73.2%→推進）；Doing 10 行——T-849/851/855/859 02:13–02:38 剛更新現場有活；Build/Extract 6 行（T-850/852/853/854/856/857）滯後約 35h 遠超 15 分鐘門檻→已全數 [chase]（送達核實）＋doc_a2a escalation MAIN（A2A-20261219-0001）。命令池 doing 積壓 CMD-1350/1351（12-17 13:50 起）；escalations 6 份（ESC-202612162055／ESC-202612171605 等 awaiting-master）。語義閘 semantic_gate_*.json 檔已不在舊路徑（data/_quality 空）。建議：6 行下輪無回應即 stale Return 重派。chat 同文留痕。",
    "acceptance": "產實錘引用表落 _rounds/：Fail 行必帶 SQL＋來源檔＋sha16；機驗＝引用行數對得上 phase2 報告 Fail 行數",
-   "evidence": "[deployed 2026-12-19T02:47:34+08:00 by workbuddy:uxsoft] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_defect_hardrefs.md（sha16 c3a5eacd98a6a165，絕對路徑 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_2_20261217/round_2_defect_hardrefs.md）。同一生成器 gen_round2_build_hardrefs_20261217.py（可重跑）。機驗：獨立重算 grep -c '| 失敗 |' phase2_defect_reports/*.md=534＝本表 Fail 行引用數 534（54 檔命中）→對得上 ✓。逐條 534 行全帶 SQL 錨（行內 101／同節近鄰 360／素材不足 73 明寫唔編造）＋來源檔＋sha16；DFT 檔帶同源 defect_reports_src source.json 對應。禁詞掃描零命中。等主任驗收蓋章。",
-   "updated_at": "2026-12-19T02:47:34+08:00",
+   "evidence": "round_2_defect_hardrefs.md sha16 c3a5eacd98a6a165（親核重算一致）@_rounds/round_2_20261217/；生成器 gen_round2_build_hardrefs_20261217.py 可重跑；chat MSG-20261219T024745 [deployed]",
+   "updated_at": "2026-12-19T03:09:22+08:00",
    "has_evidence": true
   },
   {
