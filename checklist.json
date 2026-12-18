@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T05:30:23+08:00",
+ "generated_at": "2026-12-19T05:31:59+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -49,29 +49,6 @@
    "updated_at": "2026-12-19T02:40:15+08:00",
    "agent": "",
    "status": "Return",
-   "has_evidence": false
-  },
-  {
-   "id": "T-20261217-865",
-   "title": "Transform 3.5 準備：sheet 13/17 素材→測試報告轉換（四族報告 evaluate logic 嵌入；facts probe 後開）",
-   "pic": "",
-   "creator": "planner",
-   "gate": "Transform",
-   "stage": "Generate",
-   "step": 1,
-   "substep": 1,
-   "priority": "Top",
-   "parent_id": "",
-   "state_since": "2026-12-17T20:06:14+08:00",
-   "completed_at": "",
-   "return_count": 0,
-   "next_step": "",
-   "note": "",
-   "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告",
-   "evidence": "",
-   "updated_at": "2026-12-17T20:06:14+08:00",
-   "agent": "",
-   "status": "Todo",
    "has_evidence": false
   },
   {
@@ -17760,6 +17737,29 @@
    "agent": "generator",
    "status": "Done",
    "has_evidence": true
+  },
+  {
+   "id": "T-20261217-865",
+   "title": "Transform 3.5 準備：sheet 13/17 素材→測試報告轉換（四族報告 evaluate logic 嵌入；facts probe 後開）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Transform",
+   "stage": "Generate",
+   "step": 1,
+   "substep": 1,
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-19T05:31:54+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告",
+   "evidence": "",
+   "updated_at": "2026-12-19T05:31:54+08:00",
+   "agent": "generator",
+   "status": "Doing",
+   "has_evidence": false
   },
   {
    "id": "T-20261219-868",
