@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:26:58+08:00",
+ "generated_at": "2026-12-19T02:28:12+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -19790,7 +19790,7 @@
    "title": "SKT-CYC-04 非目標與邊界（Non-goals：trueplay 並發不包；A7 stock_type 可選；-997 只 Refresh；-996 只 Create）",
    "agent": "planner",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Plan",
@@ -19798,14 +19798,14 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T23:06:31+08:00",
+   "state_since": "2026-12-19T02:28:06+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "",
-   "note": "出處：§9 R1–R6、§9.2 B1–B3",
+   "note": "出處：§9 R1–R6、§9.2 B1–B3｜[Return#1] stale 退回：12-16 23:05 批 Doing 後逾 50h 無 evidence 無回應（[need-evidence] 三輪 12/12 通無人接）；planner 未產出，退回待重新批派或裁決",
    "acceptance": "Non-goals 逐條寫死：①並發同 count_seq_no 只做 POS Server API、不含 trueplay；②A7 stock_type optional（帶錯 400）；③-997 僅 Refresh、-996 僅 Create；④A6 只回差異不產生庫存調整。每條一句判真法",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T02:28:06+08:00",
    "has_evidence": false
   },
   {
