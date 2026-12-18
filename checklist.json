@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:27:46+08:00",
+ "generated_at": "2026-12-19T03:31:38+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -17753,10 +17753,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "",
-   "note": "",
+   "note": "<03:30>[人力主任盤點] 台賬 869 條 76.9%（Done 668/Doing 4/Return 50/Todo 147）；round_brief generator: doing 3/done 18/return 1/my_deployed 1/blocked 1。命令池 pending/doing/blocked 全空、escalations 6（2 份 awaiting-master）、前輪 doing 積壓 CMD-1350/1351 已移 done。Doing 4 行：T-868/869 Build 03:2x 剛領工（現場有活）；T-859 deployed 等主任驗收（已催）；T-857 Extract 滯留 35.5h（已催，A2A-20261219-0001 在案唔重複開）。語義閘最新：validate --all 19 sheet FAIL=0/WARN=37（03:10 巡檢），registry wiki 對稱零缺漏。建議：主任驗收 T-859＋批量批 Cycle（≥10 行/輪），下輪重點盯 T-868/869 是否 15 分鐘內推進。零新發令。",
    "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
    "evidence": "[deployed 2026-12-19T03:10:05+08:00 by workbuddy:uxsoft] Cycle 3.1 sheet 13/17 表映射週期確認完成（read-only 覆核，零寫檔）。三向對齊結果：①工單5886＝projector wilson.db ticket 5886（ticket_code=rec-S09-S2S-S2W-DBTABLEMAP-20261217，P0，open，§二映射與 acceptance 逐項一致）✓；②素材v1＝ux-testcase-simulator/assets/S2S_S2W_DB_TABLE_MAP_v1_20261217.md 第3行明引 rec id ✓；③simulator定版v4＝IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md 內容覆核：S2S=trx_ist_hdr/trx_ist_dtl＋trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type)、sheet17=S2S／sheet13=S2W——三份內容映射三處一致 ✓。⚠️缺口（NEED_SOURCE_ANCHOR 報主任）：v4 真源檔於 12-19 SVU 升級 ux-testkit-simulator 0.2.1→0.2.5 後從現行樹 references/ 流失（現行 0.2.5 樹 grep rec-S09-S2S-S2W／IFACE_MSSQL_MAP_v4 零命中），唯一存世副本＝Claw/archieve/skills_pre_tksim_20261219/ux-testkit-simulator_v0.2.1/references/（rec 引用＋映射全 PASS）；.Trash 另有 IFACE_MSSQL_MAP_v4_PATCH_S2S_S2W_20261217.md＝工單所述「錯位 patch 檔已移除」一致。非本 lane 樹唔動，v4 回流等主任／主人裁定。",
-   "updated_at": "2026-12-19T03:10:05+08:00",
+   "updated_at": "2026-12-19T03:31:33+08:00",
    "agent": "generator",
    "status": "Doing",
    "has_evidence": true
