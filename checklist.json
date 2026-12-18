@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:12:11+08:00",
+ "generated_at": "2026-12-19T03:13:36+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -17858,7 +17858,7 @@
    "title": "Extract 4.2 DB 證據：拒收行留痕／trx_* 行數／水位",
    "agent": "generator-3",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "MAIN",
    "gate": "Extract",
    "stage": "Check",
@@ -17866,14 +17866,14 @@
    "substep": "2",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T16:01:43+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T03:13:31+08:00",
+   "completed_at": "2026-12-19T03:13:31+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
    "acceptance": "證據引用行帶 SQL＋as-of 時點；負控以拒收行留痕 id／BillNo",
-   "evidence": "[deployed 2026-12-19T03:00:43+08:00 by workbuddy:uxsoft] evidence=DB 證據冊 _rounds/round_2_20261217/round_2_db_evidence_20261219.md（sha16 dd3d736c62d56584）＋逐條 SQL 照錄 JSON round_2_db_evidence_20261219.json（sha16 2a17d4214ccfe638）。可重跑=python3 _rounds/round_2_20261217/gen_round2_extract_db_evidence_20261219.py。數字=as-of 2026-12-19 02:5x SAP-D12-300 只讀實查：水位 9 表（trx_ist_hdr 84 行 #1~#210 sync_flag=0 共 57／trx_deposit_list 45 #63~#139／trx_wp_item_info 106 #1~#106／trx_other_stock_out 76 #74~#181／trx_cash_adj 17 #38~#72／trx_sto_request 10 #1~#10／trx_buffer_order_reserve 3／trx_wp_pending_list 55／trx_deposit_add 0）；負控拒收行留痕=trx_sto_request sync_error 非空 3 行（實錘 #8 ref_no=9000207 ESHOP_LABEL 'Stock data of serial number ES014068 not suitable for movement'；其餘 6 表 0 行）＋應用層攔截 [TO-1002]/[GR-1003] 照錄；證據引用行全帶 SQL＋as-of 時點；只讀零寫入。",
-   "updated_at": "2026-12-19T03:00:43+08:00",
+   "evidence": "DB 證據冊 round_2_db_evidence_20261219.md sha16 dd3d736c62d56584＋逐條 SQL 照錄 json sha16 2a17d4214ccfe638（親核重算一致）；只讀抽取；chat MSG-20261219T030056 [deployed]",
+   "updated_at": "2026-12-19T03:13:31+08:00",
    "has_evidence": true
   },
   {
