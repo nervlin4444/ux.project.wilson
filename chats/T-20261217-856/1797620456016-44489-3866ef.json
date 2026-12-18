@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T030056016-44489-3866ef",
+ "chat_id": "T-20261217-856",
+ "ts": "2026-12-19T03:00:56+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=DB 證據冊 _rounds/round_2_20261217/round_2_db_evidence_20261219.md（sha16 dd3d736c62d56584）＋逐條 SQL 照錄 JSON round_2_db_evidence_20261219.json（sha16 2a17d4214ccfe638）。可重跑=python3 _rounds/round_2_20261217/gen_round2_extract_db_evidence_20261219.py。數字=as-of 2026-12-19 02:5x SAP-D12-300 只讀實查：水位 9 表（trx_ist_hdr 84 行 #1~#210 sync_flag=0 共 57／trx_deposit_list 45 #63~#139／trx_wp_item_info 106 #1~#106／trx_other_stock_out 76 #74~#181／trx_cash_adj 17 #38~#72／trx_sto_request 10 #1~#10／trx_buffer_order_reserve 3／trx_wp_pending_list 55／trx_deposit_add 0）；負控拒收行留痕=trx_sto_request sync_error 非空 3 行（實錘 #8 ref_no=9000207 ESHOP_LABEL 'Stock data of serial number ES014068 not suitable for movement'；其餘 6 表 0 行）＋應用層攔截 [TO-1002]/[GR-1003] 照錄；證據引用行全帶 SQL＋as-of 時點；只讀零寫入。"
+}
