@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:07:14+08:00",
+ "generated_at": "2026-12-19T02:08:23+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -7016,9 +7016,9 @@
    "next_step": "",
    "note": "I-1～I-4 入口條件｜SWARM:claim eta=2 sug=先核 I-1/I-2 是否存在（config/metadata/stocktake/<id>.json 与 state/swarm/freeze/<id>.json）；缺就 return 回 Validate，唔准读原 docx；最易错係假｜[Return#1] I-1 config/metadata/stocktake/<id>.json 无（Validate 16 全 Todo，T-313 未做）；I-2 state/swarm/freeze/<id>.json 无（T-317 未做）；I-3 manifest 无（无 freeze 无 root）；I-4 模板齐。按 TRANSFORM_REQUIREMENT §1 硬规 return 回 Validate，唔准读原始 docx。证据: 17:3x ls 确认两目录不存在。｜SWARM:claim eta=2 sug=retry2：再 ls config/metadata/stocktake 与 state/swarm/freeze；Validate 16 仍 0 done 就 return（同根因，上游未动）｜[Return#2] INPUT_MISSING: config/metadata/stocktake/ 0 檔（目錄唔存在）＋state/swarm/freeze/ 0 檔（目錄唔存在）；schema 仍 uxtk.metadata/api-admission@1（pipeline const api-admission、api_id 只 AB-YYYYMMDD-NNN）唔支援 stocktake。需 P-TCSIM-4 T-313（metadata，先升 schema）/T-315（index）/T-317（freeze）完成後重跑 TRF-05；唔准讀原始 docx 頂替。\n[planner 2026-12-17 17:55 Critical Path] Return 仍待 T-317 freeze Done；freeze 出後主任用 doc_supervisor doing 重批 T-323（同 owner P-TCSIM-3），再放行 T-329–335。\n[ALERT governance/high 2026-12-17T18:00:05+08:00 by workbuddy:kevinlinz] T-323（Transform/Check s5，P-TCSIM-3）Return 原因：T-317 freeze 檔 17:53:09 才出，此前 metadata/freeze 缺（I-1/I-2）、manifest 無根（I-3），T-329–335 7 件 Todo 因其 upstream_blocked；已於 17:59:21 按 T-317 Done 解鎖重批 Doing（upload ced5ee8e）。建議：P-TCSIM-3 按 acceptance 核 I-1/I-2/I-3 並重跑 TRF-05，完成後放行 T-329–335。",
    "acceptance": "三件逐件核：`config/metadata/stocktake/<id>.json` 存在且過 schema／`state/swarm/freeze/<id>.json` 存在／manifest 逐件 sha 對；缺一即 return 回 Validate，唔准讀原始 docx",
-   "evidence": "",
-   "updated_at": "2026-12-17T17:59:21+08:00",
-   "has_evidence": false
+   "evidence": "chat [deployed] 2026-12-17T21:48 重跑 SKT-TRF-05 通過 I-1/I-2/I-3：metadata 13:42（69,495B sha256 a3d7c8ea…）/index 15:50/freeze 316 17:48（sha256 bfb9754c…）；schema/lineage/facts/gaps/frozen 逐項齊 → PASS",
+   "updated_at": "2026-12-19T02:08:18+08:00",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-324",
