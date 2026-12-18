@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:28:12+08:00",
+ "generated_at": "2026-12-19T02:29:24+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -19813,7 +19813,7 @@
    "title": "SKT-CYC-05 核實真源可讀（第 6/7/10/11/12/13 章逐章有內容）",
    "agent": "planner",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Check",
@@ -19821,14 +19821,14 @@
    "substep": "0",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T23:06:59+08:00",
+   "state_since": "2026-12-19T02:29:18+08:00",
    "completed_at": "",
-   "return_count": "0",
+   "return_count": 1,
    "next_step": "",
-   "note": "已讀 tmp/stocktake_a6/spec_963_updated_by_Wilson.md 對應段落",
+   "note": "已讀 tmp/stocktake_a6/spec_963_updated_by_Wilson.md 對應段落｜[Return#1] stale 退回：12-16 23:05 批 Doing 後逾 50h 無 evidence 無回應（[need-evidence] 三輪 12/12 通無人接）；planner 未產出，退回待重新批派或裁決",
    "acceptance": "六章逐章確認可讀並記行號或表號；ch12 必要性欄（item_type 必要／not_received 流程）有原文引述；0 章缺漏",
    "evidence": "",
-   "updated_at": "2026-12-16T23:06:59+08:00",
+   "updated_at": "2026-12-19T02:29:18+08:00",
    "has_evidence": false
   },
   {
