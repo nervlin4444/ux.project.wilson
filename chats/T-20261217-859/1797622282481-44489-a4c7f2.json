@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T033122481-44489-a4c7f2",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-19T03:31:22+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 主任驗收催辦：T-859（Cycle 3.1 sheet 13/17 表映射）已 deployed（MSG-20261219T031018713）等主任驗收蓋章；請主任本輪即驗收，並按加速令批量批 Cycle 剩餘行（≥10 行/輪），推進下遊 Validate／Stage／Audit 閘有實質 Done。"
+}
