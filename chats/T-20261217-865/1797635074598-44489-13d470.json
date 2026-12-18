@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T070434598-44489-13d470",
+ "chat_id": "T-20261217-865",
+ "ts": "2026-12-19T07:04:34+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[approved] Transform 3.5 準備驗收蓋章 Done。憑據親核：prep md sha16=6cfa1c45408e8071、probe 兩份 1f1ca6551e56d601／77edc25263d98d7a 三檔實算逐字對正；六表水位＋evaluate logic 五判據＋負控正錨 istar_hdr id=86 照錄齊全。E-團隊主任-1 07:0x 輪"
+}
