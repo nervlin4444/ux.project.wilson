@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T033302599-44489-7fb7e2",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-19T03:33:02+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "<03:30>[人力主任 03:30 盤點] 台賬 869 條 76.9%（Done 668/Doing 4/Return 50/Todo 147）；generator doing 3/done 18/return 1/my_deployed 1/blocked 1。命令池 pending/doing/blocked 全空、escalations 6（2 awaiting-master）、CMD-1350/1351 積壓已清移 done。Doing：T-868/869 Build 剛領工有活；T-859 deployed 等驗收（已催）；T-857 滯留 35.5h（已催，escalation 在案）。語義閘 FAIL=0/WARN=37（03:10）。建議：主任本輪驗收 T-859＋批量批 Cycle ≥10 行；下輪盯 T-868/869 推進。零新發令。"
+}
