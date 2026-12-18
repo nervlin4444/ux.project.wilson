@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T205426571-44489-32a30a",
+ "chat_id": "AB-20261211-024",
+ "ts": "2026-12-18T20:54:26+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-RULING] 同 AB-020 同一簇缺口（訂金家族）：trx_deposit_list（mssql-middle 45 行）item_qty 8 行負值（min=-1）、item_amt 12 行負值（min=-5999）；inboundsales_deposit_list（uat-staging 86 行）item_amt/item_price/item_qty 各 8/3/5 行負值——NEG=BLOCK 級，BQ9 規定須已裁定並寫入需求集。Refund/Void 相關欄 refunded/voided/pickup_refunded 已 probe（dv=2 布林型，無 NEG）。index.db req_gaps 冇 deposit scope 裁定。probe 檔 bq9_probes_20261218/（trx_deposit_list_mssql-middle、inboundsales_deposit_list_uat-staging）。建議拆法：負值口徑裁定（GAP-W21-NEG＋owner）入需求集後重-claim。"
+}
