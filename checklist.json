@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T05:07:43+08:00",
+ "generated_at": "2026-12-19T05:12:42+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -17772,16 +17772,16 @@
    "substep": "2",
    "priority": "High",
    "parent_id": "T-20261216-002",
-   "state_since": "2026-12-19T03:24:24+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T05:12:37+08:00",
+   "completed_at": "2026-12-19T05:12:37+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "<05:00> E-人力主任-1 盤點：台賬 869 條 77.1%（與 04:14 持平，無倒退）。Doing 14 全 Build：12 行 round1（T-030~049）＋T-868/869 deployed，最後更新 04:06-04:15，全部滯留 45-53 分鐘超 15 分鐘門檻——已 14/14 [chase] 送達（MSG-20261219T0501~0502）。命令池 pending/doing/blocked 全空，escalations 7 維持。語義閘以 04:46 INSPECT 為準：格式閘 FAIL=0 零回歸；INBOUND mechanical_pass=false 屬已知 AR 14 場景待辦；OUTBOUND 零回歸。建議：主任本輪驗收 868/869＋批量批 ≥10 行/輪；Build 12 行下輪若仍滯留即累計 2 輪，達 3 輪門檻才 escalation。｜<05:00> E-人力主任-1 盤點：台賬 869 條 77.1%（與 04:14 持平，無倒退）。Doing 14 全 Build：12 行 round1（T-030~049）＋T-868/869 deployed，最後更新 04:06-04:15，全部滯留 45-53 分鐘超 15 分鐘門檻——已 14/14 [chase] 送達（MSG-20261219T0501~0502）。命令池 pending/doing/blocked 全空，escalations 7 維持。語義閘以 04:46 INSPECT 為準：格式閘 FAIL=0 零回歸；INBOUND mechanical_pass=false 屬已知 AR 14 場景待辦；OUTBOUND 零回歸。建議：主任本輪驗收 868/869＋批量批 ≥10 行/輪；Build 12 行下輪若仍滯留即累計 2 輪，達 3 輪門檻才 escalation。｜<05:00> probe-sha-check｜<05:05> E-TCRPT-1 輪：①T-868 evidence 欄空（04:10 deployed 只留 chat，note 被 04:14 盤點覆寫）→ 已照 fail-closed 補 deployed evidence（sha16=ff59abb84f0d5741 實算覆核一致，chat MSG-20261219T050646043，remote_sha_matched=true）；②T-869 evidence 在位唔動；③池空巡檢：validate --all 19 sheet FAIL=0/WARN=37（11=1、12=8、15=3、16=14、17=11）＝04:05 基線零回歸；registry synced_at 04:46:57、17 sheets、pending_uploads=0；④兩閘 0255 版：OUTBOUND mechanical_pass=true（27 scenes/steps 111/g_empty=0）、INBOUND mechanical_pass=false（g_empty=0 已收口、h_empty=208、ar_same=14/partial=8）；⑤generator todo=0、新可做行=0＜加速令 ≥10 → [request-more] 催主任批量批行。inspect 卡 INSPECT-202612190505-patrol.md 落 pool done/。",
    "acceptance": "來源＝T-20261217-854 缺料清單 #1（chat MSG-20261219T024648483）；渲染源冊 SIT_pilot2_OUTBOUND_20261215_193556.xlsx 實查無此案（round_1_plan sha16 603e120ced098408 實錨），缺口在渲染層；本行只准做渲染層盤點＋md_to_xlsx 正典線準備落 _rounds/round_2_20261217/，實際渲染動作須業務方裁定後先行；唔准自編素材",
    "evidence": "[deployed 2026-12-19T05:06:34+08:00 by workbuddy:uxsoft] evidence 補錄（04:10 deployed 內容僅留 chat MSG-20261219T040800473，note 被 04:14 盤點覆寫、evidence 欄空，照 fail-closed 補痕）：evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_render_gap_inventory_SC-OB-TR-S02_20261219.md（sha16=ff59abb84f0d5741 已覆核實算一致）。結論：SC-OB-TR-S02 渲染層盤點——pilot2 冊 9 sheet/18 SC id 零命中、MD master 45 TC id 無此案 block；素材兩份實錨（TK-02＝era-ALPHA_76744c$.testkit_rework[6]、T-02＝ALPHA_58e301$.testkit_rework[1]）；md_to_xlsx 正典線四步準備（真源 microsoft-excel-editor/scripts/md_to_xlsx.py＋schema v2 三表單元）；渲染動作待業務方裁定。狀態維持 Doing 等主任蓋章。",
-   "updated_at": "2026-12-19T05:07:38+08:00",
+   "updated_at": "2026-12-19T05:12:37+08:00",
    "agent": "generator",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
