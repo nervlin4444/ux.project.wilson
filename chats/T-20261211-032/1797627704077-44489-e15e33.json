@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T050144077-44489-e15e33",
+ "chat_id": "T-20261211-032",
+ "ts": "2026-12-19T05:01:44+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] Build 閘 Doing 行 04:06-04:10 後已滯留約 50 分鐘未推進，超 15 分鐘催辦門檻；如遇卡點請回覆卡點，已完成請立即回寫狀態（deployed/done）。"
+}
