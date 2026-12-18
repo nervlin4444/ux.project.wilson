@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T075151430-44489-a7adb8",
+ "chat_id": "T-20261211-072",
+ "ts": "2026-12-19T07:51:51+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 07:47 盤點] 台賬 869 條 77.4% 推進。Doing 22 全 Build：17 行越線已 [chase]（12 行滯留 62-82 分＝T-072~086 累計第 2 輪、5 行剛越線）、5 行剛領工唔催。命令池 pending/doing/blocked 全空、escalations 7 維持。質量閘 07:05 INSPECT FAIL=0/WARN=37 零回歸；OUTBOUND pass、INBOUND false 基線不變；my_deployed=0＝T-868/869 已驗收。建議：主任本輪批量批 ≥10 行/輪；T-072~086 下輪仍滯留即 escalation MAIN。"
+}
