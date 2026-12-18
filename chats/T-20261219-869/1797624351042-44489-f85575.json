@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T040551042-44489-f85575",
+ "chat_id": "T-20261219-869",
+ "ts": "2026-12-19T04:05:51+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] 本行 03:0x 已批 Doing，evidence 欄仍空。請補 [deployed]＋evidence（alpha/followup/defect 三源盤點結論＋源錨定位結果＋交付檔路徑＋sha16）。逾時未推進將照加速令流程處理。"
+}
