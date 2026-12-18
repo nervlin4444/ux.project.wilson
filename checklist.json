@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:10:48+08:00",
+ "generated_at": "2026-12-19T03:12:11+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -17812,7 +17812,7 @@
    "title": "Build 2.5 缺料清單→上游台賬 Todo（唔准自己編素材）",
    "agent": "generator-2",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "MAIN",
    "gate": "Build",
    "stage": "Plan",
@@ -17820,14 +17820,14 @@
    "substep": "5",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T16:00:44+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T03:12:06+08:00",
+   "completed_at": "2026-12-19T03:12:06+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
    "acceptance": "缺料單落 _rounds/＋上游 evaluation report 台賬有對應 Todo id；零缺料都要出「零缺料」聲明行",
-   "evidence": "[deployed 2026-12-19T02:48:06+08:00 by workbuddy:uxsoft] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_material_shortage_list.md（sha16 17eb7be8cfaf6b33，絕對路徑 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_2_20261217/round_2_material_shortage_list.md）。同一生成器 gen_round2_build_hardrefs_20261217.py（可重跑）。4 條缺口逐條帶上游台賬對應：#2 INBOUND g_empty=72→T-20261217-850（Doing 在跟）／#4 延保空場景→T-20261217-857（Doing 在跟）＝有行唔重開；#1 SC-OB-TR-S02 渲染缺口／#3 BufferOrder 源錨＝無現成行，照紅線唔自編——已 chat-send 請主任/MAIN 開上游 evaluation report 台賬 Todo（上游錨 T-20261216-002）：請求單 MSG-20261219T024648483-44489-0cb00c＋更正單 MSG-20261219T024702705-44489-8b1995（round_1_plan sha16 實算 603e120ced098408）。唔係零缺料聲明行已列。等主任驗收蓋章＋開單。",
-   "updated_at": "2026-12-19T02:48:06+08:00",
+   "evidence": "round_2_material_shortage_list.md sha16 17eb7be8cfaf6b33（親核重算一致；02:46 版 6d7eb277 已被 02:48 deployed 版取代）；缺料 4 條逐條帶上游對應：#2→T-850 Doing、#4→T-857 Doing 唔重開；#1 SC-OB-TR-S02／#3 BufferOrder 源錨由主任本輪開上游行；round_1_plan sha16 更正 603e120ced098408；chat MSG-20261219T024818 [deployed]",
+   "updated_at": "2026-12-19T03:12:06+08:00",
    "has_evidence": true
   },
   {
