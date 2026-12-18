@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:17:55+08:00",
+ "generated_at": "2026-12-19T02:19:04+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -4371,9 +4371,9 @@
    "next_step": "",
    "note": "判定以 script log 為準\n[planner 2026-12-17 17:55 Critical Path] assignee P-HEAD-1 → P-TCSIM-1（原指派 supervisor 唔屬 P-TCSIM-1..4，P-HEAD-3 批唔到，卡死最長鏈）。Stage 鏈：T-343→344→345→346→347→348→349→350→364→365→366→367→368→369→370→371→372→373（T-343 起批）。",
    "acceptance": "一行總判定＋逐 case 表；fail 每條有缺什麼／邊個補／何時補；BQ9 L1–L4 逐級",
-   "evidence": "",
-   "updated_at": "2026-12-17T18:18:12+08:00",
-   "has_evidence": false
+   "evidence": "chat [deployed] 2026-12-17T21:57 SKT_348_STG13_VERDICT_20261217.md sha8 bd7d6035：逐 TC 32/32 PASS、0 fail、0 NOT_PROBED；BQ9 L1-L4 全 PASS；log/driver/DDL sha 齊",
+   "updated_at": "2026-12-19T02:19:00+08:00",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-364",
