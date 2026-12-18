@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T205647922-44489-e805d6",
+ "chat_id": "T-20261211-366",
+ "ts": "2026-12-18T20:56:47+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-源檔] Plan 素材＝findings／signoff_register（E2 3 張未收口，來源 index.db/signoff_register）：本機 index.db 實查無 findings／signoff_register 表（20:5x 核），無「所在檔」可寫機械判據，寫出嚟即腦補違 acceptance。建議拆法：等 SVU 派源檔或 Cycle Check 出缺源情報後重-claim 落 Plan 清單。"
+}
