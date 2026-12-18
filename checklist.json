@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:06:41+08:00",
+ "generated_at": "2026-12-19T03:08:04+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -17835,7 +17835,7 @@
    "title": "Extract 4.1 record id／trx No.／BillNo 每場景每步錨點抽取",
    "agent": "generator-3",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "MAIN",
    "gate": "Extract",
    "stage": "Check",
@@ -17843,14 +17843,14 @@
    "substep": "1",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T16:01:14+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T03:07:59+08:00",
+   "completed_at": "2026-12-19T03:07:59+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-3（assignee=generator-3）；開工摘要round_brief.py --team generator-3；命令池卡CMD-202612171351-t3a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
    "acceptance": "錨點表落 _rounds/；機驗＝semantic_gate 兩冄 g_empty 單調下降（OUTBOUND 維持 0、INBOUND 72 要降）",
-   "evidence": "[deployed 2026-12-19T03:00:16+08:00 by workbuddy:uxsoft] evidence=錨點表 _rounds/round_2_20261217/round_2_anchor_extract_4_1.md（sha16 c3e9853538de22d9）＋INBOUND master data/phase_testcase/SIT_test_case_excel_INBOUND.md（sha16 ec46ce3b361c7228，備份 .prev_20261219_0255）。可重跑=python3 _rounds/round_2_20261217/gen_round2_anchor_fill_inbound_20261219.py。數字=INBOUND G 空 72 步全填（g_empty 72→0，semantic_gate_INBOUND 2026-12-19 03:0x）；OUTBOUND 維持 g_empty=0／ar_same=0。方法＝DN 93 格實錘模式：每步 G 由該步 AR 已載實錨抽取（6 步）；無實錨按 AR 語義照錄——blocked 待承接 27（附水位錨 trx_ist_hdr 84 行 #1~#210 sync_flag=0 共 57，as-of 2026-12-19 SAP-D12-300 只讀實查）、N/A 8（Cash Top Up 2026-11-22 裁定）、負控照錄 15、未執行 9（NEED_SOURCE_ANCHOR＋水位錨）、AR 無 id 照錄 15；零編造。出貨閘 validate --all 19 sheet FAIL=0 終判合格。",
-   "updated_at": "2026-12-19T03:00:16+08:00",
+   "evidence": "錨點表 round_2_anchor_extract_4_1.md sha16 c3e9853538de22d9（親核重算一致）＋INBOUND master SIT_test_case_excel_INBOUND.md sha16 ec46ce3b361c7228（更新前備份 .prev_20261219_0255 在案）；acceptance 機驗 g_empty 單調下降留 Validate 閘復核；chat MSG-20261219T030028+08:00 [deployed]",
+   "updated_at": "2026-12-19T03:07:59+08:00",
    "has_evidence": true
   },
   {
