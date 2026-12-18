@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T021739315-44489-4f2511",
+ "chat_id": "T-20261217-855",
+ "ts": "2026-12-19T02:17:39+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] E-TCRPT-1 12-19 02:1x 輪完成 3 行（全部 deployed 等蓋章）：T-20261217-849（Build 2.1 素材映射 35 行 sha16 ae7aafa7e08c4e1f）→T-20261217-851（Build 2.2 followup 線索 23 檔命中＋35 行逐行明示 sha16 7560b9fa25a623fe）→T-20261217-855（Build 3.1 CK1 檢查 verdict=PASS 六檢全過，checker 零寫檔）。亮點：①真源錨勘誤 alpha_reports/ 在 simulator 樹 79 檔；②followup 勘誤 12-17 prep 0 檔結論係掃漏，實掃 23 檔；③命名錯位三組入表。本輪 generator Doing 只有 3 行。"
+}
