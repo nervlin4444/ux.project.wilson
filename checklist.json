@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:13:08+08:00",
+ "generated_at": "2026-12-19T02:13:14+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -4288,7 +4288,7 @@
    "title": "SKT-STG-10 跑 python drive 真打（全部 case；逐 case log）｜主任方向：planner 17:55 Critical Path 解鎖（Stage s10 跑真打）：用 python drive 全 case 真打（testkit 自起 url+port＋SQLite ledger），逐 case log；output 記路徑＋sha8；全部只認 script PASS。",
    "agent": "P-TCSIM-1",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Stage",
    "stage": "Generate",
@@ -4296,14 +4296,14 @@
    "substep": "0",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T17:53:31+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T02:13:10+08:00",
+   "completed_at": "2026-12-19T02:13:10+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "真打＝對實際 endpoint／交易打一次\n[planner 2026-12-17 17:55 Critical Path] assignee P-HEAD-1 → P-TCSIM-1（原指派 supervisor 唔屬 P-TCSIM-1..4，P-HEAD-3 批唔到，卡死最長鏈）。Stage 鏈：T-343→344→345→346→347→348→349→350→364→365→366→367→368→369→370→371→372→373（T-343 起批）。",
    "acceptance": "真打 log 逐 case 有 request／response code／payload sha8／ms；0 未跑；log 檔 sha256 記錄",
    "evidence": "chat [deployed] 2026-12-17T21:54 SKT_345_STG10_DRIVE_LOG_20261217.csv sha8 46a0441b（sha256 46a0441b…edd5a4）：python drive 真打全 case 32/32 PASS、0 未跑；逐 case payload sha8/ms/result 欄齊；driver sha8 d454bbd4",
-   "updated_at": "2026-12-19T02:11:55+08:00",
+   "updated_at": "2026-12-19T02:13:10+08:00",
    "has_evidence": true
   },
   {
