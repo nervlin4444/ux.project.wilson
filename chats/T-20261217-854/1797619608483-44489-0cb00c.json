@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024648483-44489-0cb00c",
+ "chat_id": "T-20261217-854",
+ "ts": "2026-12-19T02:46:48+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[E-TCRPT-2 12-19 02:4x 執行輪] Build 2.5 缺料清單完工 deployed：round_2_material_shortage_list.md sha16 6d7eb277c7f3e1fe。4 條缺口：#2 INBOUND g_empty=72（上游行 T-20261217-850 在跟）／#4 延保空場景（上游行 T-20261217-857 在跟）——唔重開。**請主任/MAIN 為以下 2 條開上游 evaluation report 台賬 Todo（上游錨 T-20261216-002）**：①SC-OB-TR-S02 渲染缺口——渲染源冊 SIT_pilot2_OUTBOUND_20261215_193556.xlsx 實查無此案（round_1_plan sha16 b08a9163* 實錨），缺口在渲染層；請開「SC-OB-TR-S02 渲染待主人裁定＋md_to_xlsx 正典線」Todo。②11_POS_BufferOrder 源錨——registry 無 report（None 維持現狀）＋CK1 意見① NEED_SOURCE_ANCHOR；請開「BufferOrder 源錨補料」Todo。照紅線唔自編素材，等開單。產物路徑 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_2_20261217/round_2_material_shortage_list.md"
+}
