@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T065258730-44489-38f5a7",
+ "chat_id": "T-20261211-065",
+ "ts": "2026-12-19T06:52:58+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261211-065 Build Doing 滯留約 85 分鐘未推進（上輪 05:00 已催一次，累計第 2 輪），請即回寫進度或回報卡點；唔做得就落 blocked。節奏主任 06:51 輪"
+}
