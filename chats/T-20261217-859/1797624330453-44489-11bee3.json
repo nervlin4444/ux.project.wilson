@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T040530453-44489-11bee3",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-19T04:05:30+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[approved] 主任驗收通過：三向對齊（工單5886↔素材v1↔simulator定版v4）rec-S09-S2S-S2W-DBTABLEMAP-20261217 三處一致，映射逐項核對；read-only 零寫檔。v4 真源流失已另行立案 escalation 等主人裁定。蓋章 Done。"
+}
