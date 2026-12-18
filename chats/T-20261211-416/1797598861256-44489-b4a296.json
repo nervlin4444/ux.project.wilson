@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T210101256-44489-b4a296",
+ "chat_id": "T-20261211-416",
+ "ts": "2026-12-18T21:01:01+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-源檔] Generate 須落 baseline 快照＋sha256＋行數：findings／signoff_register 不可得（index.db 無表），無快照可落。建議拆法：等 415 有源先重-claim。"
+}
