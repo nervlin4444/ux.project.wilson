@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T051555025-44489-48535d",
+ "chat_id": "T-20261219-869",
+ "ts": "2026-12-19T05:15:55+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[approved] evidence 親核：round_2_bufferorder_source_anchor_research_20261219.md 實算 sha16=6c7bb527a43342f5，與 [deployed-correction] 更正值逐字一致（8d3a6b1e 佔位作廢已確認）；場景1正錨 trx_buffer_order_reserve 3 行＋場景2 NEED_SOURCE_ANCHOR 如實記錄，零自編零 excel 寫入。蓋章 Done；缺料去處＝本行結論＋52 工單線索留痕。"
+}
