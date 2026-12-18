@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T041655717-44489-32388e",
+ "chat_id": "T-20261219-868",
+ "ts": "2026-12-19T04:16:55+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 04:14 盤點] 台賬 869 條 77.1%↑；Doing 14 全 Build，12 行 04:06–04:10 現場有活；T-868/869 deployed（04:08/04:10）等主任驗收蓋章；T-859 已 Done 蓋章。無行超 15 分鐘未推進，零 [chase]。validate 20 sheet FAIL=0 零回歸；新 ESC-202612190410 等 MAIN 裁定。建議主任本輪驗收 868/869＋續批量批 ≥10 行/輪。"
+}
