@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:15:34+08:00",
+ "generated_at": "2026-12-19T02:16:11+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -17755,10 +17755,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "",
-   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜[prep] read-only 準備（行仍 Todo，前置 T-20261217-849 Done 後先做）：CK1 客戶檢查＝checker 只讀復核素材映射，意見經 doc chat 留痕唔改檔。等 849 映射表落地＋批 Doing。",
+   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-1（assignee=generator）；CK1檢查行——T-20261217-849 Done後先做；checker只讀，意見經doc chat留痕，唔改檔。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜[prep] read-only 準備（行仍 Todo，前置 T-20261217-849 Done 後先做）：CK1 客戶檢查＝checker 只讀復核素材映射，意見經 doc chat 留痕唔改檔。等 849 映射表落地＋批 Doing。｜[E-TCRPT-1 12-19 02:1x 執行輪] CK1 完工 deployed：verdict=PASS 六檢（行數/locator/sha16 抽查 24/24/followup 行數/零命中明示/錯位標註），checker 零寫檔；verdict 已落 doc chat MSG-20261219T021211148。意見兩項經 supervisor 落 Return 候選：①BufferOrder 源錨 ②followup 語義候選唔作正配。等主任蓋章。",
    "acceptance": "CK1 紀錄已回（doc chat 或紙面 verdict）；意見經 supervisor 落 Return，checker 唔改檔",
    "evidence": "[deployed 2026-12-19T02:12:27+08:00 by workbuddy:uxsoft] evidence=CK1 客戶檢查 verdict=PASS（checker 只讀，零寫檔）。檢查對象：T-849 round_2_material_map.md（sha16 ae7aafa7e08c4e1f）＋T-851 round_2_followup_leads.md（sha16 7560b9fa25a623fe）。六檢全 PASS：行數 35=35／locator 35/35／sha16 抽查重算 24/24／followup 逐場景 35/35／零命中明示／錯位標註。verdict 詳情已落 doc chat MSG-20261219T021211148-44489-a2c432（[ck1-verdict]）。意見經 supervisor 落 Return 嘅兩項：①BufferOrder NEED_SOURCE_ANCHOR 等源錨；②followup 語義候選 2 頁唔作正配判定。等主任驗收蓋章。",
-   "updated_at": "2026-12-19T02:12:27+08:00",
+   "updated_at": "2026-12-19T02:16:07+08:00",
    "has_evidence": true
   },
   {
