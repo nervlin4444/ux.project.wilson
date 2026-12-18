@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T05:16:08+08:00",
+ "generated_at": "2026-12-19T05:17:37+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -9141,7 +9141,7 @@
    "title": "PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗",
    "agent": "evaluator",
    "pic": "",
-   "status": "Todo",
+   "status": "Doing",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Check",
@@ -9149,14 +9149,14 @@
    "substep": 18,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T19:41:09+08:00",
+   "state_since": "2026-12-19T05:17:33+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 SVU 派 findings／signoff_register 源檔",
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
    "acceptance": "[PS-04/BQ2] 每項 file_exists／table_exists 實測；搵唔到就明寫缺＋等邊個補；唔准腦補",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T05:17:33+08:00",
    "has_evidence": false
   },
   {
