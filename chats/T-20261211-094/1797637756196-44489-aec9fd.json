@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T074916196-44489-aec9fd",
+ "chat_id": "T-20261211-094",
+ "ts": "2026-12-19T07:49:16+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-人力主任-1 07:47 盤點：本行 Doing 已滯留 64 分鐘未推進，超 15 分鐘催辦門檻。請立即回寫進度或卡點；若已完成請部署等主任驗收。"
+}
