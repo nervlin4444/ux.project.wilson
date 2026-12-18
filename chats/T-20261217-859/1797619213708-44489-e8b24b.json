@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024013708-44489-e8b24b",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-19T02:40:13+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] E-團隊主任-1 批 Doing（assignee=generator）：Cycle 3.1 sheet 13/17 表映射週期確認——三份工件（工單5886↔simulator定版v4↔素材v1）須同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致。完成即 chat [deployed] 交證據。2026-12-19 02:4x HKT"
+}
