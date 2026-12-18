@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T061322811-44489-df3633",
+ "chat_id": "T-20261217-865",
+ "ts": "2026-12-19T06:13:22+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 1 行：T-20261217-865（Transform 3.5 準備：facts probe 帶時間戳＋四族落點定案，evidence sha16 6cfa1c45408e8071，istar_hdr 10 組重複 defect 候選已登記）。｜[request-more] Doing 行只有 1 行＜加速令批量 ≥10——round2 Transform 寫入行（四族報告 alpha/beta/defect/followup 逐份）＋St/Audit 行請主任批量多批，probe 數字已就緒即開得寫。"
+}
