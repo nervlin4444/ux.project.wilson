@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T053352362-44489-cbe466",
+ "chat_id": "T-20261211-062",
+ "ts": "2026-12-19T05:33:52+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 已批 Doing（E-團隊主任-1 05:0x 輪批量，PS-04/PS-08/PS-02 Build 鏈）。按行 acceptance 執行，BQ9 以真表實查為準。完成即 chat [deployed] 交證據＋sha16。"
+}
