@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T07:02:47+08:00",
+ "generated_at": "2026-12-19T07:04:46+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -9095,7 +9095,7 @@
    "title": "PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Plan",
@@ -9103,14 +9103,14 @@
    "substep": 17,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-19T05:16:03+08:00",
+   "state_since": "2026-12-19T07:04:42+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜<06:51> 節奏主任盤點：台賬 869 條 77.3%（05:00 77.1% 推進，Done 672/Doing 23/Todo 112/Return 62）；命令池 pending/doing/blocked 全空、escalations 7；質量閘 06:45 INSPECT：19 sheet FAIL=0/WARN=37，master sha 269a2ac7 零變動，INBOUND AR14 已知待辦、OUTBOUND g_empty=0 零回歸。Doing 23 行中 18 行越 15 分鐘門檻：10 行 Build（T-054~071）滯留 81–95 分鐘（累計第 2 輪）、T-865 Transform 38 分鐘、7 行 Build（T-072~086）15–27 分鐘＝全數 [chase] 送達核實。判斷：數字無倒退、滯留第 2 輪未達 3 輪 escalation 門檻，唔開新 escalation；Build 10 行若 07:00 輪仍滯留即累計 3 輪，屆時 doc_a2a escalation MAIN。建議：主任驗收 my_deployed 卡＋批量批 Todo ≥10 行/輪。",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜<06:51> 節奏主任盤點：台賬 869 條 77.3%（05:00 77.1% 推進，Done 672/Doing 23/Todo 112/Return 62）；命令池 pending/doing/blocked 全空、escalations 7；質量閘 06:45 INSPECT：19 sheet FAIL=0/WARN=37，master sha 269a2ac7 零變動，INBOUND AR14 已知待辦、OUTBOUND g_empty=0 零回歸。Doing 23 行中 18 行越 15 分鐘門檻：10 行 Build（T-054~071）滯留 81–95 分鐘（累計第 2 輪）、T-865 Transform 38 分鐘、7 行 Build（T-072~086）15–27 分鐘＝全數 [chase] 送達核實。判斷：數字無倒退、滯留第 2 輪未達 3 輪 escalation 門檻，唔開新 escalation；Build 10 行若 07:00 輪仍滯留即累計 3 輪，屆時 doc_a2a escalation MAIN。建議：主任驗收 my_deployed 卡＋批量批 Todo ≥10 行/輪。｜[Return#1] stale 退回：05:33 批 Doing 後逾 2h 零 evidence、chat 兩輪催收（05:33 assigned＋06:52 chase）零回應零 [deployed]；照 06:0x 輪 stale 口徑退回 Todo 重派。E-團隊主任-1 07:0x 輪",
    "acceptance": "[PS-04/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 21 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-19T06:54:00+08:00",
+   "updated_at": "2026-12-19T07:04:42+08:00",
    "has_evidence": false
   },
   {
