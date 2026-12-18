@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:24:28+08:00",
+ "generated_at": "2026-12-19T03:25:52+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -17795,16 +17795,16 @@
    "substep": 3,
    "priority": "High",
    "parent_id": "T-20261216-002",
-   "state_since": "2026-12-19T03:17:56+08:00",
+   "state_since": "2026-12-19T03:25:47+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "來源＝T-20261217-854 缺料清單 #3＋CK1 意見①（verdict MSG-20261219T021211148）；wiki registry 無 report（None 維持現狀＝既有觀察）；本行＝源錨定位調研：查 BufferOrder 對應素材／DB 落表／EO 場景有無可指錨，只准寫 _rounds/round_2_20261217/ 調研筆記，唔准自編素材；搵唔到如實記錄等主任/主人指錨",
    "evidence": "",
-   "updated_at": "2026-12-19T03:17:56+08:00",
+   "updated_at": "2026-12-19T03:25:47+08:00",
    "agent": "generator",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
