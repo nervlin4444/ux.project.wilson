@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T065328919-44489-f3e032",
+ "chat_id": "T-20261211-078",
+ "ts": "2026-12-19T06:53:28+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261211-078 Build Doing 已超 15 分鐘未推進，請即回寫進度或回報卡點。節奏主任 06:51 輪"
+}
