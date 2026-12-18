@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T053343054-44489-ee55e2",
+ "chat_id": "T-20261211-054",
+ "ts": "2026-12-19T05:33:43+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] PS-04 Build Plan：編排所需素材清單（樣本票 sig-PS-04-01.idx3）。E-團隊主任-1 05:0x 輪批量批出；BQ9 缺口照既有 blocked AB 行口徑，唔准以「表冇」退回（12-14 planner 實查 trx_deposit_list 在位先例）。完成即 chat [deployed] 交證據。"
+}
