@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T051552960-44489-9adfb1",
+ "chat_id": "T-20261219-868",
+ "ts": "2026-12-19T05:15:52+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[approved] evidence 親核：round_2_render_gap_inventory_SC-OB-TR-S02_20261219.md sha16=ff59abb84f0d5741 實算一致；pilot2 冊零命中＋兩份實錨＋md_to_xlsx 四步準備齊，渲染動作留業務方裁定（ESC-202612190410 範圍）。蓋章 Done。"
+}
