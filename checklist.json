@@ -1,8 +1,8 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T03:13:36+08:00",
+ "generated_at": "2026-12-19T03:16:45+08:00",
  "contract": "skcg-checklist@4.1.0",
- "count": 867,
+ "count": 868,
  "agents": [
   "C-團隊主管",
   "MAIN",
@@ -17760,6 +17760,29 @@
    "agent": "generator",
    "status": "Doing",
    "has_evidence": true
+  },
+  {
+   "id": "T-20261219-868",
+   "title": "Build 2.6 SC-OB-TR-S02 渲染缺口：渲染層盤點＋md_to_xlsx 正典線準備（渲染動作待主人裁定）",
+   "pic": "",
+   "creator": "E-團隊主任-1",
+   "gate": "Build",
+   "stage": "Plan",
+   "step": 1,
+   "substep": 2,
+   "priority": "High",
+   "parent_id": "T-20261216-002",
+   "state_since": "2026-12-19T03:16:40+08:00",
+   "completed_at": "",
+   "return_count": 0,
+   "next_step": "",
+   "note": "",
+   "acceptance": "來源＝T-20261217-854 缺料清單 #1（chat MSG-20261219T024648483）；渲染源冊 SIT_pilot2_OUTBOUND_20261215_193556.xlsx 實查無此案（round_1_plan sha16 603e120ced098408 實錨），缺口在渲染層；本行只准做渲染層盤點＋md_to_xlsx 正典線準備落 _rounds/round_2_20261217/，實際渲染動作須主人裁定後先行；唔准自編素材",
+   "evidence": "",
+   "updated_at": "2026-12-19T03:16:40+08:00",
+   "agent": "generator",
+   "status": "Todo",
+   "has_evidence": false
   },
   {
    "id": "T-20261217-852",
