@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024514021-44489-169c36",
+ "chat_id": "T-20261217-852",
+ "ts": "2026-12-19T02:45:14+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 人力主任 02:44 催辦：本行 Doing 自 12-17 16:0x 起滯後約 35 小時，遠超 15 分鐘推進門檻；對應命令池 CMD-202612171350 build-half 仍在 doing。請即推進或回報 blocker，唔准靜靜雞卡行。"
+}
