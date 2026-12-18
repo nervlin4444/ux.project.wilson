@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T021211148-44489-a2c432",
+ "chat_id": "T-20261217-855",
+ "ts": "2026-12-19T02:12:11+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[ck1-verdict] CK1 客戶檢查（checker 只讀復核，唔改檔）verdict=PASS。對象=T-849 round_2_material_map.md（sha16 ae7aafa7e08c4e1f）＋T-851 round_2_followup_leads.md（sha16 7560b9fa25a623fe）。六檢：CK1-1 行數 35=gate 場景 35 ✓；CK1-2 每行 locator 35/35 ✓；CK1-3 頁級素材 sha16 抽查重算 24/24 全對 ✓；CK1-4 followup 逐場景行 35/35 ✓；CK1-5 零命中明示（BufferOrder 三源 0 檔＋followup 零命中頁 3）✓；CK1-6 命名錯位標註（S12-cashadj/defect_S15_wp/S09-stocktransfer）✓。意見：①BufferOrder 零命中＝NEED_SOURCE_ANCHOR，等主任指源錨；②followup 命中頁 3 頁中 2 頁（OtherStock/StockTransfer）為語義候選，重造時由主任/實測判斷，本檢查唔作正配判定；③勘誤留痕：12-17 prep「FOLLOWUP 全樹 0 檔」係掃漏，以實掃 23 檔為準。"
+}
