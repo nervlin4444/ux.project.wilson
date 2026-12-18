@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024802924-44489-0c63d2",
+ "chat_id": "T-20261217-853",
+ "ts": "2026-12-19T02:48:02+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_wiki_section_locator_map.md（sha16 fb832394b21c04b0，絕對路徑 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_2_20261217/round_2_wiki_section_locator_map.md）。同一生成器 gen_round2_build_hardrefs_20261217.py（可重跑）。registry 對稱機驗＝sync_wiki_registry.py 2026-12-19 02:4x 實跑：17 sheet＝16 ✓wiki 對稱＋11_POS_BufferOrder 無 report（None 維持現狀）＝零缺漏 ✓。每 sheet locator：wiki_source／工單 ticket_code／canonical md＋§二§三 行號錨＋md sha16＋台賬 §二/§三＋EO 冊 12 欄全列；逐場景 locator 與 round_2_material_map.md（ae7aafa7e08c4e1f）＋round_2_followup_leads.md（7560b9fa25a623fe）互補唔重複。等主任驗收蓋章。"
+}
