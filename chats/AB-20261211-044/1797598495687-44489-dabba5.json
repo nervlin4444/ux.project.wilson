@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T205455687-44489-dabba5",
+ "chat_id": "AB-20261211-044",
+ "ts": "2026-12-18T20:54:55+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-DATA] BQ9 真表 probe：trx_buffer_order_reserve（mssql-middle）3 行 verdict=CLEAN（有效非假綠）；但 trx_buffer_order_status 與 trx_buffer_order_stock_snapshot 均 0 行——0 行表 CLEAN 屬假綠（BL-7），唔當過。uat/uat-staging MySQL 實查無 buffer order 表（僅 accbilreplenishmentbufferstock 屬補貨功能）；dev 120.79.28.117 唔可達。probe 檔 bq9_probes_20261218/probe_trx_buffer_order_*.md+json。建議拆法：業務/開發喺 UAT 跑過搶貨流程令 status/snapshot 有真數據，或裁定 0 行表口徑（as-of 無樣本）寫入需求集，再重-claim。"
+}
