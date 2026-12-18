@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T210117248-44489-9dc182",
+ "chat_id": "T-20261211-417",
+ "ts": "2026-12-18T21:01:17+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [NEED-源檔] Evaluate BQ4–BQ8 舉證須 414–416 先齊；上游素材缺（index.db 無 findings/signoff_register 表）。建議拆法：414–416 完成後重-claim。"
+}
