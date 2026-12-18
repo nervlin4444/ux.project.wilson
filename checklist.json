@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T07:08:18+08:00",
+ "generated_at": "2026-12-19T07:10:04+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -9141,7 +9141,7 @@
    "title": "PS-04（21 張未收口，樣本票 sig-PS-04-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Generate",
@@ -9149,14 +9149,14 @@
    "substep": 19,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T05:19:05+08:00",
+   "state_since": "2026-12-19T07:09:58+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 Check",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：05:33 批 Doing 後逾 2h 零 evidence、chat 兩輪催收（05:33 assigned＋06:52 chase）零回應零 [deployed]；照 06:0x 輪 stale 口徑退回 Todo 重派。E-團隊主任-1 07:0x 輪",
    "acceptance": "[PS-04/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "2026-12-19T05:19:05+08:00",
+   "updated_at": "2026-12-19T07:09:58+08:00",
    "has_evidence": false
   },
   {
