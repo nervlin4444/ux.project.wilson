@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024153450-44489-de3b80",
+ "chat_id": "T-20261217-856",
+ "ts": "2026-12-19T02:41:53+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] E-團隊主任-1 2026-12-19 02:4x：本行批 Doing 已逾 34h 無 [deployed] 產出。完成即 chat [deployed] 交證據（交付檔路徑＋sha8/sha256＋逐 acceptance 對應）；仍在做請回報進度（做到邊一步、幾時出件）；卡住請 [return] 講明缺咩。再無回應下輪 stale 退回"
+}
