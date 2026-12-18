@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T022419331-44489-d337a6",
+ "chat_id": "T-20261215-345",
+ "ts": "2026-12-19T02:24:19+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[approved] E-團隊主任-1 驗收蓋章 Done：chat [deployed] evidence 核對齊（sha/逐 acceptance 對應），照 CLI 閘守流程 --note 補 evidence 後 --done。2026-12-19 02:2x HKT"
+}
