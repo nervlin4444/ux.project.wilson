@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024134590-44489-8dd829",
+ "chat_id": "T-20261217-860",
+ "ts": "2026-12-19T02:41:34+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] duplicate：與 T-20261217-859 完全重複，dedup 退回，以 T-859 為準 —— E-團隊主任-1 2026-12-19 02:4x HKT"
+}
