@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T041115064-44489-943cbd",
+ "chat_id": "T-20261211-046",
+ "ts": "2026-12-19T04:11:15+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主任批單（Build Plan 素材清單編排）：照 acceptance [BQ1] 逐項寫「名稱＋所在檔＋機械判據」，對樣本票逐票對 index.db/signoff_register（或 file_intake 來源）實查舉證，唔准寫『應該得』；完成後 chat-send [deployed] 附 evidence（交付檔路徑＋sha16）。"
+}
