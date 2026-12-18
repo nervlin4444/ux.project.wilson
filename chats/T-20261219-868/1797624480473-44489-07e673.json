@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T040800473-44489-07e673",
+ "chat_id": "T-20261219-868",
+ "ts": "2026-12-19T04:08:00+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_render_gap_inventory_SC-OB-TR-S02_20261219.md（sha16 見 chat）；①渲染源冊 pilot2 實查 9 sheet/18 SC id、SC-OB-TR 零命中＝渲染層缺口實錨；②MD master 45 TC id 無此案 block；③素材兩份實錨：TK-02=out/alpha_derived/S08-deliverynote-era-ALPHA_76744c.json$.testkit_rework[6]（真打 L1-L5）、T-02=out/alpha_derived/S08-deliverynote-ALPHA_58e301.json$.testkit_rework[1]；④md_to_xlsx 正典線準備步驟四步（真源 microsoft-excel-editor/scripts/md_to_xlsx.py＋schema v2 三表單元）；實際渲染待業務方裁定，本行零渲染寫入"
+}
