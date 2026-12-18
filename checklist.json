@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:22:52+08:00",
+ "generated_at": "2026-12-19T02:24:32+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -19721,7 +19721,7 @@
    "title": "SKT-CYC-01 界定本輪範圍（A1–A7 七支、SOH/DOA 雙倉、I/S/A/U 四類、Q1–Q6 裁決）",
    "agent": "planner",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Plan",
@@ -19729,14 +19729,14 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T23:05:02+08:00",
+   "state_since": "2026-12-19T02:24:27+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "",
-   "note": "靈魂三問：要求做什麼＝本輪要覆蓋盤點流程由鬆散需求到可驗證素材；怎樣做＝Check＋Generate；輸出是什麼＝Validate 素材包。出處：STOCKTAKE_API_v1.0_REQUIREMENTS_20261215.md §3–§6、§9",
+   "note": "靈魂三問：要求做什麼＝本輪要覆蓋盤點流程由鬆散需求到可驗證素材；怎樣做＝Check＋Generate；輸出是什麼＝Validate 素材包。出處：STOCKTAKE_API_v1.0_REQUIREMENTS_20261215.md §3–§6、§9｜[Return#1] stale 退回：12-16 23:05 批 Doing 後逾 50h 無 evidence 無回應（[need-evidence] 三輪 12/12 通無人接）；planner 未產出，退回待重新批派或裁決",
    "acceptance": "範圍一頁寫清：A1–A7 逐支列（含 A7 新增）／SOH・DOA 兩倉／I・S・A・U 四類／R1–R6 裁決引用；每項有出處（章節或檔名）。缺一即未達標",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T02:24:27+08:00",
    "has_evidence": false
   },
   {
