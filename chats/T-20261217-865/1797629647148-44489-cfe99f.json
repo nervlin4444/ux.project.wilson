@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T053407148-44489-cfe99f",
+ "chat_id": "T-20261217-865",
+ "ts": "2026-12-19T05:34:07+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] Transform 3.5 準備：sheet 13/17 素材→測試報告轉換（四族報告 evaluate logic 嵌入準備）。E-團隊主任-1 05:0x 輪批出——Extract 閘已收口（Todo=0）放行本行。完成即 chat [deployed] 交證據＋sha16。"
+}
