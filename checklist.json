@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:37:14+08:00",
+ "generated_at": "2026-12-19T02:38:56+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -28,29 +28,6 @@
   "Todo"
  ],
  "rows": [
-  {
-   "id": "T-20261217-859",
-   "title": "Cycle 3.1 sheet 13/17 表映射週期確認（工單5886↔simulator定版v4↔素材v1 三向對齊）",
-   "pic": "",
-   "creator": "planner",
-   "gate": "Cycle",
-   "stage": "Plan",
-   "step": "1",
-   "substep": "1",
-   "priority": "Top",
-   "parent_id": "",
-   "state_since": "2026-12-17T19:58:36+08:00",
-   "completed_at": "",
-   "return_count": "0",
-   "next_step": "",
-   "note": "",
-   "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
-   "evidence": "",
-   "updated_at": "2026-12-17T19:58:36+08:00",
-   "agent": "",
-   "status": "Todo",
-   "has_evidence": false
-  },
   {
    "id": "T-20261217-860",
    "title": "Cycle 3.1 sheet 13/17 表映射週期確認（工單5886↔simulator定版v4↔素材v1 三向對齊）",
@@ -17760,6 +17737,29 @@
    "evidence": "[deployed 2026-12-19T02:12:27+08:00 by workbuddy:uxsoft] evidence=CK1 客戶檢查 verdict=PASS（checker 只讀，零寫檔）。檢查對象：T-849 round_2_material_map.md（sha16 ae7aafa7e08c4e1f）＋T-851 round_2_followup_leads.md（sha16 7560b9fa25a623fe）。六檢全 PASS：行數 35=35／locator 35/35／sha16 抽查重算 24/24／followup 逐場景 35/35／零命中明示／錯位標註。verdict 詳情已落 doc chat MSG-20261219T021211148-44489-a2c432（[ck1-verdict]）。意見經 supervisor 落 Return 嘅兩項：①BufferOrder NEED_SOURCE_ANCHOR 等源錨；②followup 語義候選 2 頁唔作正配判定。等主任驗收蓋章。",
    "updated_at": "2026-12-19T02:16:07+08:00",
    "has_evidence": true
+  },
+  {
+   "id": "T-20261217-859",
+   "title": "Cycle 3.1 sheet 13/17 表映射週期確認（工單5886↔simulator定版v4↔素材v1 三向對齊）",
+   "pic": "",
+   "creator": "planner",
+   "gate": "Cycle",
+   "stage": "Plan",
+   "step": "1",
+   "substep": "1",
+   "priority": "Top",
+   "parent_id": "",
+   "state_since": "2026-12-19T02:38:49+08:00",
+   "completed_at": "",
+   "return_count": "0",
+   "next_step": "",
+   "note": "",
+   "acceptance": "三份工件同引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type) 三處一致；sheet 17=S2S、sheet 13=S2W 對位一致",
+   "evidence": "",
+   "updated_at": "2026-12-19T02:38:49+08:00",
+   "agent": "generator",
+   "status": "Doing",
+   "has_evidence": false
   },
   {
    "id": "T-20261217-852",
