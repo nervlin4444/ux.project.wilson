@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T065552149-44489-cc7a79",
+ "chat_id": "T-20261211-054",
+ "ts": "2026-12-19T06:55:52+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 06:51 盤點] 台賬 77.3%（+0.2pt）Done672/Doing23/Todo112；18/23 Doing 行越 15 分鐘門檻已全數 [chase]（Build 10 行滯留 81–95 分＝累計 2 輪、Transform T-865 38 分、Build 7 行 15–27 分）；命令池 pending/doing/blocked 全空、escalations 7 維持；質量閘 FAIL=0 零回歸。判斷：未達 3 輪 escalation 門檻，唔開新 escalation；滯留 10 行 07:00 輪仍無推進即 escalation MAIN。建議主任驗收＋批量批 ≥10 行/輪。"
+}
