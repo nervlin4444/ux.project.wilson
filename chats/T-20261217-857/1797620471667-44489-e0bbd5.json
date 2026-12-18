@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T030111667-44489-e0bbd5",
+ "chat_id": "T-20261217-857",
+ "ts": "2026-12-19T03:01:11+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=OUTBOUND master data/phase_testcase/SIT_test_case_excel_OUTBOUND.md（sha16 3218e29461204237，備份 .prev_20261219_0255）——延保 WilsonCare 案 SC-WP_ITEM_INFO-002 st1~st4 各補 2026-12-19 02:5x WC 專屬 DB 復查（每步專屬證據唔共用 001 陳述）：wp_type=WC 共 8 行（trx_wp_item_info #99~#106，AUD-SONY-A000001~A000005 → SER-WILS-AV01000~AV10000-NIL）——st1 行明細實錘／st2 staging 無 wp 表維持／st3 接口註冊 30 條無 wp 維持／st4 POS 側 0 對應維持；AppleCare 案 SC-WP_ITEM_INFO-001（AC 98 行 #1~#98）12-16 輪已回填維持。數字來源=round_2_db_evidence_20261219.json wp_ac_rows/wp_wc_rows/wp_wc_detail（sha16 2a17d4214ccfe638）；出貨閘 OUTBOUND gate mechanical_pass=true g_empty=0 ar_same=0；validate --all 19 sheet FAIL=0。"
+}
