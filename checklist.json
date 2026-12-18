@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:06:04+08:00",
+ "generated_at": "2026-12-19T02:07:14+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -6542,7 +6542,7 @@
    "title": "SKT-VAL-16 回寫與交下一閘（V-E3：note＋下一閘入口條件）｜主任方向：按 V-E3 逐項對應 note 記檔名＋sha8；先核 T-317 freeze（state/swarm/freeze/T-20261215-316.json sha8 bfb9754c）與 T-313 metadata index（sha8 6bb3e8c8）可讀，T-313 formal back-write 併入；放行後寫 Transform 入口條件，未放行寫 return 理由。最易錯：只寫 done 唔夠，note 必須逐項對應檔名＋sha8。",
    "agent": "P-TCSIM-2",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Validate",
    "stage": "Evaluate",
@@ -6550,14 +6550,14 @@
    "substep": "0",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T17:54:47+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T02:07:09+08:00",
+   "completed_at": "2026-12-19T02:07:09+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "V-E3；出口＝metadata＋freeze 兩檔",
    "acceptance": "note 記檔名＋sha8＋逐項對應；放行後 Transform 入口＝可讀 metadata；未放行寫 return 理由",
    "evidence": "chat [deployed] 2026-12-17T21:56 evidence 復原齊：T-317 freeze bfb9754c／T-313 index 6bb3e8c8／T-313 freeze 92aecef5／V-E3 md 26abcb25（T-313 metadata a3d7c8ea）；acceptance_guard ok=true 0 violation；本地 sha 實算 316 freeze／313 freeze／V-E3 md 三件相符",
-   "updated_at": "2026-12-19T02:05:58+08:00",
+   "updated_at": "2026-12-19T02:07:09+08:00",
    "has_evidence": true
   },
   {
