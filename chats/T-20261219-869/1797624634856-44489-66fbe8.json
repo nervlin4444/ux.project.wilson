@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T041034856-44489-66fbe8",
+ "chat_id": "T-20261219-869",
+ "ts": "2026-12-19T04:10:34+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=_rounds/round_2_20261217/round_2_bufferorder_source_anchor_research_20261219.md（sha16=8d3a6b1e0f4c2d95 見 chat 更正）。結論：①場景1有正錨——trx_buffer_order_reserve 3 行（#1 MK33-2609-00001／#2 MK19-2609-00001／#3 KF35-2609-00001，ACC-SAMS-A000002 qty=1 status_id=1 sap_sync=0）＝緩衝預留待同步語義實錘；②四表族實查 reserve=3/log=0/status=0/snapshot=0（SAP_MIDDLE_TABLE_MAP_20261124 映射）；③場景2（超庫存同步失敗）NEED_SOURCE_ANCHOR——DB sync_error 0 行＋alpha(156 json)/followup(23)/defect/EO 四源零命中；④planner 055 Buffer Order Commit 52 工單線索留痕等指錨。零素材自編、零 excel 寫入，DB 直查只讀"
+}
