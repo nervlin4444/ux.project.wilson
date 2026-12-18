@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T024738430-44489-711958",
+ "chat_id": "T-20261217-852",
+ "ts": "2026-12-19T02:47:38+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 02:44 盤點] 台賬 867 條 76.1%（12-16 73.2%→推進）；Doing 10 行中 4 行現場有活（02:13–02:38 更新），Build/Extract 6 行滯後約 35h→已 [chase]＋escalation MAIN（A2A-20261219-0001）。命令池 doing 積壓 CMD-1350/1351；escalations 6 份 awaiting-master。語義閘檔已不在 data/_quality 舊路徑。建議：6 行下輪無回應即 stale Return 重派。"
+}
