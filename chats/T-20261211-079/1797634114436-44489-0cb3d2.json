@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T064834436-44489-0cb3d2",
+ "chat_id": "T-20261211-079",
+ "ts": "2026-12-19T06:48:34+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] Build Plan 補位批出（E-團隊主任-1 06:0x 輪）：本行為 N 張未收口簽核族行，照既有口徑執行。注意：本輪 12 行同族行已照加速令 stale 流程退回（T-030..049，2h 零 evidence）——執行方須先交計劃與證據再推進，完成即 chat [deployed]＋交付檔路徑＋sha16＋逐 acceptance 結論；2h 零 evidence 將照 stale 流程退回。"
+}
