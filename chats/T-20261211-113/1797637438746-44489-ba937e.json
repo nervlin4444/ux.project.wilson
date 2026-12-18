@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T074358746-44489-ba937e",
+ "chat_id": "T-20261211-113",
+ "ts": "2026-12-19T07:43:58+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] E3 Build 行批 Doing assignee=evaluator（07:0x 輪批量）。BQ9 缺口照既有 blocked AB 行口徑（12-14 planner 實查 trx_deposit_list 在位），唔准以「表冇」退回；完成即 chat [deployed] 交證據（交付檔＋sha16）。E-團隊主任-1"
+}
