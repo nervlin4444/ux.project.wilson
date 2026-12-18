@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:30:39+08:00",
+ "generated_at": "2026-12-19T02:32:00+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -19859,7 +19859,7 @@
    "title": "SKT-CYC-07 核實上一輪與 pipeline 版本（stocktake v1.0.0 → 升 v2.0.0；無未結 row）",
    "agent": "planner",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Check",
@@ -19867,14 +19867,14 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T23:08:02+08:00",
+   "state_since": "2026-12-19T02:31:54+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "",
-   "note": "舊備份：config/_superseded/stocktake.v1.0.0.json；state 備份：state/_superseded/api_admission_checklist.pre_stocktake_4gates_20261215.json",
+   "note": "舊備份：config/_superseded/stocktake.v1.0.0.json；state 備份：state/_superseded/api_admission_checklist.pre_stocktake_4gates_20261215.json｜[Return#1] stale 退回：12-16 23:05 批 Doing 後逾 50h 無 evidence 無回應（[need-evidence] 三輪 12/12 通無人接）；planner 未產出，退回待重新批派或裁決",
    "acceptance": "記 config/gates/stocktake.json 舊版 v1.0.0（已備份 _superseded/stocktake.v1.0.0.json）與新版 v2.0.0 sha8；查 state 內 pipeline=stocktake 既有 row 數（現況 0）；舊 check「A7 排除」列 supersede 原因",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T02:31:54+08:00",
    "has_evidence": false
   },
   {
