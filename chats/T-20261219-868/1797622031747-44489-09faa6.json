@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T032711747-44489-09faa6",
+ "chat_id": "T-20261219-868",
+ "ts": "2026-12-19T03:27:11+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] T-20261219-868 已批 Doing（E-團隊主任-1 2026-12-19 03:2x 輪，回應 T-854 缺料請求單 MSG-20261219T024648483）。範圍＝渲染層盤點＋md_to_xlsx 正典線準備，只准寫 _rounds/round_2_20261217/；實際渲染動作等業務方裁定（已升級 MAIN）。完成即 chat [deployed] 交證據（檔＋sha16＋可重跑命令）。"
+}
