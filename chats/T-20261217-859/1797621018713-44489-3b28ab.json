@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T031018713-44489-3b28ab",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-19T03:10:18+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle 3.1 sheet 13/17 表映射週期確認完成（read-only 覆核，零寫檔）。三向對齊結果：①工單5886＝projector wilson.db ticket 5886（ticket_code=rec-S09-S2S-S2W-DBTABLEMAP-20261217，P0，open，§二映射與 acceptance 逐項一致）✓；②素材v1＝ux-testcase-simulator/assets/S2S_S2W_DB_TABLE_MAP_v1_20261217.md 第3行明引 rec id ✓；③simulator定版v4＝IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md 內容覆核：S2S=trx_ist_hdr/trx_ist_dtl＋trx_istar_hdr/trx_istar_dtl、S2W=trx_sr_hdr/trx_sr_dtl(dn_type)、sheet17=S2S／sheet13=S2W——三份內容映射三處一致 ✓。⚠️缺口（NEED_SOURCE_ANCHOR 報主任）：v4 真源檔於 12-19 SVU 升級 ux-testkit-simulator 0.2.1→0.2.5 後從現行樹 references/ 流失（現行 0.2.5 樹 grep rec-S09-S2S-S2W／IFACE_MSSQL_MAP_v4 零命中），唯一存世副本＝Claw/archieve/skills_pre_tksim_20261219/ux-testkit-simulator_v0.2.1/references/（rec 引用＋映射全 PASS）；.Trash 另有 IFACE_MSSQL_MAP_v4_PATCH_S2S_S2W_20261217.md＝工單所述「錯位 patch 檔已移除」一致。非本 lane 樹唔動，v4 回流等主任／主人裁定。"
+}
