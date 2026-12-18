@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:14:13+08:00",
+ "generated_at": "2026-12-19T02:14:22+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -4325,9 +4325,9 @@
    "next_step": "",
    "note": "補：唔准用 NOT_PROBED／NOT_BUILT 做終態\n[planner 2026-12-17 17:55 Critical Path] assignee P-HEAD-1 → P-TCSIM-1（原指派 supervisor 唔屬 P-TCSIM-1..4，P-HEAD-3 批唔到，卡死最長鏈）。Stage 鏈：T-343→344→345→346→347→348→349→350→364→365→366→367→368→369→370→371→372→373（T-343 起批）。",
    "acceptance": "自測報告：總數／通過／失敗＋log 路徑＋sha8；PASS 必須由 script 輸出，唔准人手寫",
-   "evidence": "",
-   "updated_at": "2026-12-17T18:18:12+08:00",
-   "has_evidence": false
+   "evidence": "chat [deployed] 2026-12-17T21:54 SKT_346_STG11_SELFTEST_REPORT_20261217.md sha8 081c0fe1：自測只認 script 輸出——T-343 harness 22/22＋T-344 driver 32/32 fresh+冪等 rc0＋T-345 log 32/32 0 未跑；0 NOT_PROBED／0 偽通過",
+   "updated_at": "2026-12-19T02:14:19+08:00",
+   "has_evidence": true
   },
   {
    "id": "T-20261215-347",
