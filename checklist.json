@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:42:19+08:00",
+ "generated_at": "2026-12-19T02:46:13+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -17778,10 +17778,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "",
-   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決",
+   "note": "主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜主人2026-12-17 13:4x啟動令：開工。worker路由＝E-TCRPT-2（assignee=generator-2）；開工摘要round_brief.py --team generator-2；命令池卡CMD-202612171350-t2a。主人2026-12-17 14:0x令：本行priority=Top——主任派單、人力主任催辦一律priority=Top優先處理。Cycle閘LOCKED殘留（T-002／T-848／SKT-CYC-01..11屬其他線）照主人2026-12-17啟動令唔擋本輪批單——主任照批，殘留列escalation等主人裁決｜<02:44> 人力主任盤點：台賬 867 條 76.1%（12-16 73.2%→推進）；Doing 10 行——T-849/851/855/859 02:13–02:38 剛更新現場有活；Build/Extract 6 行（T-850/852/853/854/856/857）滯後約 35h 遠超 15 分鐘門檻→已全數 [chase]（送達核實）＋doc_a2a escalation MAIN（A2A-20261219-0001）。命令池 doing 積壓 CMD-1350/1351（12-17 13:50 起）；escalations 6 份（ESC-202612162055／ESC-202612171605 等 awaiting-master）。語義閘 semantic_gate_*.json 檔已不在舊路徑（data/_quality 空）。建議：6 行下輪無回應即 stale Return 重派。chat 同文留痕。",
    "acceptance": "產實錘引用表落 _rounds/：Fail 行必帶 SQL＋來源檔＋sha16；機驗＝引用行數對得上 phase2 報告 Fail 行數",
    "evidence": "",
-   "updated_at": "2026-12-17T15:59:45+08:00",
+   "updated_at": "2026-12-19T02:46:07+08:00",
    "has_evidence": false
   },
   {
