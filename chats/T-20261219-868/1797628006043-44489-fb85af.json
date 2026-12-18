@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T050646043-44489-fb85af",
+ "chat_id": "T-20261219-868",
+ "ts": "2026-12-19T05:06:46+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence 補錄（04:10 deployed 內容僅留 chat MSG-20261219T040800473，note 被 04:14 盤點覆寫、evidence 欄空，照 fail-closed 補痕）：evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_render_gap_inventory_SC-OB-TR-S02_20261219.md（sha16=ff59abb84f0d5741 已覆核實算一致）。結論：SC-OB-TR-S02 渲染層盤點——pilot2 冊 9 sheet/18 SC id 零命中、MD master 45 TC id 無此案 block；素材兩份實錨（TK-02＝era-ALPHA_76744c$.testkit_rework[6]、T-02＝ALPHA_58e301$.testkit_rework[1]）；md_to_xlsx 正典線四步準備（真源 microsoft-excel-editor/scripts/md_to_xlsx.py＋schema v2 三表單元）；渲染動作待業務方裁定。狀態維持 Doing 等主任蓋章。"
+}
