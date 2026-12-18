@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:24:32+08:00",
+ "generated_at": "2026-12-19T02:25:45+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -19744,7 +19744,7 @@
    "title": "SKT-CYC-02 靈魂三問（為何做／如何防錯／幾時唔用）",
    "agent": "planner",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "planner",
    "gate": "Cycle",
    "stage": "Plan",
@@ -19752,14 +19752,14 @@
    "substep": 0,
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-16T23:05:33+08:00",
+   "state_since": "2026-12-19T02:25:40+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "",
-   "note": "對應 VALIDATE_GATE 靈魂三問（Q1 為何／Q2 如何防錯／Q3 幾時唔用）",
+   "note": "對應 VALIDATE_GATE 靈魂三問（Q1 為何／Q2 如何防錯／Q3 幾時唔用）｜[Return#1] stale 退回：12-16 23:05 批 Doing 後逾 50h 無 evidence 無回應（[need-evidence] 三輪 12/12 通無人接）；planner 未產出，退回待重新批派或裁決",
    "acceptance": "三問逐條有答案：①為何＝下游 TKSIM 測試設計與 Wilson 覆核要用；②如何防錯＝15 條 AC→13 條 TC-SKT 可機械判；③幾時唔用＝上游未齊樣本／未確認 Q1–Q6 時唔入 Validate。三條落 cycle note",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T02:25:40+08:00",
    "has_evidence": false
   },
   {
