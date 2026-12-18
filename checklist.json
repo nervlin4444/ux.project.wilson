@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T02:16:47+08:00",
+ "generated_at": "2026-12-19T02:17:55+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 867,
  "agents": [
@@ -4334,7 +4334,7 @@
    "title": "SKT-STG-12 交 Audit 互相確認（交付包：log＋sha8＋逐 TC case 表）｜主任方向：把 T-346 嘅真打 log 路徑＋sha256、逐 TC 結果表、testkit code 改動 sha 打成交 Audit 嘅交付包三件，Audit 可引用同一 sha；最易錯係 sha 齊但逐 case 表缺／檔名唔對。",
    "agent": "P-TCSIM-1",
    "pic": "",
-   "status": "Doing",
+   "status": "Done",
    "creator": "planner",
    "gate": "Stage",
    "stage": "Generate",
@@ -4342,14 +4342,14 @@
    "substep": "0",
    "priority": "Top",
    "parent_id": "",
-   "state_since": "2026-12-17T18:18:12+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T02:17:50+08:00",
+   "completed_at": "2026-12-19T02:17:50+08:00",
    "return_count": "0",
    "next_step": "",
    "note": "Stage↔Audit 互相確認\n[planner 2026-12-17 17:55 Critical Path] assignee P-HEAD-1 → P-TCSIM-1（原指派 supervisor 唔屬 P-TCSIM-1..4，P-HEAD-3 批唔到，卡死最長鏈）。Stage 鏈：T-343→344→345→346→347→348→349→350→364→365→366→367→368→369→370→371→372→373（T-343 起批）。",
    "acceptance": "交付包三件齊：真打 log 路徑＋sha256、逐 TC 結果表、testkit code 改動 sha；Audit 可引用同一 sha",
    "evidence": "chat [deployed] 2026-12-17T21:56 SKT_347_STG12_AUDIT_DELIVERY_20261217.md sha8 b933bb6f：交付包三件齊（log 路徑+sha256 46a0441b 32 列全 pass／逐 TC 結果表 32/32／testkit 改動 sha d454bbd4+96e98e76）",
-   "updated_at": "2026-12-19T02:16:43+08:00",
+   "updated_at": "2026-12-19T02:17:50+08:00",
    "has_evidence": true
   },
   {
