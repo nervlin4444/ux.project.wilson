@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T05:04:05+08:00",
+ "generated_at": "2026-12-19T05:05:41+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -17778,10 +17778,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "",
-   "note": "<05:00> E-人力主任-1 盤點：台賬 869 條 77.1%（與 04:14 持平，無倒退）。Doing 14 全 Build：12 行 round1（T-030~049）＋T-868/869 deployed，最後更新 04:06-04:15，全部滯留 45-53 分鐘超 15 分鐘門檻——已 14/14 [chase] 送達（MSG-20261219T0501~0502）。命令池 pending/doing/blocked 全空，escalations 7 維持。語義閘以 04:46 INSPECT 為準：格式閘 FAIL=0 零回歸；INBOUND mechanical_pass=false 屬已知 AR 14 場景待辦；OUTBOUND 零回歸。建議：主任本輪驗收 868/869＋批量批 ≥10 行/輪；Build 12 行下輪若仍滯留即累計 2 輪，達 3 輪門檻才 escalation。｜<05:00> E-人力主任-1 盤點：台賬 869 條 77.1%（與 04:14 持平，無倒退）。Doing 14 全 Build：12 行 round1（T-030~049）＋T-868/869 deployed，最後更新 04:06-04:15，全部滯留 45-53 分鐘超 15 分鐘門檻——已 14/14 [chase] 送達（MSG-20261219T0501~0502）。命令池 pending/doing/blocked 全空，escalations 7 維持。語義閘以 04:46 INSPECT 為準：格式閘 FAIL=0 零回歸；INBOUND mechanical_pass=false 屬已知 AR 14 場景待辦；OUTBOUND 零回歸。建議：主任本輪驗收 868/869＋批量批 ≥10 行/輪；Build 12 行下輪若仍滯留即累計 2 輪，達 3 輪門檻才 escalation。",
+   "note": "<05:00> E-人力主任-1 盤點：台賬 869 條 77.1%（與 04:14 持平，無倒退）。Doing 14 全 Build：12 行 round1（T-030~049）＋T-868/869 deployed，最後更新 04:06-04:15，全部滯留 45-53 分鐘超 15 分鐘門檻——已 14/14 [chase] 送達（MSG-20261219T0501~0502）。命令池 pending/doing/blocked 全空，escalations 7 維持。語義閘以 04:46 INSPECT 為準：格式閘 FAIL=0 零回歸；INBOUND mechanical_pass=false 屬已知 AR 14 場景待辦；OUTBOUND 零回歸。建議：主任本輪驗收 868/869＋批量批 ≥10 行/輪；Build 12 行下輪若仍滯留即累計 2 輪，達 3 輪門檻才 escalation。｜<05:00> E-人力主任-1 盤點：台賬 869 條 77.1%（與 04:14 持平，無倒退）。Doing 14 全 Build：12 行 round1（T-030~049）＋T-868/869 deployed，最後更新 04:06-04:15，全部滯留 45-53 分鐘超 15 分鐘門檻——已 14/14 [chase] 送達（MSG-20261219T0501~0502）。命令池 pending/doing/blocked 全空，escalations 7 維持。語義閘以 04:46 INSPECT 為準：格式閘 FAIL=0 零回歸；INBOUND mechanical_pass=false 屬已知 AR 14 場景待辦；OUTBOUND 零回歸。建議：主任本輪驗收 868/869＋批量批 ≥10 行/輪；Build 12 行下輪若仍滯留即累計 2 輪，達 3 輪門檻才 escalation。｜<05:00> probe-sha-check",
    "acceptance": "來源＝T-20261217-854 缺料清單 #1（chat MSG-20261219T024648483）；渲染源冊 SIT_pilot2_OUTBOUND_20261215_193556.xlsx 實查無此案（round_1_plan sha16 603e120ced098408 實錨），缺口在渲染層；本行只准做渲染層盤點＋md_to_xlsx 正典線準備落 _rounds/round_2_20261217/，實際渲染動作須業務方裁定後先行；唔准自編素材",
    "evidence": "",
-   "updated_at": "2026-12-19T05:04:00+08:00",
+   "updated_at": "2026-12-19T05:05:35+08:00",
    "has_evidence": false
   },
   {
