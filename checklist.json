@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T06:36:30+08:00",
+ "generated_at": "2026-12-19T06:38:09+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -9854,7 +9854,7 @@
    "title": "E1（11 張未收口，樣本票 sig-E1.idx16，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗",
    "agent": "evaluator",
    "pic": "",
-   "status": "Todo",
+   "status": "Doing",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Check",
@@ -9862,14 +9862,14 @@
    "substep": 34,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T19:41:09+08:00",
+   "state_since": "2026-12-19T06:38:04+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 SVU 派 findings／signoff_register 源檔",
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
    "acceptance": "[E1/BQ2] 每項 file_exists／table_exists 實測；搵唔到就明寫缺＋等邊個補；唔准腦補",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T06:38:04+08:00",
    "has_evidence": false
   },
   {
