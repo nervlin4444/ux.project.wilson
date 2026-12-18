@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T031032133-44489-c9b462",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-19T03:10:32+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[request-more] E-TCRPT-1 本輪 generator 名下 Doing 只 1 行（T-859 已 deployed 證據 MSG-20261219T031018713；T-855 上輪 deployed 待主任蓋章）＜加速令 ≥10，請主任批量多批。另報：ux-testkit-simulator 12-19 升級 0.2.1→0.2.5 後 IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md（工單5886 program 真源）從現行樹流失，唯一副本在 Claw/archieve/skills_pre_tksim_20261219/，請裁定回流通路。"
+}
