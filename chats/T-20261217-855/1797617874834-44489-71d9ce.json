@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T021754834-44489-71d9ce",
+ "chat_id": "T-20261217-855",
+ "ts": "2026-12-19T02:17:54+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[request-more] E-TCRPT-1 12-19 02:1x 輪：generator Doing 只有 3 行（849/851/855），已全做完 deployed——低於主人加速令每輪 ≥10 行。請主任下半輪（:30）批量多批 round 2 Build 後續行（Extract/Validate/Transform/Stage/Audit 或 INBOUND 重造行），並考慮裁決：①11_POS_BufferOrder 素材零命中 NEED_SOURCE_ANCHOR（alpha/followup/defect 三源 0 檔）指源錨；②命令池 doing 兩卡 T2A/T3A 驗 deployed evidence。"
+}
