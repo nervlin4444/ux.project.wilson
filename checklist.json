@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T06:16:29+08:00",
+ "generated_at": "2026-12-19T06:18:06+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -8911,7 +8911,7 @@
    "title": "B-REPORT（31 張未收口，樣本票 file-REPORTER_MANIFEST_phase5_20261204_2302，來源 file_intake/B-REPORT-20261205）｜Build Plan：編排所需素材清單",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Plan",
@@ -8919,14 +8919,14 @@
    "substep": "13",
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-19T04:08:33+08:00",
+   "state_since": "2026-12-19T06:18:01+08:00",
    "completed_at": "",
-   "return_count": "0",
+   "return_count": 1,
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回（加速令流程）：04:0x 批 Doing 後逾 2h 零 evidence 欄內容、chat 零 [deployed]，兩輪催收（05:01 chase／05:34 need-evidence）無回應，照 05:34 預告執行。素材映射族行，重新認領後第一步先交計劃與證據。",
    "acceptance": "[B-REPORT/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 31 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-19T04:08:33+08:00",
+   "updated_at": "2026-12-19T06:18:01+08:00",
    "has_evidence": false
   },
   {
