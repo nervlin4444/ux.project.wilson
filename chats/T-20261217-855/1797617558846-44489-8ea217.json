@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T021238846-44489-8ea217",
+ "chat_id": "T-20261217-855",
+ "ts": "2026-12-19T02:12:38+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=CK1 客戶檢查 verdict=PASS（checker 只讀，零寫檔）。檢查對象：T-849 round_2_material_map.md（sha16 ae7aafa7e08c4e1f）＋T-851 round_2_followup_leads.md（sha16 7560b9fa25a623fe）。六檢全 PASS：行數 35=35／locator 35/35／sha16 抽查重算 24/24／followup 逐場景 35/35／零命中明示／錯位標註。verdict 詳情已落 doc chat MSG-20261219T021211148-44489-a2c432（[ck1-verdict]）。意見經 supervisor 落 Return 嘅兩項：①BufferOrder NEED_SOURCE_ANCHOR 等源錨；②followup 語義候選 2 頁唔作正配判定。等主任驗收蓋章。"
+}
