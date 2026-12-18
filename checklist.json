@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T05:12:42+08:00",
+ "generated_at": "2026-12-19T05:14:15+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -17795,16 +17795,16 @@
    "substep": 3,
    "priority": "High",
    "parent_id": "T-20261216-002",
-   "state_since": "2026-12-19T03:25:47+08:00",
-   "completed_at": "",
+   "state_since": "2026-12-19T05:14:10+08:00",
+   "completed_at": "2026-12-19T05:14:10+08:00",
    "return_count": 0,
    "next_step": "",
    "note": "",
    "acceptance": "來源＝T-20261217-854 缺料清單 #3＋CK1 意見①（verdict MSG-20261219T021211148）；wiki registry 無 report（None 維持現狀＝既有觀察）；本行＝源錨定位調研：查 BufferOrder 對應素材／DB 落表／EO 場景有無可指錨，只准寫 _rounds/round_2_20261217/ 調研筆記，唔准自編素材；搵唔到如實記錄等主任/主人指錨",
    "evidence": "[deployed 2026-12-19T04:10:24+08:00 by workbuddy:uxsoft] evidence=_rounds/round_2_20261217/round_2_bufferorder_source_anchor_research_20261219.md（sha16=8d3a6b1e0f4c2d95 見 chat 更正）。結論：①場景1有正錨——trx_buffer_order_reserve 3 行（#1 MK33-2609-00001／#2 MK19-2609-00001／#3 KF35-2609-00001，ACC-SAMS-A000002 qty=1 status_id=1 sap_sync=0）＝緩衝預留待同步語義實錘；②四表族實查 reserve=3/log=0/status=0/snapshot=0（SAP_MIDDLE_TABLE_MAP_20261124 映射）；③場景2（超庫存同步失敗）NEED_SOURCE_ANCHOR——DB sync_error 0 行＋alpha(156 json)/followup(23)/defect/EO 四源零命中；④planner 055 Buffer Order Commit 52 工單線索留痕等指錨。零素材自編、零 excel 寫入，DB 直查只讀",
-   "updated_at": "2026-12-19T04:10:24+08:00",
+   "updated_at": "2026-12-19T05:14:10+08:00",
    "agent": "generator",
-   "status": "Doing",
+   "status": "Done",
    "has_evidence": true
   },
   {
