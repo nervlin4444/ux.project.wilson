@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T040527917-44489-5a9c46",
+ "chat_id": "T-20261217-857",
+ "ts": "2026-12-19T04:05:27+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[approved] 主任驗收通過：evidence sha16 3218e29461204237（OUTBOUND master）＋2a17d4214ccfe638（round_2_db_evidence）親算對正；延保兩場景每步專屬證據齊，出貨閘 mechanical_pass=true，validate 19 sheet FAIL=0。蓋章 Done。"
+}
