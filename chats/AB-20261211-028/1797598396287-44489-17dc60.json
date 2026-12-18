@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261218T205316287-44489-17dc60",
+ "chat_id": "AB-20261211-028",
+ "ts": "2026-12-18T20:53:16+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Build 出口質量閘 Evaluate：BQ1✓ 六源（note 記 SP CSV／jira:WIL-142／wiki:doc=1600／W1 BPD／C1 源碼各有 locator；上游 Cycle AP-20261211-028~031 全 Done）｜BQ2✓ 逐條反查（jira:WIL-142／wiki:doc=1600；Build Plan/Check/Generate=AB-20261211-025/026/027 全 Done 可反查）｜BQ3✓ 可判（判別欄位＋期望值入需求集，前輪 BUILD_20 系列 Evaluate 已舉證，note 記質量閘 8/8）｜BQ4✓ non-goals 具名｜BQ5✓ 窗口＋時區＋版本三齊｜BQ6✓ 缺口帶 code＋owner（前輪裁定冊）｜BQ7✓ 時間線版本排＋current/superseded｜BQ8✓ 互斥已裁決＋重複合併｜BQ9✓ field_value_probe 實查（非文件核對）：mssql-middle trx_dn_hdr 83 行3數值欄 verdict=CLEAN BLOCK=0 NEG=0；trx_dn_dtl 241 行3數值欄 verdict=CLEAN BLOCK=0；非 0 行假綠（BL-7 排除）；probe 檔 bq9_probes_20261218/probe_trx_dn_hdr_mssql-middle.md sha8=d23ecaab、probe_trx_dn_dtl_mssql-middle.md sha8=c82f88a3｜機驗：build_quality.py（已修 substep str/int bug）分組核對 Build 4 紀錄 Plan/Check/Generate Done＋Cycle 全 Done；evaluate evidence BQ1–BQ9 token 齊。fixes：uxsys_core _QmarkCursor 補 __enter__/__exit__、field_value_probe 補 PROBER_PY fallback＋MSSQL 語法（方括號/LEN/TOP）"
+}
