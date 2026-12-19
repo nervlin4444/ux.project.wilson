@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T101126943-44489-b00e46",
+ "chat_id": "T-20261211-096",
+ "ts": "2026-12-19T10:11:26+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 10:05 盤點] 台賬 869 條 77.4%（08:56 持平零倒退）；Done 673/Doing 34/Todo 78——Doing 22→34＝主任已批量批行。命令池三態全空、escalations 7 維持。質量閘 INSPECT-202612190705：19 sheet FAIL=0/WARN=37 零回歸；OUTBOUND pass／INBOUND false 基線不變。節奏：Doing 34 全 Build 滯留 32–160 分→34/34 [chase] 送達；T-096/097/102/103/104 第 3 輪未推進→escalation MAIN＝A2A-20261219-0004。建議主任續批量批 ≥10 行/輪。零新發令。"
+}
