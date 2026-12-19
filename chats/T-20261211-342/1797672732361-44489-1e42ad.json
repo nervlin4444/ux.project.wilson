@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T173212361-44489-1e42ad",
+ "chat_id": "T-20261211-342",
+ "ts": "2026-12-19T17:32:12+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[E-人力主任-1 17:26 第13輪] 盤點：台賬77.4%持平（Done673/Doing16全Build/Todo26）；Doing 16行全越30分門檻→16/16 [chase]送達；命令池全空、escalations 7（3份待主人）；swarm_comms各隊pending全空；Todo 26≥4→E-TL-1喚醒令已生效（20分節奏）不重複叫醒；outstanding=19→下一班20分鐘。零新發令。"
+}
