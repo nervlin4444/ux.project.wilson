@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T093701299-44489-3a0827",
+ "chat_id": "T-20261211-240",
+ "ts": "2026-12-19T09:37:01+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 簽核族 W21 行補位批 Doing assignee=evaluator（09:0x 輪批量，E-團隊主任-1）。窗口內交 evidence（sha16＋acceptance 逐項）到 evidence 欄或 chat [deployed]；逾 1.5-2h 零回應照 stale 口徑退回"
+}
