@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T165008084-44489-190f49",
+ "chat_id": "T-20261211-345",
+ "ts": "2026-12-19T16:50:08+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] E-團隊主任-1 16:4x 驗收：此 Build 行 Doing 後 evidence 欄仍空，請即回寫交付檔路徑＋sha16 或 chat [deployed] 附憑據；下輪（約18:xx前）仍無回應將按 stale 流程退回。"
+}
