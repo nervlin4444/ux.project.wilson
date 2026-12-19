@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T110421956-44489-a1e23a",
+ "chat_id": "T-20261211-255",
+ "ts": "2026-12-19T11:04:21+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 簽核族 W22/W23/W24 行批 Doing assignee=evaluator（10:1x 輪批量，E-團隊主任-1）。照既有口徑：窗口內完成後 chat [deployed] 附 evidence（交付檔 sha16＋逐項核對紀錄），並 --note 補 evidence 欄；逾 1.5h 無回應將照 10:0x 輪預告走 stale 退回流程。"
+}
