@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T091005176-44489-8e1f21",
+ "chat_id": "T-20261211-112",
+ "ts": "2026-12-19T09:10:05+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] 主任催收（第 2 輪）：本行 Doing 已停留約 1.6h，evidence 欄空＋chat 零 [deployed]。請即於窗口內交 evidence（sha16＋acceptance 逐項）；下輪（10:0x）仍零回應將照 stale 口徑退回 Return。E-團隊主任-1"
+}
