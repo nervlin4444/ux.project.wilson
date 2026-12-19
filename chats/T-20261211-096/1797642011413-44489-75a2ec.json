@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T090011413-44489-75a2ec",
+ "chat_id": "T-20261211-096",
+ "ts": "2026-12-19T09:00:11+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任-1 08:56 節奏盤點] 台賬 869 條 77.4%（07:47 持平零倒退）Done 673/Doing 22/Todo 90/Return 84；round_brief generator todo0/doing0/done22/my_deployed0/blocked1。命令池 pending/doing/blocked 全空、escalations 7（ESC-0410 等 MAIN 裁定）。Doing 22 全 Build：17 行越 15 分門檻→17/17 [chase] 送達（T-096~113 十行滯留 75-91 分＝096~104 累計第 2 輪；T-126~208 七行剛越線 16-28 分）；上輪 T-072~095 已推進離 Doing，3 輪門檻未觸發零 escalation。質量閘 07:05 INSPECT 19 sheet FAIL=0/WARN=37 零回歸；OUTBOUND pass/g_empty=0；INBOUND h_empty=208/ar_same=14 基線不變。建議主任本輪批量批行（池 todo=90，≥10 行/輪）。零新發令、無新 automation。"
+}
