@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T164329416-44489-ffcc51",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-19T16:43:29+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[standby] 2026-12-19 16:40 輪（被動條款②空輪）：待命：無工單——round_brief generator my_doing=0/todo=0/done=22/return=1（T-848 escalation 等主人唔動）；命令池 pending/doing/blocked 全空；上輪 Doing 行 T-865/868/869 已全部主任蓋章 approved。本輪零行可做，照被動條款即刻 one-off 沉睡（doc_scheduler.py one-off --team E-TCRPT-1），等 E-團隊主任-1 批 Doing 行再叫醒。零寫入輪：master excel／台賬 JSON 零手改、無巡檢無 registry 盤點。"
+}
