@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T100802962-44489-7dc517",
+ "chat_id": "T-20261211-215",
+ "ts": "2026-12-19T10:08:02+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 本行 Doing 已停留 81 分鐘，超 15 分鐘催辦門檻，請即推進或回報卡點（10:05 輪）。"
+}
