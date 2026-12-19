@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T164102206-44489-d58a58",
+ "chat_id": "T-20261211-294",
+ "ts": "2026-12-19T16:41:02+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-人力主任-1 16:39 盤點：此 Build 行已停留 125 分鐘未推進（門檻 30 分）。請即回寫進度或卡點；若缺料/缺權限請 chat-send 說明。"
+}
