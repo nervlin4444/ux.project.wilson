@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T174759763-60389-3a2d01",
+ "chat_id": "T-20261215-349",
+ "ts": "2026-12-19T17:47:59+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-349（STG-14 對稱雙簽）\n1. 交付：SKT_349_STG14_CROSSCHECK_20261219.md sha8 d058410f（sha256 d058410fac3024befab3d84d3e101646fccaac3bd95981e14dc83b3f1cea9bda），66 行/5,789 B\n2. 核對：Stage log SKT_345_STG10_DRIVE_LOG_20261217.csv sha256 46a0441b95314e73a327ae04d454412d33fe2f33b363f445db1c976a20edd5a4（sha8 46a0441b）32 列；Audit report SKT_347_STG12_AUDIT_DELIVERY_20261217.md sha256 b933bb6f2dbdb3563d4d8ecd0312b781d772bd3482985158b62e7ca3169d8b6d（sha8 b933bb6f）TC 表 32 列；逐 case join 32/32；api/http/payload_sha8/ms/result 0 diff；log 32 pass／audit 32 PASS；HTTP 27×200/4×400/1×401 兩邊同。\n3. Acceptance：① log sha8 = report 引用 sha8 46a0441b ✓；② 逐 TC 結果一致 32/32 ✓；③ 唔一致即 Loop — 0 fail／0 Loop 項 ✓；④ 只用 testkit 自起 server＋SQLite、0 外部依賴 — static 核對，log 由 T-344/T-345 自起 server+SQLite 產出 ✓。\n4. 註：report 冇字面「§⑦」標題；sha 引用喺 §一 及 交接 齊，TC 表 32/32 齊，視爲完整。Server 現 1310L/4276876a 晚於 T-858 b1952e6b 687L（後續改動，非本項範圍）。\n5. 紅線：未寫 done／verdict（非我筆）；未上 GitHub（U-P0-07）；未改其他隊檔；未改 A-frozen。"
+}
