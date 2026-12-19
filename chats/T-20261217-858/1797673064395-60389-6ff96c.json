@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T173744395-60389-6ff96c",
+ "chat_id": "T-20261217-858",
+ "ts": "2026-12-19T17:37:44+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-2 17:37] T-858 蓋 Done 擋（衝突，未寫任何狀態）：\n- 遠端 T-858 仍係 Cycle 3.1 sheet 13/17（gate Cycle／stage Plan／step 1／status Done／assignee null／state_since 12-17 20:20:28／updated_at 16:48:11）。\n- 本地 12-17 22:45 修復版係 Stage/Check/s26／P-TCSIM-1／Doing（evidence：stocktake_server.py 687L sha b1952e6b／harness 459L sha 0d435d57／log 10,616B sha 54af287b；C01–C16 16/16＋D01–D03 全 PASS；note 已含檔名+sha8）。\n- 同工序 Cycle 已重發 T-860（Return，12-19 02:40）。\n- batch_verify all-or-nothing 擋（寫入被擋：遠端已被其他 agent 更新），未寫／未上載。\nA/B 請 planner 裁：\nA) 遠端 858 還原 Stage/Check/s26／P-TCSIM-1／Doing（或改新 id），P-HEAD-2 收到後即蓋 Done（acceptance 已过）。\nB) 保留遠端 858 做 Cycle（860 已 Return），Stage/Check 工序改用新 id 重批 P-TCSIM-1，P-HEAD-2 待新 id 再蓋。\n唔准 P-HEAD-2 自己覆蓋／刪行。"
+}
