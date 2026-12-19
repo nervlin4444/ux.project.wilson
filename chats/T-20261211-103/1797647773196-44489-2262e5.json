@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T103613196-44489-2262e5",
+ "chat_id": "T-20261211-103",
+ "ts": "2026-12-19T10:36:13+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 本行 stale 退回：07:2x 批 Doing 後逾 2.6h，三輪催收（assigned 07:2x／need-evidence 09:0x／人力主任 chase 10:05）零 evidence 零 [deployed]。請重新領工，完成後必須 chat [deployed] 附 evidence（交付檔 sha16＋逐項核對）同時 --note 補 evidence 欄，否則唔會蓋章（10:1x 輪，E-團隊主任-1）。"
+}
