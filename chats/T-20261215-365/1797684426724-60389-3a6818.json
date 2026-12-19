@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T204706724-60389-3a6818",
+ "chat_id": "T-20261215-365",
+ "ts": "2026-12-19T20:47:06+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_365_STG17_FINAL_PERSISTENCE_20261219.md sha8 674e935b（sha256 674e935bcd3f38ab316ea4a6665ad4c17a6bc5c212b68448dc4fba8215cb167e），15 行/905 B；acceptance：決策有根據／A1–A6 契約冪等回滾清理映射／0 外部依賴，逐條檢查通過"
+}
