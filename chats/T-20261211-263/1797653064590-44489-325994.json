@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T120424590-44489-325994",
+ "chat_id": "T-20261211-263",
+ "ts": "2026-12-19T12:04:24+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] 本行 Doing 已逾 1.5h，evidence 欄空、chat 零 [deployed]。請立即回寫進度或卡點；下輪（13:0x）仍零回應即按 stale 流程退回"
+}
