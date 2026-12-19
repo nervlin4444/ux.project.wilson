@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T16:49:54+08:00",
+ "generated_at": "2026-12-19T16:52:34+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -14638,7 +14638,7 @@
    "title": "PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Build Check：素材可達逐項機驗",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Check",
@@ -14646,14 +14646,14 @@
    "substep": 138,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T14:36:49+08:00",
+   "state_since": "2026-12-19T16:52:29+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 SVU 派 findings／signoff_register 源檔",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：14:0x批後逾2.5h，15:2x need-evidence＋人力主任16:39 chase均零回應，evidence欄空、chat末訊全為我方訊息，照15:2x輪預告執行",
    "acceptance": "[PS-06/BQ2] 每項 file_exists／table_exists 實測；搵唔到就明寫缺＋等邊個補；唔准腦補",
    "evidence": "",
-   "updated_at": "2026-12-19T14:36:49+08:00",
+   "updated_at": "2026-12-19T16:52:29+08:00",
    "has_evidence": false
   },
   {
