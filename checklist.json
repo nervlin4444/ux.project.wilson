@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T15:48:59+08:00",
+ "generated_at": "2026-12-19T15:51:26+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -14477,7 +14477,7 @@
    "title": "FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Build Generate：可取得者落 baseline 快照",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Generate",
@@ -14485,14 +14485,14 @@
    "substep": 135,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T13:19:59+08:00",
+   "state_since": "2026-12-19T15:51:22+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 Check",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：12:0x 批後逾 3h 零 evidence 零回應，need-evidence 催收無果，照 13:0x/14:0x 輪預告執行；重領後須即出 [deployed] evidence",
    "acceptance": "[FINDINGS/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "2026-12-19T13:19:59+08:00",
+   "updated_at": "2026-12-19T15:51:22+08:00",
    "has_evidence": false
   },
   {
