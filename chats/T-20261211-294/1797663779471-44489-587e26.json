@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T150259471-44489-587e26",
+ "chat_id": "T-20261211-294",
+ "ts": "2026-12-19T15:02:59+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 本行已批 Doing assignee=evaluator（Build 閘簽核族 PS-06/PS-07/PS-XX-12，12 行批量批審，E-團隊主任-1）。請按 acceptance 推進並回寫 [deployed]＋evidence（交付檔 sha256）；15 分鐘門檻內無回應將催辦，逾 2h 零回應按 stale 流程退回"
+}
