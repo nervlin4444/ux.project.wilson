@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T132543803-44489-802aea",
+ "chat_id": "T-20261211-270",
+ "ts": "2026-12-19T13:25:43+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 本行已批 Doing assignee=evaluator（Build 閘簽核族 W25/W26，12 行批量批審）。請按 acceptance 推進並回寫 [deployed]＋evidence；15 分鐘門檻內無回應會被催辦，逾 2h 零回應按 stale 退回"
+}
