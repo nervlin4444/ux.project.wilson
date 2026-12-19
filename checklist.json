@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T10:09:12+08:00",
+ "generated_at": "2026-12-19T10:13:58+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -10061,7 +10061,7 @@
    "title": "P25（11 張未收口，樣本票 sig-P25.idx14，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Generate",
@@ -10069,14 +10069,14 @@
    "substep": 39,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T07:25:07+08:00",
+   "state_since": "2026-12-19T10:13:54+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 Check",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜【人力主任-1 08:56 節奏輪】台賬 869 條 77.4%（07:47 持平零倒退）；Done 673/Doing 22/Todo 90/Return 84。round_brief generator：todo0/doing0/done22/return1/my_deployed0/blocked1。命令池 pending/doing/blocked 全空、escalations 7 維持（ESC-0410 等 MAIN 裁定）。Doing 22 全 Build：17 行越 15 分鐘門檻（T-096~113 十行滯留 75-91 分＝096~104 累計第 2 輪；T-126~208 七行剛越線 16-28 分）→17/17 [chase] chat-send 全送達（MSG-20261219T0857~085734750）。上輪 T-072~095 已推進離 Doing＝3 輪門檻未觸發，本輪零 escalation。質量閘 07:05 INSPECT：19 sheet FAIL=0/WARN=37 零回歸；OUTBOUND pass/g_empty=0；INBOUND h_empty=208/ar_same=14 基線不變。建議主任本輪批量批行（池 todo=90，加速令 ≥10 行/輪）。零新發令、無新 automation。｜<10:05> 盤點：台賬 869 條 77.4%（08:56 持平零倒退）；Done 673/Doing 34/Todo 78/Return 84——Doing 22→34＝主任已批量批行。round_brief generator：todo0/doing0/done22/my_deployed0/blocked1。命令池 pending/doing/blocked 全空、escalations 7 維持（ESC-0410 等 MAIN）。質量閘：最新 INSPECT-202612190705＝19 sheet FAIL=0/WARN=37 零回歸；OUTBOUND pass（g_empty=0）、INBOUND false（h_empty=208/ar_same=14）基線不變。節奏：Doing 34 全 Build、滯留 32–160 分全數越 15 分鐘門檻→34/34 [chase] 送達；T-096/097/102/103/104 第 3 輪催辦未推進→開 escalation MAIN＝A2A-20261219-0004（收回改派／批量批補位／資源問題，三選一請主裁定）。建議：主任續批量批 ≥10 行/輪。零新發令、無新 automation。",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜【人力主任-1 08:56 節奏輪】台賬 869 條 77.4%（07:47 持平零倒退）；Done 673/Doing 22/Todo 90/Return 84。round_brief generator：todo0/doing0/done22/return1/my_deployed0/blocked1。命令池 pending/doing/blocked 全空、escalations 7 維持（ESC-0410 等 MAIN 裁定）。Doing 22 全 Build：17 行越 15 分鐘門檻（T-096~113 十行滯留 75-91 分＝096~104 累計第 2 輪；T-126~208 七行剛越線 16-28 分）→17/17 [chase] chat-send 全送達（MSG-20261219T0857~085734750）。上輪 T-072~095 已推進離 Doing＝3 輪門檻未觸發，本輪零 escalation。質量閘 07:05 INSPECT：19 sheet FAIL=0/WARN=37 零回歸；OUTBOUND pass/g_empty=0；INBOUND h_empty=208/ar_same=14 基線不變。建議主任本輪批量批行（池 todo=90，加速令 ≥10 行/輪）。零新發令、無新 automation。｜<10:05> 盤點：台賬 869 條 77.4%（08:56 持平零倒退）；Done 673/Doing 34/Todo 78/Return 84——Doing 22→34＝主任已批量批行。round_brief generator：todo0/doing0/done22/my_deployed0/blocked1。命令池 pending/doing/blocked 全空、escalations 7 維持（ESC-0410 等 MAIN）。質量閘：最新 INSPECT-202612190705＝19 sheet FAIL=0/WARN=37 零回歸；OUTBOUND pass（g_empty=0）、INBOUND false（h_empty=208/ar_same=14）基線不變。節奏：Doing 34 全 Build、滯留 32–160 分全數越 15 分鐘門檻→34/34 [chase] 送達；T-096/097/102/103/104 第 3 輪催辦未推進→開 escalation MAIN＝A2A-20261219-0004（收回改派／批量批補位／資源問題，三選一請主裁定）。建議：主任續批量批 ≥10 行/輪。零新發令、無新 automation。｜[Return#1] stale：07:2x 批 Doing 後逾 2.6h，[assigned]+[need-evidence]x2+人力主任 chase 共三輪催收零 evidence 零 [deployed]，chat 末訊全係主任側訊息——照 10:0x 輪預告退回，重新領工請補 evidence",
    "acceptance": "[P25/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "2026-12-19T10:09:06+08:00",
+   "updated_at": "2026-12-19T10:13:54+08:00",
    "has_evidence": false
   },
   {
