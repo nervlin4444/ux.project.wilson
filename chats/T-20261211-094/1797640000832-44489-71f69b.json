@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T082640832-44489-71f69b",
+ "chat_id": "T-20261211-094",
+ "ts": "2026-12-19T08:26:40+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] T-T-20261211-094 stale 退回（06:2x 批後逾 1.5h 零 evidence 零回應，三輪催收無果，照 07:0x 輪預告執行）。重開工請重新 claim＋窗口內交 evidence"
+}
