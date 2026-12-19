@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T143410939-44489-1b25a4",
+ "chat_id": "T-20261211-256",
+ "ts": "2026-12-19T14:34:10+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 本行按 stale 流程退回（10:1x 批後逾 3.5h 零 evidence 零回應，照 13:0x 輪預告執行）。如已完成請帶 evidence 重新認領；有卡點請寫明（E-團隊主任-1）"
+}
