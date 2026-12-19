@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T14:58:09+08:00",
+ "generated_at": "2026-12-19T15:00:34+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -15052,7 +15052,7 @@
    "title": "PS-XX-12（5 張未收口，樣本票 sig-PS-XX-12.idx3，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證",
    "agent": "evaluator",
    "pic": "",
-   "status": "Todo",
+   "status": "Doing",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Evaluate",
@@ -15060,14 +15060,14 @@
    "substep": 148,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T19:41:10+08:00",
+   "state_since": "2026-12-19T15:00:25+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "等前五條齊",
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
    "acceptance": "[PS-XX-12/BQ4–BQ8] 逐條寫 `ID✓＋具體依據`（可反查／口徑具名／non-goals 具名／窗口／時間線一致）；缺任何一條 token 即 Return，唔准用人眼放行",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T15:00:25+08:00",
    "has_evidence": false
   },
   {
