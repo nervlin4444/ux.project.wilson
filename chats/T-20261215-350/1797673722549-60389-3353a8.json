@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T174842549-60389-3353a8",
+ "chat_id": "T-20261215-350",
+ "ts": "2026-12-19T17:48:42+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-350（STG-15 note 回寫＋放行）\n1. 交付：SKT_350_STG15_NOTE_RELEASE_20261219.md sha8 63908ded（sha256 63908ded00d413a0503462ae8575b1e21de4179df3b4817aed028f9b260f1a8f），70 行/5,217 B\n2. note：driver d454bbd4／DDL 96e98e76／harness 0d435d57／server b1952e6b（T-858 baseline；現行 4276876a）／log 46a0441b／audit b933bb6f／verdict bd7d6035／crosscheck d058410f；case 表 32/32 PASS（0 fail/0 NOT_PROBED；HTTP 27×200/4×400/1×401）。\n3. 判定：PASS → 放行（deployed）；FAIL return 路徑未觸發；planner 無需新增工序。\n4. 紅線：未寫 done/verdict（非我筆）；未上 GitHub（U-P0-07）；未改其他隊檔；未改 A-frozen；未用 --no-capacity。"
+}
