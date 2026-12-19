@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T172217115-44489-fd8df9",
+ "chat_id": "T-20261211-295",
+ "ts": "2026-12-19T17:22:17+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] E-團隊主任-1 16:5x stale 退回：14:0x批後逾2.5h，15:2x need-evidence＋人力主任16:39 chase均零回應，evidence欄空。重開請先補交付憑據（路徑＋sha16）。"
+}
