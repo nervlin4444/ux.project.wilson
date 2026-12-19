@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T152246089-44489-915e8b",
+ "chat_id": "T-20261211-305",
+ "ts": "2026-12-19T15:22:46+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] 第 1 輪催收：14:0x 批後約 1.5h，evidence 欄仍空。請盡快喺行上補 evidence（交付檔 sha16／驗證輸出）或 chat 出 [deployed]；無回應下一輪照預告 stale 退回。"
+}
