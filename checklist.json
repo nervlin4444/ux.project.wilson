@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T14:36:55+08:00",
+ "generated_at": "2026-12-19T14:39:15+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -14661,7 +14661,7 @@
    "title": "PS-06（5 張未收口，樣本票 sig-PS-06-01.idx3，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照",
    "agent": "evaluator",
    "pic": "",
-   "status": "Todo",
+   "status": "Doing",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Generate",
@@ -14669,14 +14669,14 @@
    "substep": 139,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-11T19:41:10+08:00",
+   "state_since": "2026-12-19T14:39:11+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 Check",
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
    "acceptance": "[PS-06/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "",
+   "updated_at": "2026-12-19T14:39:11+08:00",
    "has_evidence": false
   },
   {
