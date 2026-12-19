@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T12:35:34+08:00",
+ "generated_at": "2026-12-19T12:37:47+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -13028,7 +13028,7 @@
    "title": "W19（6 張未收口，樣本票 sig-W19.idx17，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Evaluate",
@@ -13036,14 +13036,14 @@
    "substep": 104,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T09:17:54+08:00",
+   "state_since": "2026-12-19T12:37:41+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等前五條齊",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：08:0x/09:0x 批後逾 2.5h，三輪催收＋人力主任 11:08 全量 chase 零回應；evidence 欄空、chat 零 [deployed]，chat 末訊全係我方訊息。照上輪預告執行；重開請補 evidence 或回報卡點",
    "acceptance": "[W19/BQ4–BQ8] 逐條寫 `ID✓＋具體依據`（可反查／口徑具名／non-goals 具名／窗口／時間線一致）；缺任何一條 token 即 Return，唔准用人眼放行",
    "evidence": "",
-   "updated_at": "2026-12-19T09:17:54+08:00",
+   "updated_at": "2026-12-19T12:37:41+08:00",
    "has_evidence": false
   },
   {
