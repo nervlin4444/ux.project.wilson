@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T111104561-44489-07ed31",
+ "chat_id": "T-20261211-233",
+ "ts": "2026-12-19T11:11:04+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261211-233 Build 閘 Doing 滯留 104 分鐘未推進（第 2 輪催辦，門檻 15 分）。請即回寫進度或卡點；無進展將按 3 輪門檻升級。"
+}
