@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T164630006-44489-f2ad9e",
+ "chat_id": "T-20261211-294",
+ "ts": "2026-12-19T16:46:30+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【人力主任 16:39 第12輪盤點留痕】869條77.4%持平；Doing28全Build，18行越30分門檻已全數[chase]送達；Todo26≥4→已叫醒E-TL-1（swarm_pace applied=true，20分節奏）；INSPECT 07:05後逾9.5h無更新→escalation MAIN＝A2A-20261219-0005；命令池pending/doing/blocked全空；swarm_comms對TCSIM/TKSIM/TCRPT-2/3零open卡。outstanding=22→下一班20分鐘。建議主任批量批Todo＋INSPECT崗速產新報告。"
+}
