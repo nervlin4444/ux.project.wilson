@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T17:22:51+08:00",
+ "generated_at": "2026-12-19T17:29:28+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -15731,10 +15731,10 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-人力主任-1 17:26 第13輪盤點] 台賬869條77.4%（16:39持平零倒退）：Done 673/Doing 16（全Build）/Todo 26/Return 154。命令池pending/doing/blocked全空；escalations 7（3份待主人：ESC-162055三選一/ESC-171605/ESC-0410）。Doing 16行全越30分門檻（52–90分，T-342~345/374~377/382~385/398~401）→16/16 [chase]送達核實（T-342=MSG-20261219T172828693）。上輪T-294~313已推進離Doing；T-342~345/374~375累計第2輪催。swarm_comms各被動隊pending全空；Todo 26≥4→E-TL-1喚醒令上輪已落（20分節奏recurring生效中），唔重複叫醒；Do已批16行未觸發E-TCRPT-1直喚（E-TL-1在班負責派工）。outstanding=16+0+3+0=19→doc_scheduler下一班20分。零新發令、無新escalation、無新automation。建議：主任本輪驗收+批量批Todo；三份ESC待主人裁定。",
    "acceptance": "[PS-XX-05/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 4 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-19T15:56:17+08:00",
+   "updated_at": "2026-12-19T17:29:22+08:00",
    "has_evidence": false
   },
   {
