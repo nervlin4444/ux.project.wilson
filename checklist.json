@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T15:46:33+08:00",
+ "generated_at": "2026-12-19T15:48:59+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -14454,7 +14454,7 @@
    "title": "FINDINGS（5 張未收口，樣本票 find-F-000230，來源 index.db/findings）｜Build Check：素材可達逐項機驗",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Check",
@@ -14462,14 +14462,14 @@
    "substep": 134,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T13:17:43+08:00",
+   "state_since": "2026-12-19T15:48:53+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 SVU 派 findings／signoff_register 源檔",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：12:0x 批後逾 3h 零 evidence 零回應，need-evidence 催收無果，照 13:0x/14:0x 輪預告執行；重領後須即出 [deployed] evidence",
    "acceptance": "[FINDINGS/BQ2] 每項 file_exists／table_exists 實測；搵唔到就明寫缺＋等邊個補；唔准腦補",
    "evidence": "",
-   "updated_at": "2026-12-19T13:17:43+08:00",
+   "updated_at": "2026-12-19T15:48:53+08:00",
    "has_evidence": false
   },
   {
