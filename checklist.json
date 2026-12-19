@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T11:05:02+08:00",
+ "generated_at": "2026-12-19T11:12:09+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -10763,10 +10763,10 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜<11:08> 第11輪盤點：台賬 869 條 77.4% 持平零倒退（Done 673/Doing 36/Todo 66/Return 94）。Doing 36 全 Build：33 行越 15 分門檻已 chase（T-126~217 十二行第 3 輪 139-162 分、T-222~241 十二行第 2 輪 95-121 分、T-246~262 八行第 1 輪 15-34 分）；T-263~265 3 行 8-12 分現場有活未催。上輪 escalation 對象 T-096~104 已推進離 Doing，A2A-20261219-0004 未重複開。注意：語義閘 INSPECT 報告 07:05 後逾 4 小時無更新（兩閘報告逾時門檻已越），待 MAIN 對 A2A-0004 裁定一併處理；下輪（11:30）仍無新 INSPECT 即開獨立 escalation。建議：主任批量批行（池 Todo 66，≥10 行/輪）；Build 第 3 輪 12 行請 MAIN 對 A2A-0004 從速裁定（收回改派/批量批行/資源問題）。命令池 pending/doing/blocked 全空、escalations 7 維持。零新發令、無新 automation。",
    "acceptance": "[AC/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 6 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-19T08:28:44+08:00",
+   "updated_at": "2026-12-19T11:12:05+08:00",
    "has_evidence": false
   },
   {
