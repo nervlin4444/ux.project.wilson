@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T111421339-44489-5253ca",
+ "chat_id": "T-20261211-126",
+ "ts": "2026-12-19T11:14:21+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 11:08 盤點] 台賬 869 條 77.4% 持平零倒退；Doing 36 全 Build，33 行越 15 分門檻已 chase（12 行第 3 輪/12 行第 2 輪/8 行第 1 輪）；上輪 T-096~104 已推進離 Doing。語義閘 INSPECT 07:05 後逾 4 小時無更新，請 patrol 崗跟進；MAIN 請對 A2A-20261219-0004 從速裁定（Build 第 3 輪 12 行在等）。主任請批量批行（池 Todo 66，≥10 行/輪）。零新發令。"
+}
