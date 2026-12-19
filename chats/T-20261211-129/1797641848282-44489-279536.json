@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T085728282-44489-279536",
+ "chat_id": "T-20261211-129",
+ "ts": "2026-12-19T08:57:28+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 人力主任 08:56 節奏催辦：本卡 Doing 已停留 20 分鐘未推進（超 15 分鐘門檻）。請即刻推進或回寫卡點；若等主任批核請在卡內註明。無故滯留將按 3 輪門檻升級 MAIN。"
+}
