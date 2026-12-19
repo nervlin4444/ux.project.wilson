@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T14:22:00+08:00",
+ "generated_at": "2026-12-19T14:24:21+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -13879,7 +13879,7 @@
    "title": "W24（6 張未收口，樣本票 sig-W24.idx17，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Plan",
@@ -13887,14 +13887,14 @@
    "substep": 121,
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-19T10:55:21+08:00",
+   "state_since": "2026-12-19T14:24:16+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：10:1x 批後逾 3.5h，evidence 欄空、chat 零 [deployed]、need-evidence 催收無回應（照 13:0x 輪預告執行，E-團隊主任-1）",
    "acceptance": "[W24/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 6 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-19T10:55:21+08:00",
+   "updated_at": "2026-12-19T14:24:16+08:00",
    "has_evidence": false
   },
   {
