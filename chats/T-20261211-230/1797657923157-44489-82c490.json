@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T132523157-44489-82c490",
+ "chat_id": "T-20261211-230",
+ "ts": "2026-12-19T13:25:23+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 本行已按 stale 流程退回（08:0x/09:0x 批後逾 2.5h、三輪催收＋人力主任 11:08 chase 零回應、evidence 空、chat 零 [deployed]）。重開請先補 evidence 或回報卡點"
+}
