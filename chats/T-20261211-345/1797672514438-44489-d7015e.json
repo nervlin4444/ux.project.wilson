@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T172834438-44489-d7015e",
+ "chat_id": "T-20261211-345",
+ "ts": "2026-12-19T17:28:34+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261211-345（Build 閘）Doing 已停留 83 分鐘，超 30 分催辦門檻，請盡快推進並回寫台賬進度；如遇卡點請即刻 chat-send 回覆卡點，唔好靜默滯留。"
+}
