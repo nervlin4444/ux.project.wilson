@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261219T163746182-44489-e4f128",
+ "chat_id": "T-20261211-398",
+ "ts": "2026-12-19T16:37:46+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 本行已批 Doing assignee=evaluator（Build 閘簽核族）。請即領工並喺行上補 evidence（交付檔 sha16／驗證輸出）；無 evidence 下輪起 stale 退回。"
+}
