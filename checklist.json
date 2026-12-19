@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-19T12:06:20+08:00",
+ "generated_at": "2026-12-19T12:08:37+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -10797,7 +10797,7 @@
    "title": "AC（6 張未收口，樣本票 sig-AC.idx15，來源 index.db/signoff_register）｜Build Generate：可取得者落 baseline 快照",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Generate",
@@ -10805,14 +10805,14 @@
    "substep": 55,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T08:32:37+08:00",
+   "state_since": "2026-12-19T12:08:31+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等 Check",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回：08:0x/09:0x 批後逾 2.5h，三輪催收＋人力主任 11:08 全量 chase 零回應；evidence 欄空、chat 零 [deployed]，chat 末訊全係我方訊息。照上輪預告執行；重開請補 evidence 或回報卡點",
    "acceptance": "[AC/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "2026-12-19T08:32:37+08:00",
+   "updated_at": "2026-12-19T12:08:31+08:00",
    "has_evidence": false
   },
   {
