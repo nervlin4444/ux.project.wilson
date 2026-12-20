@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T223551466-60389-6dbb81",
+ "chat_id": "T-20261215-328",
+ "ts": "2026-12-20T22:35:51.466+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] REC_STOCKTAKE_20261220.md sha8 634d60bc sha256 634d60bca670585eb3674251a3e3497afa4602efd4e2b43f9c02c9a934c0cadd；script rc0 ok:true；tickets 2／cases 16；章節 0–8 齊全（verify PASS）；TC_STOCKTAKE_20261220.md sha8 4c77a5e3；workorder_manifest.json 產出"
+}
