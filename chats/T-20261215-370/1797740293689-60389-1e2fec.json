@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121813689-60389-1e2fec",
+ "chat_id": "T-20261215-370",
+ "ts": "2026-12-20T12:18:13.689+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-22_run_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-22_run_20261220.md\nsha8: 0e0b27d6\nbytes: 1395\nlines: 28\nacceptance:\n1. [PASS] baseline 重跑 PASS — a4 replay 1/2 均 replayed 3 rejected 0；stage_rows 相同（[[\"A-1\", \"R\", \"M\", \"SN-001\", 2, \"received\"], [\"A-3\", \"B\", \"L\", \"SN-003\", 1, \"received\"], [\"A-4\", \"G\", \"S\", \"SN-004\", 5, \"not_received\"]]）\n2. [PASS] 新流程逐 case log（request／response code／payload sha8／ms） — self-test 12 個 HTTP case；例 A6 success 11 ms / 3；log 见 stage_log_STG24.json\n3. [PASS] ledger L4 回讀 — T-1 3/3/1/1；F-1 3 detail／1 notfound；stage 0\n4. [PASS] 全部 PASS 由 script 輸出 — self-test 19/19 PASS，generator exit 0\n5. [PASS] 0 SAP-D12／UAT MySQL／TPSync／U — 全案 127.0.0.1＋SQLite；0 外部\ngaps: 無；ms 為本地 loopback 值，非負載測試。"
+}
