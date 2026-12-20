@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121842739-60389-2f605f",
+ "chat_id": "T-20261215-372",
+ "ts": "2026-12-20T12:18:42.739+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-24_note_release_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-24_note_release_20261220.md\nsha8: 59eb766c\nbytes: 1088\nlines: 25\nacceptance:\n1. [PASS] note 記 script sha、SQLite 路徑＋sha、server 單號、log sha8 — pipeline 05eed2e6／ledger 04f6ba76a0f03abd／T-1、F-1／log 5cfc047d\n2. [PASS] Stage log sha8＝Audit report §⑦ — stage_log_STG24.json sha8 5cfc047d 已寫入 note／Audit 交叉\n3. [PASS] PASS 放行／FAIL 走 Loop — 19/19 checks PASS → 放行；無 Loop\ngaps: Audit 報告由 main 出具；本輪以 stage_log 作為 §⑦ 來源交叉（非 main 簽）。"
+}
