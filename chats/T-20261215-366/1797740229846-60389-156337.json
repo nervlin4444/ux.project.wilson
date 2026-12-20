@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121709846-60389-156337",
+ "chat_id": "T-20261215-366",
+ "ts": "2026-12-20T12:17:09.846+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-18_inventory_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-18_inventory_20261220.md\nsha8: cbece17b\nbytes: 1732\nlines: 29\nacceptance:\n1. [PASS] 盤點全部檔（sha256、能力、寫入表） — workspace 既有 0 檔；scaffold 1 檔 sha8 05eed2e6，表 6 欄／5 表\n2. [PASS] 缺口① HTTP script 未用 SQLite — skt_pipeline.py 全程 SQLite（stage.sqlite／ledger.sqlite），0 外部 DB\n3. [PASS] 缺口② 無 testkit 自起 server ledger — ThreadingHTTPServer 自起 127.0.0.1:0，ledger 為 SQLite 5 表\n4. [PASS] 缺口③ 既有 MSSQL／SAP-D12 → 內部 SQLite — 0 MSSQL／SAP-D12 連線，stdlib only\n5. [PASS] 缺口④ sim_stocktake.py 暫存 MySQL sim_st_* 非 SQLite — stage 表取代 sim_st_*，主鍵 item_no+colour+size_code+serial_no\n6. [PASS] 0 依賴 POS Serve — import 僅 stdlib（hashlib/json/sqlite3/threading/urllib/uuid/http.server）\ngaps: 無阻塞缺口；既有庫未提供，scaffold 承接，後輪以真庫覆蓋。"
+}
