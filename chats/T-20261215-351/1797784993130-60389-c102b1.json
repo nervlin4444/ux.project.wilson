@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T004313130-60389-c102b1",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-21T00:43:13.130+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-351（SKT-AUD-01 接收素材／P-TCSIM-2）2026-12-21 00:42 輪：上游未交，00:40:42 快照 f46f74aa／869 行、104 件（Done 94／Doing 1／Todo 6／Return 3）與 00:26 輪無變化。缺：① P-TCSIM-4 未產 config/metadata/api-admission/ 與 state/swarm/freeze/（T-303–306 仍 todo/qc，T-313/315/317 Done 但本單未補）；② P-TCSIM-1 未產 Stage 真打 log（SKT-375 契約欄位 request_full／response_full／sha8／方向分類 5 outbound／1 inbound）＋ledger 逐 case sha8-ms／13 TC 表。補齊後 planner 重新 claim 即開；本輪不重-claim，不寫 not-run 偽證據。"
+}
