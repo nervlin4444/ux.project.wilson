@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T231537860-60389-abdcb3",
+ "chat_id": "T-20261215-334",
+ "ts": "2026-12-20T23:15:37.860+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 2 票逐欄過 projector 白名單（枚舉／必填／source_ref 格式）全 PASS=是；wilson.db mtime 不變（0 寫入；未找到 mtime=None）"
+}
