@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121744005-60389-cc8b37",
+ "chat_id": "T-20261215-368",
+ "ts": "2026-12-20T12:17:44.005+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-20_stage_sqlite_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-20_stage_sqlite_20261220.md\nsha8: 9d1de40b\nbytes: 1389\nlines: 28\nacceptance:\n1. [PASS] 多槍／多掃 — a1/a3 每 call 獨立 connection；多筆 INSERT 成功（stage_count_after_replay=3）\n2. [PASS] 同合併鍵重複 → 報錯拒絕、不合併不累加（00:45 裁決） — a1 duplicate 409 DUPLICATE_KEY；stage_count_after_dup 維持 1（未累加）\n3. [PASS] 支援 U 類 not_received — a3_not_received 201 status=not_received\n4. [PASS] 可重放 — a4_replay snapshot 3 → replayed 3 rejected 0；第二次 replay 亦 3（baseline 穩定）\n5. [PASS] script rc0＋sqlite sha256 — self-test 19/19 checks PASS；stage.sqlite sha256 b8c275f6dbffe864\ngaps: 無；U 類與正常類共表以 status 區分。"
+}
