@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T00:46:15+08:00",
+ "generated_at": "2026-12-21T00:58:11+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 869,
  "agents": [
@@ -15730,10 +15730,10 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-人力主任-1 17:26 第13輪盤點] 台賬869條77.4%（16:39持平零倒退）：Done 673/Doing 16（全Build）/Todo 26/Return 154。命令池pending/doing/blocked全空；escalations 7（3份待主人：ESC-162055三選一/ESC-171605/ESC-0410）。Doing 16行全越30分門檻（52–90分，T-342~345/374~377/382~385/398~401）→16/16 [chase]送達核實（T-342=MSG-20261219T172828693）。上輪T-294~313已推進離Doing；T-342~345/374~375累計第2輪催。swarm_comms各被動隊pending全空；Todo 26≥4→E-TL-1喚醒令上輪已落（20分節奏recurring生效中），唔重複叫醒；Do已批16行未觸發E-TCRPT-1直喚（E-TL-1在班負責派工）。outstanding=16+0+3+0=19→doc_scheduler下一班20分。零新發令、無新escalation、無新automation。建議：主任本輪驗收+批量批Todo；三份ESC待主人裁定。｜E-人力主任-1 巡檢 2026-12-21 00:41（第 14 輪）：台賬 869 行 77.4%（12-19 17:26 起零推進）；Doing 16 行全 Build 滯留約 31.5h 零回應，本輪第 3 輪 [chase] 16/16 送達核實＋開 escalation A2A-20261221-0001。swarm_comms 六隊 pending 全空零叫醒。wake E-TL-1 及自調節均 E-NOT-WHITELISTED blocked（白名單 12-20 更新剔除 E-*）→A2A-20261221-0002 代為叫醒＋請主人裁定白名單回加。命令池 pending/doing/blocked 空、escalations 7。語義閘最新實報 12-19 07:05 patrol。",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-人力主任-1 17:26 第13輪盤點] 台賬869條77.4%（16:39持平零倒退）：Done 673/Doing 16（全Build）/Todo 26/Return 154。命令池pending/doing/blocked全空；escalations 7（3份待主人：ESC-162055三選一/ESC-171605/ESC-0410）。Doing 16行全越30分門檻（52–90分，T-342~345/374~377/382~385/398~401）→16/16 [chase]送達核實（T-342=MSG-20261219T172828693）。上輪T-294~313已推進離Doing；T-342~345/374~375累計第2輪催。swarm_comms各被動隊pending全空；Todo 26≥4→E-TL-1喚醒令上輪已落（20分節奏recurring生效中），唔重複叫醒；Do已批16行未觸發E-TCRPT-1直喚（E-TL-1在班負責派工）。outstanding=16+0+3+0=19→doc_scheduler下一班20分。零新發令、無新escalation、無新automation。建議：主任本輪驗收+批量批Todo；三份ESC待主人裁定。｜E-人力主任-1 巡檢 2026-12-21 00:41（第 14 輪）：台賬 869 行 77.4%（12-19 17:26 起零推進）；Doing 16 行全 Build 滯留約 31.5h 零回應，本輪第 3 輪 [chase] 16/16 送達核實＋開 escalation A2A-20261221-0001。swarm_comms 六隊 pending 全空零叫醒。wake E-TL-1 及自調節均 E-NOT-WHITELISTED blocked（白名單 12-20 更新剔除 E-*）→A2A-20261221-0002 代為叫醒＋請主人裁定白名單回加。命令池 pending/doing/blocked 空、escalations 7。語義閘最新實報 12-19 07:05 patrol。｜Lead對照輪 2026-12-21 00:57（對照 E-人力主任-1 第 14 輪）：台賬 869 行 77.4% 零變化；Doing 16 行第 14 輪已 16/16 [chase]＋A2A-20261221-0001 escalation 在案，本輪不重複催（防為催而催）；swarm_pool 白名單剔除 E-* 事故待主人裁定（A2A-0001/0002）；outstanding=19；自調節 E-NOT-WHITELISTED 照實留痕",
    "acceptance": "[PS-XX-05/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 4 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-21T00:46:10+08:00",
+   "updated_at": "2026-12-21T00:58:06+08:00",
    "has_evidence": false
   },
   {
