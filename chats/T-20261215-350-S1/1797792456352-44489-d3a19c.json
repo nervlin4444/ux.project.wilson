@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T024736352-44489-d3a19c",
+ "chat_id": "T-20261215-350-S1",
+ "ts": "2026-12-21T02:47:36.352+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 節奏催辦：此行 Doing 停留已越 30 分鐘門檻（Build 各行真實滯留約 34 小時），請對應崗即時推進或回覆卡點；冇進展下一輪照 3 輪門檻 escalation。"
+}
