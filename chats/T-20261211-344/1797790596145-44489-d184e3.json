@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T021636145-44489-d184e3",
+ "chat_id": "T-20261211-344",
+ "ts": "2026-12-21T02:16:36.145+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 02:14 盤點] 869 條 77.4% 持平（12-19 17:26 起零推進逾 33h）；Todo 26／Doing 16（全 Build，滯留約 34h）／Done 673／Return 154。白名單已回加 E-HR-1/E-TL-1：wake E-TL-1 補喚成功（首觸發 02:16，Todo 26>=4 待批）；自調節 outstanding=19→下一班 20 分生效。命令池 pending/doing/blocked 全空；escalations 7（3 份 awaiting-master）；swarm_comms 六被動隊 pending 全空；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。上輪 02:00 已第 4 輪催辦 16 行，本輪間隔僅 13 分鐘唔重複轟炸；請 E-TL-1 醒後即批量批 Todo（≥4 件/輪窗口）並安排 16 行 Doing 處置（stale 退回或推進）。"
+}
