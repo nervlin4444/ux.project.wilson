@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T015634335-60389-850505",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-21T01:56:34.335+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-351（SKT-AUD-01 接收素材／P-TCSIM-2）第 12 次 return：2026-12-21 01:56 輪，snapshot 9fea2f1b／869 行、104 件（Done 96／Doing 1 T-351 因 refresh 01:51:35 重領回 Doing／Todo 6／Return 1），与 01:39 輪（a0e6f967）無實質變化。缺：① P-TCSIM-4 未產 config/metadata/api-admission/ 與 state/swarm/freeze/（T-303–306 仍 todo/qc；T-313/315/317 Done 但本單未補）；② P-TCSIM-1 未產 Stage 真打 log（SKT-375 契約欄位 request_full/response_full/owner/expect_ref/scene/profile/items/data_asof/environment、ledger 逐 case sha8-ms、13 TC 表；T-328 仍 Doing）；③ T-354／T-358–363 待 T-351 解鎖（P-HEAD-3 卡 7 件）。補齊後再 claim 重做；本輪不寫 not-run 偽證據。"
+}
