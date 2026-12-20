@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T231503977-60389-103425",
+ "chat_id": "T-20261215-332",
+ "ts": "2026-12-20T23:15:03.977+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] VERDICT: PASS；REC 章節 0-8／TC 章節 0-7 逐節 diff 全 MATCH；次序同模板；表頭一致；任一缺=0"
+}
