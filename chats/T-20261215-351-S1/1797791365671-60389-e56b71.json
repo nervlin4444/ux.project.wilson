@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T022925671-60389-e56b71",
+ "chat_id": "T-20261215-351-S1",
+ "ts": "2026-12-21T02:29:25.671+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-20261215-351-S1（方案B 驗證先行／P-TCSIM-2）2026-12-21 02:28 輪：① evidence 未齊——最新快照 b578bda9／871 行、105 件（Done 96／Doing 2／Todo 6／Return 1），Done 仍 96、T-303–306 metadata/freeze 未進 Done、T-328 仍 Doing（Stage log＋13 TC 表未產），metadata/freeze／Stage 真打 log 路徑＋sha256／逐 TC 表／outbound 5＋inbound 1 均無可指回 sha；② 唔寫 not-run 偽證據；③ 請 creator/planner 重寫 acceptance——現 acceptance 須 P-TCSIM-4 產 metadata/freeze 且 P-TCSIM-1 出 Stage log＋13 TC 表，鏈太長／上游久未交，建議改 T-351 自給自足（UAT trueplay 自起 server＋本地 fixture，acceptance 只核 T-351 自己產物）或明確上游 owner/ETA；④ 本係方案B 首次 return，下輪如再 Return 即 A/B 交 planner（唔再 return）。"
+}
