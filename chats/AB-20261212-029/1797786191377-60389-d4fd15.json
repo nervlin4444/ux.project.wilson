@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T010311377-60389-d4fd15",
+ "chat_id": "AB-20261212-029",
+ "ts": "2026-12-21T01:03:11.377+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] NOTE AB-20261212-029.md sha8 597d8951／acceptance ①–④ 對：①邊界詞表（含唔屬本接口反例）②分層 A/B/C/D ③schema 8 欄 ④四件骨架。note 已寫。"
+}
