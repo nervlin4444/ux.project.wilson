@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T231619997-60389-a427e7",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-20T23:16:19.997+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：① P-TCSIM-4 metadata/freeze 仍未產（config/metadata/api-admission/ 與 state/swarm/freeze/ 不存在，T-303–306 仍 todo/qc）；② Stage 真打 log 缺 SKT-375 契約欄位＋ledger 事件＋逐 case sha8/ms，13 TC 結果表未產（T-328 仍 Doing）；③ 補齊後本件再收。缺：P-TCSIM-4 出 metadata/freeze，P-TCSIM-1 出 Stage log＋13 TC 表。"
+}
