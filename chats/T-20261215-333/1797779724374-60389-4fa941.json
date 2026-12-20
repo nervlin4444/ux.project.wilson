@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T231524374-60389-4fa941",
+ "chat_id": "T-20261215-333",
+ "ts": "2026-12-20T23:15:24.374+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 抽 TC-001/004/007 沿 locator 反查 metadata/sample_manifest 命中原文（8/3）；3 條 REC 欄位對回契約；0 虛構／0 待定（0）"
+}
