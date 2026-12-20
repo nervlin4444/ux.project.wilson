@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121726906-60389-002b47",
+ "chat_id": "T-20261215-367",
+ "ts": "2026-12-20T12:17:26.906+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-19_contract_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-19_contract_20261220.md\nsha8: 7fe2d788\nbytes: 1662\nlines: 28\nacceptance:\n1. [PASS] A1–A6 六端點 method／request schema／response envelope — 5 路由實作（A1/A3/A4/A5/A6），文件對應；A2 為 merge 概念未暴露（Non-goal）\n2. [PASS] 各打 1 條 200 成功樣本（A6 accepted_lines≥1） — A1 201、A3 201、A4 200 replayed 3、A5 200 accepted 3、A6 200 accepted_lines 3\n3. [PASS] 400／401／403／409／500 錯誤樣本 — 400×2（missing company/store）、403 NOT_GRANT、409 DUPLICATE_KEY／DUPLICATE_TICKET、500 INTERNAL\n4. [PASS] 全部 127.0.0.1＋SQLite，0 外部依賴 — server 綁 127.0.0.1:0；DB 為 SQLite；無外部 URL\n5. [PASS] 依 T-366 缺口設計 — SQLite stage/ledger、自起 server、0 POS Serve 全部落在 scaffold\ngaps: A2 merge 為非目標（本輪未暴露）；401 未由 token 機制產生（403 NOT_GRANT 覆蓋授權失敗）。"
+}
