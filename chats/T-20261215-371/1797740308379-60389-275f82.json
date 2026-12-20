@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121828379-60389-275f82",
+ "chat_id": "T-20261215-371",
+ "ts": "2026-12-20T12:18:28.379+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-23_txn_verify_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-23_txn_verify_20261220.md\nsha8: 0fb34e74\nbytes: 1160\nlines: 26\nacceptance:\n1. [PASS] SQLite 行數＝上報行數 — stage 3＝T-1 3＝F-1 3（finalize 前後）\n2. [PASS] ledger 單據 header／detail／serial 對齊 — T-1 1/3/3；F-1 1/3/3；notfound 各 1\n3. [PASS] 清理後 0 殘留或標記可追 — finalize 後 stage_count 0；ticket 2 筆均可追（T-1/F-1）；無 orphan detail\n4. [PASS] fail 列缺什麼／誰補／何時 — 無 fail；無缺口／無待補／無時限\ngaps: 無；A5 未寫 gun-level header 明細（header 1 筆/單，非目標）。"
+}
