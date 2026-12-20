@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T233209213-60389-18f58a",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-20T23:32:09.213+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-351（SKT-AUD-01 接收素材／P-TCSIM-2）：上游未交且截至 2026-12-20 23:31 快照 074297bf 869 行無變化——① P-TCSIM-4 metadata/freeze 未產（config/metadata/api-admission/ 與 state/swarm/freeze/ 不存在，T-303–306 仍 todo/qc）；② Stage 真打 log 缺 SKT-375 契約欄位（request_full/response_full/owner/expect_ref/scene/profile/items/data_asof/environment）＋ledger 事件＋逐 case sha8/ms（T-328 仍 Doing），13 TC 結果表未產。缺：P-TCSIM-4 出凍結 metadata/freeze；P-TCSIM-1 出 Stage log＋13 TC 表。唔能滿 acceptance『每節可指回同一個 sha』，故唔寫 not-run 偽證據。"
+}
