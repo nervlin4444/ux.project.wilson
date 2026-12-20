@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T020529959-44489-14b990",
+ "chat_id": "T-20261211-343",
+ "ts": "2026-12-21T02:05:29.959+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 12-21 02:00 第15輪盤點] 台賬 869 條 77.4%（12-19 17:26 起零推進逾 32h）；Todo 26/Doing 16（全 Build，真實停留約 34h）/Done 673/Return 154。16/16 [chase] 第 4 輪送達；A2A-20261221-0001（16 行 stale 退回/wake TCRPT-1/改派 三選一）＋A2A-0002（白名單剔 E-* 致 wake E-TL-1 與 doc_scheduler 均 E-NOT-WHITELISTED）仍等主裁定。命令池 pending/doing/blocked 空；escalations 7；swarm_comms 六隊全空；INSPECT 最新仍 12-19 16:40（A2A-0005 在案）。outstanding=19>0 但節拍寫入 blocked 照實留痕。建議：主人先裁 A2A-0002 白名單，再裁 A2A-0001 處置 16 行。"
+}
