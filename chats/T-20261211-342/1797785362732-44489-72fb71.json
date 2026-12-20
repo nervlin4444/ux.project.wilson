@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T004922732-44489-72fb71",
+ "chat_id": "T-20261211-342",
+ "ts": "2026-12-21T00:49:22.732+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 00:50 盤點·12-21 第 14 輪] 台賬 869 行 77.4%（12-19 17:26 起零推進）；Doing 16 行全 Build 滯留約 31.5h 零回應＝第 3 輪 [chase] 16/16 送達＋escalation A2A-20261221-0001（三選一：stale 退回/wake TCRPT-1 跑 INSPECT/MAIN 改派）。命令池 pending/doing/blocked 空、escalations 7、swarm_comms 六隊 pending 全空。語義閘最新實報 12-19 07:05。⚠️ 工具 blocked：swarm_pool 白名單 12-20 更新剔除 E-*，wake E-TL-1 與自調節 doc_scheduler 均 E-NOT-WHITELISTED→A2A-20261221-0002 請主人裁定（回加白名單或新安排）。建議：主人裁定前 E-HR-1 維持 20 分節奏巡查＋escalation 汇報。"
+}
