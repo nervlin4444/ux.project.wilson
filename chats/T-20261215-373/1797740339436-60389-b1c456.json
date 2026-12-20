@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T121859436-60389-b1c456",
+ "chat_id": "T-20261215-373",
+ "ts": "2026-12-20T12:18:59.436+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file: SKT-STG-25_a6_errors_20261220.md\npath: /Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11/output/stocktake/SKT-STG-25_a6_errors_20261220.md\nsha8: 472d7a82\nbytes: 1180\nlines: 28\nacceptance:\n1. [PASS] 成功 200 accepted_lines≥1 — T-1 200 accepted_lines 3\n2. [PASS] 錯誤路徑：公司/店鋪上下文缺失 400 — missing company 400 MISSING_COMPANY；missing store 400 MISSING_STORE\n3. [PASS] 403 NotGrant — token=bad → 403 NOT_GRANT\n4. [PASS] 409 重複 — 重複 T-1 → 409 DUPLICATE_TICKET\n5. [PASS] 500 失敗 — force_fail → 500 INTERNAL（無半張）\n6. [PASS] log sha8；0 POS Server API 11300／TPSync／UAT — log 5cfc047d；全案 127.0.0.1\ngaps: 無；401 未實作（授權失敗以 403 NOT_GRANT 覆蓋）。"
+}
