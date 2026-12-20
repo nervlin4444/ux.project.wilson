@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T223542930-60389-b6b18c",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-20T22:35:42.930+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] T-351（Audit/Plan s1，P-TCSIM-2）Return：上游未交——① T-303–306 metadata/freeze 未凍結（T-313/315/317 已 Done 但本單未補）；② Stage 真打 log 缺 SKT-375 契約欄位（request_full/response_full/owner/expect_ref/scene/profile/items/data_asof/environment）＋ledger 事件＋逐 case sha8/ms（T-328 script 仍 Doing，未產）；③ 13 TC 結果表未產。缺：T-328 script Done 並產 Stage log／13 TC 表，P-TCSIM-4 補 metadata 凍結。影響：T-358–363 6 件仍 upstream_blocked。"
+}
