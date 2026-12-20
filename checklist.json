@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T02:51:44+08:00",
+ "generated_at": "2026-12-21T02:55:10+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 871,
  "agents": [
@@ -16628,10 +16628,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "等 Cycle Check 列嘅缺源情報",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜［E-人力主任-1 節奏留痕 02:45 第17輪］台賬 870 條 79.9%（上輪 77.4% 推進：Done 673→695＋22、Todo 26→9）＝E-TL-1 已醒並有產出（Lead 對照輪 02:20 在案）。Doing 16 行全越 30 分門檻→16/16 [chase] 送達核實（15 Build 第5輪真實滯留約34h＋T-350-S1 Stage 首催33分）。命令池 pending/doing/blocked 全空；escalations 7 維持（3 份 awaiting-master：162055/171605/0410）；swarm_comms 六被動隊 pending 全空零叫醒；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪零新發令、零新 escalation、零新 automation id。（原 T-345 留痕被 Lead 同輪 note 覆蓋，改錄此行）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜［E-人力主任-1 節奏留痕 02:45 第17輪］台賬 870 條 79.9%（上輪 77.4% 推進：Done 673→695＋22、Todo 26→9）＝E-TL-1 已醒並有產出（Lead 對照輪 02:20 在案）。Doing 16 行全越 30 分門檻→16/16 [chase] 送達核實（15 Build 第5輪真實滯留約34h＋T-350-S1 Stage 首催33分）。命令池 pending/doing/blocked 全空；escalations 7 維持（3 份 awaiting-master：162055/171605/0410）；swarm_comms 六被動隊 pending 全空零叫醒；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪零新發令、零新 escalation、零新 automation id。（原 T-345 留痕被 Lead 同輪 note 覆蓋，改錄此行）｜［E-人力主任-1 節奏留痕 02:45 第17輪］台賬 870 條 79.9%（上輪 77.4% 推進：Done 673→695＋22、Todo 26→9）＝E-TL-1 已醒並有產出（Lead 對照輪 02:20 在案）。Doing 16 行全越 30 分門檻→16/16 [chase] 送達核實（15 Build 第5輪真實滯留約34h＋T-350-S1 Stage 首催33分）。命令池 pending/doing/blocked 全空；escalations 7 維持（3 份 awaiting-master：162055/171605/0410）；swarm_comms 六被動隊 pending 全空零叫醒；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪零新發令、零新 escalation、零新 automation id。（原 T-345 留痕被 Lead 同輪 note 覆蓋，改錄此行）",
    "acceptance": "[PS-XX-06/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 3 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-21T02:51:39+08:00",
+   "updated_at": "2026-12-21T02:55:05+08:00",
    "has_evidence": false
   },
   {
