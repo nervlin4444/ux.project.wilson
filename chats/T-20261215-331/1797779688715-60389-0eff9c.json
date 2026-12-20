@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T231448715-60389-0eff9c",
+ "chat_id": "T-20261215-331",
+ "ts": "2026-12-20T23:14:48.715+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] REC.md sha8 d6727a3a／TC.md sha8 5f4e8b19；`{{` 殘留=0；章節 REC 0-8／TC 0-7 齊；逐節表頭全 MATCH；空節=0"
+}
