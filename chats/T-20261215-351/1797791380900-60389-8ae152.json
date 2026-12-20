@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T022940900-60389-8ae152",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-21T02:29:40.900+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-20261215-351（SKT-AUD-01 接收素材／P-TCSIM-2）2026-12-21 02:28 輪：S1 方案B 驗證後 evidence 未齊——最新快照 b578bda9／871 行、105 件（Done 96／Doing 2／Todo 6／Return 1），Done 96 未增；T-303–306 metadata/freeze 未產（T-328 仍 Doing）→ Stage log＋13 TC 表未產；metadata/freeze／Stage 真打 log 路徑＋sha256／逐 TC 表／outbound 5＋inbound 1 均無可指回 sha；唔寫 not-run 偽證據。缺：P-TCSIM-4 出凍結 metadata/freeze；P-TCSIM-1 出 Stage log＋13 TC 表。請 creator/planner 重寫 acceptance（自給自足或明確 owner/ETA）；本 return 係 S1 方案B 首次（非再報上游），下輪如再 Return 即 A/B 交 planner。"
+}
