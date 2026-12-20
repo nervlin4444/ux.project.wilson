@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T231433052-60389-625b0c",
+ "chat_id": "T-20261215-330",
+ "ts": "2026-12-20T23:14:33.052+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] workorder_manifest.json sha8 ca3b1e4e；2 項×12 欄齊；json.tool 通過；description＝md 正文（REC.md sha8 d6727a3a／TC.md sha8 5f4e8b19）"
+}
