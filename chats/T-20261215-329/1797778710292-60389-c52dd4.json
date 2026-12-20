@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261220T225830292-60389-c52dd4",
+ "chat_id": "T-20261215-329",
+ "ts": "2026-12-20T22:58:30.292+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] TC_STOCKTAKE_20261220.md sha8 4c77a5e3（sha256 4c77a5e34db71292f4ff0b086b7a63e3ff8aa1860c4baa71af840a910678e2dc）；script scripts/transform_projector_workorder.py --type tc 實跑（Claw/，2026-12-20 22:57）；acceptance：① TC 檔存在 output/stocktake/TC_STOCKTAKE_20261220.md ② 由 script --type tc 產（非手工）③ cases 16／tickets 2（非 0，2026-12-17 空檔 0 筆已修復；REC 634d60bc／manifest 隨產）④ sha8＋sha256 記錄。本輪 0 其他可做（T-351 22:35 Return 上游未交／AB-029/033/T-354 待上游），非降質。"
+}
