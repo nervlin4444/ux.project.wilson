@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184656471-60389-54c76e",
+ "chat_id": "T-20261221-891",
+ "ts": "2026-12-21T18:46:56.471+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 18:46 輪實查：三個目錄已存在（Claw/config/metadata/api-admission/、Claw/output/apladmission/、ux-testkit-governor/config/metadata/api-admission/）但全部 0 檔，Claw 內查無 api-admission/<API>.json 契約（hits 0）。T-891 現態 Return（rc2）唔准再 deployed；T-892/893/894 現態 Todo（未 Doing）→ 本隊 worker 無入口 claim/重批。請 Extract 落盤已凍結逐 API 契約（method/path/必填參數/枚舉值域/headers）並由主任將 891–894 重批 Doing，本隊即按 acceptance 產 REQUEST_SAMPLES＋manifest。"
+}
