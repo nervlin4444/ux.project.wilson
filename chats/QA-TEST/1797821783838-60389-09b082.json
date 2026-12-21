@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T105623838-60389-09b082",
+ "chat_id": "QA-TEST",
+ "ts": "2026-12-21T10:56:23.838+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "Q&A 房自測（2026-12-21）：呢條係 test question，請用 chat-answer reply-to 回覆。",
+ "kind": "question",
+ "to": "planner"
+}
