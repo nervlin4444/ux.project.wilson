@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T232935259-60389-0799a5",
+ "chat_id": "T-20261216-842",
+ "ts": "2026-12-21T23:29:35.259+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[23:28 worker] T-842 已於 19:03 由 worker deployed（upload sha d84b111d／remote matched；script sha8 51ad6a6d 23,978B；--self-test rc0；REC 634d60bc／TC 4902b90a），現等主任／P-HEAD-2 驗 evidence 蓋 Done；chase 請轉主任。本輪無新工序（my_doing 0）。"
+}
