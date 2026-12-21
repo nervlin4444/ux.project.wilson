@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T192716681-60389-12b9e6",
+ "chat_id": "T-20261221-915",
+ "ts": "2026-12-21T19:27:16.681+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-20261221-915 AB-20261212-045 PS_BUF_RESERVE（SAP Buffer Order Reserve Qty）：未落盤（api-admission/ 仍空，未寫新檔，唔覆蓋）。缺：facts.trueplay L1–L4 真打 run（path＋sha256 64hex＋reproduce）——現況：EXTRACT_045_BUFFER_RESERVE_PLAN.md: > 接口：`IF-033` `PS_BUF_RESERVE`「SAP Buffer Order Reserve Qty」（`WIL-166`／`F-02`；`POST :9031/api/v1/buffer/reserve` 我方、**未 build**；To-Be `:1000/api/v1/po；BUILD_047_WIL166_BUFFER_RESERVE_GENERATE.md: | 邊界（F-02 釘） | **F-02 係我方寫入** `:9031/api/v1/buffer/reserve`（未 build `T-C8-1`／`ENV-32-01`／`BLD-33-01`）＋To-Be 第三方 `:1000/api/v1/pos/buffer-order/reserve；trueplay 只能 NOT_RUN，按 SOP 步驟4／acceptance（trueplay.level≠NOT_RUN）唔准 frozen。缺：fields[].samples 真值＋source{env,schema,table,column} 實證；缺：window.baseline_rows 真行數（無 DB 連線／as_of 主表行數基線，唔寫 0 或假數）。補：開發 owner 實作＋部署該 endpoint；平台／TKSIM 跑 L1–L4 真打交 run log；DB owner 提供 as_of 主表行數基線；齊料後重交此件（唔准 lorem／全 0／未定義枚舉值）。"
+}
