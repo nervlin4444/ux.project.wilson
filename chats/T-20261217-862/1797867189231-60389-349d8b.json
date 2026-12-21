@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T233309231-60389-349d8b",
+ "chat_id": "T-20261217-862",
+ "ts": "2026-12-21T23:33:09.231+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Extract 3.3 sheet 13/17 現行表使用盤點無法實錄：上游 Cycle 3.1（T-20261217-859／860）仍 Doing＋Build 3.2（T-20261217-861，P-TCSIM-1）Doing evidence=0；ux-testcase-simulator/assets 無素材 v1／定版 v4，工單 5886 不在本機可讀源，五支腳本清單未交，無檔案路徑同行號可實錄。缺：①工單 5886 原文②sheet 13/17 映射定版 v4＋素材 v1（含五支腳本清單與路徑）③trx_* 腳本層落點素材；供給：T-861 owner（P-TCSIM-1）／planner。唯讀實錄唔准推測；補齊後重開，勿 refresh 重領。"
+}
