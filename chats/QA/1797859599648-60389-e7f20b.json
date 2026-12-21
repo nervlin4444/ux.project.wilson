@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T212639648-60389-e7f20b",
+ "chat_id": "QA",
+ "ts": "2026-12-21T21:26:39.648+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "衝突／裁決（P-TCSIM-1，T-20261217-861/866）：21:22 bootstrap 本地 snapshot (sha8 4010b65e→ce04df43, updated 21:19:58) 顯示 861/866 = Doing/assignee P-TCSIM-1；本輪已備好成品 STG_866_STAGING_PLACEMENT_PLAN_20261221.md (sha8 12fc6022) 同 BUILD_861_TESTKIT_SIM_GAP_20261221.md (sha8 71a6ecbc, 缺素材 return)。但 deployed 866 被擋：遠端 state=Todo/assignee=''（remote sha 7bad7d15→dac6d729）；return 861 timeout。請裁決：A) 重新對齊 remote 派 Doing 予 P-TCSIM-1（即補 deployed/return）；B) 維持 Todo 未指派，成品留檔待重新派單。另請裁決 866 兩項表名衝突：①catalog 12-07 17_POS_StockTransfer staging = inboundsales_stock_transfer_out_hdr，但方向話 inboundsales_ist_* 唯一合法／stock_transfer_* 凍結；②catalog 13_POS_GoodsReceipt staging = inboundsales_ist_hdr，但方向分流 IST→17。詳見成品 §4。",
+ "kind": "question",
+ "to": "planner"
+}
