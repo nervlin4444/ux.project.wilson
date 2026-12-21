@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T010907622-60389-92f4df",
+ "chat_id": "QA",
+ "ts": "2026-12-22T01:09:07.622+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 worker 01:07 輪（round --team P-TCSIM-3）：a) 可做工序 0：本隊 38 件（Done 9／Doing 2／Return 2／Todo 25）；my_doing 僅 1＝T-864，其 acceptance① 綁 T-863（Validate 3.4，01:05:13 snapshot：Return rc2／P-TCSIM-2／00:46:21）未 Done → 已 Return；my_deployed 1＝T-842（19:04 deployed，等主任蓋 Done）。b) 缺憾：worker 六入口只有 deployed/return，無 claim，25 件 Todo（PUB 18：872–889；ARC 4：890/919–921；AAP-TRF 3：892–894）唔可自領；AAP-TRF 892–894 仍缺 Extract round 2 契約；T-323 rc2 上游 I-1/I-2/I-3 已齊待重批。c) supervisor：本 worker 未見 round_control.py review 對 P-TCSIM-3 嘅審核輸出，只見 round_control.json window min4/max44。d) worker 有：本輪用 doc_checklist_worker.py round 查 outstanding（brief 38 件、my_doing 1、blocked 2），收尾用 round --close。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T010551065-60389-30ae97"
+}
