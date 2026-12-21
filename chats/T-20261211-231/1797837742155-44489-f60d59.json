@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T152222155-44489-f60d59",
+ "chat_id": "T-20261211-231",
+ "ts": "2026-12-21T15:22:22.155+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [W20/BQ2] file_exists index.db=True（Claw/tk_worktree）；table_exists signoff_register=True；樣本票 W20.idx3=True；缺項：無"
+}
