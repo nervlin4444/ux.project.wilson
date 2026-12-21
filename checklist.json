@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T08:50:27+08:00",
+ "generated_at": "2026-12-21T11:38:04+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 871,
  "agents": [
@@ -16030,10 +16030,10 @@
    "completed_at": "",
    "return_count": 0,
    "next_step": "等 Check",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-HR-1 節奏留痕 02:14 本輪係節奏留痕非業務推進] 盤點：869 條 77.4% 持平（12-19 17:26 起零推進逾 33h）；Todo 26/Doing 16 全 Build/Done 673/Return 154。白名單已回加 E-HR-1/E-TL-1→wake E-TL-1 補喚成功（applied=true 首觸發 02:16，Todo 26>=4）；doc_scheduler 自調節 outstanding=19→20 分生效（下一班 02:34）。命令池 pending/doing/blocked 全空；escalations 7（3 份 awaiting-master）；swarm_comms 六被動隊 pending 全空；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪與上輪間隔僅 13 分鐘且上輪已第 4 輪催辦全 16 行，唔重複轟炸；下一班若仍滯留再催。｜<08:50> MAIN 直接輪（性能對照組，非 E-HR-1 班次）：台賬 870 條 79.9%（Done 695/Doing 16/Todo 9/Return 150）；02:30 後零推進逾 6h。Doing 滯留：T-20261211-374~401 十二行 12-19 16:0x 起（逾 40h）、T-20261215-342/313 兩行 12-17 起、T-20261215-350-S1 02:13 起；命令池 pending/doing/blocked 全空、escalations 7 未清；semantic gate 最新 12-19 02:59 停產逾 2 日（A2A-20261219-0005 同源）；QA inbox 0。chase 已 3 輪零回應唔重發，待主人裁定 A2A-20261221-0001/0003。",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-HR-1 節奏留痕 02:14 本輪係節奏留痕非業務推進] 盤點：869 條 77.4% 持平（12-19 17:26 起零推進逾 33h）；Todo 26/Doing 16 全 Build/Done 673/Return 154。白名單已回加 E-HR-1/E-TL-1→wake E-TL-1 補喚成功（applied=true 首觸發 02:16，Todo 26>=4）；doc_scheduler 自調節 outstanding=19→20 分生效（下一班 02:34）。命令池 pending/doing/blocked 全空；escalations 7（3 份 awaiting-master）；swarm_comms 六被動隊 pending 全空；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪與上輪間隔僅 13 分鐘且上輪已第 4 輪催辦全 16 行，唔重複轟炸；下一班若仍滯留再催。｜<08:50> MAIN 直接輪（性能對照組，非 E-HR-1 班次）：台賬 870 條 79.9%（Done 695/Doing 16/Todo 9/Return 150）；02:30 後零推進逾 6h。Doing 滯留：T-20261211-374~401 十二行 12-19 16:0x 起（逾 40h）、T-20261215-342/313 兩行 12-17 起、T-20261215-350-S1 02:13 起；命令池 pending/doing/blocked 全空、escalations 7 未清；semantic gate 最新 12-19 02:59 停產逾 2 日（A2A-20261219-0005 同源）；QA inbox 0。chase 已 3 輪零回應唔重發，待主人裁定 A2A-20261221-0001/0003。｜<11:40> 主人令批量 replan 批覆（150 條 Return，evaluator 落實）：①stale 類 139 條（T-20261211 Build 129＋T-20261215 Cycle 10）＝直接重行，照原 acceptance，evidence 齊先准 Done；②素材類 T-20261215-351/354＝照 v3 口徑重行（metadata sha 1285a42e／stage_log_STG24 9欄 sha8 f9cc86b0 已齊）；③T-20261217-860 重複卡作廢唔重行；④supervisor 下輪起直接批 Doing，窗口 ≤44/輪；⑤worker 唔准退回 evaluator——真缺料先准退，退前必須 chat 警告＋先核實 locator＋sha（K-20261221-f487 紅線二）；⑥rc≥2 照紅線即查＋警告，唔擋執行。",
    "acceptance": "[PS-XX-05/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "2026-12-21T08:50:20+08:00",
+   "updated_at": "2026-12-21T11:37:57+08:00",
    "has_evidence": false
   },
   {
