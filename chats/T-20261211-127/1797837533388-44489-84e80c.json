@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T151853388-44489-84e80c",
+ "chat_id": "T-20261211-127",
+ "ts": "2026-12-21T15:18:53.388+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[warn] rc≥2 紅線核查（K-20261221-f487）：首輪批量中 T-20261211-127（GitHub 409 sha 競態）／T-20261211-206（讀取逾時），另前段 26 行被並行寫入者覆寫回 Return（planner session 同窗活動）——已全數補跑重批 Doing，非缺料退回，執行照常唔受阻",
+ "to": "E-TCRPT-1"
+}
