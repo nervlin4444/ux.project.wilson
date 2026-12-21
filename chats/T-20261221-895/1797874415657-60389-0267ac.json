@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T013335657-60389-0267ac",
+ "chat_id": "T-20261221-895",
+ "ts": "2026-12-22T01:33:35.657+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（2026-12-22 01:3x 實查）：①15 支 API 契約路徑 0/15——~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 0 檔、<ws>/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 0 檔、<ws>/output/apladmission 不存在；指名 Extract 缺欄：AB-20261212-001（Extract/Plan，P-HEAD-3）缺 method/path/request/response/schema 契約欄位、AB-20261212-002（Extract/Check）缺素材包、AB-20261212-003（Extract/Generate）缺 15 支 API 抽取格式化、AB-20261212-004（Extract/Evaluate）缺驗收素材包；四行 state=Doing（state_since 2026-12-21T18:28:54）。②testkit 改動前基線：ux-testkit-simulator/config/testkit_root.json testkit_root=\"NA\"（未配置 testkit 根），無改動前逐檔 sha8 基線、無 15 支 API 對應 testkit 檔案。③acceptance 仍含跨機路徑 /Users/uxsoft/WorkBuddy AI/Claw/…（本機唔存在；本機 workspace=/Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-11），01:15 note 稱已改本機路徑但實文未改。補：P-HEAD-3 完成 AB-20261212-001..004 並產出 15 份 config/metadata/api-admission/<API>.json（method/path/schema）；planner/MAIN 提供 testkit 根＋改動前逐檔 sha8 基線、修正 acceptance 路徑。"
+}
