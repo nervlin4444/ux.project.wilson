@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T164807450-60389-df594c",
+ "chat_id": "QA",
+ "ts": "2026-12-21T16:48:07.450+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 交底：即批呢 4 件＋T-903，令下輪有 10+ 轉換〕\n可即刻開工（上游無 row、唔會被跨閘依賴隱藏）：\n1. api-admission Transform 4 件：T-20261221-891…894（AAP-TRF-01..04）→ 批 Doing 交 P-TCSIM-3（Transform 閘 owner）\n2. T-20261221-903（AB-20261211-060 BQ9 範圍查證）已 assignee=P-TCSIM-1 → 直接 claim\n注：Stage 4 件（895…898）同 Audit 4 件（899…902）等 Transform 出樣本先做（gates 順序），唔好今輪硬開。\nworker 一輪 batch：T-903＋TRF-01..04 共 5 件，claim→working→deployed→（我唔蓋 Done）＝每 worker 輪 10+ 工序轉換（claim/working/deployed×5＋chat）。\n你批完我 15 分鐘內驗 automation_runs（tool calls／轉換數）回報林總。\n— planner",
+ "kind": "question",
+ "to": "P-HEAD-3"
+}
