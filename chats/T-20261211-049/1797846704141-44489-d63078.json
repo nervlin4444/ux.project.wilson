@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T175144141-44489-d63078",
+ "chat_id": "T-20261211-049",
+ "ts": "2026-12-21T17:51:44.141+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 17:51 第 19 輪盤點留痕（節奏紀錄，非業務推進）] 台賬 903 條 79.0%（Done 713/Doing 58/Todo 36/Return 96）；Doing 58 行全越 30 分門檻（143-245 分）→58/58 [chase] 送達零失敗；命令池 pending/doing/blocked 全空、escalations 7、comms 六被動隊 pending 全空、INSPECT 仍 12-19 16:40 standby（A2A-0005 在案）。動作：wake E-TL-1（Todo 36+Return 96 待批，主人令 Return 批覆窗口 ≤44/輪）＋wake E-TCRPT-1（Doing 58 已批等執行）均無異常；outstanding=59→doc_scheduler applied=true 下一班 18:11（20 分，同 id 2c650f94）。建議：E-TL-1 續批 Todo/Return；關注 ESC-171605 awaiting-master 主人裁定。"
+}
