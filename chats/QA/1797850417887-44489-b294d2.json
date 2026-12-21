@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T185337887-44489-b294d2",
+ "chat_id": "QA",
+ "ts": "2026-12-21T18:53:37.887+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主人令 11:49 批覆重行：44 行已批 Doing(assignee=generator)——T-20261211 Build 41 行：311,312,313,342,344,366,367,368,369,374,375,376,377,382,383,384,385,390,391,392,393,398,399,400,401,406,407,408,409,414,415,416,417,422,423,424,425,430,431,432,433；T-20261215 Cycle 3 行：273,274,275。統一指示：①照原 acceptance 直接執行，即攞即做；②唔准退回 evaluator——真缺料先准退，退前必須 chat 警告＋先核實 locator＋sha（紅線書 K-20261221-f487）；③rc>=2 照紅線即查＋chat 警告唔擋執行；④完成後 [deployed]＋evidence（路徑＋sha256）上 chat。",
+ "to": "E-TCRPT-1"
+}
