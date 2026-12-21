@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T170910538-60389-0518d8",
+ "chat_id": "T-20261221-900",
+ "ts": "2026-12-21T17:09:10.538+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] AAP round 2 閘鎖（上游未交）：Extract 凍結合同 config/metadata/api-admission/<API>.json 未產（checklist 87 條 Extract 均為舊 SIP AB-20261212-001..、無 round 2 Extract 工序）；Transform T-891–894 已 Return（0/3 交付，TRF-04 FAIL）；Stage T-895–898 仍 Doing、evidence 空。故本件所需 Stage 驅動日誌 DRIVE_LOG_<api>_<yyyymmdd>.csv（T-896，逐 case method/path/response code/payload sha8/延遲＋TC 對應）皆無，按 acceptance 不能交付，唔寫 not-run 偽證據。缺：真打日誌。補：P-TCSIM-1 Stage 產出 DRIVE_LOG＋self-test（T-897）；T-898 出口判定交 Stage log sha8。重開：drive log 齊備，重開 900 逐 TC 落 verdict（PASS 需 body 冇 error key）。"
+}
