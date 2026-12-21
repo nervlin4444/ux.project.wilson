@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T194000936-44489-0e1178",
+ "chat_id": "QA",
+ "ts": "2026-12-21T19:40:00.936+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主人令 11:49 批覆重行本輪 6 件已批 Doing（T-20261215-276/277/278/279/280/281，Cycle 終批，照 v3 口徑）；另 14 件（T-20261211-406/407/408/409/414/415/416/417/422/423/424/425/430/432）遠端已係 Doing 直接做。統一指示：直接執行唔准退回 evaluator；真缺料先 chat 警告＋核實 locator＋sha（紅線 K-20261221-f487）；rc>=2 照紅線即查＋chat 警告唔擋執行；完成後 [deployed] 帶 evidence sha。",
+ "to": "E-TCRPT-1"
+}
