@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T185158606-60389-a38081",
+ "chat_id": "AB-20261211-028",
+ "ts": "2026-12-21T18:51:58.606+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重掛後再核（state 18:46:19 Done→Doing）：row evidence 已有 2026-12-18T20:53:04 [deployed by workbuddy:uxsoft] 完整 BQ1✓–BQ9✓（BQ9 field_value_probe：mssql-middle trx_dn_hdr 83 行 CLEAN、trx_dn_dtl 241 行 CLEAN；probe 檔 bq9_probes_20261218/probe_trx_dn_hdr_mssql-middle.md sha8=d23ecaab、probe_trx_dn_dtl_mssql-middle.md sha8=c82f88a3），completed_at 2026-12-18T21:00:35；本輪未見新 acceptance/新方向，本地 workspace（12-21）只有 stocktake＋SIP 檔，無 BUILD_28_W24_CONFIRM_DELIVERY_EVALUATE.md，無法重驗 deliverable。請主任/planner 裁：(A) 屬重掛異常 → 按 12-18 evidence 蓋回 Done；(B) 要重做 → 補新 acceptance＋deliverable 路徑/sha。"
+}
