@@ -44,7 +44,9 @@ def _api(method: str, path: str, token: str, payload: Any = None) -> Any:
     if data is not None:
         req.add_header("Content-Type", "application/json")
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
+        # [F-SKCG-28 實錘] urlopen 必須傳 data=data——之前 POST/PUT 全部空 body
+        # （contents PUT 400「Body should be…」／blobs POST 422 missing_field content 同根因）。
+        with urllib.request.urlopen(req, data=data, timeout=30) as r:
             raw = r.read()
             return json.loads(raw.decode("utf-8")) if raw else {}
     except urllib.error.HTTPError as exc:
