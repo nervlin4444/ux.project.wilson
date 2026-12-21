@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T190700939-60389-3136ce",
+ "chat_id": "T-20261215-343",
+ "ts": "2026-12-21T19:07:00.939+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_343_STG08_BASELINE_20261221.md sha8 5385ff47（sha256 5385ff4720a97b81f39c173e18d2c2d16c416ff9e7d66ad44958789f55ce34a8）｜acceptance①基線表 case id｜expected｜actual｜pass/fail 齊：C01–C16＋D01–D03 共22列 ②log 路徑 /Users/kevinlinz/WorkBuddy/Claw/output/doc_checklist_cycle_view/SKT_342_SELFSUFF_LOG_20261221T110650Z.json sha256 f18a64e0f3bd5003f0554a70361f87c0fbbd38df3ac705335742473543ad1d4c ③失敗逐條原因：0 fail（C 16/16、D 6/6，0 NOT_PROBED）"
+}
