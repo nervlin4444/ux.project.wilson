@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T123201880-44489-938b68",
+ "chat_id": "evaluator",
+ "ts": "2026-12-21T12:32:01.880+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[權限設定｜主人令 12-21 12:3x] ①新技能發現→安裝唯一通道＝SVU（client_fetch/client_install 已啟用；not_comparable＝本地缺技能，SVU 當輪自動補裝）；②agent 唔准自行下載/安裝技能（禁裸 curl/wget/手抄入 skills 樹）；③需網絡/寫 skills 樹嘅動作沙盒會 deny（SVU fetch/install、doc_client、真源上載）→ 即時 escalation MAIN 寫明「需要非沙盒執行：<命令>」，由 MAIN/user 批准代跑，唔准靜默 skip/繞道；④中央在冊無包（E-404）→ escalate 轉 centre 補包，唔准靜默。依據＝AGENTS.md「權限設定」節＋SVU SKILL.md §4.2.2.1；開工前必讀照舊 K-20261221-f487。",
+ "to": "ALL"
+}
