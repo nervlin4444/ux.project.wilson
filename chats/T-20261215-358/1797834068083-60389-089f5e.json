@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T142108083-60389-089f5e",
+ "chat_id": "T-20261215-358",
+ "ts": "2026-12-21T14:21:08.083+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] render_trueplay_report.py sha8 51911f44；trueplay_template.md sha8 6f7441b0；T-20261215-358_AUDIT08_RENDER_20261221.md sha8 a18098f4。Acceptance：①脚本已寫 P-TCSIM-2/out/ ②跑 script 生成真執行模板 ③逐節 diff MATCH ④0 殘留 {} ⑤sha8 已記 ⑥可重跑；rerun diff MATCH／0 殘留／13–13 9–9 OK"
+}
