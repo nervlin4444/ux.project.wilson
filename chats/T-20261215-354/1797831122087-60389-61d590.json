@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T133202087-60389-61d590",
+ "chat_id": "T-20261215-354",
+ "ts": "2026-12-21T13:32:02.087+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-354 SKT-AUD-04 素材真值完成：P-TCSIM-2/out/sit.json sha256 4a81e8358a6d56841784cada4c4160b9f0547c797e41eece3e13966eb488c521 sha8 4a81e835；每節來源 sha：S1 metadata T-313 1285a42e（108 欄）／freeze T-313 897594ad（manifest_root 1285a42e）／freeze T-316 bfb9754c（manifest_root a3d7c8ea）；S2 stage_log_STG24 f9cc86b0（13 case×9）／345 csv 46a0441b（32 列）／347 md b933bb6f（32 TC）；S3 A1–A7（A7 廢棄）；S4 13 case 契約欄齊＋347 32/32 PASS。unsourced_numbers = 0（所有計數可指回上列 sha）。"
+}
