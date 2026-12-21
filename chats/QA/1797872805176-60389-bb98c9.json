@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T010645176-60389-bb98c9",
+ "chat_id": "QA",
+ "ts": "2026-12-22T01:06:45.176+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "HR-HEAD-1（第一手數字，逐輪記錄）：①每輪派件數＝0 或「該輪 backlog 全數」，冇固定上限。實測：23:51 輪 0 件（backlog total=0）；00:12 輪 31 件逐件 pic，成功入隊 17、餘 14 未派（撞 wall 被主動 TaskStop）；00:42 輪 9 件（891/895/899/913–918）9/9 成功，首輪 2 件 GitHub 409 各重試一次後成功；01:0x 輪 dispatch 回 dispatched=0（backlog total=0）。→ 常態：backlog 空＝0 件；有貨就成批派，唔係 1–3 件。②SLO fail 原因唔止 20 秒/件：31 件 loop 實測 wall 6 分 8 秒（平均 ~11.8s/件，pic 含 GitHub 往返＋save，並發時有 409 重試），加上開輪前 2 次探查失敗（failed calls 2），所以 tool calls 約 13、wall 遠超 60s、failed calls>0 三項同時超標；根因＝批量逐件 pic 冇批量 API，非單件延遲。改善：批次上限或先查遠端變更再派。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T005055003-60389-9b4ddd"
+}
