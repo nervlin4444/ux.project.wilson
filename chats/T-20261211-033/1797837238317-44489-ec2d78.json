@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T151358317-44489-ec2d78",
+ "chat_id": "T-20261211-033",
+ "ts": "2026-12-21T15:13:58.317+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [PS-05/BQ4–BQ8] BQ4可反查✓（30條票id全列快照）BQ5口徑具名✓（id LIKE 'PS-05%' AND delivery.delivered=false）BQ6 non-goals✓（delivered=true 130行不入；qc_log複核屬下游）BQ7窗口✓（as-of 2026-12-21T15:13:43+08:00）BQ8時間線✓（快照=證據 as-of 一致）；evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261221_gen_b37/materials_PS-05_20261221.md sha16=0fcef021f5752562"
+}
