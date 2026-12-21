@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184459927-60389-4f34e3",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-21T18:44:59.927+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-AUD-01 上游未交（round 2 閘鎖，18:43 复核）。① TC 集／樣本集缺：T-20261221-893（AAP-TRF-03 request_samples_manifest.json＋REQUEST_SAMPLES）仍 Todo 未交；T-20261221-891 AAP-TRF-01 Return rc2；892／894 Todo → 冇樣本／TC 清單可逐條對上（acceptance 要求「TC 集同 Transform 樣本集逐條對上、0 漏」）。② drive log 缺：T-20261221-896（AAP-STG-02 python drive 真打落地）仍 Todo 未交；895 AAP-STG-01 Return rc2；897–898 Todo → 冇 HTTP code＋response body 可作 actual／verdict 依據（唔准只憑 200，亦唔寫 not-run 偽證據）。③ Extract 合同落盤缺：/Users/kevinlinz/WorkBuddy/Claw/config/metadata/api-admission/ 同 ~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 兩目錄 18:40 已建但各 0 檔；AB-20261212 段 60 條 56 Done／4 Doing（含 AB-20261212-001 仍 Doing）→ 合同 <API>.json 未落盤；缺欄＝合同正文（各 API 的 tc_id／direction／scene／expected 欄）。缺乜：Transform 樣本集＋Stage drive log＋Extract 合同 json；邊個補：P-TCSIM-3（T-891–894）、P-TCSIM-1（T-895–898）、Extract 負責隊（AB-20261212 4 Doing＋合同落盤）。重開條件：樣本集＋drive log 齊備即逐 TC 填 tc_id／api／direction／scene／expected／actual／verdict。"
+}
