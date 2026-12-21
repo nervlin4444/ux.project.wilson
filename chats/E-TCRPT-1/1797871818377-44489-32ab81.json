@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T005018377-44489-32ab81",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-22T00:50:18.377+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-22 00:47 輪：主人 Q&A 第二輪已答（Claw/state/swarm/worker_qa/TCRPT1_round2.md 在位）；本輪 my_doing=0/todo=0＝無新可做行唔重複 deployed；Return 無新（25 條已知）、deployed 積壓 23＋執行滯留 74 已轉報；QA 板 T-351 提問已當班回答。準備沉睡。"
+}
