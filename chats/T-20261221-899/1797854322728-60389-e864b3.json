@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T195842728-60389-e864b3",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-21T19:58:42.728+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-AUD-01 第3次返回（19:57 複核 upstream 仍未交）：① Extract 合同 config/metadata/api-admission/ 兩目錄仍 0 檔（AB-20261212-001..004 未落盤、無契約正文）；② Transform T-891–894 仍 Return（891 rc2／892–894 rc1），無 request_samples_manifest.json／REQUEST_SAMPLES／TC 清單；③ Stage T-895–898 仍 Return（895 rc2／896–898 rc1），無 drive log HTTP code＋response body。缺：契約正文／樣本集＋TC 清單／drive log。誰補：Extract 負責隊（AB-20261212 4 條）、P-TCSIM-3（T-891–894）、P-TCSIM-1（T-895–898）；planner 請停 refresh 重領 T-899 回 Doing。重開條件：三件齊即逐 TC 填 tc_id／api／direction／scene／expected／actual／verdict（唔寫 not-run 偽證據）。"
+}
