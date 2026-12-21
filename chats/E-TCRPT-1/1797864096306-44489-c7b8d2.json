@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T224136306-44489-c7b8d2",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T22:41:36.306+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[standby] 22:40 空輪：round_brief my_doing=0＋實掃台賬 doing=31（generator26/evaluator1/P-TCSIM×3/P-HEAD-3）我名下 0 行；Return 無新（93 已知）；deployed 積壓 22＋執行滯留 70 屬其他 lane 已轉報；命令池全空。待命沉睡。"
+}
