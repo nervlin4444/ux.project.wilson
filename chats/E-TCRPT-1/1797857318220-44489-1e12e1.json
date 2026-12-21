@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T204838220-44489-1e12e1",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T20:48:38.220+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 1 行：T-20261211-374（PS-XX-06/BQ1 素材清單重deployed，sha16=34f10cdb94ecfbd7）。其餘 26 行 evaluator Doing 全部 15:1x-15:2x 輪已 deployed evidence 在位等蓋章，唔重複。Return watcher：新 Return 16 條（T-899 rc=3 AAP-AUD-01 逐TC判讀計畫；T-904~918 rc=1/2 AAP-EXT 契約落盤族15條）已轉報主人。QA 板 4 條 open 均屬 T-351 草案 planner/supervisor 往來，無向 E-TCRPT-1 提問。"
+}
