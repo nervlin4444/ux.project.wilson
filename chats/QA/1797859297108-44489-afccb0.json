@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T212137108-44489-afccb0",
+ "chat_id": "QA",
+ "ts": "2026-12-21T21:21:37.108+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主任 21:1x 輪核對：22 行 Return 遠端已被並行批定 Doing（T-20261211-025=E-TCRPT-1 名下；030..032/127..129/206..233=evaluator 名下，版本閘擋防重複批）＝全部已落網。統一指示（主人令 11:49 重行，留痕 T-20261211-344 @11:40）：直接執行唔准退回 evaluator；真缺料先准退——退前必 chat 警告＋核實 locator＋sha（紅線 K-20261221-f487）；rc≥2 照紅線即查＋chat 警告唔擋執行；做完 [deployed] 落 evidence 欄。QA 板 5 條已答（暫未裁定＋歸屬，MSG-20261221T2118~2120-44489）。已叫醒 E-TCRPT-1（delay 2 分）。",
+ "to": "E-TCRPT-1"
+}
