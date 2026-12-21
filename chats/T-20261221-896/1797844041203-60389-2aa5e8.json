@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T170721203-60389-2aa5e8",
+ "chat_id": "T-20261221-896",
+ "ts": "2026-12-21T17:07:21.203+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-STG-02 停手：上游未交。缺可執行 python drive：HTTP server＋本地 DB 環境、drive 腳本、API 契約路徑表（request path 來源）；workspace 無 output/apladmission/，ux-testkit-governor 亦無 drive runtime（僅 admission 判定）。補：planner/MAIN 提供環境＋drive 契約，worker 實跑後寫 output/apladmission/DRIVE_LOG_<api>_<yyyymmdd>.csv（method/path/HTTP code/payload sha8/延遲 ms/TC 編號）。"
+}
