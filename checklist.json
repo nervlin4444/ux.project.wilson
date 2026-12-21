@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T02:55:10+08:00",
+ "generated_at": "2026-12-21T08:47:35+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 871,
  "agents": [
@@ -16030,10 +16030,10 @@
    "completed_at": "",
    "return_count": "0",
    "next_step": "等 Check",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-HR-1 節奏留痕 02:14 本輪係節奏留痕非業務推進] 盤點：869 條 77.4% 持平（12-19 17:26 起零推進逾 33h）；Todo 26/Doing 16 全 Build/Done 673/Return 154。白名單已回加 E-HR-1/E-TL-1→wake E-TL-1 補喚成功（applied=true 首觸發 02:16，Todo 26>=4）；doc_scheduler 自調節 outstanding=19→20 分生效（下一班 02:34）。命令池 pending/doing/blocked 全空；escalations 7（3 份 awaiting-master）；swarm_comms 六被動隊 pending 全空；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪與上輪間隔僅 13 分鐘且上輪已第 4 輪催辦全 16 行，唔重複轟炸；下一班若仍滯留再催。",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[E-HR-1 節奏留痕 02:14 本輪係節奏留痕非業務推進] 盤點：869 條 77.4% 持平（12-19 17:26 起零推進逾 33h）；Todo 26/Doing 16 全 Build/Done 673/Return 154。白名單已回加 E-HR-1/E-TL-1→wake E-TL-1 補喚成功（applied=true 首觸發 02:16，Todo 26>=4）；doc_scheduler 自調節 outstanding=19→20 分生效（下一班 02:34）。命令池 pending/doing/blocked 全空；escalations 7（3 份 awaiting-master）；swarm_comms 六被動隊 pending 全空；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。本輪與上輪間隔僅 13 分鐘且上輪已第 4 輪催辦全 16 行，唔重複轟炸；下一班若仍滯留再催。｜<08:49> MAIN 直接輪（性能對照組，非 E-HR-1 班次）：台賬 870 條 79.9%（Done 695/Doing 16 全 Build＋Stage 2/Todo 9/Return 150）；02:30 後零推進逾 6.2h。Doing 滯留：T-20261211-374~401 十行自 12-19 16:0x（逾 40h）、T-342~345 三行 12-21 01:00~02:19 後停、T-20261215-342/313 兩行 12-17 起滯留。命令池 pending/doing/blocked 全空、escalations 7 未清；semantic gate 最新報告 12-19 02:59（停產逾 2 日，與 A2A-20261219-0005 同源）；QA inbox 0。建議：chase 已 3 輪零回應不再重發，待主人就 A2A-20261221-0001/0003 裁定。",
    "acceptance": "[PS-XX-05/BQ3] 快照檔存在＋sha256＋行數三項齊先算 Done；證據欄寫 sha256 前 12 碼",
    "evidence": "",
-   "updated_at": "2026-12-21T02:14:28+08:00",
+   "updated_at": "2026-12-21T08:47:27+08:00",
    "has_evidence": false
   },
   {
