@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T13:06:38+08:00",
+ "generated_at": "2026-12-21T13:09:51+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 871,
  "agents": [
@@ -8796,7 +8796,7 @@
    "title": "PS-05（65 張未收口，樣本票 sig-PS-05-01.idx3，來源 index.db/signoff_register）｜Build Plan：編排所需素材清單",
    "agent": "evaluator",
    "pic": "",
-   "status": "Return",
+   "status": "Doing",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Plan",
@@ -8804,14 +8804,14 @@
    "substep": "5",
    "priority": "High",
    "parent_id": "",
-   "state_since": "2026-12-19T06:03:03+08:00",
+   "state_since": "2026-12-21T13:09:45+08:00",
    "completed_at": "",
    "return_count": 1,
    "next_step": "等 Cycle Check 列嘅缺源情報",
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回（加速令流程）：04:0x 批 Doing 後逾 2h 零 evidence 欄內容、chat 零 [deployed]，兩輪催收（05:01 chase／05:34 need-evidence）無回應，照 05:34 預告執行。素材映射族行，重新認領後第一步先交計劃與證據。",
    "acceptance": "[PS-05/BQ1] 逐項寫「名稱＋所在檔＋機械判據」（至少覆蓋 65 張票所需素材）；少一樣即不完整（唔准寫『應該得』）",
    "evidence": "",
-   "updated_at": "2026-12-19T06:03:03+08:00",
+   "updated_at": "2026-12-21T13:09:45+08:00",
    "has_evidence": false
   },
   {
