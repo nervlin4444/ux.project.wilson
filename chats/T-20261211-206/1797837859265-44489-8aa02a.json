@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T152419265-44489-8aa02a",
+ "chat_id": "T-20261211-206",
+ "ts": "2026-12-21T15:24:19.265+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [W02/BQ1] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261221_gen_b37/materials_W02_20261221.md sha16=d387006b6f823e34；快照 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261221_gen_b37/baseline_W02_20261221.json sha16=7f1e53d71166d8a4；機算未收口=5（照機算登記）"
+}
