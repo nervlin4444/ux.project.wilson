@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T152242658-44489-4b8f62",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T15:22:42.658+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成素材映射族 Build Plan/Check/Generate/Evaluate 共 26 行（evidence 已回寫 8/26 行、仍在 Doing 留章待主任：18 行）。evidence 目錄=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261221_gen_b37/（materials_<票組>_20261221.md＋baseline_<票組>_20261221.json）。要點：源錨 index.db signoff_register 實錘（Claw/tk_worktree/bin/data/index.db）；機算未收口＝PS-01 25（標稱35差10）、PS-05 30（標稱65差35）、AC 2、W02 5（標稱6）、W18 6✓、W19 7（標稱6）、W20 7（標稱6）＝差異照機算登記待裁定；B-REPORT manifest 在位（sha16 46208c49784258bb）但 file_intake/B-REPORT-20261205 兩樹實查不存在＝缺料已登記（NEED_SOURCE_ANCHOR）；首輪 6 行 GitHub 409 競態已重試。"
+}
