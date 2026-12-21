@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T12:08:57+08:00",
+ "generated_at": "2026-12-21T12:11:52+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 871,
  "agents": [
@@ -16685,7 +16685,7 @@
    "title": "PS-XX-06（3 張未收口，樣本票 sig-PS-XX-06.idx5，來源 index.db/signoff_register）｜Build Evaluate：出口質量閘 BQ1–BQ8 逐條舉證",
    "agent": "evaluator",
    "pic": "",
-   "status": "Doing",
+   "status": "Return",
    "creator": "evaluator",
    "gate": "Build",
    "stage": "Evaluate",
@@ -16693,14 +16693,14 @@
    "substep": 180,
    "priority": "Normal",
    "parent_id": "",
-   "state_since": "2026-12-19T16:13:36+08:00",
+   "state_since": "2026-12-21T12:11:47+08:00",
    "completed_at": "",
-   "return_count": 0,
+   "return_count": 1,
    "next_step": "等前五條齊",
-   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
+   "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] [stale 2026-12-21T11:5x+08:00 by E-TL-1] 12-19 16:0x 批 Doing 後逾 44 小時零 evidence 零回應：evidence 欄空＋chat 末訊全係我方 [need-evidence]/[chase]（E-HR-1 00:44 第 3 輪 chase 16/16 送達核實零回應，A2A-20261221-0001 在案）——照 E-TL-1 12-19 17:2x 輪預告 stale 退回；可重批。",
    "acceptance": "[PS-XX-06/BQ4–BQ8] 逐條寫 `ID✓＋具體依據`（可反查／口徑具名／non-goals 具名／窗口／時間線一致）；缺任何一條 token 即 Return，唔准用人眼放行",
    "evidence": "",
-   "updated_at": "2026-12-19T16:13:36+08:00",
+   "updated_at": "2026-12-21T12:11:47+08:00",
    "has_evidence": false
   },
   {
