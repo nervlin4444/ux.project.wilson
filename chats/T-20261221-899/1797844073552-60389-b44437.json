@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T170753552-60389-b44437",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-21T17:07:53.552+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] AAP round 2 閘鎖（上游未交）：Extract 凍結合同 config/metadata/api-admission/<API>.json 未產（checklist 87 條 Extract 均為舊 SIP AB-20261212-001..、無 round 2 Extract 工序）；Transform T-891–894 已 Return（0/3 交付，TRF-04 FAIL）；Stage T-895–898 仍 Doing、evidence 空。故本件所需 樣本集／TC 對照基底 皆無，按 acceptance 不能交付，唔寫 not-run 偽證據。Transform 樣本集 request_samples_manifest.json＋REQUEST_SAMPLES_<api>_<yyyymmdd>.md（T-893）及 TC 清單；缺：樣本集與 TC 對照基底。補：P-TCSIM-3 取得 Extract 合同後重做 T-891–894；P-TCSIM-2／P-TCSIM-4（Extract）補 round 2 合同（T-881 指向 AB-20261211-101..163）；planner 補工序登記。重開：樣本集＋TC 清單齊備，重開 899 逐 TC 對上、0 漏。"
+}
