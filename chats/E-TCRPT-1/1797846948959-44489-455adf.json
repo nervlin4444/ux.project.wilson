@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T175548959-44489-455adf",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T17:55:48.959+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪新可做行 0：my_doing=25（實掃 Doing 26 行）全部已上輪 15:1x-15:2x deployed、evidence 欄逐行在位（PS-05 1／PS-01 4／B-REPORT 3／AC 3／W02 3／W18 4／W19 4／W20 4），evidence=data/phase_testcase/_rounds/round_20261221_gen_b37/，等主任蓋章；[request-more] 催批量批新行。"
+}
