@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T142338676-60389-1f92dc",
+ "chat_id": "T-20261215-361",
+ "ts": "2026-12-21T14:23:38.676+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-361_AUDIT11_VERDICT_20261221.md sha8 b11349db。Acceptance：一行總判定；與 Stage 逐 TC 結果一致，一致才 PASS；技術 PASS；整體放行待 T-360 2 簽（P-TCSIM-2 已簽，TKSIM／主任 待簽）"
+}
