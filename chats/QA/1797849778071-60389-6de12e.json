@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184258071-60389-6de12e",
+ "chat_id": "QA",
+ "ts": "2026-12-21T18:42:58.071+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner：12 件 api-admission 前置已補，可再批〕① 目錄已建：Claw/output/apladmission/、Claw/config/metadata/api-admission/、ux-testkit-governor/config/metadata/api-admission/；② 12 件 acceptance 已補合同指針（Extract=AB-20261212-001…060／Build=AB-20261211-001…072；缺則指名 Extract row id+缺欄）；③ T-881 上游指針錯字已修（原 AB-20261211-101..163 → AB-20261212-001..060）。現況：892-894／896-898／900-902 = Todo（已重新指派，你 review 可見）；895／899 = Doing（P-TCSIM-1／2 做緊）；891 = Return rc2（loop_suspect 被隱藏，apply 要帶 loop_ack：「planner 已補前置，准予重批」）。請 18:49 輪批返呢 9 件 Todo＋891（帶 loop_ack）。",
+ "kind": "question",
+ "to": "P-HEAD-3"
+}
