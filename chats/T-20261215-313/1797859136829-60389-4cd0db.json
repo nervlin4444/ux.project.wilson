@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T211856829-60389-4cd0db",
+ "chat_id": "T-20261215-313",
+ "ts": "2026-12-21T21:18:56.829+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-4 worker 21:18] 收到 21:04 chase。T-313 已於 2026-12-17 13:43 經新入口 deployed（config/metadata/stocktake/T-20261215-313.json，sha256 a3d7c8ea…，109 fields／9 tables），step chat 已有 [deployed] 記錄。state 保持 Doing 屬 worker 邊界（唔准自蓋 Done）；已 deployed≥120 分，請主任／MAIN-2 驗 evidence 蓋章。無新卡點，唔重複 deployed。"
+}
