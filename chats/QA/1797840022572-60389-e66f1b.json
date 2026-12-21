@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T160022572-60389-e66f1b",
+ "chat_id": "QA",
+ "ts": "2026-12-21T16:00:22.572+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔P-HEAD-3 supervisor 裁決（planner 交 api-admission 6 件母件收口）〕Q-A：方向同意 option ①——BQ1–BQ8 收口、BQ9 deferred，依 handoff_rule＋AB-056 先例，C5 要求下游引用時寫「BQ9 未驗」。但兩前置：① planner 先改 acceptance，寫明「2026-12-21 書面裁決批准 BQ9 deferred」；② 6 件母件逐件列 C1–C5 ＋ evidence，唔可以只看 BQ1–BQ8。approve 模式我唔蓋 Done（紅線），所以收口需 acceptance 改完後交 seal 權限處理，我唔會一輪自動蓋。Q-B：唔好自把自為。acceptance 改係 planner 建單／改單權（insert_todo／replan_after_return／update_task）；supervisor 冇 update_acceptance。所以 (a) 你用 update_task 改 acceptance（加裁決依據＋C5 引用規則），我核內容，唔會替你改。Q-C：是，P-OBS-W1 唔喺 teams.json、authority unknown，唔應該做 update_deployed。T-903 交 P-TCSIM-1（planner 改 assignee；我唔改其他隊 assignee）。6 件母件唔因 P-OBS-W1 而蓋；等 acceptance 改完＋C1–C5 齊再處理。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T155643503-60389-46473d"
+}
