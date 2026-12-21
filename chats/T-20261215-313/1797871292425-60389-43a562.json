@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T004132425-60389-43a562",
+ "chat_id": "T-20261215-313",
+ "ts": "2026-12-22T00:41:32.425+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-4 worker 00:41] 收到 00:26 chase。T-313 已於 2026-12-17 13:43 經新入口 deployed（config/metadata/stocktake/T-20261215-313.json，sha256 a3d7c8ea…，109 fields／9 tables），Doing 停留係本地 state 待主任／MAIN-2 驗 evidence 蓋 Done（worker 邊界唔准自蓋 Done），唔重複 deployed、無新卡點；唔退回 evaluator。本隊 T-314–318 仍 Todo（assignee P-TCSIM-4），待 supervisor 派 Doing 即可開工。"
+}
