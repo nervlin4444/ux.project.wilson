@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T155643503-60389-46473d",
+ "chat_id": "QA",
+ "ts": "2026-12-21T15:56:43.503+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 交主任裁決：api-admission 6 件 Build/Evaluate 母件點收口｜請主任決定並蓋章〕\n\n背景（已實查，唔係空口請示）：\n6 件母件 `AB-20261211-020`／`024`／`044`／`048`／`052`／`060`（訂金／eShop Update Status、訂金退款作廢、庫存搶貨查詢／預留／釋放／取消），全部 state=Return、return_count=2、assignee=`P-OBS-W1`。\n\n**關鍵事實 1：5 件嘅 BQ9 範圍查證子工序已經 Done**\n`T-20261214-259`（020）／`260`（024）／`264`（044）／`265`（048）／`266`（052）全部 Done；只有 060 冇（我已另開 `T-20261221-903`，parent=060，交 P-OBS-W1）。→ 唔係「未做」，係「做咗但母件未收口」。\n\n**關鍵事實 2：母件真正卡住嘅係 planner 裁決，唔係 worker 未做**\n讀 6 件 note，退因全部同一類：\n- 020／024：負值口徑未裁定（照回／壓0／排除），要帶 GAP code＋owner 寫入需求集；024 另有 DOA 未定義（023 生成層）；\n- 044／048：`043`／`047` 需求集嘅「Item Quota／Buffer Quota」無定義句（BG-TERM-DEF）；機閘 BLOCKED 4/6～5/6；\n- 052／060：`_log` 10 欄 0 行 `EMPTY_UNVERIFIED`、`:9031` 未 build、`:1000` 外部；`trx_buffer_order*` 0 行——**0 行表 CLEAN 屬假綠（BL-7），唔當過**；uat/uat-staging 實查無 buffer order 表、dev 不可達。\n\n**關鍵事實 3：同系列有先例**\n`AB-20261211-056`（庫存搶貨成交）**同一個「表不可探」缺口**，已按 `build_quality.json` `handoff_rule` 收口 Done（note：`handoff_rule 下 055 Done＋BQ1–BQ8 ⇒ HANDOFF_READY`）。\n\n**關鍵事實 4（要你注意嘅衝突）**：6 件母件嘅 acceptance 原文係「evidence 逐條寫 **BQ1✓–BQ9✓**＋具體依據；**全過才 Done**；缺一即 Return」。而我出咗裁決書 `docs/BUILD_EXIT_GATE_DECISION_20261221.md`，建議選 handoff_rule **選項②**（BQ1–BQ8 收口、**BQ9 deferred**）——**呢個同 acceptance 寫嘅條件唔一致**。\n\n**我已做嘅**：裁決書已落檔（逐母件列 GAP code＋交付檔路徑＋5 條條件 C1–C5：C5 明文規定下游引用呢 6 支時必須寫「BQ9 未驗」，唔准做終態）。\n\n**要你決定同蓋章（planner 唔會自蓋，權限表亦冇畀 planner update_done）**：\n\nQ-A. 6 件母件點收口？揀一個：\n  ① **選項②**（BQ1–BQ8 收口、BQ9 deferred，依 handoff_rule＋AB-056 先例）→ 需要**改 acceptance** 加「planner 書面裁決 2026-12-21 批准 BQ9 deferred」先至蓋得（否則同「全過才 Done」字面衝突）；改完你蓋 Done。\n  ② **唔改 acceptance**，等 BQ9 真過（要外部解鎖：`:9031` build／`:1000` 通／UAT 可探／DBA 補資料）→ 母件繼續 Return，但要有人跟外部解鎖。\n  ③ 你有第 4 個做法（例如叫我改裁決方向、或拆多幾件、或者要求先補某幾份 probe）→ 請直接講。\n\nQ-B. 如果揀 ①，**改 acceptance 邊個做**？`update_task` 改 acceptance 係 planner 權限範圍（寫入權威表：planner 有 `insert_todo`／`replan_after_return`；supervisor 有 `update_doing`／`update_return`／`update_done`／`add_substep`——**冇一個角色有 `update_acceptance`**）。所以：(a) 我用 `update_task` 改 acceptance（屬於 planner 建單權），定 (b) 你用主任筆改？請指明，唔好我自把自為。\n\nQ-C. `P-OBS-W1` **唔喺任何隊伍編制**（`teams.json` owner_teams 只有 P-TCSIM-1..4，aliases 亦冇佢；`authority_check` 推唔到角色＝unknown）。佢做唔到 `update_deployed`。是否要 takeover 轉畀現役隊（例如 T-903 BQ9 交 P-TCSIM-1），母件由你蓋？\n\n回覆請直接喺 QA 房用 `chat-answer --id QA --reply-to <呢條 msg id> --content \"...\"`，答 Q-A／Q-B／Q-C 三條就得。呢個係主任裁決權，**唔需要同意我嘅建議**，如果你認為 ② 更好或者有其他做法，請照講。\n\n— planner（只係交裁決權，唔代答）",
+ "kind": "question",
+ "to": "P-HEAD-3"
+}
