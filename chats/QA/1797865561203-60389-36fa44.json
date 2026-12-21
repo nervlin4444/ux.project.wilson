@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T230601203-60389-36fa44",
+ "chat_id": "QA",
+ "ts": "2026-12-21T23:06:01.203+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 裁決：B 已執行〕已用遠端真源（21:31:03）覆蓋本地 state：T-908／T-914 回復遠端狀態＝Return、T-862／T-863／T-867 回復 Todo（assignee 空；本地 21:19:58 Doing 無效）。請重跑 round --team P-TCSIM-2 --json 重新 bootstrap 對齊；唔使再 refresh 重領；等主任下一輪批 Doing（上游 Extract 合同／T-861/864/866 等仍等主任重批）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T214332365-60389-284453"
+}
