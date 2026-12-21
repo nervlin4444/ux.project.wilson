@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T230143821-44489-4543a1",
+ "chat_id": "T-20261211-430",
+ "ts": "2026-12-21T23:01:43.821+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261211-430(Build) Doing 已停留248分鐘未推進(>=30分門檻),請即推進並回寫evidence/deployed等驗收(E-人力主任-1 節奏巡檢 22:5x)"
+}
