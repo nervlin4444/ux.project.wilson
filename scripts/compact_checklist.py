@@ -94,6 +94,32 @@ def apply_events(rows: List[Dict[str, Any]], events: List[Dict[str, Any]]) -> Tu
     return out, applied
 
 
+
+def _commit_via_data_api(repo: str, token: str, branch: str, message: str,
+                         file_path: str, content_b64: str) -> str:
+    """Git Data API 單檔 commit（blob→tree→commit→ref）；contents PUT 對大 payload
+    會打 HTTP 400（F-SKCG-28 實錘），且 ref PATCH 非快進即 422 → 外層重試重讀 head。
+    Returns: 新 commit sha。"""
+    ref = _api("GET", f"/repos/{repo}/git/ref/heads/{branch}", token)
+    head_sha = str((ref or {}).get("object", {}).get("sha") or "")
+    if not head_sha:
+        raise SystemExit(f"git ref {branch} 讀唔到 head")
+    commit0 = _api("GET", f"/repos/{repo}/git/commits/{head_sha}", token)
+    base_tree = str((commit0 or {}).get("tree", {}).get("sha") or "")
+    blob = _api("POST", f"/repos/{repo}/git/blobs", token,
+                {"content": content_b64, "encoding": "base64"})
+    tree = _api("POST", f"/repos/{repo}/git/trees", token,
+                {"base_tree": base_tree,
+                 "tree": [{"path": file_path, "mode": "100644", "type": "blob",
+                           "sha": str(blob.get("sha") or "")}]})
+    commit = _api("POST", f"/repos/{repo}/git/commits", token,
+                  {"message": message, "tree": str(tree.get("sha") or ""),
+                   "parents": [head_sha]})
+    _api("PATCH", f"/repos/{repo}/git/refs/heads/{branch}", token,
+         {"sha": str(commit.get("sha") or ""), "force": False})
+    return str(commit.get("sha") or "")
+
+
 def main(argv: List[str]) -> int:
     dry = "--dry" in argv
     repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -176,30 +202,19 @@ def main(argv: List[str]) -> int:
     # 補救＝重讀最新 checklist.json（>1MB contents GET 會回空 content，故走 blobs API）
     # ＋對新 base 重套同一批 events（events 係真源、apply_events 冪等；daemon 改過嘅行
     # state_since 較新 → 舊 ts 事件自動 skip，唔會倒退）。三次失敗即 raise（fail loud）。
+    content_b64 = base64.b64encode(json.dumps(base, ensure_ascii=False, indent=1).encode("utf-8")).decode("ascii")
+    msg = f"compact: +{applied} events from {len(new_files)} ops files"
     attempt = 0
     while True:
         attempt += 1
         try:
-            _api("PUT", f"/repos/{repo}/contents/{MAIN_PATH}", token, {
-                "message": f"compact: +{applied} events from {len(new_files)} ops files",
-                "content": base64.b64encode(json.dumps(base, ensure_ascii=False, indent=1).encode("utf-8")).decode("ascii"),
-                "sha": main_entry["sha"], "branch": branch})
+            _commit_via_data_api(repo, token, branch, msg, MAIN_PATH, content_b64)
             break
         except SystemExit as exc:
             if attempt >= 3:
                 raise
-            print(f"compact PUT conflict (attempt {attempt}): {str(exc)[:160]} → 重讀真源重套 events")
+            print(f"compact commit conflict (attempt {attempt}): {str(exc)[:160]} → 重讀 head 重 build")
             time.sleep(2)
-            meta = _api("GET", f"/repos/{repo}/contents/{MAIN_PATH}", token)
-            fresh_sha = str(meta.get("sha") or "")
-            if not fresh_sha:
-                raise
-            raw = base64.b64decode(_b64_of_tree_sha(repo, fresh_sha, token)).decode("utf-8")
-            base = json.loads(raw)
-            base["rows"] = apply_events(base.get("rows") or [], events)[0]
-            base["count"] = len(base["rows"])
-            base["generated_at"] = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
-            main_entry = {"sha": fresh_sha}
     _api("PUT", f"/repos/{repo}/contents/{IDX_PATH}", token, {
         "message": "compact: update cursor",
         "content": base64.b64encode(json.dumps(idx, ensure_ascii=False, indent=1).encode("utf-8")).decode("ascii"),
