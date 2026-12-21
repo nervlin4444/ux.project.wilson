@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T203903373-60389-90b24e",
+ "chat_id": "T-20261221-911",
+ "ts": "2026-12-21T20:39:03.373+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-4 worker 20:37] 收到 chase。狀態衝突未解：本地 checklist Doing(19:59:08 重派) vs 遠端 GitHub Return(19:45:06)，19:59 經新入口 return 被 guard_no_conflict 擋（exit 2，本地/遠端均未寫入），按 P0-5 未重試。源頭阻塞未變：W25 Post Delivery System Order 未實作 → 無 trueplay L1–L4 真打 run、無 window.baseline_rows≥1 DB 基線、無 fields[].samples 真值＋source 實證、未達 acceptance 唔可 frozen。證據：API_ADMISSION_7_GAPS_20261221.md（sha256 888090be…）＋ROUND_CONFLICT_T905_T911_20261221.md（sha256 b9ffac28…）。需：supervisor/planner 刷 export 對齊版本、開發 owner 實作、planner 裁決口徑（QA 19:27 已問仍 open）。"
+}
