@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T214034698-60389-4cfb52",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-21T21:40:34.698+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1 21:38 輪：重試 return 仍被擋（遠端 state=Todo／assignee=''，本地 Doing／P-TCSIM-1；寫入守衛：遠端已被其他 agent 更新）→ 本件 0 寫入。缺口報告留檔 BUILD_861_TESTKIT_SIM_GAP_20261221.md（42 行／sha8 71a6ecbc）。等 planner 裁決 QA MSG-20261221T212639648-60389-e7f20b（A 對齊 Doing／B 維持 Todo 待重派）。"
+}
