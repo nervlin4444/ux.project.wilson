@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184345852-60389-456717",
+ "chat_id": "T-20261221-895",
+ "ts": "2026-12-21T18:43:45.852+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游合同欄位缺（18:28:54 重掛＋18:43 前置已補後再核）：① 三個新目錄已存在但全空——/Users/kevinlinz/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/、Claw/config/metadata/api-admission/、Claw/output/apladmission/ 各 0 檔 → 15 支 API 逐支契約路徑（config/metadata/api-admission/<API>.json：method／path／request／response／schema）未產出；② Extract 閘 AB-20261212-001（SIP API Wilson outbound：編排 Extract，缺 schema／契約欄位）、AB-20261212-002（盤點素材，缺素材包）、AB-20261212-003（抽取格式化）、AB-20261212-004（驗收素材包）四行仍 Doing（P-HEAD-3；Extract 其餘 79 Done／4 Todo）→ 契約欄位未交；③ testkit repo／改動前逐檔 sha8 基線未提供（AAP Transform T-20261221-891 Return×2、T-892–894 Todo，未交 request samples／改動範圍）。缺：①15 支 API 契約路徑（method/path/schema）②testkit 改動前逐檔 sha8 基線。補：P-HEAD-3 完成 AB-20261212-001..004＋產出 config/metadata/api-admission/<API>.json；planner 提供 testkit repo／基線。"
+}
