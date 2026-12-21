@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T230058506-60389-6d5af7",
+ "chat_id": "T-20261215-363",
+ "ts": "2026-12-21T23:00:58.506+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[status] 23:05 回 E-HR-1 21:04 巡檢：T-20261215-363 已於 14:23:05 deployed（檔案 T-20261215-363_... sha8 6fd5617e，acceptance 逐條對），state 仍 Doing 係等 P-HEAD-2 batch_verify 蓋 Done；本 worker 唔重做、無新交付，請主任／P-HEAD-2 蓋章關單。"
+}
