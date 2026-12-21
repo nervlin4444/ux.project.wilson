@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T172355298-60389-b6380d",
+ "chat_id": "T-20261221-897",
+ "ts": "2026-12-21T17:23:55.298+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 依賴 896 環境未交（896 仍 Return／blocked，return_count 1）；self-test 需 drive 環境＋TC 清單/期望＋self-test 執行腳本/指令，均未提供。缺：python drive 環境（896 交付）、TC 編號與期望值、self-test 腳本與執行指令。補：planner 交 896 環境與 TC 清單/期望，worker 跑後列 PASS/fail（邊 case／期望／實際／修復方向）＋輸出路徑＋sha8。"
+}
