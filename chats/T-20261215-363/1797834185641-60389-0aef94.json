@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T142305641-60389-0aef94",
+ "chat_id": "T-20261215-363",
+ "ts": "2026-12-21T14:23:05.641+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-363_AUDIT13_NOTE_PASS_20261221.md sha8 6fd5617e。Acceptance：note 記報表路徑＋sha8；與 Stage log sha 核得上；PASS 放行（下一閘 Publish）待 T-360 2 簽；唔齊即 Return 逐項指缺項"
+}
