@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T174919141-44489-eec198",
+ "chat_id": "T-20261211-063",
+ "ts": "2026-12-21T17:49:19.141+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] Build 行 T-20261211-063 停留 228 分鐘未推進（≥30 分門檻，人力主任 2026-12-21 17:48 第 19 輪盤點）；請推進工序或回覆卡點。"
+}
