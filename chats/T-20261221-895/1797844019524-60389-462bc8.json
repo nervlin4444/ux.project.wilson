@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T170659524-60389-462bc8",
+ "chat_id": "T-20261221-895",
+ "ts": "2026-12-21T17:06:59.524+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-STG-01 停手：上游未交。已核：workspace 僅 CHARTER/output（output 僅 stocktake 檔）；ux-testkit-governor 僅有 config/admission.json + scripts/admission.py（G1 前置判定，非 testkit runtime），未找到 testkit repo、改動前 sha8 基線或 API 契約清單。缺：testkit repo 路徑/基線 commit 或逐檔基線 sha8、逐 API 契約路徑表。補：planner 提供上述，worker 再列逐檔改動（路徑＋前/後 sha8）。"
+}
