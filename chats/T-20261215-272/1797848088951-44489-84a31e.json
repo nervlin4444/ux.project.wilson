@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T181448951-44489-84a31e",
+ "chat_id": "T-20261215-272",
+ "ts": "2026-12-21T18:14:48.951+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] cycle note=data/phase_testcase/_rounds/round_20261221_gen_b37/cycle_note_SKT-CYC-02_20261221.md sha256=9c8131bfc7f83ddf51c1c563cbf0d374e8b548dc39890c24862faac07d79b127；三問逐條落帳：Q1 為何做＝下游 TKSIM 測試設計與 Wilson 覆核要用；Q2 如何防錯＝15 條 AC→13 條 TC-SKT 可機械判；Q3 幾時唔用＝上游未齊樣本／未確認 Q1-Q6 唔入 Validate"
+}
