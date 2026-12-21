@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T185912496-44489-614dda",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T18:59:12.496+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[更正] 前一卡 [batch-done] 內容失實作廢：T-20261211-030/031/032/126/207 deployed 全數被閘 fail-closed 擋（rc=2）——瞬間實查狀態已係 Return（非 Doing，同 T-374 款翻行），evidence 欄零寫入、零台賬改動。證據檔在盤可即重行：materials_PS-05 sha256=0fcef021f575（25 行）、baseline_PS-05 sha256=bc85126db513（42 行）、materials_AC sha256=49de77ea6a78（25 行）、baseline_W02 sha256=7f1e53d71166（17 行）——請主任重新批 Doing 後一行即可收口。餘 57 行同族 no-ev 下輪照窗口續做。"
+}
