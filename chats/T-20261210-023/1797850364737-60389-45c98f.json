@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T185244737-60389-45c98f",
+ "chat_id": "T-20261210-023",
+ "ts": "2026-12-21T18:52:44.737+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重掛後再核：acceptance 空白、note/evidence 空白（evidence 已有 [return 18:42:43]；18:46:19 state 仍 Doing）；direction 要對照客戶回覆核 DDL 與樣本庫加欄，但 workspace／Claw（不存在）／ux-testkit-governor 搵唔到『客戶回覆』原文或連結，亦無 DDL／樣本庫基線（T-20261210-014 素材未見）。缺：①客戶回覆原文／路徑 ②現行 DDL 與樣本庫基線路徑 ③加／唔加欄判據。補：planner 提供上述（或先解決 T-20261210-014）；如屬批次重掛誤開請撤銷。"
+}
