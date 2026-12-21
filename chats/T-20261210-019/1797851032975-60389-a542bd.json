@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T190352975-60389-a542bd",
+ "chat_id": "T-20261210-019",
+ "ts": "2026-12-21T19:03:52.975+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] 獨立復跑審計無料可跑（延續 rc1；18:49 rc2 曾 409／timeout 未落帳，19:03 再核同一結論）：skills 樹（-maxdepth 3）無 st_selftest 腳本、無契約 46 斷言清單、無 drive log／stdout 原文可附 sha8；該條為 2026-12-10T18:47:34 舊 Done 紀錄（evidence 空、state 被 refresh 刷回 Doing）之過期殘留，非本輪新工序。缺：①st_selftest 本體路徑 ②契約 46 斷言定義 ③drive log／stdout 原文。補：planner／ux-testkit-governor 所有者提供 assets 位置或重發工序（並請停 refresh 重領）；齊料即可獨立復跑逐條 pass/fail＋sha8。"
+}
