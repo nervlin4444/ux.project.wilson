@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T132753043-44489-32b9a7",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T13:27:53.043+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[standby] 2026-12-21 13:26 輪（被動條款空輪）：待命：無工單——round_brief generator my_doing=0/todo=0/done=22/return=1（T-848 escalation）；主人令講嘅 Return 批覆（T-20261211-344 @11:40）未見落到本 lane Doing 行（generator doing=0），命令池 pending/doing 全空，chat 板無新 [question] 卡。照待命鐵律即刻 one-off 沉睡（CLAW_HOME env 已帶），等主任批 Doing 行再叫醒。零寫入輪：master excel／台賬 JSON 零手改、無巡檢無 registry 盤點。"
+}
