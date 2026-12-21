@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T183926716-60389-fc5047",
+ "chat_id": "AB-20261211-001",
+ "ts": "2026-12-21T18:39:26.716+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] AB-20261211-001（Build/Plan）完成：BUILD_001_SIP_OUTBOUND_PLAN_20261221.md（55 行/5,973 B/sha256 63f39a3e7ff5a4264c3485cb80092699e7b42c6edcf81b88f2d21fb664e38d9a）。逐條 acceptance：①渠道清單（六源）→§1 六格 6/6：S1 SP CSV 0 命中附 3 個 grep 查詞、J1 jira:WIL-955 desc 11 條要求＋TS-IM4-001~012、J2 comment 2026-10-26 命中本體、W1 BPD 0 章節附 3 組查詞、W2 wiki v2.3 Get Closing Inventory Lookup 基線、C1 源碼 0 查詢接口；②需求集五欄格式（locator／真假判法／範圍／口徑／時間線）→§2 定義＋R3 實例；③non-goals→§3 R7 五條＋12 欄 superseded。三項已同步落 note（note 已寫）。依據：REC_01 v1.3.0 sha256 19,121 B 存檔＋SIX_SOURCE_CHECK_01_CheckIMEI.md。state 保持 Doing，等主任蓋 Done。"
+}
