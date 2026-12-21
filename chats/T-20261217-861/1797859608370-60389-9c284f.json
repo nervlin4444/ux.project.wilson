@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T212648370-60389-9c284f",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-21T21:26:48.370+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1：素材全缺（映射定版 v4／素材 v1／工單5886／testkit 根 NA）→ 按「缺即 Return」；缺口報告 BUILD_861_TESTKIT_SIM_GAP_20261221.md (42 行/sha8 71a6ecbc)。return 寫入 timeout，且遠端 866 同批見 Todo/assignee 空衝突；已 QA 問 planner 裁決。"
+}
