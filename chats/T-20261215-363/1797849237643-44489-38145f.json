@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T183357643-44489-38145f",
+ "chat_id": "T-20261215-363",
+ "ts": "2026-12-21T18:33:57.643+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] Doing 停留 ≥30 分鐘未推進，請即匯報卡點或推進（人力主任 18:30 巡檢）"
+}
