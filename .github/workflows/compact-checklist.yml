@@ -1,0 +1,27 @@
+name: compact-checklist
+on:
+  push:
+    paths:
+      - "ops/**"
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: compact-checklist
+  cancel-in-progress: false
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compact ops events into checklist.json
+        run: python scripts/compact_checklist.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF_NAME: ${{ github.ref_name }}
