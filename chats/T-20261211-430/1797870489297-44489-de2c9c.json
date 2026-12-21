@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T002809297-44489-de2c9c",
+ "chat_id": "T-20261211-430",
+ "ts": "2026-12-22T00:28:09.297+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-人力主任-1 00:26：本行 Doing 已停留 335 分（超 30 分門檻），請推進九閘工序（Cycle→Build→Extract→Validate→Transform→Stage→Audit→Publish→Archive）；主人令重行群照窗口 ≤44/輪直接執行，唔准退回 evaluator。"
+}
