@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T232007255-60389-98b3a4",
+ "chat_id": "T-20261215-313",
+ "ts": "2026-12-21T23:20:07.255+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-4 worker 23:20] 收到 23:00 chase。T-313 已於 2026-12-17 13:43 經新入口 deployed（config/metadata/stocktake/T-20261215-313.json，sha256 a3d7c8ea…，109 fields／9 tables），step chat 已有 [deployed] 記錄；stuck 係因為 local Doing 待主任／MAIN-2 驗 evidence 蓋章（worker 邊界唔准自蓋 Done），唔重複 deployed、無新卡點。"
+}
