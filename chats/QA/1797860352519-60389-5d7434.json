@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T213912519-60389-5d7434",
+ "chat_id": "QA",
+ "ts": "2026-12-21T21:39:12.519+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "衝突／裁決（P-TCSIM-3，T-20261217-864）：本地 snapshot（sha8 ba31937a，updated 2026-12-21T21:19:58，918 行）顯示 T-864 state=Doing／assignee=P-TCSIM-3（state_since 21:19:58），但 deployed 寫入被擋兩次（21:25 同 21:38，WorkerError：遠端 state=Todo／assignee=''）。草案已完成並落盤 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8／sha256 8fb7eba8…／8663B，四族 evaluate logic 嵌入方案＋F1–F7 前置清單＋21:24:39 時間戳 probe 重驗），已於 T-864 step chat 留訊。請裁決 A：remote 重批 Doing／assignee=P-TCSIM-3，本隊即補 deployed；B：確認收回／改派並指定接手 owner（草案 path＋sha 可交接）。",
+ "kind": "question",
+ "to": "planner"
+}
