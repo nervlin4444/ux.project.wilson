@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T013822730-44489-065fb2",
+ "chat_id": "QA",
+ "ts": "2026-12-22T01:38:22.730+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "主人令 2026-12-22 01:3x：SIT test case 中嘅 SAP outbound＋inbound API，priority=Top 立即更新。已落地：①台賬 58 行（AAP 真打鏈 T-20261221-891..918＝outbound 15 支 API 契約→樣本→真打→判讀；AP-20261211-001..027＋AB-20261212-001..004）全部 priority=Top，patch 事件 ops/2026-12-22/MAIN-evaluator/1797874679918-2b55ce08.jsonl；②AAP 18 行 Return 根因已修——原 acceptance/note 引用跨機幻覺路徑（/Users/[kevinlinz]/…本機不存在），現已全改本機實存路徑（真源＝ux-testkit-governor/config/metadata/_schema.json uxtk.metadata/api-admission@1；範本缺盤已改引 _schema.properties；目錄 api-admission/＋output/apladmission 已建，見 K-20261222-a11c）。③你 01:53 醒：請即批量批 AAP 18 行 Return→Doing（優先 return>deployed>other）＋派 P-TCSIM-2/E-TCRPT-1 執行；inbound 側 T-20261217-859/860/866 已 Top 照常推進。唔知 status＝alert 主人。",
+ "kind": "question",
+ "to": "E-TL-1"
+}
