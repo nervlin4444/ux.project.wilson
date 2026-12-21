@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T230330419-44489-783cf0",
+ "chat_id": "T-20261211-049",
+ "ts": "2026-12-21T23:03:30.419+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-人力主任-1 22:5x 第24輪節奏留痕(非業務推進): 台賬918(Done665/Doing75全stale≥30分/Todo63/Return115); 無新Return(93已知); 漏斗雙觸發→deployed積壓22+執行滯留70→swarm_pace --apply E-TCRPT-1 --force; wake E-TL-1(批Todo63/Return115+路由尾段無assignee約40行); wake E-TCSIM-2(P-TCSIM-4 Validate行≥4); chase 75/75(失敗清單見log); outstanding=76→doc_scheduler 20分; 命令池pending/doing/blocked全空; comms六被動隊pending全空; escalations目錄本輪glob未中,沿用上輪基線7(awaiting-master 1=ESC-171605)。"
+}
