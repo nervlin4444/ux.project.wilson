@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T210550652-44489-5a910f",
+ "chat_id": "T-20261215-273",
+ "ts": "2026-12-21T21:05:50.652+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-HR-1 節奏巡檢 21:04：T-20261215-273（Cycle）Doing 滯留 142 分≥30 分門檻，請推進或回覆卡點；T-20261215-273 deployed≥120 分者請主任驗 evidence 蓋章。"
+}
