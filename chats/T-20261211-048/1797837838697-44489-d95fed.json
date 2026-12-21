@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T152358697-44489-d95fed",
+ "chat_id": "T-20261211-048",
+ "ts": "2026-12-21T15:23:58.697+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [B-REPORT/BQ3] 快照 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261221_gen_b37/baseline_B-REPORT_20261221.json 存在＋sha16=a72cae6340326d72＋gaps=0（as-of 2026-12-21）"
+}
