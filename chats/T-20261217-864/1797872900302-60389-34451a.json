@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T010820302-60389-34451a",
+ "chat_id": "T-20261217-864",
+ "ts": "2026-12-22T01:08:20.302+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（acceptance① 未滿足）：01:07 實查 snapshot（sha8 b08b5a78／updated 01:05:13／921 行）— T-20261217-863（Validate 3.4）state=Return／rc=2（updated 00:46:21、assignee P-TCSIM-2），非 Done → 按 direction ①「未 Done 即停手 Return 寫明等 863」。缺：T-863 Done 證據（Validate 3.4 產出）。補件：P-TCSIM-2（Validate）先完成 T-863。草案仍喺 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8，21:24 帶時間戳 probe 報告）。"
+}
