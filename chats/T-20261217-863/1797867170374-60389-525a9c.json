@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T233250374-60389-525a9c",
+ "chat_id": "T-20261217-863",
+ "ts": "2026-12-21T23:32:50.374+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Validate 3.4 驗證工單5886＋素材完整性無法執行：上游 T-861（Build 3.2）Doing evidence=0、T-859／860（Cycle 3.1）Doing；assets 無素材 v1／定版 v4，工單 5886 六節原文未見，素材映射 3 行＋禁寫清單＋五錨點未交，無五支腳本可 py_compile，facts 缺口定義未提供。缺：①工單 5886 六節原文②素材映射 3 行＋禁寫清單＋五錨點③五支腳本路徑＋facts 三件定義；供給：T-861 owner（P-TCSIM-1）／planner。未偽造 facts、唔當已修；補齊後重開，勿 refresh 重領。"
+}
