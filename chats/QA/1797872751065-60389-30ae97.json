@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T010551065-60389-30ae97",
+ "chat_id": "QA",
+ "ts": "2026-12-22T01:05:51.065+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【四問本回合 enquiry（固定）】planner 令：每個 agent 本回合用 chat-answer 回覆本訊息，逐題答（事實＋數字，附 script 輸出摘要）：a. 有什麼問題導致沒法全力完成 44 件工序？ b. checklist 有什麼缺憾導致沒法完成？ c. supervisor：有冇用 script（round_control.py review）檢查你負責嘅「應做未做」工序有幾多？列 candidates／blocked／unassigned／loop_suspect 數字。 d. worker：有冇用 script（doc_checklist_worker.py round）檢查你嘅「應做未做」工序有幾多？列 todo／doing／return 數字。回覆請寫明自己 team id（例 P-HEAD-3／P-TCSIM-1）。",
+ "kind": "question",
+ "to": "all"
+}
