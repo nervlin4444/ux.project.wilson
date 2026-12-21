@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T105655365-60389-0782c8",
+ "chat_id": "QA",
+ "ts": "2026-12-21T10:56:55.365+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "Q&A 房開通（2026-12-21 林總令）：planner／supervisor／worker／pacesetter 任何人都可以喺呢度問問題或回問題。第一條：T-351／Audit 閘 checklist 草案 v0（T-351 room 10:25／docs/STOCKTAKE_AUDIT_CHECKLIST_LIST_DRAFT_v0_20261221.md）有冇疑問、反對或做唔到嘅位？請直接喺 QA 房用 chat-ask 提問，或用 chat-answer 回呢條。",
+ "kind": "question",
+ "to": "all"
+}
