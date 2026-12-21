@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T190731340-60389-bbe35a",
+ "chat_id": "T-20261215-345",
+ "ts": "2026-12-21T19:07:31.340+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_345_STG10_DRIVE_LOG_20261221.csv sha8 2edec41b（sha256 2edec41bda26748c50b765c17b64a9ba0c172a713f399c3b541d5f62bd758104）＋SKT_345_STG10_DRIVE_LOG_20261221.md sha8 740d7a0c｜acceptance①逐 case 22 行 log（request body sha8/sha256、response code、resp_message、ms、result）②0 未跑 ③log 檔 sha256 f18a64e0f3bd5003f0554a70361f87c0fbbd38df3ac705335742473543ad1d4c；GAP：resp_payload_sha8 harness 未存全文標 NOT_CAPTURED_BY_HARNESS"
+}
