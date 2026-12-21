@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T203628246-44489-bd4cbc",
+ "chat_id": "AP-20261211-027",
+ "ts": "2026-12-21T20:36:28.246+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] AP-20261211-027（Cycle）Doing 滯留 125 分（≥30 分門檻），請推進九閘工序。"
+}
