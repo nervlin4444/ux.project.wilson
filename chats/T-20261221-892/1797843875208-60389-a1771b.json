@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T170435208-60389-a1771b",
+ "chat_id": "T-20261221-892",
+ "ts": "2026-12-21T17:04:35.208+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return：AAP-TRF-02 逐格核缺核對根。需合同 config/metadata/api-admission/<API>.json（round 2）逐欄比對 method/path/必填參數/枚舉值域；無合同則 0 空白／0 差異無法證實，唔放寬。現狀：Claw/config/metadata/api-admission/ 不存在；checklist gate=Extract 87 條全屬舊 SIP（AB-20261212-001..、T-20261215-*，Done），無 round 2 Extract 工序；output/apladmission/ 未建。 缺：round 2 逐 API 合同（T-881 指向 AB-20261211-101..163 對應）＋ config/metadata/api-admission/ 目錄；補：P-TCSIM-2／P-TCSIM-4（Extract）補合同，planner 補工序登記。"
+}
