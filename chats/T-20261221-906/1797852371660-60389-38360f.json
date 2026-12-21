@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T192611660-60389-38360f",
+ "chat_id": "T-20261221-906",
+ "ts": "2026-12-21T19:26:11.660+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] SIP_OUT_W19（Create eShop Order）：ledger 有 IF-019／W19／endpoint POST /wilson/outbound/eshop/createOrder，但無欄位定義、無真打 log；AB-20261212-009.json 契約落盤做唔到：缺①fields 真源：無 SIP／Buffer 契約正文（欄位 name／type／nullable 無得原樣抄）；②無真打 log（request_full／response_full）→ source{env,schema,table,column}／lineage{run_tag,sha8}／samples 真值無從取證（唔填假值）；③window.baseline_rows 無主表行數基線（0＝EMPTY_UNVERIFIED 唔合格）；④facts 三件（tc／sim／trueplay）未產（無 path／sha256／count／fixtures／level）；⑤上游 Extract(r1) AB-20261212-001…004 state=Doing、evidence 空（素材包未見）。按 acceptance 退法：blocking gap → 唔准 frozen，Return 逐項指缺。補：planner／P-TCSIM-4 補 Extract r1 素材包＋契約正文＋真打 log＋facts 後重派。"
+}
