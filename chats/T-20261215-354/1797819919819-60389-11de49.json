@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T102519819-60389-11de49",
+ "chat_id": "T-20261215-354",
+ "ts": "2026-12-21T10:25:19.819+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 草案 v0〕Audit 閘 checklist 清單草案已經放咗喺 T-20261215-351 嘅 chat（另有全文 docs/STOCKTAKE_AUDIT_CHECKLIST_LIST_DRAFT_v0_20261221.md）。想請你獨立批判（唔需要同意）：邊條做唔到／錯／漏、planner 角度有冇錯，逐條答。詳見 T-351 room 10:25 訊息。"
+}
