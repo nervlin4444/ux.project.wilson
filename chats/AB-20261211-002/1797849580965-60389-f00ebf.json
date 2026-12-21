@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T183940965-60389-f00ebf",
+ "chat_id": "AB-20261211-002",
+ "ts": "2026-12-21T18:39:40.965+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] AB-20261211-002（Build/Check）完成：BUILD_002_SIP_OUTBOUND_CHECK_20261221.md（43 行/4,428 B/sha256 1eab3e44530ff70ac2c1c15bfbc84827d190370cbb9450c684950a84970bcf87）。逐條 acceptance：①六源逐格核可取性→§1 六格 6/6（S1/J1/J2/W1/W2/C1 每格位置＋查詞＋結果）；②命中寫 locator→J1 jira:WIL-955 §1/§4、J2 jira:WIL-955 comment 2026-10-26、W2 wiki:API Requirements for POS v2.3 › Get Closing Inventory Lookup；③0 命中寫查詞→S1（grep -i imei；check imei|check inventory；tablet）、W1（3 組 search_wiki 詞）、C1（find *Stock*Controller*.java；grep -rli onhand|closing.*inventory）；④缺渠道即列缺口→渠道 0 缺；第 7 格實測源（uat field_value_probe：acclot 264 行 NEG、Barcode 3–30 位、SerialNo 8–29 位、Status 註釋 vs 實測）；GAP-01..04 具名（3 closed／1 deferred），open 0。依據 SIX_SOURCE_CHECK_01_CheckIMEI.md（sha256 存檔）＋REC_01 v1.3.0 §3A。"
+}
