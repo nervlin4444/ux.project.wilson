@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T192703673-60389-1e0786",
+ "chat_id": "T-20261221-913",
+ "ts": "2026-12-21T19:27:03.673+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-20261221-913 AB-20261212-037 SIP_OUT_P25（Received eShop/Welab Shop Pickup）：未落盤（api-admission/ 仍空，未寫新檔，唔覆蓋）。缺：facts.trueplay L1–L4 真打 run（path＋sha256 64hex＋reproduce）——現況：BUILD_039_P25_PICKUP_GENERATE.md: | 現行源 | `wiki:doc=1694`「POS server API inbound 缺陷報告 2026-12-02」，**D-03 端點未部署：兩候選路徑均 404（run2 block 11）**；**全文本地未落地** | `apis[9].requirement.current`／0；BUILD_040_P25_PICKUP_EVALUATE.md: | M6 | 流水線機檢 | `build_quality.py`（IF-025） | 見 §5.3（本輪未跑全量，理由：attested 需本檔落 BQ tokens 先） |；trueplay 只能 NOT_RUN，按 SOP 步驟4／acceptance（trueplay.level≠NOT_RUN）唔准 frozen。缺：fields[].samples 真值＋source{env,schema,table,column} 實證；缺：window.baseline_rows 真行數（無 DB 連線／as_of 主表行數基線，唔寫 0 或假數）。補：開發 owner 實作＋部署該 endpoint；平台／TKSIM 跑 L1–L4 真打交 run log；DB owner 提供 as_of 主表行數基線；齊料後重交此件（唔准 lorem／全 0／未定義枚舉值）。"
+}
