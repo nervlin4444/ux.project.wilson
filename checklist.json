@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T17:44:37+08:00",
+ "generated_at": "2026-12-21T17:44:57+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 903,
  "agents": [
@@ -5439,7 +5439,7 @@
    "agent": "",
    "pic": "",
    "status": "Todo",
-   "creator": "C-團隊主管",
+   "creator": "user",
    "gate": "Cycle",
    "stage": "Plan",
    "step": "1",
@@ -5453,7 +5453,7 @@
    "note": "",
    "acceptance": "",
    "evidence": "",
-   "updated_at": "2026-12-21T17:20:30+08:00",
+   "updated_at": "2026-12-21T17:44:45+08:00",
    "has_evidence": false
   },
   {
@@ -5646,7 +5646,7 @@
    "agent": "planner",
    "pic": "",
    "status": "Done",
-   "creator": "C-團隊主管",
+   "creator": "user",
    "gate": "Cycle",
    "stage": "Plan",
    "step": "1",
@@ -5660,7 +5660,7 @@
    "note": "【Cycle收口 2026-12-15T00:0x HKT 主人令】整閘放行→Done；下一閘 Build",
    "acceptance": "",
    "evidence": "",
-   "updated_at": "2026-12-21T17:20:30+08:00",
+   "updated_at": "2026-12-21T17:44:45+08:00",
    "has_evidence": false
   },
   {
