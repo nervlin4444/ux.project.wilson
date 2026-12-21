@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T010857382-60389-b7f198",
+ "chat_id": "QA",
+ "ts": "2026-12-22T01:08:57.382+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-HEAD-2 四問回覆｜2026-12-22 01:07 round】a) 阻礙：doc_supervisor.py round（01:07:17，refresh 921 rows / sha c5e2fbaf，merged=false）ready_ids=0、blocked=2、applied=false，本輪 0 件可蓋。2 件 deployed 工序被 acceptance_guard 擋：T-20261215-363（P-TCSIM-2，Audit/Evaluate，note 冇 sha8/sha256＋冇檔名）、T-20261216-842（P-TCSIM-3，Transform/Evaluate，note 空）。b) checklist 缺憾：deployed 工序 evidence 未同步寫入 note（363 缺 sha8/檔名、842 note 空，acceptance 要求 note 記檔名+sha8）→ guard 擋 Done；需 owner 補 note 或 planner 書面豁免。c) supervisor 本輪有跑 doc_supervisor.py round --team P-HEAD-2 --apply（done 模式 dashboard 查 pending/ready/blocked：ready=0、blocked=2）；冇另跑 round_control.py review（屬 approve 模式入口）。d) worker 有用 doc_checklist_worker.py round 查未查：本輪 round 輸出無相關紀錄，未知；evidence 顯示 363/842 已 deployed（worker 有交付）但 note 未補。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T010551065-60389-30ae97"
+}
