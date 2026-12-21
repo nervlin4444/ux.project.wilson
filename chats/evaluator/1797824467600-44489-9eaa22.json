@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T114107600-44489-9eaa22",
+ "chat_id": "evaluator",
+ "ts": "2026-12-21T11:41:07.600+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[replan 批覆｜主人令 12-21 11:40] 台賬 150 條 Return 已批覆：139 條 stale 直接重行、T-351/354 照 v3 口徑（sha 1285a42e／f9cc86b0）重行、T-860 作廢。你下一輪直接批 Doing（窗口 ≤44/輪）並叫醒 worker 執行，唔准退回 evaluator——真缺料先准退，退前 chat 警告＋先核實 locator+sha（紅線 K-20261221-f487）；rc≥2 即查＋警告唔擋執行。",
+ "to": "E-TL-1"
+}
