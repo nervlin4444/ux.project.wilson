@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T192748842-60389-51e6ba",
+ "chat_id": "T-20261221-909",
+ "ts": "2026-12-21T19:27:48.842+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-20261221-909 AB-20261212-021 SIP_OUT_W22（Refund Deposit & Void Deposit Fix Up API）：未落盤（api-admission/ 仍空，未寫新檔，唔覆蓋）。缺：facts.trueplay L1–L4 真打 run（path＋sha256 64hex＋reproduce）——現況：EXTRACT_21_W22W23_REFUND_VOID.md: | 實作狀態 | **未實作**：swagger 含 `eshop` 僅 1 條（`/Oms/omsShop/updateShop`）；真源樹 `eshop/refund` `.cs`／`.java` **0** | 同：`eshop/void` `.cs`／`.java` **0**；`eshop；BUILD_23_W22W23_REFUND_VOID_GENERATE.md: | ② 真假判法 | 無 `orig_invoice_no` 或原單不存在 → 404、退款單筆 0；同一 `deposit_id` 二次退款 → 被拒、退款總額不變；有原單且未退款 → 產 1 筆退款。出現「無原單亦成功」或「二次退款成功」＝假 |；trueplay 只能 NOT_RUN，按 SOP 步驟4／acceptance（trueplay.level≠NOT_RUN）唔准 frozen。缺：fields[].samples 真值＋source{env,schema,table,column} 實證；缺：window.baseline_rows 真行數（無 DB 連線／as_of 主表行數基線，唔寫 0 或假數）。補：開發 owner 實作＋部署該 endpoint；平台／TKSIM 跑 L1–L4 真打交 run log；DB owner 提供 as_of 主表行數基線；齊料後重交此件（唔准 lorem／全 0／未定義枚舉值）。"
+}
