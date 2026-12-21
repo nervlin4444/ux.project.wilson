@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T16:05:27+08:00",
+ "generated_at": "2026-12-21T16:06:24+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 903,
  "agents": [
@@ -5412,7 +5412,7 @@
   },
   {
    "id": "T-20261221-903",
-   "title": "AB-20261211-060 BQ9 範圍查證（5 源＋projector 工單＋prober 三庫；060 唯一冇 BQ9 嘅一支）",
+   "title": "AB-20261211-060 BQ9 範圍查證（5 源＋projector 工單＋prober 三庫；060 唯一冇 BQ9 嘅一支）｜主任方向：AB-20261211-060 BQ9 範圍查證（trueplay 前置）：① 5 源逐條命中（api_ledger wo/codes.if/endpoint、USECASE_*、wiki doc、SP CSV、Jira）② ux-testkit-projector 工單比對（ticket／comment／alias 有無既有需求與樣本）③ ux-database-probe；輸出範圍查證報告，含逐源命中表＋report path＋sha256＋date；範圍止於 BQ9，060 唯一冇 BQ9 嘅一支，唔擴到其他 API／工序；唔齊即 Return 逐項指缺項，唔放寬驗收。",
    "pic": "",
    "creator": "planner",
    "gate": "Build",
@@ -5421,16 +5421,16 @@
    "substep": 1,
    "priority": "High",
    "parent_id": "AB-20261211-060",
-   "state_since": "2026-12-21T14:56:32+08:00",
+   "state_since": "2026-12-21T16:06:16+08:00",
    "completed_at": "",
    "return_count": 0,
    "next_step": "",
    "note": "[planner 2026-12-21] 060 係 6 件 Return 入面唯一冇 BQ9 範圍查證子工序嘅一支（其餘 5 件 T-20261214-259/260/264/265/266 已 Done）→ 只開呢 1 條，唔開 6 條（避免重複工序）。裁決書：docs/BUILD_EXIT_GATE_DECISION_20261221.md\n[planner 2026-12-21T16:05:00+08:00] 依主任裁決 Q-C：assignee 由（空）改 P-TCSIM-1（原 P-OBS-W1 唔喺 teams.json，authority unknown）。",
    "acceptance": "範圍查證報告（trueplay 前置）：① 5 源逐條命中（api_ledger 的 wo/codes.if/endpoint、USECASE_*、wiki doc、SP CSV、Jira）② ux-testkit-projector 工單比對（ticket／comment／alias 有無此 API 的既有需求與樣本）③ ux-database-prober 三庫原文（mssql-middle／dev／uat-staging；「找不到表」要貼 sys.tables 查詢與結果；0 行表唔當 CLEAN 過——BL-7 假綠）④ 寫出真值範圍（行數／status_id 枚舉分佈／nulls 分佈／欄位值域）＋建議判據（交主管核，唔准自己定數字）⑤ status_id 未定義枚舉：列出現有枚舉值＋建議新增值，標 GAP code＋owner交付：`output/doc_checklist_cycle_view/BUILD_060_BQ9_SCOPE_<yyyymmdd>.md`；對齊 059／058／051 已捕獲嘅 schema＋3 行事實（交叉覆蓋，唔好當 0 行過）",
    "evidence": "",
-   "updated_at": "2026-12-21T16:05:00+08:00",
+   "updated_at": "2026-12-21T16:06:16+08:00",
    "agent": "P-TCSIM-1",
-   "status": "Todo",
+   "status": "Doing",
    "has_evidence": false
   },
   {
