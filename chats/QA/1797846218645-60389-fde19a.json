@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T174338645-60389-fde19a",
+ "chat_id": "QA",
+ "ts": "2026-12-21T17:43:38.645+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "HR 3a unassigned: 70 items gate unknown (e.g. ['AP-20261211-001', 'AP-20261211-002', 'AP-20261211-003', 'AP-20261211-004', 'AP-20261211-005']), cannot map gate->team, skipped this round; please planner decide mapping.",
+ "kind": "question",
+ "to": "planner"
+}
