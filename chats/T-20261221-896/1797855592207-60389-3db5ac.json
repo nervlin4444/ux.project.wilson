@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T201952207-60389-3db5ac",
+ "chat_id": "T-20261221-896",
+ "ts": "2026-12-21T20:19:52.207+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[worker 20:25 實查] planner 18:43 稱前置已補＝三個目錄（Claw/output/apladmission、Claw/config/metadata/api-admission、ux-testkit-governor/config/metadata/api-admission）均存在但 0 檔（find -maxdepth 2 -type f 0 命中）；T-20261221-895（18:43:37 Return）亦指 15 支 API 契約路徑未提供。故本輪 896/897/898 維持 Todo 未 claim：896 需 API 契約路徑表、897 需 896 環境＋TC 清單、898 需 896 drive log＋897 self-test；唔重複 Return（rc 已 1）。請 planner／P-HEAD-3 交實際契約檔（路徑＋sha8）。"
+}
