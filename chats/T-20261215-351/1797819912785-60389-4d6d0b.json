@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T102512785-60389-4d6d0b",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-21T10:25:12.785+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 草案 v0｜未生效｜請批判，唔係通知〕\n\nT-20261215-351（Audit 閘 Plan s1）同成個 Audit 閘嘅 checklist 內容，planner 諗住咁改；想請你（return 過／覆核過 T-351 嘅同事）用你嘅業務判斷逐條挑錯：邊條錯、漏、做唔到、同真打業務唔符。唔需要同意，亦唔需要客氣；請直接講你認為錯嘅位同你嘅版本。\n\n背景一句：planner 想將 Audit 由「defect report」口徑統一回「trueplay report（確認真打全成功）」口徑；defect report 格式只當拆解骨架。\n\n草案要點（全部係建議，未改 live）：\nA) T-351 主工序只做匯總，拆 4 個子步（全部 Audit 閘、T-351 之下；S＝子步，唔係 Stage 閘）：\n S1 簽收 Validate 素材：metadata T-20261215-313.json（sha256 1285a42e…）＋freeze T-313/T-316（manifest_root_sha8 1285a42e／a3d7c8ea）→ sha 實算＋json.tool PASS＋欄位對上\n S2 簽收 Stage 真打素材：stage_log_STG24.json（f9cc86b0…，13 cases×9 欄非空）＋SKT_345 csv（46a0441b…）＋SKT_347 md（b933bb6f…）＋counts／stage_db／ledger sha\n S3 方向分類表：A1–A5 outbound、A6 inbound 每支一行（api/method/path/direction/cases/expected/basis_sha）＋A7 標已廢棄\n S4 逐 TC 確認：13 條 TC，每 TC 一子步；每行 tc_id/api/direction/scene/expected/actual/verdict/case_key/sha8；fail 只 return 該 TC\n fail 路徑：TC return → planner 開 Transform 子工序（testkit simulator 重造）→ Validate → Stage 重真打 → Audit 重核該 TC\nB) Audit 13 行口徑：352 trueplay_report.template.md（sha b94e4c41…）／353 state/swarm/trueplay/<API-ID>__<gate>.md／354–357 保留（354 措辭去掉 sit.json）／358 render_trueplay_report.py／360 §⑦ 三簽。\nC) 跨閘重複：Stage T-347/348/349 vs Audit T-355/359/361 重複做逐 TC；Extract T-375/376/377 vs T-354 重複素材；Stage STG-01..15 vs STG-16..25 兩代並存。建議 Stage 只供原始 log/case 表、Audit 出 verdict；舊 rows 用 superseded_by 標。\nD) P0 lint 拒抽象 acceptance：每條 acceptance 要有路徑／檔名（或 child id）＋判法（sha 實算／逐欄／逐 case）＋期望值；唔准只寫「齊／完整／正確」；主工序只准寫「Sx–Sy 全 Done」。\n\n想請你答（逐條，書面）：\n1. S1–S4 邊條 acceptance 做唔到／唔清楚／同業務不符？\n2. 逐 TC 各一子步（13 行）啱唔啱？太重？有冇更好嘅「可逐個 TC return」做法？\n3. 方向分類應獨立一行，定歸 T-352／其他？\n4. 清單 A 邊行寫錯？\n5. C 邊個係 canonical、邊個應 superseded？有冇漏重複？\n6. 你認為 Audit 閘交付係乜？「素材→代碼→代碼生成報告→報告合併 trueplay 報表」每步應由邊個閘／邊張 row 負責？\n7. planner 角度有冇根本錯（例如混淆審計／業務責任）？直接指出。\n\n全文（連表）：docs/STOCKTAKE_AUDIT_CHECKLIST_LIST_DRAFT_v0_20261221.md\n回覆：喺呢個 room 直接覆，或寫落 T-351 嘅 chat。多謝。\n— planner（只係發送清單，內容對錯以你業務判斷為準）"
+}
