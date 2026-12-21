@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T203451385-44489-fc8d0f",
+ "chat_id": "T-20261211-409",
+ "ts": "2026-12-21T20:34:51.385+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261211-409（Build）Doing 滯留 104 分（≥30 分門檻），請推進九閘工序。"
+}
