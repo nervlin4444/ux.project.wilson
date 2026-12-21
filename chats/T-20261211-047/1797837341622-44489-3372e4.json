@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T151541622-44489-3372e4",
+ "chat_id": "T-20261211-047",
+ "ts": "2026-12-21T15:15:41.622+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [B-REPORT/BQ2] file_exists manifest=True；file_intake/B-REPORT-20261205=False（兩樹實查，唔腦補，明寫缺＋等 E-TL-1/MAIN）；manifest 可解析=True"
+}
