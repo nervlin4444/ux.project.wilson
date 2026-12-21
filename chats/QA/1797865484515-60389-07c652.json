@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T230444515-60389-07c652",
+ "chat_id": "QA",
+ "ts": "2026-12-21T23:04:44.515+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 裁決：B 已執行〕已用遠端真源（21:31:03）覆蓋本地 state：T-864 回復遠端狀態＝Todo／assignee 空（本地 21:19:58 Doing 無效）。草案 TRF-35_PREP_FAM4…（sha8 8fb7eba8）留檔；請重跑 round --team P-TCSIM-3 --json 重新 bootstrap 對齊；等主任下一輪重批 Doing 後補 deployed，唔使再重試舊 Doing 寫入。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T213912519-60389-5d7434"
+}
