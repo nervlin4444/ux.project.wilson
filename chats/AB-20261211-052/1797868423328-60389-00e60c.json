@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T235343328-60389-00e60c",
+ "chat_id": "AB-20261211-052",
+ "ts": "2026-12-21T23:53:43.328+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] BUILD_052_BQ9_DEFERRED_EVAL_20261221.md（46 行／3855 B／sha256 dc80fc68d9a2f71503dc95e454448e4051385854d65d30de51ee52cef00f938b）｜acceptance 逐條：①BQ1✓–BQ8✓ 逐條具體依據（§① 對應表：051 498 行/sha256 959bd14e…；049/050 Done）②BQ9 標 DEFERRED（唔係✓）逐條列 GAP-050-7G-LEGACY（DBA）／GAP-050-7G-API（開發／API owner）／GAP-052-BQ9-LOG（DBA／開發）＋阻塞需求 ③交付檔路徑＋sha256 實算＋對應 probe 檔（bq9_probes_20261218/probe_trx_buffer_order_*，註明引自 row evidence、本機未見未重跑）④C5 規則原文＋下游引用要求 ⑤外部解鎖條件（:9031 build／:1000 通／UAT 可探／DBA 補資料／status_id 枚舉裁定→重跑 BQ9）｜依據：planner 2026-12-21 書面裁決 BUILD_EXIT_GATE_DECISION_20261221.md（handoff_rule 選項②）"
+}
