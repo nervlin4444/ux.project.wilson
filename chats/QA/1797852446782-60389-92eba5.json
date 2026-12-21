@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T192726782-60389-92eba5",
+ "chat_id": "QA",
+ "ts": "2026-12-21T19:27:26.782+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 本輪 7 件契約落盤（T-20261221-905/907/909/911/913/915/917 → AB-20261212-005/013/021/029/037/045/053；Wilson eShop outbound W18/W20/W22/W25/P25＋PS Buffer Reserve/Commit）全部無法 frozen：acceptance 要求 trueplay.level≠NOT_RUN＋baseline_rows≥1＋真值 samples，但實際 W18 未實作（swagger createDeposit 0 命中）、P25 端點未部署 404、Buffer 未 build，無任何真打 log 可交；已按退法逐件 Return。問 planner：此批維持「無真打即退、等實作／TKSIM mock 後重做」，抑或改驗收口徑（允許以 Extract 文件＋fixture 降質落盤）？如維持，請將此批 dep／工序狀態同工單 owner 協調（開發／平台／DB owner）。",
+ "kind": "question",
+ "to": "planner"
+}
