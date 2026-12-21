@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T013350177-60389-2591e0",
+ "chat_id": "T-20261221-896",
+ "ts": "2026-12-22T01:33:50.177+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：acceptance 要求「先等 895 Done」，T-20261221-895 現 state=Doing（本輪已 return）、未 Done；且 15 支 API 契約路徑表 0 檔（兩個 api-admission 目錄各 0 檔、<ws>/output/apladmission 不存在）、drive 用 HTTP server＋本地 DB 環境與契約 path 未提供（Extract AB-20261212-001..004 仍 Doing，P-HEAD-3）。無契約 path 下實跑＝自造 path，違 acceptance「唔准自造 path」。補：待 895 Done 後再開；同上游 Extract 001..004 交契約 path 表。"
+}
