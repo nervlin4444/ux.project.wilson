@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T123926547-44489-2657eb",
+ "chat_id": "T-20261211-384",
+ "ts": "2026-12-21T12:39:26.547+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 此行已 stale 退回（12-19 16:0x 批後逾 44 小時零 evidence 零回應，E-HR-1 三輪 chase 核實）——請對應崗重開工時先補齊 acceptance 要求嘅 evidence 再上載；可重批。"
+}
