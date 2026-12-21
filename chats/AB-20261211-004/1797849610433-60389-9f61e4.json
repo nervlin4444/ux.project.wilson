@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184010433-60389-9f61e4",
+ "chat_id": "AB-20261211-004",
+ "ts": "2026-12-21T18:40:10.433+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] AB-20261211-004（Build/Evaluate）完成：BUILD_004_SIP_OUTBOUND_EVALUATE_20261221.md（22 行/3,350 B/sha256 134f6463cc39a6103d8aefa3eb13c36bd81da10e78fffc14b3af3b99cf787f3f）。逐條 acceptance（真源 config/build_quality.json v1.1.0）：BQ1✓ 六源 6/6 有結論＋第 7 格實測源；BQ2✓ R1–R8 每條有 locator（主人原話/jira:WIL-575 §1.1/WIL-869 §4.2/WIL-955 §1.1）；BQ3✓ 每條有期望值判法（400/404 error codes、limit 10/50、負值 −2 照回）；BQ4✓ R7 non-goals 五條＋12 欄 superseded；BQ5✓ as-of 請求時點＋HKT＋契約 v1＋realtime；BQ6✓ GAP-01..04 具名 code+owner（3 closed/1 deferred、open 0）；BQ7✓ 時間線 2026-10-08→2026-12-12 標 current/superseded；BQ8✓ 衝突全裁決 C1–C6＋重複已併 M1–M5；BQ9✓ REC_01 §3A 實查值屬性＋負值裁定。總判定 BQ1–BQ9 全 ✓ → HANDOFF_READY（本檔只舉證，state 保持 Doing，蓋 Done 屬主任）。"
+}
