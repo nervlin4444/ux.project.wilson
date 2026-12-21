@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T125038093-60389-0df52c",
+ "chat_id": "T-20261215-351",
+ "ts": "2026-12-21T12:50:38.093+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-351_VERIFY_20261221.md | sha8 a1a36492 | S1 metadata 1285a42e/freeze313 manifest 1285a42e(檔 897594ad)/freeze316 manifest a3d7c8ea(檔 bfb9754c) PASS；S2 stage f9cc86b0 13case×9/345 46a0441b 32列/347 b933bb6f 32TC PASS；S3 A1–A5 outbound/A6 inbound/A7 廢棄 PASS；S4 13 case 契約欄齊＋347 32/32 TC PASS"
+}
