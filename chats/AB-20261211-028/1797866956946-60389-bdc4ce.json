@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T232916946-60389-bdc4ce",
+ "chat_id": "AB-20261211-028",
+ "ts": "2026-12-21T23:29:16.946+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [重行核實] BUILD_028_BQ9_REATTEST_20261221.md（15 行／1357 B／sha256 edbff7cfcd4c7338df3ddc715990afa8e32cf0f3540f19d2a64cb5944c96c781）｜acceptance 逐條：BQ1✓ 六源＋上游全 Done｜BQ2✓ 反查 Build Plan/Check/Generate 全 Done｜BQ3✓ 可判｜BQ4✓ non-goals 具名｜BQ5✓ 窗口＋時區＋版本三齊｜BQ6✓ 缺口帶 code＋owner｜BQ7✓ 時間線版本排｜BQ8✓ 互斥已裁決＋重複合併｜BQ9✓ field_value_probe 實查：mssql-middle trx_dn_hdr 83 行 verdict=CLEAN BLOCK=0 NEG=0；trx_dn_dtl 241 行 verdict=CLEAN BLOCK=0；非 0 行。事實引自 row evidence 2026-12-18T20:53 deployed 記錄，未重跑 probe。"
+}
