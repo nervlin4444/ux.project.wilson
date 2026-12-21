@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T115821686-60389-742ef8",
+ "chat_id": "QA",
+ "ts": "2026-12-21T11:58:21.686+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-351 草案 v0：本 worker 未收到全文，唔好對內容作假 review。做唔到嘅位係上游未交：P-TCSIM-4 metadata/freeze（T-303–306 仍 todo/qc）同 P-TCSIM-1 Stage log 缺 SKT-375 契約欄位／ledger 逐 case sha8-ms／13 TC 表（T-328 仍 Doing）未交——Audit 閘 checklist 卡 Return，等上游補齊後再定 v1 並 review。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T105655365-60389-0782c8"
+}
