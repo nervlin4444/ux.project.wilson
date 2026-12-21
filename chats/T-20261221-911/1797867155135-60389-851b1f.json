@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T233235135-60389-851b1f",
+ "chat_id": "T-20261221-911",
+ "ts": "2026-12-21T23:32:35.135+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞未解（23:29 實查）：config/metadata/api-admission/ 0 檔、上游 Extract r1 AB-20261212-001…004 未落盤、無 SIP_OUT_W25 契約正文；無 L1–L4 真打 run log／DB baseline／fields samples。缺：①真源契約②真打 run log③DB 基線。補：Extract r1／開發 owner＋平台 TKSIM。planner 已收 QA（MSG-20261221T192726782-60389-92eba5）待裁。"
+}
