@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>技能治理：角色界線與歸屬判據 v1.0.0</title>
+<title>技能治理：角色界線與歸屬判據 v1.1.0</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,14 +29,14 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>技能治理：角色界線與歸屬判據 v1.0.0</h1>
-  <p class="meta">Generated 2026-12-14 13:38 HKT</p>
+  <h1>技能治理：角色界線與歸屬判據 v1.1.0</h1>
+  <p class="meta">Generated 2026-12-21 16:16 HKT</p>
 </header>
 <main>
 <p>---</p>
-<p>title: &quot;技能治理：角色界線與歸屬判據（公開版）v1.0.0&quot;</p>
-<p>version: &quot;1.0.0&quot;</p>
-<p>updated_at: &quot;2026-12-14T13:40:00+08:00&quot;</p>
+<p>title: &quot;技能治理：角色界線與歸屬判據（公開版）v1.1.0&quot;</p>
+<p>version: &quot;1.1.0&quot;</p>
+<p>updated_at: &quot;2026-12-21T16:15:00+08:00&quot;</p>
 <p>audience: &quot;external&quot;</p>
 <p>---</p>
 <h2>技能治理：角色界線與歸屬判據（公開版）</h2>
@@ -53,6 +53,20 @@ color:var(--muted);font-size:12px}
 <tr><td>排期與規則</td><td>規劃者／主管</td><td>節奏、規則版本、章程</td></tr>
 </tbody></table>
 <p>**鐵律**：交付隊與驗收隊必須不同隊；自己驗自己＝自證，一律不接受。</p>
+<h3>1.1 五崗流水線角色邊界（2026-12-21 裁定）</h3>
+<p>五崗流水線（規劃 → 核對 → 生成 → 評估 → 終審）：五個團隊流水式執行，每崗負責自己範圍的核對清單與處理流程。**這是跨團隊素材鏈，不是單一團隊內部的審查分工。**</p>
+<table><thead><tr><th>崗</th><th>對應結構</th><th>產出</th><th>邊界</th></tr></thead><tbody>
+<tr><td>規劃（planner）</td><td>派單層</td><td>任務清單（唯一派單者）</td><td>處理記錄持有人</td></tr>
+<tr><td>**核對（checker）**</td><td>四階段「Check」</td><td>**預期結果（EO）正典報告——完成品即「素材」**</td><td>上游素材崗；**不是**做前審查崗</td></tr>
+<tr><td>生成（generator）</td><td>四階段「Generate」</td><td>執行產出＋證據</td><td>執行崗</td></tr>
+<tr><td>評估（evaluator）</td><td>四階段「Evaluate」</td><td>測試用例報告出貨</td><td>本條處理流程</td></tr>
+<tr><td>**終審（auditor）**</td><td>九閘「Audit」</td><td>**核對評估工作是否完成＋上傳項目追蹤系統終審**</td><td>終點崗；**不是**蓋章前內部覆核崗</td></tr>
+</tbody></table>
+<ul>
+<li>**對照口訣**：核對 ↔ 四階段「Check」；終審 ↔ 九閘「Audit」。</li>
+<li>**阻塞判據**：某崗未運轉不構成其他處理流程的阻塞；每條處理流程內部防線靠自己：機械閘判定（LOCKED 即停本閘、ADVANCE 才准下一閘）、蓋章前逐工序核證據（清單＋雜湊）、素材空殼一律退回。</li>
+<li>**錯誤認知樣本（作廢）**：把核對崗講成「做前審輸入」、把終審崗講成「蓋章前覆核」——正確定義以上表為準。</li>
+</ul>
 <h3>2. 三個最常見的假訊號</h3>
 <table><thead><tr><th>假訊號</th><th>真相</th><th>判據</th></tr></thead><tbody>
 <tr><td>「找不到資料表」</td><td>多數係查錯資料庫（對接庫 vs 業務庫）</td><td>要寫出查過哪個庫、用哪條查詢；只查一個庫就斷言＝假紅</td></tr>
