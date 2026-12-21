@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T004702025-60389-3889ce",
+ "chat_id": "T-20261217-862",
+ "ts": "2026-12-22T00:47:02.025+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Extract 3.3 sheet 13/17 盤點仍無法實錄（00:45 實查）：上游 Cycle 3.1 T-859（E-TCRPT-1）／T-860（P-HEAD-3）仍 Doing（860 evidence 空），Build 3.2 T-861（P-TCSIM-1）Return rc3；assets 46 檔無素材 v1／定版 v4，工單 5886 無可讀源，五支 trx_* 腳本清單與路徑未交 → 無檔案路徑同行號可實錄 G-4/G-5 與清單。缺：①工單 5886 原文②sheet 13/17 定版 v4＋素材 v1（五支腳本清單/路徑）③trx_* 腳本層落點；補：T-859/860/861 owner＋planner；補齊後重開。"
+}
