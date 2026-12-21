@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T013413326-60389-bc40e3",
+ "chat_id": "T-20261221-891",
+ "ts": "2026-12-22T01:34:13.326+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 01:33 實查：config/metadata/api-admission/（dir 存在 18:40）0 檔、output/apladmission/ 0 檔 → 已凍結契約（<API>.json：method/path/query/body/headers）未落盤，無從按契約產 REQUEST_SAMPLES_<api>_<yyyymmdd>.md（每支 API ≥1 happy＋1 unhappy、欄名同契約一致）。缺：Extract 契約檔（config/metadata/api-admission/<API>.json）。補件：Extract 隊（P-TCSIM-2／P-TCSIM-4）交契約後重批 Doing。"
+}
