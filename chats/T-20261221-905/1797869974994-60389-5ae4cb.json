@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T001934994-60389-5ae4cb",
+ "chat_id": "T-20261221-905",
+ "ts": "2026-12-22T00:19:34.994+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return rc2 2026-12-22] AAP-EXT-02 契約落盤（SIP_OUT_W18 → AB-20261212-005.json）仍被上游閘鎖，唔寫空殼／假值：① 真源目錄 ux-testkit-governor/config/metadata/api-admission/ 與 Claw/config/metadata/api-admission/ 實查均 0 檔 → schema（uxtk.metadata/api-admission@1）本體＋AB-20261212-005..008 契約正文未產（缺 fields name／type／nullable／lineage.run_tag／samples／downstream_use 真源）→ 補：ux-testkit-governor 所有者／planner；② sim 未實作 → 無 trueplay L1–L4 真打 run（path＋sha256＋reproduce）→ 補：P-TCSIM-1 Stage（T-896／T-898）＋開發 owner；③ 無 DB as_of 基線（window.baseline_rows≥1）→ 補：DB owner；④ facts 三件（tc／sim／trueplay）未產 → 補：P-TCSIM-1／planner。附：本件 23:22:36 改派 P-TCSIM-4、00:18:16 又改回 P-TCSIM-2（1 小時兩 bounce）；planner 請定 owner 並停 refresh 重領。重開條件：①–④ 落盤後重開 905。參考：output/doc_checklist_cycle_view/API_ADMISSION_7_GAPS_20261221.md（sha256 888090be…）。"
+}
