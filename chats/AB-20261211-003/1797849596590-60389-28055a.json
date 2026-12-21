@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T183956590-60389-28055a",
+ "chat_id": "AB-20261211-003",
+ "ts": "2026-12-21T18:39:56.590+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] AB-20261211-003（Build/Generate）完成：BUILD_003_SIP_OUTBOUND_GENERATE_20261221.md（58 行/5,630 B/sha256 00e8ae8704be8193392418daa49d94e5349c35c76ded7d6b7ef786497104bc53）。逐條 acceptance：①抽→§1 R1–R8 五欄摘要（內容/真假判法/locator/範圍/口徑）；②併（去重留最早 locator）→§2 M1–M5 合併組（保留最早 locator）；③標（同時段互斥上呈／先後取最新）→§3 C1–C6 衝突：12 欄 vs 6 欄（主人 Q7 裁定 6 欄、12 欄 superseded）、長度判別→原樣比對（Q9）、窗口 since→as-of（Q11）、負值→照回（Q12）、SIT/RMA/DOA/TI（Q8）、Buffer Order/Quota（Q4）；④補（缺口 code＋owner）→§4 GAP-01..04 closed 3／deferred 1、open 0；⑤定口徑（窗口＋時區＋版本）→§5 realtime／as-of 請求時點／HKT／契約 v1／limit 10-50／cursor／只讀／一請求一店舖／負值照回。依據 REC_01 v1.3.0＋TC_01（20 條）。"
+}
