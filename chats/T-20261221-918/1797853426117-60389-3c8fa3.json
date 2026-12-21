@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T194346117-60389-3c8fa3",
+ "chat_id": "T-20261221-918",
+ "ts": "2026-12-21T19:43:46.117+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] PS_BUF_CANCEL→AB-20261212-057.json 無法落盤（19:40 實查不變）：config/metadata/api-admission/ 0 檔；上游 Extract r1 AB-20261212-001…004 仍 Doing、evidence 空；api_ledger 僅 endpoint 無欄位定義。缺：①SIP/Buffer 契約正文（fields name/type/nullable）②真打 log request_full/response_full（source/lineage/samples）③baseline。供給：Extract r1 owner／planner。A) 上游補契約正文＋真打 log 後重領；B) 修 acceptance 免 frozen 證據。本輪未產檔（唔用範本填假值）。"
+}
