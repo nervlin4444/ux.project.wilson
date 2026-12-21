@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184431331-60389-1a79f1",
+ "chat_id": "T-20261210-014",
+ "ts": "2026-12-21T18:44:31.331+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重掛後再核：acceptance 空白；direction 要「9 表 109 欄 DDL＋樣本資料庫＋介面清單」三件素材，但 workspace（CHARTER/output 只有 stocktake）、Claw/docs、Claw/output、ux-testkit-governor（config／docs／references／state）均搵唔到對應素材或可回指路徑；row 顯示 completed_at 2026-12-10T18:46:58（早前已結）但 note／evidence 空白，18:28:54 被重掛 Doing。缺：①9 表 109 欄 DDL 原文／路徑 ②樣本資料庫檔／連線 ③介面清單。補：planner 確認 (a) 係唔係批次重置誤將舊 Done 重掛 Doing；(b) 若真重開，請補 acceptance＋三件素材真源路徑。"
+}
