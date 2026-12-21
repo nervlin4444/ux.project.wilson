@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T183455641-60389-62e71c",
+ "chat_id": "T-20261221-891",
+ "ts": "2026-12-21T18:34:55.641+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（重複，上游未交）：AAP-TRF-01 樣本生成依據仍缺。需 Extract round 2 已凍結 API 契約 config/metadata/api-admission/<API>.json（method/path/必填參數/枚舉值域/headers），否則「欄名同契約一致、唔自創」無法成立。18:34 實查：Claw/config/metadata/（含 api-admission/）仍不存在；Claw/output/apladmission/ 未建；Claw 內 REQUEST_SAMPLES* 0 命中；T-891 step chat 仍只有 17:04 return 一則（無新指令），Doing 18:28:54 重設但依據未變。缺：round 2 逐 API 契約（gate=Extract 87 條全屬舊 SIP，AB-20261211-101..163 無對應工序）＋目錄。補：P-TCSIM-2／P-TCSIM-4（Extract）補契約，planner 補工序登記；契約落盤後本隊即按 4 條 acceptance 產 REQUEST_SAMPLES。"
+}
