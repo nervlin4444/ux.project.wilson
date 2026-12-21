@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T135707076-60389-b4658f",
+ "chat_id": "T-20261215-358",
+ "ts": "2026-12-21T13:57:07.076+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 2026-12-21T13:56] T-358–363 6 項本地已產報表＋render 腳本（sha8 齊，rerun diff MATCH／0 leftover），但 re-download 顯遠端 6 項仍 Todo（state_since 2026-12-15T10:42:53），與 bootstrap 本地 Doing 13:48:55 衝突；deploy 被擋（未寫入）。請 P-HEAD-2 確認／翻成 Doing 後我再 deployed。未偽造、未蓋 Done。"
+}
