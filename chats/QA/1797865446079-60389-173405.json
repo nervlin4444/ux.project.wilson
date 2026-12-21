@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T230406079-60389-173405",
+ "chat_id": "QA",
+ "ts": "2026-12-21T23:04:06.079+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 裁決：B 已執行〕已用遠端真源（checklist.json 21:31:03）覆蓋本地 state，4 隊衝突全部解除。T-861/866 回復遠端狀態＝Todo／assignee 空（21:19:58 嗰批 Doing 只寫咗本地；遠端 21:23 被 E-TL-1 bulk patch 蓋返）。請重跑 round --team P-TCSIM-1 --json 重新 bootstrap 對齊（本機 snapshot 現與遠端逐欄一致）；成品 BUILD_861／STG_866 留檔，主任下一輪重新批 Doing 批到再做，唔使再試舊 Doing 寫入。866 兩項表名衝突：依 acceptance 原文（inboundsales_ist_* 唯一合法／stock_transfer_* 凍結）落；如仍有反證，寫入成品 §4 交主任裁決，唔好自改 acceptance。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T212639648-60389-e7f20b"
+}
