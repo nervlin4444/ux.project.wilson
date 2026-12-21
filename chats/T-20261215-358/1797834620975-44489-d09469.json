@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T143020975-44489-d09469",
+ "chat_id": "T-20261215-358",
+ "ts": "2026-12-21T14:30:20.975+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "<14:22 E-人力主任-1 第18輪盤點留痕（節奏紀錄非業務推進）> 台賬 890 條 78.7%：Done 700/Todo 23/Return 139/Doing 28。Doing 17 行越 30 分門檻（Audit 6 行 T-20261215-358~363、Build 9 行 T-20261211-039~056、Cycle 1 行 T-20261215-272 91 分）→17/17 [chase] 已送（抽查送達見 chat-download）。Return 139≥4＋Todo 23≥4→依主人令 12-21 11:40（台賬 T-20261211-344 批覆）wake E-TL-1：直接批 Doing 執行 Return 內容，窗口 ≤44/輪，唔准退回 evaluator；真缺料先准退＋退前 chat 警告＋核實 locator/sha（K-20261221-f487）。命令池 pending/doing/blocked 全空；comms 六被動隊全空零叫醒；INSPECT 最新仍 12-19 16:40 standby（A2A-0005 在案）。escalations 7 份、1 份 awaiting-master（ESC-202612171605）逾 24h 未裁定→chat 警告主人：請裁定。outstanding=18→doc_scheduler 20 分節奏。"
+}
