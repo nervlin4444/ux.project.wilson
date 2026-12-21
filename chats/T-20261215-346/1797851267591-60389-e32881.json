@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T190747591-60389-e32881",
+ "chat_id": "T-20261215-346",
+ "ts": "2026-12-21T19:07:47.591+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_346_STG11_SELFTEST_REPORT_20261221.md sha8 c4620391｜acceptance①總數 22／通過 22／失敗 0 ②log 路徑 /Users/kevinlinz/WorkBuddy/Claw/output/doc_checklist_cycle_view/SKT_342_SELFSUFF_LOG_20261221T110650Z.json sha256 f18a64e0f3bd5003f0554a70361f87c0fbbd38df3ac705335742473543ad1d4c／case sha256 5f95d39f5c23865609b3ecca0c181d593d34b602a9ed8636f1aebd481dada7eb／manifest sha256 7e3008f6674d726c08313d46a673a6521226e5400734c3310e157f6eb1340ae8 ③PASS 全由 harness rc=0 script 輸出（all_ok=True），零人手填 ④重跑 fresh 一致（4dde9033adee0aea082cc59144008e53b1cd1b83c54259923ac0a98e8a45b876 vs f18a64e0f3bd5003f0554a70361f87c0fbbd38df3ac705335742473543ad1d4c）"
+}
