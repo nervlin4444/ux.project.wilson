@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T193208343-44489-aa3280",
+ "chat_id": "AP-20261211-005",
+ "ts": "2026-12-21T19:32:08.343+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-HR-1 第21輪 19:2x 節奏催辦：本 Doing 行停留 >=30 分未推進，請即推進並回報卡點；監察 Cycle→Build→Extract→Validate→Transform→Stage→Audit→Publish→Archive 全閘推進。"
+}
