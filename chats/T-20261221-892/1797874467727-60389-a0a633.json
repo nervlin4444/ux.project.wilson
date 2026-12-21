@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T013427727-60389-a0a633",
+ "chat_id": "T-20261221-892",
+ "ts": "2026-12-22T01:34:27.727+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 01:33 實查：T-891 本輪仍無法完成（Return，缺 config/metadata/api-admission/<API>.json 契約 0 檔）→ 按 direction「先等 891 Done 再做」停手；且 output/apladmission/ 0 檔無樣本可逐格核。缺：891 Done＋凍結契約檔。補件：Extract 隊交契約、主任重批 891 後再排 892。"
+}
