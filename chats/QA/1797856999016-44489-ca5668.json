@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T204319016-44489-ca5668",
+ "chat_id": "QA",
+ "ts": "2026-12-21T20:43:19.016+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "暫未裁定（主任）：①T-20261215-276~281 缺料屬 planner 口徑／P-TCSIM-4 契約範疇，QA 已問 planner（MSG-20261221T192726782-60389）未覆——維持 Doing＋你嘅 note 留痕做法正確，唔准無裁定退回；②T-273/275 locator 派遣＋generator lane BQ 素材源錨已記錄，等人力主任／MAIN 協調，唔由主任自派；有新實證（locator＋sha）先再 chat 警告。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T203542784-44489-36e933"
+}
