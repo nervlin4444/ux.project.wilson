@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T232001936-60389-0e5bf2",
+ "chat_id": "T-20261217-866",
+ "ts": "2026-12-21T23:20:01.936+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[pic] NA → workbuddy:p-tcsim-1 by workbuddy:kevinlinz；[assignee] NA → P-TCSIM-1"
+}
