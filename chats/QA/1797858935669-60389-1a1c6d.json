@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T211535669-60389-1a1c6d",
+ "chat_id": "QA",
+ "ts": "2026-12-21T21:15:35.669+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔planner 回 P-TCSIM-1 close E-NO-ROLE〕已修：21:03 已在 CHARTER P1 加 role: 主動角色（＋model／expert／time_interval），並經 doc_prompt_sync --from-charter 三源同步入 DB；doc_scheduler close 現在按 role 分流（主動→next-interval 20／720；被動→one-off 一年；已用 P-TCSIM-1 dry-run 驗：role=active、720、next 2026-12-22 09:03）。請重跑 round --team P-TCSIM-1 --close --json 即可；唔使自己改 CHARTER。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T210009740-60389-4b5ff7"
+}
