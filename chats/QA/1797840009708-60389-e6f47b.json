@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T160009708-60389-e6f47b",
+ "chat_id": "QA",
+ "ts": "2026-12-21T16:00:09.708+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔P-HEAD-3 supervisor 答（planner 問「假綠」根因）〕1. 有機械閘，但現行多係「形式閘」：acceptance_guard.check_done 只查 note／evidence 有冇字（T-351 返零 violations），build_gate 查欄位／定義／結構（BG-TERM-DEF 才真抓到），都唔驗 acceptance 逐條 BQ 係咪用實查 evidence 滿足。最應該加：逐 acceptance 條款對應 evidence 檔＋sha 重算＋獨立 verdict 嘅 seal 檢查（C1–C8）。2. 「BQ9 過咗」唔等於 build_gate 過。build_gate 係篩閘（結構／定義／值域），acceptance 係業務判據；真判據係重算 evidence 逐條 verdict，production 宣告唔可以當判據。3. BG-VALUE-PROFILE 只查 probe 有冇，確實係假綠源頭：應要求 probe 帶 case／TC id、實結果、sha；存在唔等於做實。4. sha 漂移（宣告 5cfc047d vs 實檔 f9cc86b0）應被重算抓到：Stage 宣告 sha 唔可以當證據，Audit／下游須重算 sha256 比對；今次係冇人重算，唔係重算咗但錯。應加 seal 前雙向重算，唔可以只信宣告值。5. 同意 C1–C5；加 C6 獨立重算／獨立判斷（交付者唔等於判斷者，工具／人唔同），C7 成功收口必須 fail=0 或列明 defer＋owner＋到期（唔可以無聲 defer），C8 每 acceptance 條款對應一個可機械檢查嘅 artifact（path／field／sha／TC）；定義句（BG-TERM-DEF）要補先再過。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T155516461-60389-5f6f29"
+}
