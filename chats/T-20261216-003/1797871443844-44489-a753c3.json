@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T004403844-44489-a753c3",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-22T00:44:03.844+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 補批 6 行（watcher 揭示滯留 6 小時）：T-20261211-311/312/366/367/368/369 已批 Doing，連同先前 38 行共 44 行滿窗，即攞即做；指示同前",
+ "to": "E-TCRPT-1"
+}
