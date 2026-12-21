@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T194053599-44489-076b7d",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T19:40:53.599+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 2 行：T-20261211-375／T-20261211-377（PS-XX-06 baseline_PS-XX-06_20261221.json 機算 deployed）。待料 11 行留下一輪：9 行 BQ（PS-XX-12／PS-10／PS-XX-04 三票組 materials+baseline 未生成，round_20261221_gen_b37 無生成器 .py）；T-20261215-273 三源 locator 全 MISS（docx 不在 ~/Downloads、docs/ 兩 md 不存在）；T-20261215-275 tmp/stocktake_a6/spec_963_updated_by_Wilson.md 不存在——已 chat-ask E-TL-1 要源錨。另 Return watcher 本輪有新 Return 族 T-20261221-906~918（Extract·Generate rc=1，acc 有 note 有，1 條 acc 空白）已原樣轉報主人。"
+}
