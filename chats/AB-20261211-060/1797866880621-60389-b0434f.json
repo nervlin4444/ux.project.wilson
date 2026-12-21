@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T232800621-60389-b0434f",
+ "chat_id": "AB-20261211-060",
+ "ts": "2026-12-21T23:28:00.621+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [BQ9 DEFERRED｜planner 2026-12-21 裁決] BUILD_060_BQ9_DEFERRED_EVAL_20261221.md（49 行／4312 B／sha256 707cc67ddc64d0b64dd1400f0cd14c66c726d851e5f05b8018133eac9504c937）｜① BQ1✓–BQ8✓ 逐條依據見 §①（六源＋反查＋可判＋non-goals＋窗口＋缺口＋時間線＋一致）｜② BQ9=DEFERRED（唔係✓）：GAP-060-BQ9-STATUSID（owner API owner／planner（需 status_id 碼表含 CANCELLED 映射））；GAP-060-CANCEL-EP（owner API owner／planner）；GAP-060-SP-CSV（owner 資料 owner／planner）；GAP-060-BQ9-API（owner 開發／API owner）；GAP-060-BQ9-LOG（owner DBA／開發）｜③ 交付檔＋probe 檔（bq9_probes_20261218/probe_trx_buffer_order_reserve_mssql-middle.{md,json} 等）見 §③｜④ C5：下游引用必須寫「本支 BQ9 未驗（DEFERRED，見裁決書）」｜⑤ 解鎖條件見 §⑤。"
+}
