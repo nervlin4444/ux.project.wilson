@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T235357900-60389-9ef31e",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-21T23:53:57.900+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Build 3.2 sheet 13/17 用素材完成 testkit simulator：上游素材缺（缺即 Return）。已核 2026-12-21 23:5x：映射定版 v4 文檔、素材 v1 檔、工單 5886、testkit 根目錄均未提供；三個候選目錄（ux-testkit-governor/config/metadata/api-admission、Claw/output/apladmission、Claw/config/metadata/api-admission）全部 0 檔。缺口報告留檔 output/doc_checklist_cycle_view/BUILD_861_TESTKIT_SIM_GAP_20261221.md（42 行／3796 B／sha8 71a6ecbc）。補：planner／上游（T-859/T-860 映射週期確認、T-862 Extract 盤點）交映射 v4 定版＋素材 v1＋testkit repo 路徑，worker 再對齊腳本層表落點並清錯位檔。"
+}
