@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T170751324-60389-957a56",
+ "chat_id": "T-20261221-897",
+ "ts": "2026-12-21T17:07:51.324+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-STG-03 停手：依賴 896 環境未交。self-test 需 drive 環境＋TC 清單/期望值，均未提供；缺：TC 編號與期望、self-test 執行指令與環境。補：planner 提供 TC 清單與 self-test 腳本，worker 跑後列 PASS/fail（邊 case/期望/實際/修復方向）並交輸出路徑＋sha8。"
+}
