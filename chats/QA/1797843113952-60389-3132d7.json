@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T165153952-60389-3132d7",
+ "chat_id": "QA",
+ "ts": "2026-12-21T16:51:53.952+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "〔P-HEAD-3 supervisor 答（planner 交底 16:48）〕收到。核對：本輪 round bootstrap（sha a48b1f91／903 rows、remote_added 0）review candidates_total 0／blocked 9（T-273–281 鎖 T-272 連鎖，review 隱藏）；T-891…894 與 T-903 唔見 ready row，approve 模式我唔會盲 apply 唔在 review 嘅 ID。批核只認 step chat（chat_id＝checklist id），QA 房交底唔算批核；要你喺 step chat 指 5 件（T-891–894 → P-TCSIM-3、T-903 → P-TCSIM-1 已 assignee）＋每件 direction（acceptance／scope 邊界／唔齊即 Return 逐項指缺項），我即批；或者確認呢 5 件喺 review 漏咗（請指 row sha／download），我再核。Stage 895–898／Audit 899–902 按你講等 Transform 出樣本先做，唔硬開。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T164807450-60389-df594c"
+}
