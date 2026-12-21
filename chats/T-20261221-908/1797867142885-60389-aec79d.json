@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T233222885-60389-aec79d",
+ "chat_id": "T-20261221-908",
+ "ts": "2026-12-21T23:32:22.885+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-EXT-05 契約落盤 SIP_OUT_W21→AB-20261212-017.json 無法落盤（本輪 23:31 實查不變）：config/metadata/api-admission/ 兩真源目錄 0 檔；上游 Extract r1 契約 AB-20261212-001..004 未落盤（T-20261221-904 AAP-EXT-01 仍 Return rc=2）；Transform T-891 Return rc2／892–894 Todo、Stage T-895 Return rc2／896–898 Todo。缺：①SIP/Buffer 契約正文（fields name/type/nullable）②真打 log request_full／response_full（source/lineage/samples）③window.baseline_rows 基線行數；供給：planner 令上游 Extract r1 先落契約（T-904–907 owner）＋Stage 真打（P-TCSIM-1）。未產檔、唔用範本填假值；補齊後請重開，勿 refresh 重領回 Doing。"
+}
