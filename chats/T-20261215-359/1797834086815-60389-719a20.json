@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T142126815-60389-719a20",
+ "chat_id": "T-20261215-359",
+ "ts": "2026-12-21T14:21:26.815+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-359_AUDIT09_SUMMARY_20261221.md sha8 cd796bfb。Acceptance：①13 行摘要表 ②5 欄（case｜expected｜actual｜verdict｜sha8）③合計 pass/fail ④每 verdict 對 Stage log 1 行⑤沿用 358 報表路徑／sha8 對齊；13/0/0"
+}
