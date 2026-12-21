@@ -22,6 +22,7 @@ import base64
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from typing import Any, Dict, List, Tuple
@@ -170,10 +171,34 @@ def main(argv: List[str]) -> int:
     base["generated_at"] = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
     idx = {"_doc": "compact cursor（github-skill F-SKCG-25）", "files": seen,
            "generated_at": base["generated_at"]}
-    _api("PUT", f"/repos/{repo}/contents/{MAIN_PATH}", token, {
-        "message": f"compact: +{applied} events from {len(new_files)} ops files",
-        "content": base64.b64encode(json.dumps(base, ensure_ascii=False, indent=1).encode("utf-8")).decode("ascii"),
-        "sha": main_entry["sha"], "branch": branch})
+    # [F-SKCG-28 修] Mac daemon 60 秒全量 PUT 與本 compactor 賽跑：PUT 前被改檔 → 409。
+    # 補救＝重讀最新 checklist.json（>1MB contents GET 會回空 content，故走 blobs API）
+    # ＋對新 base 重套同一批 events（events 係真源、apply_events 冪等；daemon 改過嘅行
+    # state_since 較新 → 舊 ts 事件自動 skip，唔會倒退）。三次失敗即 raise（fail loud）。
+    attempt = 0
+    while True:
+        attempt += 1
+        try:
+            _api("PUT", f"/repos/{repo}/contents/{MAIN_PATH}", token, {
+                "message": f"compact: +{applied} events from {len(new_files)} ops files",
+                "content": base64.b64encode(json.dumps(base, ensure_ascii=False, indent=1).encode("utf-8")).decode("ascii"),
+                "sha": main_entry["sha"], "branch": branch})
+            break
+        except SystemExit as exc:
+            if attempt >= 3:
+                raise
+            print(f"compact PUT conflict (attempt {attempt}): {str(exc)[:160]} → 重讀真源重套 events")
+            time.sleep(2)
+            meta = _api("GET", f"/repos/{repo}/contents/{MAIN_PATH}", token)
+            fresh_sha = str(meta.get("sha") or "")
+            if not fresh_sha:
+                raise
+            raw = base64.b64decode(_b64_of_tree_sha(repo, fresh_sha, token)).decode("utf-8")
+            base = json.loads(raw)
+            base["rows"] = apply_events(base.get("rows") or [], events)[0]
+            base["count"] = len(base["rows"])
+            base["generated_at"] = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
+            main_entry = {"sha": fresh_sha}
     _api("PUT", f"/repos/{repo}/contents/{IDX_PATH}", token, {
         "message": "compact: update cursor",
         "content": base64.b64encode(json.dumps(idx, ensure_ascii=False, indent=1).encode("utf-8")).decode("ascii"),
