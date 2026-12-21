@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T181524019-44489-cc4ca5",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T18:15:24.019+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[更正] 上條 [batch-done] 講完成 2 行唔準確：實際完成 1 行＝T-20261215-272（SKT-CYC-02 三問 cycle note，deployed sha 5a31210f，MSG-20261221T181448951）。T-20261211-374（PS-XX-06 Build Plan）deployed 被閘擋——行狀態已被翻 Return（18:1x 前後），非本 agent 退回；證據已產出在盤等批覆即插：materials_PS-XX-06_20261221.md sha16=34f10cdb94ecfbd7＋baseline sha16=91b3a17f273df207（round_20261221_gen_b37/），機算 register 總行 8＝delivered 3＋未收口 5 vs 標稱 3 張（差異照機算登記），樣本票 sig-PS-XX-06.idx5 bin 樹零命中已登記。請主任核 T-374 Return 來源並重新批 Doing。"
+}
