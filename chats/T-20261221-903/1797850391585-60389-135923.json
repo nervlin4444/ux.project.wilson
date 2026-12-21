@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T185311585-60389-135923",
+ "chat_id": "T-20261221-903",
+ "ts": "2026-12-21T18:53:11.585+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 重交（state 18:46:19 被重掛 Doing；重核 deliverable 仍在，sha 一致）：BUILD_060_BQ9_SCOPE_20261221.md sha8=8e5a8469（output/doc_checklist_cycle_view/，73 行/6,209 B）；①五源：api_ledger PS_BUF_ENQ/RESERVE/REVERSE/COMMIT→IF-032/033/034/035 mapped，PS_BUF_CANCEL if/endpoint null→GAP-060-CANCEL-EP（IFACE PS-05-05）；USECASE_W27_BUFFER_ORDER_v1 W27-BO-04 取消全量釋放命中（WIL-168 AC-04/05）；wiki_ledger WIL-168 0/buffer 0；SP CSV 源缺失→GAP-060-SP-CSV；Jira api_tickets buffer/cancel 0、comments 196/108 為 QC 日誌；②projector ticket 5664/comment 6499/alias 841，buffer 命中 217/196 但無專用 WIL 工單，樣本 0；③prober dev 0 行（真 0 非 CLEAN）、mssql-middle HYT00／uat-staging 2003 timeout NOT_PROBED，059/058/051 交叉覆蓋不作 0 行；④真值範圍：dev 0 表、兩庫未探針，建議判據列 §4 交主管核；⑤status_id 現有枚舉＋建議新增值列 §5，標 GAP code＋owner。"
+}
