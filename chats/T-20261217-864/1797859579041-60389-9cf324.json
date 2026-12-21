@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T212619041-60389-9cf324",
+ "chat_id": "T-20261217-864",
+ "ts": "2026-12-21T21:26:19.041+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3：Transform 3.5 準備草案已落盤 docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8／sha256 8fb7eba86da0841e9aa51a3683e27e0e9d243134bdb4d9b79db2ec87fcb69eff／8663B）。內容：四族 evaluate logic 嵌入方案（fail-closed／LLM 禁手寫／呼叫貨源閘唔重實作）＋facts probe 前置清單 F1–F7＋帶時間戳 probe 重驗（2026-12-21T21:24:39+08:00：Validate T-304..312 Done×9／T-313 Doing／T-314..318 Todo；metadata/index MISSING；四族件 6/7 FOUND）。注意：21:25:46 download 見本行已唔喺 P-TCSIM-3 名下（遠端 state=Todo／assignee 空），deployed 寫入被擋（版本衝突）；請主任重批 Doing 或交接手 owner 直接取用；本隊未改 state。"
+}
