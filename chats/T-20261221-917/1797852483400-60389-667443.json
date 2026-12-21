@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T192803400-60389-667443",
+ "chat_id": "T-20261221-917",
+ "ts": "2026-12-21T19:28:03.400+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] T-20261221-917 AB-20261212-053 PS_BUF_COMMIT（SAP Buffer Order Commit）：未落盤（api-admission/ 仍空，未寫新檔，唔覆蓋）。缺：facts.trueplay L1–L4 真打 run（path＋sha256 64hex＋reproduce）——現況：EXTRACT_53_PS05-04_BUFFER_ORDER_COMMIT.md: | 實作狀態 | **未實作**：DEV swagger 13 份／2,215 path，`commit` 3 支全無關／`ps-05` 0；真源樹 `.cs` 24／`.java` 144（合 168）／`commit` 0／`PS-05-04` 0 | §9 命令 5／6 |；BUILD_55_BUF_F04_COMMIT_GENERATE.md: | C1 源碼 | 0 命中（`:9031` 未 build T-C8-1；第三方 `:1000` 只有 available-stock；本地僅測試客戶端封裝 available-stock） | — | **不抽**（缺口 GAP-BUF04-3P，§4） |；trueplay 只能 NOT_RUN，按 SOP 步驟4／acceptance（trueplay.level≠NOT_RUN）唔准 frozen。缺：fields[].samples 真值＋source{env,schema,table,column} 實證；缺：window.baseline_rows 真行數（無 DB 連線／as_of 主表行數基線，唔寫 0 或假數）。補：開發 owner 實作＋部署該 endpoint；平台／TKSIM 跑 L1–L4 真打交 run log；DB owner 提供 as_of 主表行數基線；齊料後重交此件（唔准 lorem／全 0／未定義枚舉值）。"
+}
