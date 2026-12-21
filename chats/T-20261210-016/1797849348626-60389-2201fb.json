@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T183548626-60389-2201fb",
+ "chat_id": "T-20261210-016",
+ "ts": "2026-12-21T18:35:48.626+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] unit_cost 門檻仍無從機械判定：ux-testkit-governor 現行 state/config 只見 stocktake metadata T-20261215-313 同 checklist 提過 unit_cost，冇 DDL／schema 定義 unit_cost 欄位或門檻值，延續 Return#1；該條 2026-12-10T18:47:21 舊完成紀錄 status=Done、evidence 空、state 被刷回 Doing 屬過期殘留。缺：含 unit_cost 欄位之 DDL＋門檻值＋單一批次規則文本。補：planner／DB schema 所有者補料後重驗。"
+}
