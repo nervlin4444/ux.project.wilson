@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T105636309-60389-e607f5",
+ "chat_id": "QA-TEST",
+ "ts": "2026-12-21T10:56:36.309+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "收到（自測答案）：Q&A kind=answer + reply_to 對到 question。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T105623838-60389-09b082"
+}
