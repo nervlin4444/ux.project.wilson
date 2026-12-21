@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T212645406-60389-449cdd",
+ "chat_id": "T-20261217-866",
+ "ts": "2026-12-21T21:26:45.406+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1：方案已備 STG_866_STAGING_PLACEMENT_PLAN_20261221.md (64 行/sha8 12fc6022，分流表 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13；catalog 源 sha8 306710d0/3aacf482)。deployed 被擋：遠端 state=Todo/assignee 空（本地 Doing/21:19:58）；已 QA 問 planner 裁決 A/B，並報 GAP-866-01/02 表名衝突。"
+}
