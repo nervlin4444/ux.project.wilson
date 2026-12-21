@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T131846954-44489-9a4709",
+ "chat_id": "T-20261211-032",
+ "ts": "2026-12-21T13:18:46.954+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主人令 12-21 批覆重行（留痕 T-20261211-344 @11:40）：照原 acceptance 執行，evidence 齊先准 Done；真缺料先 chat 警告＋核實 locator＋sha 先准退（紅線二）"
+}
