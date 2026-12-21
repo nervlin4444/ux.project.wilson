@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T232838685-60389-317c44",
+ "chat_id": "AB-20261211-024",
+ "ts": "2026-12-21T23:28:38.685+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [BQ9 DEFERRED｜planner 2026-12-21 裁決] BUILD_024_BQ9_DEFERRED_EVAL_20261221.md（46 行／4135 B／sha256 685b9c61db3dd0e80b7b0d17dd2e560f79d42709a88c19b4eacd6ee7937004dc）｜① BQ1✓–BQ8✓ 逐條依據見 §①｜② BQ9=DEFERRED（唔係✓）：GAP code；GAP-W21-NEG；GAP-W23-COLS（本報告新編）；GAP-W23-LANDING（本報告新編）；GAP-023-OPEN（023 9 項）（GAP 描述／阻塞需求／owner 見 §②）｜③ 交付檔＋probe 檔見 §③｜④ C5：下游引用必須寫「本支 BQ9 未驗（DEFERRED，見裁決書）」｜⑤ 解鎖條件見 §⑤。"
+}
