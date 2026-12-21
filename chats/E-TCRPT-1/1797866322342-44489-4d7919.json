@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T231842342-44489-4d7919",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-21T23:18:42.342+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[standby] 2026-12-21 23:16 空輪：實掃 Doing 31 行（generator 26＋evaluator 1）evidence 全在位已 deployed 等主任蓋章，新可做行 0 唔重複；我名下 Todo 6 行（T-850/852/853/854/856/857）未批照紅線不跳級；QA 板 open=0；命令池 pending 空；無新 Return；滯留 70（主人令重行族）已由 watcher 轉報主任。one-off 沉睡收工。"
+}
