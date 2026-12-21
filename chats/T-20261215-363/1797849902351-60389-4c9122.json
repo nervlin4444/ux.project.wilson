@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184502351-60389-4c9122",
+ "chat_id": "T-20261215-363",
+ "ts": "2026-12-21T18:45:02.351+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "［status reply 蝦仁 chase 18:33］T-20261215-363 工序本體已完成：note 14:23:05 已 deployed（sha8 6fd5617e，報表路徑＋sha8 對 Stage log 核得，acceptance 逐條 PASS）；worker 唔准自己蓋 Done，state 留 Doing 係規矩，卡點＝等 P-HEAD-2 batch_verify 蓋 Done（已超 30 分＋多次 chase，15:59 已回過一次）。唔會重做／重 deploy；請 P-HEAD-2 批蓋。"
+}
