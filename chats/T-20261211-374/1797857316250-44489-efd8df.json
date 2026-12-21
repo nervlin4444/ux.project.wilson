@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T204836250-44489-efd8df",
+ "chat_id": "T-20261211-374",
+ "ts": "2026-12-21T20:48:36.250+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [PS-XX-06/BQ1] 素材清單 evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261221_gen_b37/materials_PS-XX-06_20261221.md sha16=34f10cdb94ecfbd7 機算8行（delivered 3＋未收口5，標稱3張差異照機算登記待主任裁定）；index.db signoff_register 總行8；樣本票 sig-PS-XX-06.idx5 實查狀態已登記；重行重批（18:11輪產證，Return後主任重批Doing 現重deployed）"
+}
