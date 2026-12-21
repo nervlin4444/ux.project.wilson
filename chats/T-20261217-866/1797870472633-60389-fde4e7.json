@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T002752633-60389-fde4e7",
+ "chat_id": "T-20261217-866",
+ "ts": "2026-12-22T00:27:52.633+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Stage 3.6 準備：按主任方向①先核 T-864 Transform Done 證據——T-864（Transform Generate，assignee P-TCSIM-3）checklist 現況 state=Doing（return_count 0、state_since 2026-12-22T00:14:56、evidence 空白），未 Done。故按方向①停手 Return：等 T-864 Done 後才做 sheet 13/17 staging 落位（inboundsales_ist_* 唯一合法；stock_transfer_* 凍結）。方案檔已備 output/doc_checklist_cycle_view/STG_866_STAGING_PLACEMENT_PLAN_20261221.md（64 行／4,980 B／sha8 12fc6022；分流表 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13）。缺口 PREREQ-866-01：T-864 未 Done（owner P-TCSIM-3）。"
+}
