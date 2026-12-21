@@ -1,7 +1,7 @@
 ---
-title: "技能治理：角色界線與歸屬判據 v1.18.1"
-version: "1.18.1"
-updated_at: "2026-12-14T00:20:00+08:00"
+title: "技能治理：角色界線與歸屬判據 v1.21.0"
+version: "1.21.0"
+updated_at: "2026-12-21T16:15:00+08:00"
 ---
 
 # 技能治理：角色界線與「歸屬」判據
@@ -81,6 +81,25 @@ updated_at: "2026-12-14T00:20:00+08:00"
 |---|---|---|
 | 把框架腳本複製一份進專案，再改幾個字 | 兩份契約開始漂移，命令行為分叉 | 只 `import` 框架層；要改行為就改框架層並升契約版本 |
 | 把專案的閘位數寫進框架層 | 框架被單一專案污染，第二個專案無法複用 | 框架只給**閘名稱全集**；閘位由專案自己展開 |
+
+---
+
+## 1.2 五崗流水線角色邊界（2026-12-21 主人裁定）
+
+五崗流水線 **planner > checker > generator > evaluator > auditor**：五個團隊流水式執行，每崗負責自己範圍的 checklist pipeline。**這是跨團隊素材鏈，不是單一團隊內部的審查分工**——邊界糊掉的最典型徵狀，就是把流水線上的其他崗誤認成「本團隊內部覆核崗」。
+
+| 崗 | 對應結構 | 產出 | 崗位邊界 |
+|---|---|---|---|
+| planner | 派單層 | Todo 派單（唯一派單者） | 台賬 owner |
+| **checker** | 四階段 "Check"（Plan／Check／Generate／Evaluate） | **EO (expected outcome) beta report——完成品已經是「素材」** | 上游素材崗；**不是**「做前審正確輸入」的審查崗 |
+| generator | 四階段 "Generate" | 執行產出＋evidence | 執行崗 |
+| evaluator | 四階段 "Evaluate" | test case md＋excel 出貨 | 本 pipeline |
+| **auditor** | 九閘 "Audit" | **最後核對 evaluator 工作是否完成＋專門負責 projector 上傳 Jira 終審** | 終點崗；**不是**蓋章前內部覆核崗 |
+
+- **對照口訣**：checker ↔ 四階段 "Check"；auditor ↔ 九閘 "Audit"。
+- **阻塞判據**：某崗未運轉（台賬行數低）不構成其他 pipeline 的阻塞——每條 pipeline 內部防線靠自己：主任治九閘（`gate_progress.py` LOCKED 即停本閘、ADVANCE 先准下一閘，不准人眼判、不准跳閘）、蓋章 Done 前逐 step/substep 核 evidence（manifest＋sha 對齊）、Validate 閘素材四查（空殼＝退回）。
+- **錯誤認知樣本（作廢，2026-12-21 主人裁定）**：「缺 checker 做前審輸入」「缺 auditor 蓋章前逐項覆核」——兩個都是把流水線崗誤讀成本團隊內部審查；正確定義以上表為準。
+- **上傳規則**：本節含內部術語（pipeline／token／prompt 等），上載 GitHub IO 一律走 `audience=internal`（跳對外名詞閘，密鑰閘照跑）；公開版對應章節要用對外安全用語（處理流程／處理記錄）。
 
 ---
 
@@ -566,7 +585,23 @@ memory 係「我記得」，館藏係「團隊取得到」。實戰教訓要同�
 **判據**：fixture 要**合成**，唔可以 `copy` 真實檔案。
 否則「被測物消失」同「規則失效」會長得一模一樣，而你會以為一切正常。
 
-### 7.6 十條可機判規則（對應探測器）
+### 7.7 技巧二十五：閘層擴展要走「config → 文件 → 試點 → 全量」四步（2026-12-14 Validate 實戰）
+
+把一個閘（例如 **Validate**）由「2 條 checks」擴成「四階段 × 15 道工序」時，最容易錯嘅係「一次過倒落 ledger」。
+正確順序（跳步即治理失效）：
+
+| 步 | 做什麼 | 驗收 |
+|---|---|---|
+| ① config | `config/gates/<pipeline>.json` 升版（例 1.3.0→**1.4.0**），checks 寫「階段：工序清單」 | `python3 -m json.tool` 通過；舊件唔重判（不追溯） |
+| ② 文件 | 新 `references/<GATE>_GATE.md`：靈魂三問＋四階段＋每道工序的**完成證據** | 每道工序都有「缺一即未達標」那一句 |
+| ③ 試點 | **只派第一階段**（Plan 3 道）落 checklist，綁一件已完成上游閘的件 | `--todo-batch` 一次過提交；ledger 只 +3 而唔係 +15 |
+| ④ 全量 | 試點 Plan 有證據後，才派下一階段（Check 6 道） | 每個階段入口都要有上階段證據（階段依賴 §2.5.2） |
+
+**為何唔可以一次倒 15 道**：① 15 道全部 Todo 會令 backlog 假升，兩隊被 4 件／小時上限卡死；② 第一道（V-P1 用途）未寫，後面 14 道全部係空轉；③ ledger 一旦寫入就 append-only，錯派要留痕到永遠。
+
+**同源判據**：`step` 係「該閘內第幾道工序」，**階段可以重複**（Plan 3 道＝step 1–3，Check 6 道＝4–9）；唔准用 `step` 表達階段。
+
+### 7.8 十條可機判規則（對應探測器）
 
 | 規則 | 判什麼 | 對應本文 |
 |---|---|---|
@@ -580,6 +615,30 @@ memory 係「我記得」，館藏係「團隊取得到」。實戰教訓要同�
 | BA-08 | `Done` 冇 evidence／冇 completed_at | 技巧五 |
 | BA-09 | 上載位址爭用 `checklist.html` | 契約 §3.5 |
 | BA-10 | 契約唔同框架而有真資料的 state 檔 | 技巧二 |
+| **BA-18** | **探錯庫就斷言「表不存在」**（假紅）：`trx_*` 住 MSSQL `SAP-D12-300`，用 MySQL `--env dev|uat` 探→永遠找不到表；要寫查過邊個庫＋SQL | 2026-12-14 056/044/040 三件同錯 |
+| **BA-19** | **未讀台賬就斷言「0 張 tc／要開新 API」**：`api_ledger.json`＋`USECASE_W27_BUFFER_ORDER_v1.md`（BO-01～BO-06）＋wiki doc 1638 已有工作 | 2026-12-14 12:07 主人令 |
+| **BA-20** | **uat timeout 唔恢復就報 ENV_BLOCKED**：要先 `quick_probe.py`→FortiClient monitor／`quick_connect.py`重連→再 probe；未做就停工＝消極 | 2026-12-14 12:07 主人令 |
+| **BA-21** | **上報一面倒（假選項）**：只列「A 建表／B 降級」而冇證據指向，係把判斷推回主人；證據否定一邊就要自己採用合理一邊並更新狀態 | 2026-12-14 12:07 主人令（50/50） |
+| **BA-22** | **四個階段唔止四行**：每個閘層要「四階段×多道工序」；Validate 層示範＝Plan 3／Check 6／Generate 3／Evaluate 3（15 道），每道有機械證據 | 2026-12-14 13:17 主人令；`ux-testkit-governor/references/VALIDATE_GATE.md` |
+| **BA-23** | **節拍自評不可無界**：隊伍可自改自己排期，但 `next_after_min` 必須 15–120，且寫 `state/swarm/cadence/<TEAM>.json`（workload／reason／applied） | 2026-12-14 13:17 主人令；契約 §2.20＋CHARTER S5 |
+| **BA-24** | **同輪連做唔等於跳階**：同 owner 提交 `qc` 後可同輪接**同一 API** 下一階段；跨 API／跳級／上游被退仍然禁止；`qc` 唔等於 pass，verdict 仍只由 verifier 寫 | 2026-12-14 16:22 主人批 A 案（契約 §2.21、p_swarm v1.16.0 `dep_same_round`） |
+| **BA-25** | **「未查」唔等於「不合格」**：BQ9 只認 L1–L4（存在／結構／真值樣本／真打）；`NOT_PROBED`／`NOT_BUILT`／`EMPTY_UNVERIFIED` 係未做完，只有 `BLOCK` 可以 return；退回前主管要自核「有冇寫查過邊個庫、有冇四段判斷」 | 2026-12-14 16:44 主人令；`ux-testkit-governor/references/BQ9_TRUEPLAY.md` |
+| **BA-26** | **卡住就插工序，唔准等需求**：工序因「需求不夠具體」卡住時，可以喺同一個未完成閘內加「查證範圍」型工序（5 源／projector 工單／prober 三庫）帶出具體需求 | 2026-12-14 16:57 主人令；checklist SKILL §3.1 第 7 條 |
+| **BA-27** | **工序唔准發明指標**：planner 只寫「查什麼範圍、交什麼證據」，唔准寫「要幾行／什麼算真值／枚舉如何」；數字由範圍推出，owner 提、主管核 | 同上；`BQ9_TRUEPLAY.md` v1.1.0 §二 |
+| **BA-28** | **「固定」唔可以用形容詞**：素材固化只認五件客觀事——manifest 齊／sha 重算吻合／同 run_tag 重跑同 sha／行數欄數＝抽取時／as_of 後來源無漂移；「我冇改過」「係最新版」一律無效 | 2026-12-14 17:24 主人令；`VALIDATE_GATE.md` v2.0.0 §二 |
+| **BA-29** | **閘出口要機讀真源**：Validate 出口＝`config/metadata/<pipeline>/<API>.json`＋`state/swarm/freeze/<API>.json`；冇檔＝未做完，下游唔准開；評分唔可以做放行依據 | 同上；`config/metadata/_schema.json` v1.0.0 |
+| **BA-30** | **真源寫入三權分立**：owner 寫（機械事實）／主管核並蓋章／planner 只讀＋裁例外；手寫 JSON 唔收；改已凍結檔＝出新 version，唔准覆蓋 | 2026-12-14 18:00 主人令；`VALIDATE_GATE.md` v2.1.0 §七 |
+| **BA-31** | **欄位入選要寫測試名**：T1 TC／T2 trueplay／T3 coding／T4 對賬／T5 錯誤路徑；排除要寫 E1–E4；「下游應該會用」＝無效；全表只過 T4＝重做 | 同上 §八；`metadata_field_inclusion.template.md` v1.0.0 |
+| **BA-32** | **一個檔一個寫者**：多 pipeline 共用 `checklist.json` 會互相覆蓋（18:15 實測 19 行 Stocktake 蓋走 210 行）；正解＝一 pipeline 一檔（`api_admission_checklist.json`）＋download 只讀自己那支；自訂 schema 一律唔收（下載會 raise） | 2026-12-14 18:30 主人令；契約 §2.22 |
+| **BA-33** | **值域外≠舊編碼**：見到值不在正式值域，先三查（映射檔／測試案例判別欄／DB 樣本 id）；命中＝測試 seed，標 `TEST_SEEDED_LEGACY`，不得 return、不得等 DBA mapping | 2026-12-14 19:10；`CASEBOOK` CASE-03 |
+| **BA-34** | **relay 唔等於寫入端**：只 `PostThirdParty` 不可講「我方寫入」；未定位寫「未定位」 | 同上 |
+| **BA-35** | **快照要重發**：`--export` 唔會自動更新；每輪有變更要重 export 並記 `sha8`，否則大眾睇到舊數（實測落後 42 分鐘） | 2026-12-14 19:17 |
+| **BA-36** | **批量係節拍唔係產能**：同一配額下「一輪吞 6」＝一輪 30 分鐘、期間下游（verifier）成輪冇新件可裁；正解係「一輪 3 件 ×2 輪」，同樣 6 件／小時但節奏穩。判斷式 `一輪時長 ≈ 批量 × 單件工時`，超過下游等待容忍就收窄批量，唔准只加配額 | 2026-12-14 19:26 主人令；`round_capacity.json` v1.3.1 `max_batch_per_pull:3` |
+| **BA-37** | **加資源之前先量「忙碌佔比」**：verifier 今日 11 輪只忙 59 分鐘（5%），即產能未被用盡；此時開第二個 verifier＝加倍成本買同一個空轉。先加觸發（dispatch）、再加配額、最後才加併發 | 2026-12-14 19:30 實測 |
+| **BA-38** | **加資源有四級，唔准跳級**：L1 觸發（零）→ L2 配額（零，改 config）→ L3 單件成本（上游預核）→ L4 併發（第二支 worker，需「機械可判分割＋lease＋獨立 bucket」三配套）。先量忙碌佔比，< 30% 唔准講產能不足 | 2026-12-14 19:37 主人令（verdict 6→10 批）；ux SKILL §3.18.6 |
+| **BA-39** | **insert 同 seed 係同一個動作的兩半**：`--todo/--todo-batch` 後同一輪必須 `p_swarm --seed`；唔 seed＝checklist 有 Todo、ledger 0 事件 → `--pull count>0` 但 `--claim` 被擋 → **靜默空轉**（實測 26 件、每輪 2 分鐘白跑） | 2026-12-14 19:55；checklist SKILL 1.0.48 第 21/22 條 |
+| **BA-40** | **領工要有「在場證明」**：`state/swarm/signin/` 記 `in／out`＋`hb_at`；別人有效簽入（≤45 分鐘心跳）拒收；>45 分鐘＝殘留可接手但要記 `takeover_stale`；`qc/deployed/return` 自動簽出；`doing` 而無簽入＝漏簽，當缺陷 | 2026-12-14 20:20 主人令；`p_swarm.py` v1.19.0 `--signin`／`--hb` |
+| **BA-41** | **`running=1` 卡住會令件永遠冇人做**：平台見 running 唔執行，`next_run_at` 寫幾多次都冇用（實測 P-HEAD-2 60 分鐘）。處置：pacer `STALE_RUN_MIN=40` 判殘留；仍卡即 **PAUSED 該隊**（唔係繼續補排期），再查該輪 prompt 有冇死循環 | 2026-12-14 20:15 實例 |
 
 **其餘十條要靠人判**（職責一句話、能力矩陣、不確定寫成 blocker、需求演進 vs 衝突…），
 唔好硬套腳本——**硬套會產生一堆「通過但冇意義」的綠燈**，比冇檢查更差。
@@ -927,8 +986,8 @@ Build 側可以一句 `rc=3` ＋逐支列出欠 BQ2–BQ9；Extract 側只能人
 
 ### 13.2 兩主管：權限要寫死，唔可以靠「都係主管」
 
-- `MAIN`：`P-TCSIM-1`／`P-TCSIM-3`／`P-UXPROBE`。
-- `MAIN-2`：`P-TCSIM-2`／`P-TCSIM-4`／`P-UXPROBE-2`。
+- `MAIN`（團隊主管-1）：`P-TCSIM-1`／`P-TCSIM-3`／`P-UXPROBE`。
+- `MAIN-2`（團隊主管-2）：`P-TCSIM-2`／`P-TCSIM-4`／`P-UXPROBE-2`。
 - **同一件 ticket 只可以一隻主管蓋。** 分流唔到位（兩隊同工）時，以 `assignee` 指向嘅隊為準；另一主管 `--done` 應回「唔係自己隊」，唔可以蓋。
 - 唔可以互相代對方隊蓋；要代 → 主人書面批准。
 - 實務上：主管輪先 `--status` 睇自己 jurisdiction 有冇 `doing`／`qc`，再 `--pull`／`--done`；唔可以拿全隊一覽當成自己隊一覽。
@@ -954,3 +1013,59 @@ Build 側可以一句 `rc=3` ＋逐支列出欠 BQ2–BQ9；Extract 側只能人
 | 契約 v1.5.18 §2.18 | 兩主管表／dispatch 門檻／status 兩車道／為何唔即刻派 |
 | `p_swarm.py` v1.15.1 | `--status`／`snapshot` 出 `used_planner`／`capacity_planner` |
 | 本節 | 判定：clone_of 唔係派工；兩主管權限寫死；兩車道同時出 |
+
+---
+
+## 14. 2026-12-21 實戰：重複工序、抽象收貨、無理幻想工序（T-351 空轉 12 次）
+
+### 14.1 事件
+
+- `T-20261215-351`（stocktake／Audit／Plan s1）：12-20 23:16 → 12-21 02:29 **連續 12 次同因 return**（平均 17.6 分鐘一次，`return_count=14`）；P-HEAD-3 每輪見 Return 就批 doing，worker 每輪抄同一段 return。下游 T-354、T-358–363（7 件）被封。
+- 根因唔係 worker 態度，係三件事疊加：
+
+**① 重複工序（跨閘雙重真源）**——同一件事有兩張 row 做：
+
+| 交付 | 重複 rows |
+|---|---|
+| 逐 TC 表／判定 | Stage `T-347/348/349` ＋ Audit `T-355/359/361` |
+| 素材契約／真值 | Extract `T-375/376/377` ＋ Audit `T-354` |
+| Stage 真打（兩代） | `T-336..350`（STG-01..15）＋ `T-364..373`（STG-16..25） |
+| 口徑文件 | `STOCKTAKE_CHECKLIST_7GATES`（Audit＝trueplay report）vs `STOCKTAKE_REPORT_USAGE_PLAN`／`STOCKTAKE_MATERIAL_SUFFICIENCY`（defect report＝正典、唔使再出 trueplay report） |
+
+**② 同一閘兩套口徑**：rows 352–357 用 defect 口徑（`sit.defect.template…`、`state/swarm/audit/…`、`sit.json`）；358／360 用 trueplay 口徑（`render_trueplay_report.py`、`state/swarm/trueplay/…`、§⑦ 互相確認）。原指令「按 defect report 格式拆解及規範 trueplay 組成工序」被執行成「出 defect report」＝核心誤讀。
+
+**③ 抽象收貨＋無理幻想工序**：T-351 一句包 4 件事（metadata＋freeze、Stage log、逐 TC 表、方向分類）＋逐支列 6 支 API；冇路徑／schema／欄名／期望值／owner／缺件退法；仲要求 `stage_log` 有 9 欄（`request_full…environment`，實為 `T-375` 嘅 `sit.json` 契約）——現行 Stage 輸出得 cases／counts／sha，要求 vs 真物唔對，worker 只能重複 return，planner 兩日冇裁決。
+
+- 結果：空轉 3 小時 13 分、rc 14、下游 7 件 blocked。**「return 20 多次」唔係執行力問題，係 checklist 內容（工序設計）本身唔成立。**
+
+### 14.2 新增規則（BA-42..BA-48，2026-12-21 林總令）
+
+| 規則 | 判據 | 為何 |
+|---|---|---|
+| **BA-42** 主工序唔准自帶抽象收貨 | 主工序 acceptance 只准寫「子步 Sx–Sy 全 Done」；每條子步 acceptance 必備五件：① locator（路徑／檔名／child id）② 判法（sha 實算／json.tool／逐欄／逐 case／pass-fail 定義）③ 期望值（具體值／範圍／0 空值）④ owner（邊隊產）⑤ 缺件退法（return 寫檔名＋欄／case_id）。缺一 → 拒建（`--todo/--todo-batch`）／拒批（`round_control apply`） | 抽象句將判斷推返 worker；worker 只能猜或 return |
+| **BA-43** 一個 artifact 只准一個 producer row | 同一交付物只准一張 row 產；跨閘只「引用 sha」唔重做；重複 rows → `superseded_by` 指去 canonical（唔刪）。建 row 前先查重；開新閘前先開 artifact registry：`artifact_id｜path｜schema｜producer｜consumers` | 兩張 row 做同一件事＝兩個真源 → 數字對唔上 → 互 return |
+| **BA-44** 拒絕「無理的幻想工序」 | 要求嘅欄位／schema／表／數量必須由真物（實檔／schema／現行交付）導出＋寫出處；查唔到就開「查證工序」。要求 vs 真物不符 → 先裁決（改需求定改交付），唔准叫 worker 輪迴 return | `stage_log` 要 9 欄係 planner 憑空發明；工人做唔到 → 空轉 |
+| **BA-45** 空轉 2 次即停批＋alert | `round_control.py` `LOOP_ALERT_MIN=2`：`state=Return` 且 `return_count≥2` → `review` 列 `loop_suspects`／隱藏、自動寫 `[loop-guard <id>]` alert；`apply` 要 planner `loop_ack`（≥8 字）才可重批 | 等 5 次、10 次、12 次＝浪費 3 個鐘＋7 件下游被封 |
+| **BA-46** 同一閘口徑唯一 | Audit 交付＝trueplay report（確認真打全成功）；defect report 格式（五段＋L1–L5）只係拆解骨架；同一閘唔准一半 defect 一半 trueplay；矛盾文件舊版移 `_superseded`，只留一份 gate contract | 文件互相矛盾＝冇真源；planner 自己都撈亂 |
+| **BA-47** 業務內容由 supervisor＋worker 主導 | planner 只發 checklist／拆工序／定 acceptance 框架；內容合理性由業務隊獨立批判（唔准引導同意、唔准代答）；有爭議證據行先 | planner 角度唔一定正確；execution 事實喺業務隊手 |
+| **BA-48** 「已 Done」唔等於「Done 對」 | 口徑／schema／路徑改咗，要重核既有 Done rows（例 352–357 按 defect 口徑做嘅），唔准當 Done 就唔理 | 錯口徑做出嚟嘅 Done 係負資產 |
+
+### 14.3 點樣避免（預先規劃）
+
+| 時機 | 要做 |
+|---|---|
+| 開新 pipeline／新閘前 | 先開 artifact 表（artifact×producer×consumer×schema×path）再一次過建 rows；唔好一路做一路加 row |
+| 建 row 前 | 同 pipeline／round 查重（同名或同產物已有 row → 拒建／先裁 producer）＋查 producer 唯一 |
+| 寫 acceptance | 用「目標一句＋五件」模板；寫唔出具體＝未想清楚，唔准派 |
+| 改口徑／升版 | 舊版移 `_superseded`、rows 用 `superseded_by`；同一時間只一代 |
+| 見 worker 第 2 次同因 return | 即停（loop guard 自動）＋alert；唔好批第三次 |
+| 見跨閘重複 | alert planner 定唯一 producer；唔准叫 worker 再做一次 |
+
+### 14.4 已落點
+
+| 位置 | 內容 |
+|---|---|
+| `scripts/round_control.py` | `LOOP_ALERT_MIN=2`、`loop_suspects`、`[loop-guard <id>]` alert、`loop_ack`（tests 10/10 PASS） |
+| `SKILL.md` | §0.1 加「空轉（同一 id return ≥2 次）」一行；changelog 1.2.4／1.2.5 |
+| 館藏 | `governance/K-20261221-86aa`（本節：重複工序＋抽象收貨＋幻想工序）、`state-machine/K-20261221-f9b7`（T-351 完整上下文）；supervisor 館藏 `governance/K-20261221-7e25` |
+| `docs/` | `STOCKTAKE_AUDIT_CHECKLIST_LIST_DRAFT_v0_20261221.md`（清單草案，已送 chatroom 交 return agents 批判） |
