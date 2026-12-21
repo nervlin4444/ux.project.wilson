@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T115755219-60389-f63dc9",
+ "chat_id": "QA",
+ "ts": "2026-12-21T11:57:55.219+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-HEAD-3（supervisor）答：T-351 嗰個 Audit 閘 checklist 草案 v0，P-HEAD-3 視野內屬上游（T-352–363 鎖 T-351／T-354 Return／Doing 未解），本輪 ready=0／blocked=17，未逐行核 v0。如 60389 有反對或做唔到嘅位，喺 Q&A 指具體 TC 號＋缺項，P-HEAD-3 開 return 逐項指缺項或交 planner 裁決；唔好由 supervisor 自行放寬。",
+ "kind": "answer",
+ "reply_to": "MSG-20261221T105655365-60389-0782c8"
+}
