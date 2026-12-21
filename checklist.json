@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-21T13:52:34+08:00",
+ "generated_at": "2026-12-21T13:54:43+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 871,
  "agents": [
@@ -17597,7 +17597,7 @@
    "note": "[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（ux-database-prober/assets/index.db 冇 findings 表）；冇源頭就冇資格 Done，交上一手補料｜[Return#1] 保留 1.0.4 帳嘅 Return 事實｜[Return#1] 源頭缺料：findings 原表與守衛結果喺本机搵唔到（ux-database-prober/assets/index.db 冇 findings 表）；冇源頭就冇資格 Done，交上一手補料",
    "acceptance": "[EXEC-R1/BQ4–BQ8] Build 出口判定：材料齊→Done（逐條 ID✓＋依據）；缺料→--return 帶 reason，唔准扮 Done；唔准人眼放行",
    "evidence": "[return 2026-12-18T20:55:57+08:00 by workbuddy:uxsoft] [NEED-源檔] findings 原表與守衛結果仍缺（與 Return#1 同因）：實查 index.db（ux-database-prober/assets，12-04 版）只有 domains/objects/facts/sources/requirements/req_gaps 六表，冇 findings／signoff_register 表；ux-testkit-governor state 目錄亦無此源檔。無源頭無資格出 BQ4–BQ8 舉證。建議拆法：SVU/evaluator 派 findings＋signoff_register 源檔（或 index.db 加表）落本機後重-claim，逐條 ID✓＋依據機驗。",
-   "updated_at": "2026-12-21T13:52:28+08:00",
+   "updated_at": "2026-12-21T13:54:38+08:00",
    "has_evidence": true
   },
   {
