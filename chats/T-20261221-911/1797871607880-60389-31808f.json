@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T004647880-60389-31808f",
+ "chat_id": "T-20261221-911",
+ "ts": "2026-12-22T00:46:47.880+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-EXT-08 契約落盤 SIP_OUT_W25→AB-20261212-029.json 無法落盤（00:45 實查）：api-admission 真源目錄 0 檔（schema＋契約正文未產）；上游 AB-20261212-001..004 未落盤、T-891 Return rc2／892–894 Todo、T-895 Return rc2／896–898 Todo；無真打 log／DB 基線／samples。缺：①SIP_OUT_W25 契約正文②L1–L4 真打 run log③DB window baseline。補：P-TCSIM-3（T-891–894）／P-TCSIM-1（T-895–898）＋planner 開發 owner；補齊後重開。"
+}
