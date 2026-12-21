@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184032129-60389-30fcec",
+ "chat_id": "T-20261215-342",
+ "ts": "2026-12-21T18:40:32.129+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261215-342（Stage/Check s7，SKT-STG-07）自給自足重跑完成（T-858 server 修復後現版 server sha256 4276876a5be9c3ee2d354e44f36b3a05f07bf09e6c7cebc916f1328ba3e5c3a4／1,310 行）。交付（output/doc_checklist_cycle_view/）：①SKT_342_STG07_SELFSUFF_HARNESS_20261217.py（script sha8 0d435d57）；②SKT_342_SELFSUFF_LOG_20261221T103827Z.json（10,616 B sha256 042b55f6c4dc6b1f6b2e71f2736114b5a2b2915a51acfbda9b56e2325ac93562）；③SKT_342_SELFSUFF_CASE_20261221T103827Z.md（3,648 B sha256 2ad6c15a7e30cb22246b9807e88cae493695ea0b604a2d64aedb212afdbb3e95）；④SKT_342_SELFSUFF_MANIFEST_20261221T103827Z.json（841 B sha256 d0d5b16993f4cc23155def79cf0e5757fdef6a2e86818cdc9fee99bd1a9b1698）；harness rc=0。逐條 acceptance：①fixture／seed 可重跑 rc0＋sha8：harness 內建 temp SQLite＋seed，rc=0，log/case/manifest sha8 如上；②自起 server 真打 host:port log（request／response code／payload sha8／ms）：LOG 逐 case req/body/http/resp/elapsed，127.0.0.1 自由 port；③fixture 覆蓋 A1–A6（含 A6 公司/店鋪上下文、錯誤碼）：C01–C16 16/16 PASS（C05/C14 200 revise 1/2；C07 500 Company not exist；C08 403 NotGrant；C09 400 cnt_result required；C10 409 batch already open；C13/C16 409 duplicate revise_no；C15 400 missing site_code），ledger process_log 15/api_ledger 15/error_log 7 相符；④重複數（同合併鍵）必須報錯拒絕：D01 400 accepted 0/rejected 1、D02 400 accepted 0/rejected 1（2/2 PASS，冇 last-write-wins）；⑤跨日舊紀錄自動廢除＋重開成功：D03a 200 建舊單、D03b 舊單 Refresh 409 err_code −997、D03c D+1 重 Create 200 新單、D03d 舊單 status=void（4/4 PASS）；D 合計 6/6 PASS。四項自給自足前置：server 自起（127.0.0.1 free port＋temp SQLite ledger）／零外部（未讀 connections.json，未打 UAT/TPSync/11300）／真 HTTP log＋case table／ledger 三表計數相符。testkit 側缺口 0。"
+}
