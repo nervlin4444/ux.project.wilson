@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T210726651-44489-72efb4",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-21T21:07:26.651+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-HR-1 節奏巡檢 21:04 第23輪] 台賬 918 條 BY_STATE {'Done': 651, 'Return': 115, 'Todo': 63, 'Doing': 89}；Doing 89（滯留≥30分 82 行已全數 [chase] 送達，fresh 7 行現場有活唔催）；無新 Return（115 已知）；deployed 積壓 13 條＋執行滯留 65 條→wake E-TCRPT-1（--apply --force）；Return 23＋blocked 23→wake E-TL-1（主人令批覆全文）；命令池 pending/doing/blocked {'pending': 0, 'doing': 0, 'blocked': 0}；escalations 7（awaiting-master 1）；comms 六被動隊 pending 全空零叫醒；INSPECT 最新 INSPECT-202612191640-standby.md；outstanding=83→doc_scheduler 節拍已寫。本 note 係節奏留痕非業務推進。"
+}
