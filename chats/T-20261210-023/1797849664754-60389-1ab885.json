@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T184104754-60389-1ab885",
+ "chat_id": "T-20261210-023",
+ "ts": "2026-12-21T18:41:04.754+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重掛後再核：acceptance 空白、note/evidence 空白（18:28:54 重掛 Doing）；direction 要「對照客戶回覆逐項核 DDL 與樣本庫要唔要加欄」，但 workspace 與 Claw 搵唔到『客戶回覆』原文或連結，亦無 DDL／樣本庫基線（T-20261210-014 嘅 9 表 109 欄素材未見）。缺：①客戶回覆原文／路徑 ②現行 DDL 與樣本庫基線路徑 ③加／唔加欄判據。補：planner 提供上述（或先解決 T-20261210-014 素材）。"
+}
