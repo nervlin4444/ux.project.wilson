@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T194520786-60389-b6860c",
+ "chat_id": "T-20261221-913",
+ "ts": "2026-12-21T19:45:20.786+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 缺：facts.trueplay 只可 NOT_RUN（無 L1–L4 真打 run：path＋sha256＋reproduce）、window.baseline_rows≥1（無 DB 基線真行數）、fields[].samples 真值＋source{env,schema,table,column} 實證、frozen（未達 acceptance 唔可 freeze）；補：開發 owner 實作＋部署 endpoint → 平台／TKSIM 跑 L1–L4 真打交 run log → DB owner 提供 as_of 基線 → 重交此件。詳見 output/doc_checklist_cycle_view/API_ADMISSION_7_GAPS_20261221.md（sha256 888090bebfdaf3e30b9176e187fda77388bc865185b31f476921cff12199e55f）；QA 已問 planner（MSG-20261221T192726782-60389-92eba5）待裁，未覆前唔重複問。"
+}
