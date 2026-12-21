@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261221T190803403-60389-8f98c4",
+ "chat_id": "T-20261215-347",
+ "ts": "2026-12-21T19:08:03.403+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_347_STG12_AUDIT_DELIVERY_20261221.md sha8 484cf9b5｜acceptance①真打 log 路徑 /Users/kevinlinz/WorkBuddy/Claw/output/doc_checklist_cycle_view/SKT_342_SELFSUFF_LOG_20261221T110650Z.json＋sha256 f18a64e0f3bd5003f0554a70361f87c0fbbd38df3ac705335742473543ad1d4c ②逐 TC 結果表 22 條（PASS 22／FAIL 0）③testkit code 改動 sha：stocktake_server.py sha256 4276876a5be9c3ee…＋harness 0d435d57ea377154…＋ddl 7 檔；Audit 可引用同一 sha"
+}
