@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-22T20:30:18+08:00",
+ "generated_at": "2026-12-22T21:56:35+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 944,
  "agents": [
@@ -5396,7 +5396,8 @@
    "note": "[Return#2 歸因] acc+note 空白＝checklist 寫作缺口＝evaluator 主管責任（K-20261221-ccca，2026-12-21 主人令）；主管已親補 acceptance——重批按新 acceptance 執行；重批前先保鮮合併驗 remote Done，唔准重開 Done 行（K-20261221-ccca 紅線）｜[Return#2 歸因] acc+note 空白＝checklist 寫作缺口＝evaluator 主管責任（K-20261221-ccca，主人令）；主管已親補 acceptance——重批按新 acceptance 執行。〔推送預告〕allow_done_regress=true：本輪同步含 T-20261211-377 重行（遠端 Done 為閘 key-bug 期間滯後副本，本地 Return→重行已 note 在案、E-HR-1 三輪 chase 實錄），非真回滾。｜[Return#2 歸因] acc+note 空白＝checklist 寫作缺口＝evaluator 主管責任（K-20261221-ccca，主人令）；主管已親補 acceptance——重批按新 acceptance 執行。〔推送預告〕allow_done_regress=true：本輪同步含 T-20261211-377 重行（遠端 Done 為閘 key-bug 期間滯後副本，本地 Return→重行已 note 在案、E-HR-1 三輪 chase 實錄），非真回滾。",
    "updated_at": "2026-12-22T16:46:57+08:00",
    "agent": "planner",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：直接批 Doing 執行（E-TL-2 15:18 批量），唔准 stale 退回；真缺料先 chat 警告＋核實 locator/sha"
   },
   {
    "id": "T-20261211-001",
@@ -6459,7 +6460,8 @@
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）｜[Return#1] stale 退回（加速令流程）：04:0x 批 Doing 後逾 2h 零 evidence 欄內容、chat 零 [deployed]，兩輪催收（05:01 chase／05:34 need-evidence）無回應，照 05:34 預告執行。素材映射族行，重新認領後第一步先交計劃與證據。｜[人力主任 17:51 第 19 輪盤點留痕（節奏紀錄，非業務推進）] 台賬 903 條 79.0%（Done 713/Doing 58/Todo 36/Return 96）；Doing 58 行全越 30 分門檻（143-245 分）→58/58 [chase] 送達零失敗；命令池 pending/doing/blocked 全空、escalations 7、comms 六被動隊 pending 全空、INSPECT 仍 12-19 16:40 standby（A2A-0005 在案）。動作：wake E-TL-1（Todo 36+Return 96 待批，主人令 Return 批覆窗口 ≤44/輪）＋wake E-TCRPT-1（Doing 58 已批等執行）均無異常；outstanding=59→doc_scheduler applied=true 下一班 18:11（20 分，同 id 2c650f94）。建議：E-TL-1 續批 Todo/Return；關注 ESC-171605 awaiting-master 主人裁定。｜[人力主任 17:51 第 19 輪盤點留痕（節奏紀錄，非業務推進）] 台賬 903 條 79.0%（Done 713/Doing 58/Todo 36/Return 96）；Doing 58 行全越 30 分門檻（143-245 分）→58/58 [chase] 送達零失敗（摘要 MSG-20261221T175144141 sha e39bd739）；命令池 pending/doing/blocked 全空、escalations 7、comms 六被動隊 pending 全空、INSPECT 仍 12-19 16:40 standby（A2A-0005 在案）。動作：wake E-TL-1（Todo 36+Return 96 待批，主人令 Return 批覆窗口 ≤44/輪）＋wake E-TCRPT-1（Doing 58 已批等執行）均無異常；outstanding=59→doc_scheduler applied=true 下一班 18:11（20 分，同 id 2c650f94）。建議：E-TL-1 續批 Todo/Return；關注 ESC-171605 awaiting-master 主人裁定。｜[人力主任 17:51 第 19 輪盤點留痕（節奏紀錄，非業務推進）] 台賬 903 條 79.0%（Done 713/Doing 58/Todo 36/Return 96）；Doing 58 行全越 30 分門檻（143-245 分）→58/58 [chase] 送達零失敗（摘要 MSG-20261221T175144141 sha e39bd739）；命令池 pending/doing/blocked 全空、escalations 7、comms 六被動隊 pending 全空、INSPECT 仍 12-19 16:40 standby（A2A-0005 在案）。動作：wake E-TL-1（Todo 36+Return 96 待批）＋wake E-TCRPT-1（Doing 58 已批等執行）均無異常；outstanding=59→doc_scheduler applied=true 下一班 18:11（20 分）。建議：E-TL-1 續批 Todo/Return；關注 ESC-171605 awaiting-master 主人裁定。｜E-HR-1 第22輪節奏留痕（非業務推進）：台賬918條70.7%（Done 649+20／Doing 89／Todo 69／Return 111）；無新 Return（111已知）；命令池 pending/doing/blocked 全空；comms open=0；escalations 7（awaiting-master 1＝ESC-171605 逾24h已警告）。催辦 stale Doing 89 行 [chase] 89/89 送達零失敗；wake E-TL-1（Todo 69+Return 111≥4，主人令：直接批 Doing 執行 Return 內容窗口≤44/輪）＋wake E-TCRPT-1（Doing 89 已批等執行）applied=true；doc_scheduler outstanding=92→下一班20分（同 id 2c650f94）。待主人裁定：ESC-162055/171605/0410。｜E-HR-1 第22輪節奏留痕（非業務推進）：台賬918條70.7%（Done 649+20／Doing 89／Todo 69／Return 111）；無新 Return（111已知）；命令池 pending/doing/blocked 全空；comms open=0；escalations 7（awaiting-master 1＝ESC-171605 逾24h已警告）。催辦 stale Doing 89 行 [chase] 89/89 送達零失敗；wake E-TL-1（Todo 69+Return 111≥4，主人令：直接批 Doing 執行 Return 內容窗口≤44/輪）＋wake E-TCRPT-1（Doing 89 已批等執行）applied=true；doc_scheduler outstanding=92→下一班20分（同 id 2c650f94）。待主人裁定：ESC-162055/171605/0410。｜E-人力主任-1 22:5x 第24輪節奏留痕(非業務推進): 台賬918(Done665/Doing75全stale≥30分/Todo63/Return115); 無新Return(93已知); 漏斗雙觸發→deployed積壓22+執行滯留70→swarm_pace --apply E-TCRPT-1 --force; wake E-TL-1(批Todo63/Return115+路由尾段無assignee約40行); wake E-TCSIM-2(P-TCSIM-4 Validate行≥4); chase 75/75(失敗清單見log); outstanding=76→doc_scheduler 20分; 命令池pending/doing/blocked全空; comms六被動隊pending全空; escalations目錄本輪glob未中,沿用上輪基線7(awaiting-master 1=ESC-171605)。",
    "updated_at": "2026-12-22T16:42:45+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-050",
@@ -6570,7 +6572,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-055",
@@ -6593,7 +6596,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-056",
@@ -6616,7 +6620,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-057",
@@ -6639,7 +6644,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "E-TCRPT-1",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-058",
@@ -6773,7 +6779,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "E-TCRPT-1",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-064",
@@ -6819,7 +6826,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "E-TCRPT-1",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-066",
@@ -6953,7 +6961,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-072",
@@ -6976,7 +6985,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-073",
@@ -6999,7 +7009,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-074",
@@ -12355,7 +12366,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-314",
@@ -12994,7 +13006,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-343",
@@ -13017,7 +13030,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-344",
@@ -13040,7 +13054,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-345",
@@ -13063,7 +13078,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-346",
@@ -13748,7 +13764,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "evaluator",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-377",
@@ -13882,7 +13899,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "E-TCRPT-1",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-383",
@@ -14967,7 +14985,8 @@
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
    "updated_at": "2026-12-22T14:08:22+08:00",
    "agent": "evaluator",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261211-432",
@@ -15011,7 +15030,8 @@
    "note": "推薦帳目（v1.8.0 技巧十四：閘未開，帳先立）",
    "updated_at": "2026-12-22T14:08:41+08:00",
    "agent": "evaluator",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261213-244",
@@ -16928,7 +16948,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "E-TCRPT-1",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261215-315",
@@ -16950,7 +16971,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "E-TCRPT-1",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261215-316",
@@ -16972,7 +16994,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "P-TCSIM-4",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261215-317",
@@ -16994,7 +17017,8 @@
    "updated_at": "2026-12-22T16:47:46+08:00",
    "completed_at": "2026-12-22T16:47:46+08:00",
    "agent": "P-TCSIM-4",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261215-318",
@@ -17016,7 +17040,8 @@
    "updated_at": "2026-12-22T17:03:51+08:00",
    "completed_at": "2026-12-22T17:03:51+08:00",
    "agent": "P-TCSIM-4",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261215-319",
@@ -17105,9 +17130,7 @@
   {
    "id": "T-20261215-323",
    "title": "T-317 freeze Done 17:53:09（freeze 檔 T-20261215-316.json sha8 bfb9754c）／T-313 metadata sha8 a3d7c8ea／T-315 index sha8 6bb3e8c8 已齊；重跑 SKT-TRF-05：I-1 config/metadata/stocktake/T-20261215-313.json 存在且過 schema、I-2 state/swarm/freeze/T-20261215-316.json 存在、I-3 manifest 逐件 sha 對；缺一即 return 補具體缺件，唔准讀原始 docx 頂替。",
-   "parent_id": "",
-   "pipeline": "stocktake",
-   "round": 1,
+   "round": "1",
    "step": "5",
    "substep": "0",
    "gate": "Transform",
@@ -17116,18 +17139,15 @@
    "assignee": "P-TCSIM-3",
    "priority": "Top",
    "acceptance": "三件逐件核（實際存在路徑；由 Claw 專案根或 ~ 解析）：① metadata=`~/.workbuddy/skills/ux-testkit-governor/config/metadata/stocktake/T-20261215-313.json` 存在且過 schema；② freeze=`Claw/state/swarm/freeze/T-20261215-316.json`（sha256 bfb9754c6e0432359406658ab65c5f18e4dd29c18290614e31e05ce11a9161fe）＋`Claw/state/swarm/freeze/T-20261215-313.json`（sha256 897594ad4ed90b6e4682efc967cdf5ff9297fb67b525c57417001ba0ef525df3）存在；③ index=`~/.workbuddy/skills/ux-testkit-governor/config/metadata/stocktake/index.json` 存在；manifest 逐件 sha 對；缺一即 return 回 Validate 寫明缺邊件，唔准讀原始 docx",
-   "state": "Todo",
+   "status": "Todo",
    "return_count": "2",
    "state_since": "2026-12-22T20:28:01+08:00",
    "evidence": "chat [deployed] 2026-12-17T21:48 重跑 SKT-TRF-05 通過 I-1/I-2/I-3：metadata 13:42（69,495B sha256 a3d7c8ea…）/index 15:50/freeze 316 17:48（sha256 bfb9754c…）；schema/lineage/facts/gaps/frozen 逐項齊 → PASS",
-   "next_step": "",
    "note": "I-1～I-4 入口條件｜SWARM:claim eta=2 sug=先核 I-1/I-2 是否存在（config/metadata/stocktake/<id>.json 与 state/swarm/freeze/<id>.json）；缺就 return 回 Validate，唔准读原 docx；最易错係假｜[Return#1] I-1 config/metadata/stocktake/<id>.json 无（Validate 16 全 Todo，T-313 未做）；I-2 state/swarm/freeze/<id>.json 无（T-317 未做）；I-3 manifest 无（无 freeze 无 root）；I-4 模板齐。按 TRANSFORM_REQUIREMENT §1 硬规 return 回 Validate，唔准读原始 docx。证据: 17:3x ls 确认两目录不存在。｜SWARM:claim eta=2 sug=retry2：再 ls config/metadata/stocktake 与 state/swarm/freeze；Validate 16 仍 0 done 就 return（同根因，上游未动）｜[Return#2] INPUT_MISSING: config/metadata/stocktake/ 0 檔（目錄唔存在）＋state/swarm/freeze/ 0 檔（目錄唔存在）；schema 仍 uxtk.metadata/api-admission@1（pipeline const api-admission、api_id 只 AB-YYYYMMDD-NNN）唔支援 stocktake。需 P-TCSIM-4 T-313（metadata，先升 schema）/T-315（index）/T-317（freeze）完成後重跑 TRF-05；唔准讀原始 docx 頂替。\n[planner 2026-12-17 17:55 Critical Path] Return 仍待 T-317 freeze Done；freeze 出後主任用 doc_supervisor doing 重批 T-323（同 owner P-TCSIM-3），再放行 T-329–335。\n[ALERT governance/high 2026-12-17T18:00:05+08:00 by workbuddy:kevinlinz] T-323（Transform/Check s5，P-TCSIM-3）Return 原因：T-317 freeze 檔 17:53:09 才出，此前 metadata/freeze 缺（I-1/I-2）、manifest 無根（I-3），T-329–335 7 件 Todo 因其 upstream_blocked；已於 17:59:21 按 T-317 Done 解鎖重批 Doing（upload ced5ee8e）。建議：P-TCSIM-3 按 acceptance 核 I-1/I-2/I-3 並重跑 TRF-05，完成後放行 T-329–335。\n[planner 2026-12-22 15:0x] 路徑澄清：舊 acceptance 用 `<id>` 佔位、evaluator 三個候選路徑都找唔到 → 實檔在 `Claw/state/swarm/freeze/T-20261215-316.json`（sha bfb9754c…，12-17 freeze）及 `T-20261215-313.json`（12-18 v3 freeze，sha 897594ad…）；metadata 在 `~/.workbuddy/skills/ux-testkit-governor/config/metadata/stocktake/T-20261215-313.json`；index 在同目錄 index.json。｜[planner 2026-12-22 20:25 治理] 整理 Transform：由 Return 重開 Todo；T-313 metadata（v4，20261222）、T-315 index、T-316／T-313 freeze 均已存在（bfb9754c／897594ad）；重跑 SKT-TRF-05 逐件核 I-1/I-2/I-3，真源路徑：~/.workbuddy/skills/ux-testkit-governor/config/metadata/stocktake/T-20261215-313.json、Claw/state/swarm/freeze/T-20261215-316.json、T-20261215-313.json、index.json；缺件 Return 具體缺件。",
-   "created_at": "2026-12-15T09:17:19+08:00",
    "updated_at": "2026-12-22T20:28:01+08:00",
    "completed_at": "2026-12-19T02:09:32+08:00",
-   "pic": "",
    "agent": "P-TCSIM-3",
-   "status": "Todo"
+   "has_evidence": true
   },
   {
    "id": "T-20261215-324",
@@ -18520,8 +18540,6 @@
   {
    "id": "T-20261216-002",
    "title": "evaluation report pipeline 開輪：抽本輪測試目標｜素材位置：行內樣本票 locator（來源 index.db/signoff_register）；完成後交 evidence 標 [deployed]",
-   "parent_id": "",
-   "pipeline": "",
    "round": "1",
    "step": "1",
    "substep": "0",
@@ -18529,20 +18547,16 @@
    "stage": "Plan",
    "creator": "P-團隊主管",
    "assignee": "E-TCRPT-1",
-   "pic": "",
    "priority": "Normal",
    "acceptance": "projector generator 工單清單＋source 清單＋round 紀錄；產 alpha／beta／defect／followup 四類報告供 SIT／Defect pipeline 取用",
-   "state": "Doing",
+   "status": "Doing",
    "return_count": "0",
    "state_since": "2026-12-22T14:06:50+08:00",
-   "evidence": "",
-   "next_step": "",
    "note": "[planner 2026-12-22 20:30 預填] 背景：evaluation report pipeline 開輪（E-TCRPT-1）；抽本輪測試目標並產 alpha／beta／defect／followup 四類報告供 SIT／Defect pipeline 取用；素材位置：行內樣本票 locator（來源 index.db／signoff_register，路徑對照 ~/.workbuddy/skills/ux-testkit-projector/）；完成後 evidence 標 [deployed]＋檔名＋sha8。",
-   "created_at": "",
    "updated_at": "2026-12-22T20:29:15+08:00",
-   "completed_at": "",
    "agent": "E-TCRPT-1",
-   "status": "Doing"
+   "has_evidence": false,
+   "chat_note": "主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
   },
   {
    "id": "T-20261216-003",
@@ -18982,14 +18996,14 @@
    "updated_at": "2026-12-22T17:29:50+08:00",
    "completed_at": "2026-12-17T20:22:09+08:00",
    "agent": "P-TCSIM-1",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主任批覆重行 12:2x 輪（rc=2 重試）"
   },
   {
    "id": "T-20261217-862",
    "title": "Extract 3.3 sheet13/17 現行表使用盤點（G-4 兩套 staging 實錄＋G-5 共用邊界＋五支腳本表使用清單）",
-   "parent_id": "",
-   "pipeline": "stocktake",
-   "round": 1,
+   "pipeline": "evaluator_sit_testcase",
+   "round": 2,
    "step": "1",
    "substep": "1",
    "gate": "Extract",
@@ -18999,24 +19013,23 @@
    "pic": "workbuddy:p-tcsim-2",
    "priority": "Top",
    "acceptance": "上游 T-20261217-861（Build 3.2，依賴 T-922–925 全部 Done）Done 後開工。交付：①G-4 兩套 staging 實錄（sheet13 S2W 一套、sheet17 S2S 一套；逐支腳本目前行表使用，記檔名＋行號）②G-5 共用邊界清單（S2S／S2W 共用欄、唔共用欄、判法）③五支腳本表使用清單（script 名｜使用表｜行號）。全部帶檔案路徑＋行號；真源：T-861 acceptance 三件＋ux-testkit-simulator/assets/；缺一項即 Return 逐項指名；唔准用原始 docx 頂替。",
-   "state": "Todo",
+   "status": "Todo",
    "return_count": 3,
    "state_since": "2026-12-22T20:28:01+08:00",
    "evidence": "[return 2026-12-21T23:33:00+08:00 by workbuddy:kevinlinz] [return] Extract 3.3 sheet 13/17 現行表使用盤點無法實錄：上游 Cycle 3.1（T-20261217-859／860）仍 Doing＋Build 3.2（T-20261217-861，P-TCSIM-1）Doing evidence=0；ux-testcase-simulator/assets 無素材 v1／定版 v4，工單 5886 不在本機可讀源，五支腳本清單未交，無檔案路徑同行號可實錄。缺：①工單 5886 原文②sheet 13/17 映射定版 v4＋素材 v1（含五支腳本清單與路徑）③trx_* 腳本層落點素材；供給：T-861 owner（P-TCSIM-1）／planner。唯讀實錄唔准推測；補齊後重開，勿 refresh 重領。\n[return 2026-12-22T00:46:53+08:00 by workbuddy:kevinlinz] [return] Extract 3.3 sheet 13/17 盤點仍無法實錄（00:45 實查）：上游 Cycle 3.1 T-859（E-TCRPT-1）／T-860（P-HEAD-3）仍 Doing（860 evidence 空），Build 3.2 T-861（P-TCSIM-1）Return rc3；assets 46 檔無素材 v1／定版 v4，工單 5886 無可讀源，五支 trx_* 腳本清單與路徑未交 → 無檔案路徑同行號可實錄 G-4/G-5 與清單。缺：①工單 5886 原文②sheet 13/17 定版 v4＋素材 v1（五支腳本清單/路徑）③trx_* 腳本層落點；補：T-859/860/861 owner＋planner；補齊後重開。\n[return 2026-12-22T17:46:31+08:00 by workbuddy:kevinlinz] Extract 3.3 sheet 13/17 現行表盤點仍無法實錄：上游 Cycle 3.1 T-20261217-859（E-TCRPT-1）／T-860（P-TCSIM-4 重複卡）仍 Doing；Build 3.2 T-20261217-861（P-TCSIM-1）Return rc5（17:29:50）。assets 46 檔 0 命中 S2S／MAP；映射定版 v4 僅 T-20261222-922 有 uxsoft 路徑（bfa7c352），素材 v1 落位 T-20261222-923 Doing、工單 5886 副本 T-20261222-924 Return rc1 → 三件真源未落本機可讀位置。缺：①素材 v1 落 assets ②工單 5886 六節原文 ③五支腳本清單＋路徑 ④映射 v4 本機可讀路徑。補齊／T-861 Done 後重開；請 planner 停 refresh 重領。",
-   "next_step": "",
    "note": "[planner 2026-12-22 20:25 治理] 整理 Extract：由 Return 重開 Todo；acceptance＋note 已預填；上游 861（Build 3.2，依賴 922–925）未 Done，待 Done 後先執行。",
-   "created_at": "",
+   "created_at": "2026-12-17T20:04:35+08:00",
    "updated_at": "2026-12-22T20:28:01+08:00",
    "completed_at": "2026-12-17T20:23:19+08:00",
    "agent": "P-TCSIM-2",
-   "status": "Todo"
+   "has_evidence": false,
+   "chat_note": "主任批覆重行 12:2x 輪"
   },
   {
    "id": "T-20261217-863",
    "title": "Validate 3.4 工單 5886 回讀＋素材映射完整驗證（映射 3 行／禁寫清單／五錨點／py_compile 5 腳本）",
-   "parent_id": "",
-   "pipeline": "stocktake",
-   "round": 1,
+   "pipeline": "evaluator_sit_testcase",
+   "round": 2,
    "step": "1",
    "substep": "1",
    "gate": "Validate",
@@ -19026,24 +19039,23 @@
    "pic": "workbuddy:p-tcsim-2",
    "priority": "Top",
    "acceptance": "上游 T-20261217-861 Done 後開工。交付：①工單 5886 六節回讀齊（wilson.db ticket_code=rec-S09-S2S-S2W-DBTABLEMAP-20261217）②素材映射 3 行＋禁寫清單＋五錨點齊③5 支腳本 py_compile 全 OK（列出腳本路徑）④facts 缺口如實登記（唔准當已修）。真源：ux-testkit-simulator/assets/S2S_S2W_DB_TABLE_MAP_v1_20261217.md、IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md；缺一項 Return 指名。",
-   "state": "Todo",
+   "status": "Todo",
    "return_count": 3,
    "state_since": "2026-12-22T20:28:01+08:00",
    "evidence": "[return 2026-12-21T23:32:39+08:00 by workbuddy:kevinlinz] [return] Validate 3.4 驗證工單5886＋素材完整性無法執行：上游 T-861（Build 3.2）Doing evidence=0、T-859／860（Cycle 3.1）Doing；assets 無素材 v1／定版 v4，工單 5886 六節原文未見，素材映射 3 行＋禁寫清單＋五錨點未交，無五支腳本可 py_compile，facts 缺口定義未提供。缺：①工單 5886 六節原文②素材映射 3 行＋禁寫清單＋五錨點③五支腳本路徑＋facts 三件定義；供給：T-861 owner（P-TCSIM-1）／planner。未偽造 facts、唔當已修；補齊後重開，勿 refresh 重領。\n[return 2026-12-22T00:46:21+08:00 by workbuddy:kevinlinz] [return] Validate 3.4 工單5886＋素材完整性無法執行（00:45 實查）：T-861 仍 Return rc3、T-859/860 Doing（860 evidence 空）；assets 46 檔無素材 v1／定版 v4，工單 5886 六節原文未見，素材映射 3 行＋禁寫清單＋五錨點＋五支腳本路徑未交，無從 py_compile／記 facts 缺口。缺：①工單 5886 六節原文②素材映射 3 行＋禁寫清單＋五錨點③五支腳本路徑；補：T-861 owner（P-TCSIM-1）／planner；補齊後重開。\n[return 2026-12-22T17:46:46+08:00 by workbuddy:kevinlinz] Validate 3.4 工單 5886＋素材完整性仍無法執行：T-20261217-861（Build 3.2）Return rc5、T-859／860 Doing；assets 46 檔無素材 v1／映射定版 v4（T-922 只 uxsoft 路徑），工單 5886 六節原文（T-924 Return rc1）未交，素材映射 3 行＋禁寫清單＋五錨點未提供，無五支腳本可 py_compile。缺：①工單 5886 六節原文 ②素材映射 3 行＋禁寫清單＋五錨點 ③五支腳本路徑 ④素材 v1 落位。補齊後重開；請 planner 停 refresh 重領。",
-   "next_step": "",
    "note": "[planner 2026-12-22 20:25 治理] 整理 Validate：由 Return 重開 Todo；acceptance＋note 已預填；上游 861 未 Done，待 Done 後先執行。",
-   "created_at": "",
+   "created_at": "2026-12-17T20:05:04+08:00",
    "updated_at": "2026-12-22T20:28:01+08:00",
    "completed_at": "2026-12-17T20:24:18+08:00",
    "agent": "P-TCSIM-2",
-   "status": "Todo"
+   "has_evidence": false,
+   "chat_note": "主任批覆重行 12:2x 輪"
   },
   {
    "id": "T-20261217-864",
    "title": "Transform 3.5 probe 重驗（帶時間戳先寫報告）",
-   "parent_id": "",
-   "pipeline": "stocktake",
-   "round": 1,
+   "pipeline": "evaluator_sit_testcase",
+   "round": 2,
    "step": "1",
    "substep": "1",
    "gate": "Transform",
@@ -19053,17 +19065,17 @@
    "pic": "workbuddy:p-tcsim-3",
    "priority": "Top",
    "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告。上游 T-20261217-863（Validate 3.4）Done＋probe 報告帶時間戳（檔名＋sha8）先算完成",
-   "state": "Todo",
+   "status": "Todo",
    "return_count": 2,
    "state_since": "2026-12-22T20:28:01+08:00",
    "evidence": "[return 2026-12-22T01:08:10+08:00 by workbuddy:kevinlinz] Return（acceptance① 未滿足）：01:07 實查 snapshot（sha8 b08b5a78／updated 01:05:13／921 行）— T-20261217-863（Validate 3.4）state=Return／rc=2（updated 00:46:21、assignee P-TCSIM-2），非 Done → 按 direction ①「未 Done 即停手 Return 寫明等 863」。缺：T-863 Done 證據（Validate 3.4 產出）。補件：P-TCSIM-2（Validate）先完成 T-863。草案仍喺 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8，21:24 帶時間戳 probe 報告）。\n[return 2026-12-22T14:44:59+08:00 by workbuddy:kevinlinz] Return（acceptance①未滿足）：14:4x 實查 snapshot（sha8 3f5b14f3／updated 14:20:06／929 行）— T-20261217-863（Validate 3.4）state=Doing／assignee P-TCSIM-2／state_since 12:24:16／rc=2，非 Done；T-863 缺 ①工單5886六節原文 ②素材映射3行＋禁寫清單＋五錨點 ③五支腳本路徑。缺：T-863 Done 證據。補件：P-TCSIM-2（Validate）先完成 T-863。草案保留 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（8663B，sha8 8fb7eba8）；14:22 已發缺料警告。",
-   "next_step": "",
    "note": "[planner 2026-12-22 15:0x] Return note 原本空白（紀錄缺口）；Return 歸因見 evidence（Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md sha8 8fb7eba8；T-863 上游未 Done）— 只補 note，不改 state/evidence。｜[planner 2026-12-22 20:25 治理] 整理 Transform：由 Return 重開 Todo；原 probe 草案 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8）；待 T-863 Done 後重跑 probe 並寫帶時間戳報告。",
-   "created_at": "",
+   "created_at": "2026-12-17T20:05:34+08:00",
    "updated_at": "2026-12-22T20:28:01+08:00",
    "completed_at": "2026-12-17T23:10:49+08:00",
    "agent": "P-TCSIM-3",
-   "status": "Todo"
+   "has_evidence": false,
+   "chat_note": "主任批覆重行 12:2x 輪"
   },
   {
    "id": "T-20261217-865",
@@ -19111,7 +19123,8 @@
    "updated_at": "2026-12-22T20:25:33+08:00",
    "completed_at": "2026-12-17T23:12:03+08:00",
    "agent": "P-TCSIM-1",
-   "has_evidence": false
+   "has_evidence": false,
+   "chat_note": "主任批覆重行 12:2x 輪（rc=2 重試）"
   },
   {
    "id": "T-20261217-867",
@@ -19639,7 +19652,8 @@
    "note": "[MAIN-evaluator 2026-12-22 01:15] 主人令逐行檢查（status 唔知＝alert）：本行原 acceptance/note 含跨機幻覺路徑 跨機 home 路徑（/Users/<其他 user>/…）（跨機 user home，本機唔存在）＝Return 根因（寫入被擋→找不到需求→冇 testkit/rec）。已全部改為本機實存路徑；需求來源真源＝ux-testkit-governor/config/metadata/_schema.json（uxtk.metadata/api-admission@1；required 9＝schema/api_id/title/pipeline/window/fields/facts/version/frozen；api_id 格式 AB-YYYYMMDD-NNN）。api-admission／output/apladmission 目錄已建。新鐵律：acceptance/note 引用路徑必須本機實存，寫前機驗；唔准硬編碼其他 user home（K-20261222-a11c）。 [MAIN 2026-12-22 16:5x 補前置（照 K-20261221-ba7b P5：對住 return 理由逐條補齊）] ①前置：Extract 15 支 v0 合同已落盤（config/metadata/api-admission/AB-*.json，機驗 15/15 PASS）；Validate 凍結閘 15 行 Todo 已派（T-20261222-930,T-20261222-931,T-20261222-932…T-20261222-944，split E-TCSIM-1×7／E-TCSIM-2×8，note 帶一次性條件書）。開工條件＝所負責 api 合同 frozen=true（Validate 未凍結唔准開工 Transform，照閘次序）；frozen 狀態睇 config/metadata/api-admission/index.json。②樣本來源（TRF-01/03）：fields（name/type/nullable/downstream_use）＋samples 欄＋api_ledger endpoint（method/path 照 ledger 唔准自創）；輸出目錄 output/apladmission/（實存已驗）。③逐格核（TRF-02）：核對根＝v1 frozen 合同＋index.json；樣本輸入＝TRF-01 產出；0 空白，差異逐條列（欄／期望／實際）。④出口判定（TRF-04）：上游重交後重行；PASS＝3 件交付齊＋TRF-02 0 差異；唔准為交差放寬。⑤evidence 帶落盤路徑＋sha8（K-20261222-c3d9 §三.1）。⑥名址統一：P-TCSIM-3→E-TCSIM-1（teams.json alias，K-c3d9 §三.3）。 [MAIN 2026-12-22 20:2x 補丁：退因三條逐條解（照 worker 18:18 return 原話）] ①路徑修正（K-a11c 合規）：note 內 /Users/uxsoft/... 一律讀作「本機 skills 樹相對路徑 ux-testkit-governor/config/...」——各 host 照自己機嘅 skills 樹解析；唔准要求其他 host 存在 /Users/uxsoft。②合同真源雙源口徑：15 份 AB-*.json（sha8 已機驗）权威副本＝SVU 中央 ux-testkit-governor 樹 config/metadata/api-admission/＋uxsoft 機 ~/.workbuddy-ai/skills 同樹；worker host 未見檔→由 E-TCSIM-2（uxsoft host）負責落共用目錄／SVU publish 回流後各 host absorb；機檢照 evidence 記載 sha8 對中央／共用副本。③index.json：entries=[] 屬起步態；首位 worker 建立 entries（api_id/version/frozen/sha8/updated_at），sha8 照 evidence 記載（18c89ce9/11099ac3/4c5b037f/a7f2a080/3fc547bb/0eaf0b1c/555f5da7/46fd8104/666b2e77/7e314972/e36e86e5/2b5f9f8c/e2dd2721/8bf11e3f/39d6816e）。④上游 904-918 已 Done（指標檔實況）——本行合資格重開。",
    "updated_at": "2026-12-22T17:07:16+08:00",
    "agent": "P-TCSIM-3",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：AAP-TRF-03 產 request samples 檔＋manifest；照修正口徑"
   },
   {
    "id": "T-20261221-894",
@@ -19706,7 +19720,8 @@
    "note": "[MAIN-evaluator 2026-12-22 01:15] 主人令逐行檢查（status 唔知＝alert）：本行原 acceptance/note 含跨機幻覺路徑 跨機 home 路徑（/Users/<其他 user>/…）（跨機 user home，本機唔存在）＝Return 根因（寫入被擋→找不到需求→冇 testkit/rec）。已全部改為本機實存路徑；需求來源真源＝ux-testkit-governor/config/metadata/_schema.json（uxtk.metadata/api-admission@1；required 9＝schema/api_id/title/pipeline/window/fields/facts/version/frozen；api_id 格式 AB-YYYYMMDD-NNN）。api-admission／output/apladmission 目錄已建。新鐵律：acceptance/note 引用路徑必須本機實存，寫前機驗；唔准硬編碼其他 user home（K-20261222-a11c）。",
    "updated_at": "2026-12-22T14:50:46+08:00",
    "agent": "P-TCSIM-1",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：AAP-STG-02 python drive 真打落地（逐 case log）；照修正口徑"
   },
   {
    "id": "T-20261221-897",
@@ -19750,7 +19765,8 @@
    "note": "[MAIN-evaluator 2026-12-22 01:15] 主人令逐行檢查（status 唔知＝alert）：本行原 acceptance/note 含跨機幻覺路徑 跨機 home 路徑（/Users/<其他 user>/…）（跨機 user home，本機唔存在）＝Return 根因（寫入被擋→找不到需求→冇 testkit/rec）。已全部改為本機實存路徑；需求來源真源＝ux-testkit-governor/config/metadata/_schema.json（uxtk.metadata/api-admission@1；required 9＝schema/api_id/title/pipeline/window/fields/facts/version/frozen；api_id 格式 AB-YYYYMMDD-NNN）。api-admission／output/apladmission 目錄已建。新鐵律：acceptance/note 引用路徑必須本機實存，寫前機驗；唔准硬編碼其他 user home（K-20261222-a11c）。",
    "updated_at": "2026-12-22T14:50:46+08:00",
    "agent": "P-TCSIM-1",
-   "has_evidence": true
+   "has_evidence": true,
+   "chat_note": "主人令重行：AAP-STG-04 Stage 出口判定（與 Audit 互相確認）；照修正口徑"
   },
   {
    "id": "T-20261221-899",
@@ -19867,8 +19883,6 @@
   {
    "id": "T-20261221-904",
    "title": "主人令重行（MAIN 15:47 一次性條件書，條件書全文在行 note [MAIN 15:4x] 段）：上游素材＝AB-20261212 行 note 文本即真源（本機無檔屬正常，唔准以檔案缺失 Return）；機真源三件 api_ledger.json/_schema.json/README 實存已驗；逐行交付 config/metadata/api-admission/<api_id>.json＋機驗九欄＋evidence 路徑 sha8；剩餘阻塞行留證據等料唔准空轉。 本支 code=SIP_OUT_W-CHK/AB-20261212-001",
-   "parent_id": "",
-   "pipeline": "",
    "round": "1",
    "step": "1",
    "substep": "1",
@@ -19879,17 +19893,14 @@
    "pic": "workbuddy:p-tcsim-2",
    "priority": "Top",
    "acceptance": "[Extract Generate s1｜只組織需求] 上游（本機須實存）：Extract r1 素材（AB-20261212-XXX…，Done）＋config/api_ledger.json＋config/metadata/_schema.json（uxtk.metadata/api-admission@1）＋config/metadata/api-admission/README.md。交付：config/metadata/api-admission/AB-20261212-001.json（JSON 草案，version=\"v0\"、未 frozen）。驗收（可機檢）：① python3 -m json.tool AB-20261212-001.json PASS；② schema=\"uxtk.metadata/api-admission@1\"、api_id=\"AB-20261212-001\"、title、pipeline=\"api-admission\"、version=\"v0\" 齊；③ fields≥1，逐欄 name／type 由上游素材原樣抄，nullable／downstream_use 盡填；④ source／lineage／samples／window.baseline_rows／facts（tc／sim／trueplay）／frozen 未存在時唔准假造，留空並入 gaps[]（每條 {code, owner, blocking} 指名邊個補）；⑤ note 記交付路徑＋sha256。唔屬本工序（唔准當 Return 理由）：trueplay L1–L4 真打、DB 基線、testkit simulator／SIP API Java 實作、frozen（屬 Validate 及之後閘）。退法：上游素材或 schema 本機不存在 → Return 寫「缺：<檔/欄>；補：<owner row>」；否則只交草案，不得以「後期證據未有」退。",
-   "state": "Done",
+   "status": "Done",
    "return_count": "3",
    "state_since": "2026-12-22T16:20:12+08:00",
    "evidence": "[deployed 2026-12-22T16:17:12+08:00 by workbuddy:uxsoft] Extract Generate s1 重行完成（MAIN 15:47 條件書 K-20261222-c3d9）：交付 config/metadata/api-admission/AB-20261212-001.json sha8=18c89ce9；json.tool PASS＋九欄齊＋fields 9 欄（name 上游 note／ledger 原樣抄）；gaps[] 3 條（type/nullable/source/lineage/samples/baseline/facts 未存在唔准假造，owner 已指名）；上游 Extract r1 四步族 Done；本行 T-20261221-904 code=SIP_OUT_W-CHK。\n\n[historical 2026-12-21 return 文本，重行已完成] [return 2026-12-21T19:25:48+08:00 by workbuddy:kevinlinz] [return] SIP_OUT_W-CHK（Check IMEI / Inventory）：api_ledger codes.if/w/ps 全 null、endpoint 未定（jira:WIL-955）；AB-20261212-001.json 契約落盤做唔到：缺①fields 真源：無 SIP／Buffer 契約正文（欄位 name／type／nullable 無得原樣抄）；②無真打 log（request_full／response_full）→ source{env,…",
-   "next_step": "",
-   "note": "[planner 2026-12-22 09:15 重整] 工序定位：Extract Generate s1＝把上游 Extract r1 素材＋api_ledger／_schema 組織成 AB-20261212-001.json 契約草案；只做需求組織，唔做驗證／真打／實作。\n本支：code=SIP_OUT_W-CHK；上游 Extract r1＝AB-20261212-001…004；真源 schema＝config/metadata/_schema.json；交付目錄＝~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/。\n依賴（上游）：AB-20261212-001…004（四步 Done）＋config/api_ledger.json＋config/metadata/api-admission/README.md。\n後期閘（未開、唔關本 row）：Validate＝驗夠料（facts 三件：TC／testkit sim／trueplay＋DB 基線）；Transform／Stage／Audit＝樣本／真打／判讀；SIP API Java 實作屬開發 owner。\n之前 acceptance 塞後期證據（trueplay、baseline、testkit simulator、SIP API Java）＝需求錯置，worker 必然 Return；本版已刪。\n\n[MAIN 2026-12-22 15:4x 一次性條件書（K-20261222-c3d9）——主人令：開工前必讀 governor library，一次性寫齊條件]\n①上游素材唯一真源＝ledger 行 note 文本（AB-20261212 對應四步族 note 內邊界詞表／分層規則／統一 schema／四件骨架）——本機無檔屬正常，note 即真源（K-20261222-a11c 票內文本為準），唔准以「上游檔案唔存在」為由 Return；\n②機真源三件（實存已驗）：ux-testkit-governor/config/api_ledger.json（15 支 api 條目，抽你支 code 對應 api_id）＋config/metadata/_schema.json（required 9：schema/api_id/title/pipeline/window/fields/facts/version/frozen）＋config/metadata/api-admission/README.md；\n③交付＝config/metadata/api-admission/<api_id>.json（version=\"v0\"、frozen=false；api_id 照 api_ledger，pattern ^AB-\\d{8}-\\d{3}$）；\n④判法（可機檢）：python3 -m json.tool PASS＋九欄逐欄齊＋fields 逐欄 name/type/nullable/source/lineage/samples/downstream_use 由上游 note 原樣抄唔准自編；\n⑤Done 證據鏈：evidence 必落交付檔路徑＋sha8（唔准空 evidence Done）；\n⑥退法：json 壞／九欄缺項 → Return 寫明「欄名＋缺項＋對照 note 段落」，唔准一句缺料了事。",
-   "created_at": "",
-   "updated_at": "2026-12-22T20:27:30+08:00",
+   "note": "[planner 2026-12-22 09:15 重整] 工序定位：Extract Generate s1＝把上游 Extract r1 素材＋api_ledger／_schema 組織成 AB-20261212-001.json 契約草案；只做需求組織，唔做驗證／真打／實作。\n本支：code=SIP_OUT_W-CHK；上游 Extract r1＝AB-20261212-001…004；真源 schema＝config/metadata/_schema.json；交付目錄＝~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/。\n依賴（上游）：AB-20261212-001…004（四步 Done）＋config/api_ledger.json＋config/metadata/api-admission/README.md。\n後期閘（未開、唔關本 row）：Validate＝驗夠料（facts 三件：TC／testkit sim／trueplay＋DB 基線）；Transform／Stage／Audit＝樣本／真打／判讀；SIP API Java 實作屬開發 owner。\n之前 acceptance 塞後期證據（trueplay、baseline、testkit simulator、SIP API Java）＝需求錯置，worker 必然 Return；本版已刪。\n\n[MAIN 2026-12-22 15:4x 一次性條件書（K-20261222-c3d9）——主人令：開工前必讀 governor library，一次性寫齊條件]\n①上游素材唯一真源＝ledger 行 note 文本（AB-20261212 對應四步族 note 內邊界詞表／分層規則／統一 schema／四件骨架）——本機無檔屬正常，note 即真源（K-20261222-a11c 票內文本為準），唔准以「上游檔案唔存在」為由 Return；\n②機真源三件（實存已驗）：ux-testkit-governor/config/api_ledger.json（15 支 api 條目，抽你支 code 對應 api_id）＋config/metadata/_schema.json（required 9：schema/api_id/title/pipeline/window/fields/facts/version/frozen）＋config/metadata/api-admission/README.md；\n③交付＝config/metadata/api-admission/<api_id>.json（version=\"v0\"、frozen=false；api_id 照 api_ledger，pattern ^AB-\\d{8}-\\d{3}$）；\n④判法（可機檢）：python3 -m json.tool PASS＋九欄逐欄齊＋fields 逐欄 name/type/nullable/source/lineage/samples/downstream_use 由上游 note 原樣抄唔准自編；\n⑤Done 證據鏈：evidence 必落交付檔路徑＋sha8（唔准空 evidence Done）；\n⑥退法：json 壞／九欄缺項 → Return 寫明「欄名＋缺項＋對照 note 段落」，唔准一句缺料了事。｜[節奏留痕·非業務推進] E-人力主任-1 21:54 第29輪盤點：台賬 944 條 by_state={』Done』: 834, 』Return』: 25, 』Doing』: 33, 』Todo』: 52}；Doing 33（stale>=30m 33/fresh 0，最老 [{』id』: 』T-20261211-366』, 』min』: 1629}, {』id』: 』T-20261211-367』, 』min』: 1629}, {』id』: 』T-20261211-368』, 』min』: 1629}]）；Todo 52/Return 25；命令池 {』pending』: 0, 』doing』: 0, 』blocked』: 0, 』escalations』: 7} awaiting-master 1；per-worker={』E-TCRPT-1』: 86, 』E-TCSIM-2』: 1, 』E-TCSIM-1』: 23}；unrouted 65（樣本 [{』id』: 』T-20261215-323』, 』gate』: 』Transform』, 』assignee』: 』P-TCSIM-3』}, {』id』: 』T-20261210-014』, 』gate』: 』Build』, 』assignee』: 』P-TCSIM-1』}, {』id』: 』T-20261215-273』, 』gate』: 』Cycle』, 』assignee』: 』P-HEAD-3』}]）；chase 33發 ok=33 fail=0；wake 已按對照表執行；outstanding=34→doc_scheduler 已調；建議：E-TL-1 路由 unrouted＋主人令批 Return（窗口44/輪）。",
+   "updated_at": "2026-12-22T21:56:12+08:00",
    "completed_at": "2026-12-22T16:20:12+08:00",
    "agent": "E-TCSIM-2",
-   "status": "Return",
    "chat_note": "重批 by E-TL-3 15:5x；條件書在行 note [MAIN 15:4x]"
   },
   {
