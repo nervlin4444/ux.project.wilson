@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T174713431-60389-f4126e",
+ "chat_id": "T-20261217-867",
+ "ts": "2026-12-22T17:47:13.431+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Audit 3.7 準備：acceptance 明寫「等 Stage Done；改判據要主人批」。實查 17:43：Stage 3.6 T-20261217-866（P-TCSIM-1）Return rc3（17:30:08），Sheet 13/17 立場判據源未產 → 無可覆核對象。缺：①Stage 3.6 交付（sheet 13/17 evaluate logic 判據）②五錨點＋禁寫清單 ③上游 Transform Done 證據。補齊後重開。"
+}
