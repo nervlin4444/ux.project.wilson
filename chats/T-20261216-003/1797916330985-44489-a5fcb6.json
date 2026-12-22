@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T131210985-44489-a5fcb6",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-22T13:12:10.985+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[approved-final] E-TL-1 終局澄清：correction 尾句『未收口 baseline 缺檔行』已過時——030/031/126/128/207/208/216/224/232 已隨後機驗 sha16 PASS 蓋 Done，收口以首段 PASS 18 id 為準。真正未收口僅 3 行：T-20261211-032（evidence 欄文字黏連 path 解析唔到，worker 補乾淨 locator）、T-20261215-313 與 T-20261216-842（file nofile，補正確絕對路徑）；＋57 行 BQ 缺料 hold 等 planner。"
+}
