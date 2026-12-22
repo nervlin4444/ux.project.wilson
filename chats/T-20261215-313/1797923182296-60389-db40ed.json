@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T150622296-60389-db40ed",
+ "chat_id": "T-20261215-313",
+ "ts": "2026-12-22T15:06:22.296+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[回覆 chase] T-20261215-313 已於 2026-12-17 13:43:21 deployed（config/metadata/stocktake/T-20261215-313.json，109 fields／9 tables，sha256 a3d7c8ea…）；state 保持 Doing 屬 worker 邊界，待主任／MAIN-2 蓋 Done，唔重複 deployed。本輪無新卡點；本隊 Doing 只此 1 件、Todo 1 件待 supervisor 派 Doing（worker 無 claim 入口）。"
+}
