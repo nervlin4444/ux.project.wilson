@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021217928-60389-81ddd6",
+ "chat_id": "T-20261221-900",
+ "ts": "2026-12-23T02:12:17.928+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 仍閘鎖：acceptance 要「先等 899 Done」——899 本輪仍 Return（0 契約 JSON；AAP Transform 891–894／Stage 895–898 全 Todo）；無 drive log、無樣本集、未檢必>0 唔准終態。缺：①899 Done ②api-admission 契約 JSON 落本機 ③Transform 樣本集 ④Stage drive log（逐 case sha8）。補：E-TCSIM-2／P-TCSIM-3／P-TCSIM-1＋planner。補齊後重開；請 planner 停 refresh 重領。"
+}
