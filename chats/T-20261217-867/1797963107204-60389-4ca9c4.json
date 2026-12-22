@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021147204-60389-4ca9c4",
+ "chat_id": "T-20261217-867",
+ "ts": "2026-12-23T02:11:47.204+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：Stage 3.6 T-20261217-866（P-TCSIM-1）仍 Doing（01:54:09，ev 1413）未 Done；acceptance 明寫「等 Stage Done；改判據要主人批」＋planner note「T-866 Done 後先執行」→ 無 sheet 13/17 evaluate logic 判據源可覆核。缺：①T-866 Stage 3.6 交付（sheet 13/17 evaluate logic 判據）②五錨點＋禁寫清單 ③上游 Transform Done 證據。補：T-20261217-866 owner（P-TCSIM-1）。補齊後重開；請 planner 停 refresh 重領。"
+}
