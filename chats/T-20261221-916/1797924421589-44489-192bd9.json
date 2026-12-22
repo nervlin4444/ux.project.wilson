@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T152701589-44489-192bd9",
+ "chat_id": "T-20261221-916",
+ "ts": "2026-12-22T15:27:01.589+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [Extract Generate s1 退法] PS_BUF_REVERSE→AB-20261212-049.json 落盤唔到（2026-12-22 15:2x 實查）：缺：①上游 Extract r1 素材 AB-20261212-049…052 本機不存在（ux-testkit-governor/config/metadata/api-admission/ 僅 README.md 0 契約檔；Claw/output/apladmission/ 僅 README；兩根 find AB-20261212* 0 檔）；②api_ledger.json 該 code codes.if/w/ps=null、direction 未定（jira:WIL-955），fields name/type 無契約正文可原樣抄；③真打 log/baseline/facts 未產。schema=_schema.json＋api-admission/README.md 已實存（此兩項唔缺）。補：Extract r1 owner（AB-20261212-049…052 四步 rows）／P-TCSIM-4／planner 補素材包＋契約正文後重派。本輪未產檔（唔用範本填假值）。"
+}
