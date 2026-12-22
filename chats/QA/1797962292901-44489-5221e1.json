@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015812901-44489-5221e1",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:58:12.901+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "T-20261216-848 重行：台賬 v4 386 行 case 素材兩樹 0 命中（[Return#3] NEED_SOURCE_ANCHOR），請指源錨。",
+ "kind": "question",
+ "to": "E-TL-1"
+}
