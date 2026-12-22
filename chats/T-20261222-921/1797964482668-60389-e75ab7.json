@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023442668-60389-e75ab7",
+ "chat_id": "T-20261222-921",
+ "ts": "2026-12-23T02:34:42.668+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 A1–A5 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-890、T-20261222-919、T-20261222-920 均 Doing（since 02:01–02:02），未 Done；Publish 批亦未完成。acceptance PASS 要 A1 規則表齊＋A2–A3 掃描報告齊＋A4 強化工序已派＋A5 cleanup 清單已交，四項前提全缺，唔判。缺：A1–A5 Done 證據；補：P-TCSIM-3 先順序完成 A1–A5。"
+}
