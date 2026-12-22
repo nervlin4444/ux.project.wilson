@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T025148719-60389-73c15c",
+ "chat_id": "C60189-STK6-20261223-015",
+ "ts": "2026-12-23T02:51:48.719+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] P-TCSIM-2/out/C60189-STK6-20261223-015_A3_EXTRACT_20261223.md sha8 a415e85a (10785B) + C60189-STK6-20261223-015_A3_EXTRACT_20261223.json sha8 34de8bea (12803B)。Acceptance 逐項：①7 場景 S-A3-01..07（≥5）含前置/參數/步驟/Expected/locator ②覆蓋 AC-04（S-01..04）、AC-15（S-01 新增欄位 size_code/unit_code/retail_price 存在）、R-21（S-02 單值 MOB、S-03 多值 MOB|COM|CAM、S-04 product_group=<>DAC&<>LAC 排除；全部原樣傳）、R-22（S-01 店級無 closing_id/batch）、R-24（S-05 帶 stock_type→400 fail-closed）③每場具體期望值（http/resp_code/resp_err_code/12 欄型別長度/query 實值）④9 缺口 GAP-A3-01..09 具名 ⑤JSON 機器可讀 json.tool OK、禁用詞 0、MD 238 行"
+}
