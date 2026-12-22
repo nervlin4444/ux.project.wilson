@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T113448172-60389-bdff58",
+ "chat_id": "AB-20261211-028",
+ "ts": "2026-12-22T11:34:48.172+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] BUILD_028_BQ9_REATTEST_20261221.md（output/doc_checklist_cycle_view/BUILD_028_BQ9_REATTEST_20261221.md，1357 B，sha8=edbff7cf）｜acceptance 逐條：BQ1✓ 六源（SP CSV／jira:WIL-142／wiki:doc=1600／W1 BPD／C1 源碼各有 locator；上游 AB-20261211-025/026/027 全 Done）｜BQ2✓ 逐條反查 Build Plan/Check/Generate=AB-20261211-025/026/027 全 Done｜BQ3✓ 可判（判別欄位＋期望值入需求集）｜BQ4✓ non-goals 具名｜BQ5✓ 窗口＋時區＋版本三齊｜BQ6✓ 缺口帶 code＋owner｜BQ7✓ 時間線版本排＋current/superseded｜BQ8✓ 互斥已裁決＋重複合併｜BQ9✓ field_value_probe 實查：mssql-middle trx_dn_hdr 83 行 verdict=CLEAN BLOCK=0 NEG=0；trx_dn_dtl 241 行 verdict=CLEAN BLOCK=0；非 0 行（probe 檔 sha8=d23ecaab／c82f88a3）。依據＝row evidence 2026-12-18T20:53 deployed 記錄；本輪親核重驗檔存在＋sha256=edbff7cf…（前輪 23:29 deployed 未落 row evidence，本輪補寫）"
+}
