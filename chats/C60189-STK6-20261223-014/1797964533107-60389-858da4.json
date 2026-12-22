@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023533107-60389-858da4",
+ "chat_id": "C60189-STK6-20261223-014",
+ "ts": "2026-12-23T02:35:33.107+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] A2 Extract：MD C60189-STK6-20261223-014_A2_EXTRACT_20261223.md sha8 64ff72ef（15315 B）；JSON C60189-STK6-20261223-014_A2_EXTRACT_20261223.json sha8 cfd2cd5c（18379 B）。acceptance：①8 場景 S-A2-01…08（≥6）②覆蓋 AC-03/13/14/15/18＋R-24 全齊（coverage_missing=[]）③涵蓋 closing_type 0 Create（S-A2-01）／1 Refresh（S-A2-03）／-996（S-A2-02）／-997（S-A2-04）／-999（S-A2-05）／缺 closing_id 400（S-A2-06）／closing_type 越界 400（S-A2-07）＋帶 stock_type 400（S-A2-08）④note 已記檔名＋sha8；9 項 GAP 具名（GAP-A2-01…09）；機檢 validate_a2_extract.py 9/9 PASS"
+}
