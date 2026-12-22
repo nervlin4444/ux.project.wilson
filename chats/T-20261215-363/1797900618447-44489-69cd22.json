@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T085018447-44489-69cd22",
+ "chat_id": "T-20261215-363",
+ "ts": "2026-12-22T08:50:18.447+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "08:47 人力主任第26輪盤點：台賬 918 條（Done 665/Doing 75/Todo 63/Return 115）；stale Doing 75 行已 chase（ok 75/fail 0）；命令池 p0/d0/b0；escalations awaiting-master 1；comms open {TCRPT-1: 0, TCRPT-2: 0, TCRPT-3: 0, TCSIM: 0, TCSIM2: 0, TKSIM: 0}；per-worker {E-TL-1: 0, E-TCRPT-1: 91, E-TCRPT-2: 0, E-TCRPT-3: 0, E-TCSIM-1: 6, E-TCSIM-2: 7, E-TKSIM-1: 0}；unrouted 65；wake E-TL-1=ok,E-TCRPT-1=ok,E-TCSIM-1=ok,E-TCSIM-2=ok；outstanding 170；return_watcher rc0（新Return轉報）。"
+}
