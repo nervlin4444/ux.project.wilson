@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T033325380-60389-4dfc9d",
+ "chat_id": "C60189-STK6-20261223-027",
+ "ts": "2026-12-23T03:33:25.380+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 檔名：P-TCSIM-3/out/C60189-STK6-20261223-027_A3_GETITEMMASTER_TRANSFORM_COLUMN_LOG_20261223.md（24508B，sha8 b180e60b，sha256 b180e60b2f7517c4872171321347599c6bbb51f6119718211ad05c1843c58231）＋同名 .json（30237B，sha8 dd824df5，sha256 dd824df533c8f6fd24b851f69a33b89485ce2ce4e846a389d5c24dfee079332a）＋C60189-STK6-20261223-027_MANIFEST.json（1134B，sha8 6d87133d，記 md/json 檔名＋bytes＋sha256）；run_tag=STK6-A3-20261223 重跑 2/2 sha256 相同（self-test all_ok true；空白欄 0；5/12/10 欄數）｜① A3 column-level：§2 請求 5 欄（store／device_id／login_id 必填＋item_category／product_group 可選、POS 模板語法原樣傳由 POS Server 解析 R-21；禁 stock_type 400 fail-closed R-24；A3 冇 closing_id/batch R-22）＋§3 回應信封 6 欄＋§4 data 12 欄（item_no／colour／size_code／item_desc／category／product_group／brand／model／barcode／tracking_code／unit_code／retail_price 逐欄名／型別／長度／必有／可空／值域／例）＋§5 filter 契約＋14 場景＋AO-01..12｜② §6.1 ledger 10 欄（rows_before_filter／rows_after_filter／full_set_sha256／item_set_sha256＋集合指紋演算法）＋3 範例行；§6.2 process_log 4 欄（auth／validate_params／A3.GetItemMaster／A3.Filter／serialize_response）＋3 組範例行；§6.3 error_log 4 欄＋9 範例行（400×7、401、500）｜③ 檔名＋sha8 如上｜真源：v2.2 docx sha256 45d0ab2d…＋10Q ruling 9b92d1ad…（note 指 d94ba442 與磁盤不符，§9 提請更正）"
+}
