@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-22T12:53:33+08:00",
+ "generated_at": "2026-12-22T12:55:34+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 929,
  "agents": [
@@ -19529,7 +19529,7 @@
    "return_count": "1",
    "state_since": "2026-12-21T23:21:37+08:00",
    "note": "[Return#1] duplicate dedup：與 T-20261217-859 同 title/acceptance（planner 19:58/20:03 重複建卡），照 dedup 退回，以 T-859 為準（已批 generator）｜作廢：重複卡（主人令 2026-12-21 11:49，與 T-20261217-859 完全重複；照 12-19 04:0x 輪 dedup 口徑以 T-859 為準，唔重行、唔批 Doing）",
-   "updated_at": "2026-12-22T00:13:56+08:00",
+   "updated_at": "2026-12-22T12:55:14+08:00",
    "has_evidence": false
   },
   {
@@ -19615,24 +19615,20 @@
   {
    "id": "T-20261217-865",
    "title": "Transform 3.5 準備：sheet 13/17 素材→測試報告轉換（四族報告 evaluate logic 嵌入；facts probe 後開）",
-   "agent": "E-TCRPT-1",
-   "pic": "",
-   "creator": "P-團隊主管",
-   "gate": "Transform",
-   "stage": "Generate",
    "step": "1",
    "substep": "1",
+   "gate": "Transform",
+   "stage": "Generate",
+   "creator": "P-團隊主管",
    "priority": "Top",
-   "parent_id": "",
-   "state_since": "2026-12-19T07:02:43+08:00",
-   "completed_at": "2026-12-19T07:02:43+08:00",
-   "return_count": "0",
-   "next_step": "",
-   "note": "",
    "acceptance": "等 Validate Done；probe 重驗帶時間戳先寫報告",
-   "evidence": "[deployed 2026-12-19T06:13:04+08:00 by workbuddy:uxsoft] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_transform35_prep_20261219.md sha16=6cfa1c45408e8071；probe 兩份 JSON：round_2_transform35_probe_20261219.json（as-of 2026-12-19 06:10:41 MSSQL SAP-D12-300，sha16 1f1ca6551e56d601）＋round_2_transform35_probe_staging_20261219.json（UAT MySQL uat-staging，sha16 77edc25263d98d7a）。要點：①L4 六表水位帶時間戳（ist 84/57未sync、ist_dtl 102、istar_hdr 257全未sync、istar_dtl 17、sr_hdr 1/1=TI 水位 8→1 照錄）；②evaluate logic 五判據核對——ist_hdr dup=0 PASS、ist_dtl dup=0 PASS、**istar_hdr 同一 transfer_no 重複 10 組×4 行（2611000146＋STO261100001~009）＝違反 defect 候選照登記**、sr 1/4 缺口維持；③負控正錨 istar_hdr id=86 STO261200059 DAMAGE_SUB_TYPE_OVERFLOW(8>4) D-001；④L3 staging 實錨補正＝UAT MySQL uat-staging（MSSQL 無 inboundsales_* 環境勘誤照錄）：合法 ist 28/151 un_synced=0、凍結表 out 80/112＋in 9/23（v4 基線 29 行 sync_flag=0 → 現 0，水位變動照錄）；⑤四族落點四檔實核在位（followup template 12-17 已嵌映射段）；⑥判據零改動（ref_no vs transfer_no 欄名對應待主人裁定）；⑦v4 真源仍流失＝archive 副本 sha16 bfa7c352c2f8e74d，回流等 ESC-202612190410 裁定。probe 生成器兩支可重跑。",
-   "updated_at": "2026-12-21T18:32:46+08:00",
    "status": "Done",
+   "return_count": "0",
+   "state_since": "2026-12-19T07:02:43+08:00",
+   "evidence": "[deployed 2026-12-19T06:13:04+08:00 by workbuddy:uxsoft] evidence=data/phase_testcase/_rounds/round_2_20261217/round_2_transform35_prep_20261219.md sha16=6cfa1c45408e8071；probe 兩份 JSON：round_2_transform35_probe_20261219.json（as-of 2026-12-19 06:10:41 MSSQL SAP-D12-300，sha16 1f1ca6551e56d601）＋round_2_transform35_probe_staging_20261219.json（UAT MySQL uat-staging，sha16 77edc25263d98d7a）。要點：①L4 六表水位帶時間戳（ist 84/57未sync、ist_dtl 102、istar_hdr 257全未sync、istar_dtl 17、sr_hdr 1/1=TI 水位 8→1 照錄）；②evaluate logic 五判據核對——ist_hdr dup=0 PASS、ist_dtl dup=0 PASS、**istar_hdr 同一 transfer_no 重複 10 組×4 行（2611000146＋STO261100001~009）＝違反 defect 候選照登記**、sr 1/4 缺口維持；③負控正錨 istar_hdr id=86 STO261200059 DAMAGE_SUB_TYPE_OVERFLOW(8>4) D-001；④L3 staging 實錨補正＝UAT MySQL uat-staging（MSSQL 無 inboundsales_* 環境勘誤照錄）：合法 ist 28/151 un_synced=0、凍結表 out 80/112＋in 9/23（v4 基線 29 行 sync_flag=0 → 現 0，水位變動照錄）；⑤四族落點四檔實核在位（followup template 12-17 已嵌映射段）；⑥判據零改動（ref_no vs transfer_no 欄名對應待主人裁定）；⑦v4 真源仍流失＝archive 副本 sha16 bfa7c352c2f8e74d，回流等 ESC-202612190410 裁定。probe 生成器兩支可重跑。",
+   "updated_at": "2026-12-22T12:55:23+08:00",
+   "completed_at": "2026-12-19T07:02:43+08:00",
+   "agent": "E-TCRPT-1",
    "has_evidence": true
   },
   {
@@ -19668,7 +19664,7 @@
    "status": "Todo",
    "return_count": "0",
    "state_since": "2026-12-17T23:13:18+08:00",
-   "updated_at": "2026-12-22T12:50:28+08:00",
+   "updated_at": "2026-12-22T12:55:28+08:00",
    "completed_at": "2026-12-17T23:13:18+08:00",
    "has_evidence": false
   },
