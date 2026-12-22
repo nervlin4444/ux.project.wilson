@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T024959143-60389-82f0a0",
+ "chat_id": "C60189-STK6-20261223-011",
+ "ts": "2026-12-23T02:49:59.143+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-011_A5_BUILD_REFDATA_20261223.md（126 行/10352 B/sha8 93c0a042）＋ .json（620 行/14466 B/sha8 300a3c43）。acceptance：① wire spec 齊 — 請求 7 欄 closing_id/store/device_id/login/key_val/key_type/key_scan ＋ 回應固定 10 欄 closing_id/key_val/key_type/key_scan/category/item_no/colour/size_code/item_type/has_sn（json no_create_by=true，無 create_by），md §1、§3；② key 四組合 1/1、1/3、2/1、2/3（md §5.1＋json key_combos 4 條）；③ 查無 200 data:[]（seed K6 Barcode Not Found）；④ seeds K1–K11＋檔名 sha256 寫入 json files 及 note。"
+}
