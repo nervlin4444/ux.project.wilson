@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023143233-60389-ae4b74",
+ "chat_id": "T-20261221-884",
+ "ts": "2026-12-23T02:31:43.233+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-883 AAP-PUB-03 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-883（AAP-PUB-03 Non-goals 明文）state=Todo／assignee P-TCSIM-3（未批 Doing，不在本批 Doing 清單）；note 明「上游 T-883 Done 後開工」。缺：T-883 Done 證據＋Non-goals 出處；補：planner／主任先批 T-883 Doing，P-TCSIM-3 完成後再開 T-884。"
+}
