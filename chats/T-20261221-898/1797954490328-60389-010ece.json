@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T234810328-60389-010ece",
+ "chat_id": "T-20261221-898",
+ "ts": "2026-12-22T23:48:10.328+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交——T-20261221-895／896／897 本輪 Return；output/apladmission 不存在（DRIVE_LOG 0 份）、契約 0/15、無 self-test PASS/fail 輸出＋sha8 → 無法做 Stage 出口判定（PASS 條件＝drive log 逐 case 齊＋self-test PASS），不寫假判定。對照表＝output/doc_checklist_cycle_view/AAP_STG_GATE_READINESS_20261222.md sha8 5cdce29d。缺：896 drive log 逐 case＋sha8、897 self-test PASS/fail 清單＋sha8、15 支契約 path 表。補：896／897 Done 後重開 898。"
+}
