@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T173000131-60389-d0de4e",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-22T17:30:00.131+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交（2026-12-22 17:30 重核；snapshot 17:24:47 sha8 62d8c0c0）— ①映射定版 v4／②素材 v1／③工單 5886 本機 0 檔（ux-testkit-simulator/references 6 檔無 v4；skills 樹 *S2S_S2W* 0 命中；本地 wilson.db 0 命中）；④testkit_root 已非 NA（925 Done）。子工序 922 Doing（ev deployed 16:44:19, sha16 bfa7c352c2f8e74d，路徑在 /Users/uxsoft/… 本機不可讀）／923 Doing（deployed 16:44:43, sha16 b822980392bbe21e, 49 行，路徑在 /Users/uxsoft/…）／924 Return rc1／925 Done → 未全 Done，acceptance 前置未滿足。缺口報告 output/doc_checklist_cycle_view/BUILD_861_TESTKIT_SIM_GAP_20261222.md（sha8 21c407a2）。缺：三件本機副本（路徑＋sha256）；補：planner/MAIN 蓋 922/923 Done＋裁 924 採 uxsoft 副本＋指定本機可讀落點（如 ux-testkit-simulator/references／workspace output）落三件副本，齊料重開 861。"
+}
