@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021106232-60389-88dfbe",
+ "chat_id": "T-20261217-862",
+ "ts": "2026-12-23T02:11:06.232+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：T-20261217-861（Build 3.2，P-TCSIM-1）仍 Doing（22:04:27）；T-20261222-922（映射 v4）Doing、T-20261222-924（工單 5886）Doing；T-20261222-923 Done 02:09:13 但交付喺 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-simulator/assets/S2S_S2W_DB_TABLE_MAP_v1_20261217.md（本機 /Users/uxsoft 唔存在）。本機實查：ux-testcase-simulator/assets 無 S2S 檔、ux-testkit-simulator/references 無 v4 映射、wilson.db 5886 0 命中 → 三件真源本機不可讀，無可實錄對象。缺：①v4 映射本機可讀副本（922）②工單 5886 原文本機副本（924）③素材 v1 本機副本（923）④T-861 Done。補：P-TCSIM-1＋E-TCRPT-1（uxsoft host 落共用目錄）＋planner。補齊後重開；請 planner 停 refresh 重領。"
+}
