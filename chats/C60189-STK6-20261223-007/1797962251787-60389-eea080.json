@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015731787-60389-eea080",
+ "chat_id": "C60189-STK6-20261223-007",
+ "ts": "2026-12-23T01:57:31.787+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-007 A1 GetBatchList Build 參考數據完成：P-TCSIM-1/out/C60189-STK6-20261223-007_A1_BUILD_REFDATA_20261223.md（94 行／7460 B／sha8 98577a15）＋同名 .json（234 行／5365 B／sha8 e7db9670）。逐條 acceptance：①wire spec 齊—請求 3 欄 store String20 必填／device_id Integer 必填／login_id String50 必填（R-19 缺→400；R-24 帶 stock_type→400）；信封 resp_code/resp_message/resp_id/resp_timestamp/resp_err_code(200/400=0,A1 唔用 -999)/data；data[] 8 欄 store_no/batch_seq_no/batch_name/batch_desc/batch_doc_no/stock_type/warehouse/storeroom 逐欄名/型別/長度/必填/值域/例（§9 A1）②WTESTSSU01 批次 410060 stock_type=MIXED、batch_doc_no=PIJ-WTESTSSU01-00001、warehouse=storeroom=WTESTSSU01（§9 Step 4；§15#3；AC-02），並列無批次 200 data:[]／多批次／帶 stock_type 400／缺必填四場景 ③ticket POST /api/Account→200 result.ticket 512 字元 7 日有效（§9 Step 1；AC-01①）④檔名＋sha256 已入 note（md sha256 98577a15d65a4e639ee987301f562b63d8c7c55534c266c5fa8fcfb8b0a0a731；json e7db967081adf92d1325790b5df860837a07abfb09053399773f5d03cbdd7641）。"
+}
