@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T143340222-44489-ceb1fa",
+ "chat_id": "T-20261211-302",
+ "ts": "2026-12-22T14:33:40.222+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=data/phase_testcase/_rounds/round_20261222_gen_c1/materials_PS-07_20261222.md sha16=612a9976a258867c（BQ1~BQ8 逐條機算）＋baseline_PS-07_20261222.json sha16=7b099d08dd00ebba（open=8/total=13）；源=index.db signoff_register sha16=b2e6c18dd36001b9；生成器=gen_materials_c1.py 可重跑"
+}
