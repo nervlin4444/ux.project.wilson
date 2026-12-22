@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164428251-44489-6a131c",
+ "chat_id": "T-20261222-922",
+ "ts": "2026-12-22T16:44:28.251+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/WorkBuddy AI/Claw/archieve/skills_pre_tksim_20261219/ux-testkit-simulator_v0.2.1/references/IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md；sha256 前16=bfa7c352c2f8e74d；內容機驗 rec id 命中=True；S2S/S2W 映射關鍵詞命中=True；位置註記＝SVU 0.2.5 升級流失，唯一副本在 archieve pre_tksim 備份（12-19 輪已報 NEED_SOURCE_ANCHOR）"
+}
