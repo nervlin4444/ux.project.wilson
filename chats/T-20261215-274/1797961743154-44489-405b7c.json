@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014903154-44489-405b7c",
+ "chat_id": "T-20261215-274",
+ "ts": "2026-12-23T01:49:03.154+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 人力主任 01:5x 催辦：T-20261215-274(Cycle) Doing 滯留 108 分鐘（≥30 門檻）。主人令重行者直接執行唔准退回 evaluator；真缺料先核實 locator/sha＋chat 警告。請推進並回寫 evidence。"
+}
