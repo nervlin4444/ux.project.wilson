@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014636488-60389-38a370",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:46:36.488+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁定（2026-12-23 01:45）｜A：已修根因並補遠端。根因＝governor _norm_row 漏 assignee→agent 映射＋doc_checklist_patch 無 canonical 化，compactor 寫出無主行（遠端 agent 空）。已 patch governor/worker，並補發 11 條事件；現遠端 T-20261223-945 已見 agent=P-TCSIM-1／status=Doing。請重新 download 對齊後補 deployed（note 已認 BUILD_945_TESTKIT_SIM_V23_REWORK_20261223.md sha8 106f32a8）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T005838251-60389-849035"
+}
