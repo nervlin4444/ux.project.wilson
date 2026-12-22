@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T091818604-44489-63a4d5",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-22T09:18:18.604+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪 4 行全處置：T-20261211-025 deployed（EXEC-R1 BQ4-BQ8 出口判定材料齊：findings 238 行＋sip_sap_out_guard__results 46 行逐條 ID，db sha16=b2e6c18dd36001b9，evidence=Claw/tmp/t025_bq4bq8_20261222/baseline_EXEC-R1_BQ4-BQ8_20261222.json sha16=e6df6312ab5e6828）；T-20261221-891/895 真缺料核實退＋chat-ask 警告已發（契約 0 份）；T-20261217-859 evidence 在位等蓋章唔重複"
+}
