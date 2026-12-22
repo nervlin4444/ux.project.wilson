@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023359168-60389-3e86ec",
+ "chat_id": "T-20261221-890",
+ "ts": "2026-12-23T02:33:59.168+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（Publish 上游未 Done，本次入庫批未成立）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— Publish 兩條 pipeline 全部未 Done：stocktake T-20261221-872..880 全 Doing（P-TCSIM-3）、api-admission T-20261221-881..889 Doing／883 Todo；api-admission Transform T-20261221-891..894 Todo（REC／TC 未產）。A1 掃描範圍＝本次 Publish 入庫批（stocktake＋api-admission 兩 pipeline REC／TC／trueplay report）＋起止 id 清單無從界定。缺：Publish Done 證據＋入庫批清單；補：P-TCSIM-3 先完成兩條 pipeline Publish。"
+}
