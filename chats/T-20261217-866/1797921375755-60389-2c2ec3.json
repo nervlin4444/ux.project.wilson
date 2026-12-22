@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T143615755-60389-2c2ec3",
+ "chat_id": "T-20261217-866",
+ "ts": "2026-12-22T14:36:15.755+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[警告] P-TCSIM-1 14:3x 重核：Stage 3.6 準備依賴 T-20261217-864（Transform Generate，P-TCSIM-3）state=Doing（rc=1、state_since 2026-12-22T12:24:33），未 Done（PREREQ-866-01）。方案檔 STG_866_STAGING_PLACEMENT_PLAN_20261221.md 64 行/4980 B/sha8 12fc6022 已備（分流 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13；inboundsales_ist_* 唯一合法、stock_transfer_* 凍結）。未落盤；隨即 --return，等 T-864 Done 後重開。"
+}
