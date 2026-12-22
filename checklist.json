@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-22T12:56:39+08:00",
+ "generated_at": "2026-12-22T12:56:59+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 929,
  "agents": [
@@ -19843,30 +19843,24 @@
    "status": "Todo",
    "return_count": "0",
    "state_since": "2026-12-21T14:09:02+08:00",
-   "updated_at": "2026-12-21T21:17:38+08:00",
+   "updated_at": "2026-12-22T12:56:31+08:00",
    "has_evidence": false
   },
   {
    "id": "T-20261221-880",
    "title": "SKT-PUB-09 放行判定（PASS 要 C1–C5 全綠）",
-   "agent": "P-TCSIM-3",
-   "pic": "",
-   "status": "Todo",
-   "creator": "P-團隊主管",
-   "gate": "Publish",
-   "stage": "Evaluate",
    "step": "9",
    "substep": "1",
+   "gate": "Publish",
+   "stage": "Evaluate",
+   "creator": "P-團隊主管",
    "priority": "Normal",
-   "parent_id": "",
-   "state_since": "2026-12-21T14:09:02+08:00",
-   "completed_at": "",
-   "return_count": "0",
-   "next_step": "",
-   "note": "",
    "acceptance": "一行判定（PASS／FAIL）＋依據；PASS 條件＝P1–P8 全綠 且 C1–C9 全 PASS 且 Audit fail=0，且 TC-01／TC-02／TC-12／TC-17／TC-18（v2.2）全部 PASS；FAIL 要寫明返邊條 kp／邊個上游工序（例如『TC-01/02/12/17/18 fail → 返 Stage 重真打，返 Audit 重判』）；唔准為咗交差而放寬任何一項",
-   "evidence": "",
-   "updated_at": "2026-12-22T12:33:50+08:00",
+   "status": "Todo",
+   "return_count": "0",
+   "state_since": "2026-12-21T14:09:02+08:00",
+   "updated_at": "2026-12-22T12:56:37+08:00",
+   "agent": "P-TCSIM-3",
    "has_evidence": false
   },
   {
@@ -19883,7 +19877,7 @@
    "return_count": "0",
    "state_since": "2026-12-21T14:09:02+08:00",
    "note": "2026-12-21 林總令：api-admission 同 stocktake 同一 Publish 標準；上游未 Done 唔准開工",
-   "updated_at": "2026-12-21T21:17:38+08:00",
+   "updated_at": "2026-12-22T12:56:44+08:00",
    "has_evidence": false
   },
   {
