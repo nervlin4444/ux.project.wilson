@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164443897-44489-a9a060",
+ "chat_id": "T-20261222-923",
+ "ts": "2026-12-22T16:44:43.897+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/.workbuddy/skills/ux-testcase-simulator/assets/S2S_S2W_DB_TABLE_MAP_v1_20261217.md；sha256 前16=b822980392bbe21e；rec id 命中=True；行數=49"
+}
