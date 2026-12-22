@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T143645891-44489-bfa36c",
+ "chat_id": "T-20261211-289",
+ "ts": "2026-12-22T14:36:45.891+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [Return#3] 真缺料核實（K-f487 紅線二）：FINDINGS 組素材源實查 0 行——index.db（sha16=b2e6c18dd36001b9）signoff_register `id LIKE 'FINDINGS%'` 零命中（表總行 1562）；acceptance 要求覆蓋 N 張票素材但無票源可機算。chat 警告已發 E-TL-1（12-21 12:25 輪同族登記＋本輪補發）。等 FINDINGS 票源錨重批"
+}
