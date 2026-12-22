@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022910268-60389-a8a9d5",
+ "chat_id": "T-20261221-873",
+ "ts": "2026-12-23T02:29:10.268+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-872 SKT-PUB-01 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-872 state=Doing／assignee P-TCSIM-3（since 01:57:35），非 Done；note 明「上游 T-872 Done 後開工」。缺：T-872 Done 證據同其一頁上游清單；補：P-TCSIM-3 先完成 T-872（其本身等 Cycle T-20261215-273..281 Done）。"
+}
