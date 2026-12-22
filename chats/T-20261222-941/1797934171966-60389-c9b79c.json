@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T180931966-60389-c9b79c",
+ "chat_id": "T-20261222-941",
+ "ts": "2026-12-22T18:09:31.966+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP-VAL-12 PS_BUF_RESERVE 契約凍結閘：上游合同本機唔存在 → 無法機檢。缺：①AB-20261212-045.json（v0 sha8=2b5f9f8c）本機 0 檔——/Users/kevinlinz/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 只有 README.md（sha8 09d4a34c），Claw/config/metadata/api-admission/ 空目錄；note① 引用 /Users/uxsoft/.workbuddy-ai/... 係跨機路徑，本機 /Users/uxsoft 唔存在（違 K-20261222-a11c 真源路徑須本機實存機驗）。②上游 T-20261221-915 仍 Doing（evidence 記 deployed sha8=2b5f9f8c，未落入本機共用目錄）。③index.json entries=[]（sha8 8f3d390e），無合同 sha8 可寫。補：E-TCSIM-2（uxsoft）把 AB-20261212-045.json 落本機共用目錄，或 planner 改派 owner=uxsoft；合同到本機後重開。"
+}
