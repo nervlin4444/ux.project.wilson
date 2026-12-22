@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164734213-60389-46cbe2",
+ "chat_id": "T-20261222-925",
+ "ts": "2026-12-22T16:47:34.213+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] config 已改並驗證：/Users/kevinlinz/.workbuddy/skills/ux-testkit-simulator/config/testkit_root.json 的 testkit_root 由 NA 改為 /Users/kevinlinz/.workbuddy/skills/ux-testkit-projector（改前='NA'，改後='/Users/kevinlinz/.workbuddy/skills/ux-testkit-projector'；os.path.isdir=True）；ls 證明（8 項）：CHARTER.md, MANIFEST.json, SKILL.md, assets, config, data, references, scripts；_set_by= P-TCSIM-1 worker (T-20261222-925, 2026-12-22)。acceptance（路徑＋ls 證明）已滿足；注意本行 assignee=MAIN，寫入如被擋請 MAIN 確認蓋章。"
+}
