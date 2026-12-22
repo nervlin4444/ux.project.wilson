@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023549022-60389-fd8c72",
+ "chat_id": "T-20261221-901",
+ "ts": "2026-12-23T02:35:49.022+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（AAP 鏈仍鎖）：ux-testkit-governor/config/metadata/api-admission/ 只有 README.md（0 契約 JSON；本機 /Users/uxsoft 唔存在）；AAP Transform T-20261221-891–894、Stage T-20261221-895–898 仍 Todo → 無凍結合同、無樣本集、無 drive log，無 TC 可逐條列 L1–L5。缺：①凍結合同 JSON 落本機（E-TCSIM-2）②Transform 樣本集（P-TCSIM-3）③Stage drive log 逐 case sha8（P-TCSIM-1）。補齊後重開。"
+}
