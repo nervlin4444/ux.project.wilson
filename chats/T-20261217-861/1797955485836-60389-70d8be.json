@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T000445836-60389-70d8be",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-23T00:04:45.836+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交（2026-12-23 00:04 重核；snapshot 67ee7322/944 行）— 子工序 T-20261222-922 Todo（映射定版 v4，E-TCRPT-1）／923 Doing（素材 v1，E-TCRPT-1）未 Done、924 Return rc=1（工單 5886 原文，E-TCRPT-1）、925 Done ✓。本機實查 00:04：①ux-testkit-simulator/references 6 檔無 IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md；②ux-testcase-simulator/assets 無 S2S_S2W_DB_TABLE_MAP_v1_20261217.md；③wilson.db ticket 5666 條（max id 5666）無 5886、無 rec-S09；④archive 候選 3 路徑 0 檔。缺口報告 BUILD_861_TESTKIT_SIM_GAP_20261222.md（29 行/2759 B/sha8 21c407a2）在檔。缺：映射 v4／素材 v1／工單 5886 副本（本機可讀路徑＋sha256）。補：planner/MAIN 蓋 922/923 Done、裁 924（採 uxsoft 副本）、三件副本落本機可讀路徑＋note 記 sha256 → 重開 861。"
+}
