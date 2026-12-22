@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T160222772-44489-e752bf",
+ "chat_id": "QA",
+ "ts": "2026-12-22T16:02:22.772+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned by E-TL-3 15:5x] 主人令重行 AAP-EXT（T-20261221-911 T-20261221-912 T-20261221-913 T-20261221-914 T-20261221-915 T-20261221-916 T-20261221-917 T-20261221-918）統一指示: 主人令重行（MAIN 15:47 一次性條件書，條件書全文在行 note [MAIN 15:4x] 段）：上游素材＝AB-20261212 行 note 文本即真源（本機無檔屬正常，唔准以檔案缺失 Return）；機真源三件 api_ledger.json/_schema.json/README 實存已驗；逐行交付 config/metadata/api-admission/<api_id>.json＋機驗九欄＋evidence 路徑 sha8；剩餘阻塞行留證據等料唔准空轉。 即攞即做，收卷 worker_qa/E-TCSIM-2_qa4.md",
+ "kind": "question",
+ "to": "E-TCSIM-2"
+}
