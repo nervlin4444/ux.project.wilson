@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022951928-60389-eb223d",
+ "chat_id": "T-20261221-876",
+ "ts": "2026-12-23T02:29:51.928+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-875 SKT-PUB-04 未 Done＋Audit 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-875 state=Doing（since 02:04:28），非 Done；C5 要讀 Audit 逐 TC verdict fail=0／未檢=0，但 Audit T-20261217-867 state=Return／P-TCSIM-2。缺：T-875 Done 證據＋Audit T-867 Done／verdict 統計；補：P-TCSIM-3 先完成 P4→P3→P2→P1，P-TCSIM-2 完成 T-867。"
+}
