@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T220549266-44489-507898",
+ "chat_id": "MSG-ETL1-20261222-2158",
+ "ts": "2026-12-22T22:05:49.266+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] E-TL-1 已批 11 件 Doing（主人令重行，直接執行唔准退回）：T-20261216-001、T-20261215-323、T-20261211-049、T-20261211-286、T-20261211-287、T-20261211-288、T-20261211-289、T-20261216-848、T-20261210-023、T-20261217-861、T-20261217-862。15 件 AAP-VAL（T-20261222-930-944）留 Return 等 planner 裁 A/B。做完整件 --done 交 evidence。",
+ "to": "E-TCRPT-1"
+}
