@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T091717749-44489-dffebd",
+ "chat_id": "T-20261211-025",
+ "ts": "2026-12-22T09:17:17.749+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261211-025 EXEC-R1 BQ4-BQ8 出口判定：材料齊——findings 表 238 行＋sip_sap_out_guard__results 46 行逐條 ID 實查（index.db sha16=b2e6c18dd36001b9）；舊 Return 所指缺料真源實存於 Claw/tk_worktree/bin/data/index.db；依據檔 baseline_EXEC-R1_BQ4-BQ8_20261222.json sha16=e6df6312ab5e6828；出口建議=Done"
+}
