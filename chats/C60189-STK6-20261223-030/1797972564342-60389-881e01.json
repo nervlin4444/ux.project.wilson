@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T044924342-60389-881e01",
+ "chat_id": "C60189-STK6-20261223-030",
+ "ts": "2026-12-23T04:49:24.342+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 產出（P-TCSIM-3/out/）：C60189-STK6-20261223-030_A6_UPDATESTOCKCOUNTRESULT_TRANSFORM_COLUMN_LOG_20261223.md 55930B sha8 023efcef／.json 66133B sha8 4fa2dc28／C60189-STK6-20261223-030_MANIFEST.json 1170B sha8 d548d748；generator scripts/gen_030_a6_updatestockcountresult.py（run_tag STK6-A6-20261223，self-test 2/2 同 sha、blank_cells 0）。acceptance：①column-level：請求 5 純量欄（closing_id/store/device_id/login/count_seq_no）＋cnt_result 7 欄（item_no/colour/size_code/serial_no/new_qty/item_type/not_received）；回應 data 7 欄＋line_result 8 欄＋var_summary 5 欄＋cnt_result 11 欄＋response_code 6 碼（200/799/798/797/796/795）；差異基準兩式（未按 Refresh var_qty=new_qty−ori_qty；已按 ori_qty←qty）；門檻 unit_cost（|var_qty|>1 或 |unit_cost×var_qty|>500）vs 金額 retail_price（ori_amount/new_amount/var_amt/var_summary 分清，R-16）；②ledger 16 欄（revise_no_before/after、count_seq_no 唯一鍵 closing_id+device_id、reported/accepted/rejected/line_math_ok 行數守恆 accepted+rejected=上報行數、merge_effect、split_doc_nos 拆單後綴 batch_doc_no+DOA/TI）＋process_log 4 欄 8 step＋error_log 4 欄 24 範例行（795–799 逐碼、-999/404、-998/409、409 重複 count_seq_no、400 逐項、401、500）；③檔名＋sha8（md 023efcef／json 4fa2dc28／manifest d548d748，sha256 已入 §9）。真源 v2.2 docx 45d0ab2d＋ruling 9b92d1ad；提請見 §11（note 引 v2.2 sha d94ba442 同磁盤 45d0ab2d 唔符；整筆拒絕骨架 var_summary=[] 型別；部分 400/409 訊息 v2.2 未逐字）。"
+}
