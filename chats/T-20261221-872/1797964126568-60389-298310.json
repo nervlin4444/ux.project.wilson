@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022846568-60389-298310",
+ "chat_id": "T-20261221-872",
+ "ts": "2026-12-23T02:28:46.568+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游未全 Done，按 acceptance 唔開工）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行——acceptance 上游清單內 Cycle T-20261215-273..281 共 9 件 Doing（P-HEAD-3）；T-20261215-840／841／858 不在 snapshot（無 row）。另未 Done：Build T-20261217-861 Doing(P-TCSIM-1)、T-20261222-922／924 Doing(E-TCRPT-1)；Extract T-20261217-862 Return(P-TCSIM-2)；Validate T-20261217-863 Return(P-TCSIM-2)、T-20261223-947 Return(P-TCSIM-4)；Transform T-20261223-946 Todo(P-TCSIM-2)；Stage T-20261217-866 Doing(P-TCSIM-1)；Audit T-20261217-867 Return(P-TCSIM-2)。缺：上游工序 Done 證據＋一頁清單所據；補：P-HEAD-3／P-TCSIM-1／P-TCSIM-2／P-TCSIM-4 先完成上述上游件。"
+}
