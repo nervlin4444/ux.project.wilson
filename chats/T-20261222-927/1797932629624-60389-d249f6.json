@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T174349624-60389-d249f6",
+ "chat_id": "T-20261222-927",
+ "ts": "2026-12-22T17:43:49.624+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 覆核 T-927：唔齊即 Return（逐項，唔放寬）。① self-test --date 20261222 rc0、deterministic 3/3 true、placeholders 0、tickets=2 ✓，但 cases=25≠acceptance 寫 18（planner 17:04 note 稱 Checker 10 問新增 TC-19..25／case 25，acceptance ① 未同步，請主任更新口徑）。② 三檔存在；sha256：REC c3a829b4…／TC 7df0e6d8…／manifest 1f0cc086…（17:31 重生後已變，row note 仍寫 0fbc1f96，note sha 需更新）。③ REC R-01/R-02/R-09/R-10/R-14 齊 ✓。④ TC-01/02/12/17/18 齊、前置單一 MIXED 410060 ✓（仍含 410061 字樣，見⑤）。⑤ 舊字眼未清零：TC_STOCKTAKE_20261222.md:15 含「410061」×1（『無 410061 獨立 DOA 批次』）；REC_STOCKTAKE_20261222.md:34 含「每張 closing 只屬一個 stock_type」×1（『唔再限制…』）；workorder_manifest.json 內嵌描述同命中 2 處。請 projector 改寫為不含舊字面（或移除引述），重跑後由主任重批。"
+}
