@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164028415-44489-5d5e30",
+ "chat_id": "T-20261211-385",
+ "ts": "2026-12-22T16:40:28.415+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261222_gen_c2/baseline_PS-10_r3.json；baseline sha16=7c07916a9c3b4cf2；BQ1 素材=signoff_register LIKE 'PS-10%' delivered=false；BQ2 file/table exists 機驗 True；BQ3 快照行數=3；BQ4-BQ8 出口逐條（口徑具名 SQL 可重跑 db sha16=b2e6c18dd36001b9／窗口 as-of 2026-12-22T16:34:19+0800）；未收口 3/5"
+}
