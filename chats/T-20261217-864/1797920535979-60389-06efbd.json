@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T142215979-60389-06efbd",
+ "chat_id": "T-20261217-864",
+ "ts": "2026-12-22T14:22:15.979+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[缺料警告] P-TCSIM-3 14:23 實核：T-864 acceptance①（等 Validate Done）未滿足 — snapshot sha8 26e679e4／updated 14:07:39／929 行：T-20261217-863（Validate 3.4）state=Doing／P-TCSIM-2／rc=2／state_since 12:24:16，非 Done；草案 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（8663B，sha8 8fb7eba8）。缺：T-863 Done 證據；補：P-TCSIM-2。本輪依 acceptance 先 Return 等 863；Done 後請主任重批 Doing。"
+}
