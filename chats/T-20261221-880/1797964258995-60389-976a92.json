@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023058995-60389-976a92",
+ "chat_id": "T-20261221-880",
+ "ts": "2026-12-23T02:30:58.995+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 P1–P8 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-872..879 全部 state=Doing（P-TCSIM-3），非 Done；acceptance PASS 要 P1–P8 全綠＋C1–C9 全 PASS＋Audit fail=0＋TC-01/02/12/17/18 全 PASS，無上游證據不可判。缺：P1–P8 Done 證據＋C1–C9 報告＋Audit verdict；補：P-TCSIM-3 先完成 P1–P8，P-TCSIM-2 完成 Audit T-867。"
+}
