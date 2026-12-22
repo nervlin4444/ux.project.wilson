@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015808248-44489-340a02",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-23T01:58:08.248+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [Return#3] ②台賬 v4（386 行 case 級）兩樹 glob 重核仍 0 命中（NEED_SOURCE_ANCHOR，同上輪歸因點對應）；④b1fix 回歸結果兩樹 0 檔；①⑤已收口有證；③PM 裁定路徑已落 Validate 閘 substep 4。真缺料：請主任/主人指 v4 台賬源錨（sha＋路徑）"
+}
