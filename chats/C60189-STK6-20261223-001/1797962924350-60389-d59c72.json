@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T020844350-60389-d59c72",
+ "chat_id": "C60189-STK6-20261223-001",
+ "ts": "2026-12-23T02:08:44.350+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 缺 ④：上輪 Archive 未封，未能確認（gate=Archive 17 條：上輪 T-20261223-949／T-20261221-890／T-20261222-919–921 全 Todo，Done=0）。其餘 ①②③⑤ 已備：P-TCSIM-1/out/C60189-STK6-20261223-001_A1_CYCLE_SCOPE_20261223.md（55 行／4822 B／sha256 f231d28c…）：①範圍 A1（v2.2 §9；AC-01/02/13/14/15/18）②R-19／R-24 ③A7 已廢棄只列作廢／排除 ⑤pipeline=stocktake、creator=C-團隊主管、6 API Cycle rows 001–006 齊。補：planner 先封上輪 Archive（或書面豁免）＋補 row.pipeline 欄。"
+}
