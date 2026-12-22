@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021121152-44489-c67026",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-23T02:11:21.152+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [Return#4] v4 台賬兩樹 0 命中（12-23 [Return#3] 後重批仍無源）。真缺料核實（K-20261221-f487 紅線二，實查非腦補）：兩 skills 樹+tk_worktree find -maxdepth 4/5 全 0 命中——STOCKTAKE_API_v2.2_REQUIREMENTS_20261222.docx／STOCKTAKE_API_CLARIFICATION_CLOSURE_20261215.md／REC_STOCKTAKE_20261222.md／config/gates/stocktake.json（v1+v2）／api-admission AB-契約 0 份落盤；canonical api_admission_checklist.json stocktake 無 rows=48 口徑"
+}
