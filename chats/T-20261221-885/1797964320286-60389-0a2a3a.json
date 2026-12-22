@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023200286-60389-0a2a3a",
+ "chat_id": "T-20261221-885",
+ "ts": "2026-12-23T02:32:00.286+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-884 AAP-PUB-04 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-884 state=Doing／assignee P-TCSIM-3（since 02:05:11），非 Done；C1–C8 需逐項上游 artifact 比對。缺：T-884 Done 證據（kp 覆蓋表）；補：P-TCSIM-3 先完成 T-883→T-884 鏈。"
+}
