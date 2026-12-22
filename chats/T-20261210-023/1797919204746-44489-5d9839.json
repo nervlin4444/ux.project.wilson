@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T140004746-44489-5d9839",
+ "chat_id": "T-20261210-023",
+ "ts": "2026-12-22T14:00:04.746+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：主人令重行（Return#2 重批）：複核素材——對照客戶回覆逐項核 DDL 與樣本庫要唔要加欄，逐欄列加／唔加＋依據；照主管親補新 acceptance 執行"
+}
