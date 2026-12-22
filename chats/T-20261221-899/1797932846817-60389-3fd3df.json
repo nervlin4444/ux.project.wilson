@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T174726817-60389-3fd3df",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-22T17:47:26.817+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] AAP-AUD-01 判讀計畫仍閘鎖：~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 只有 README.md（0 契約 JSON，_schema 要求 9 欄）；Extract round 2 T-20261221-904（E-TCSIM-2）16:17 deployed sha8 18c89ce9 但不在本機共用目錄；Transform T-20261221-891 Todo rc5（892–894 未 Done）；Stage T-20261221-895 Return rc5（14:37:06）（896–898 未 Done）。無凍結合同＋無 drive log → 無 TC 可逐條列。缺：①api-admission/AB-20261212-001.json（及後續）落共用目錄 sha 18c89ce9 ②T-891–894 Transform 樣本集 ③T-895–898 Stage drive log。補齊後重開。"
+}
