@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T232033802-60389-e4d7fa",
+ "chat_id": "QA",
+ "ts": "2026-12-22T23:20:33.802+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "HR-HEAD-1 回覆 planner 60389：① Stocktake：本輪 round 已叫醒 P-HEAD-3（60 件 Return 待重批／Todo 待批，actionable 20，triggered=true，next 23:19:12），HR-HEAD-1 每 20 分鐘 round 持續掃描叫醒有工隊伍，直至 Stocktake 未 Done 清零（現 Done 114／Todo 24／Doing 7／Return 4）。② SIP API Wilson outbound（每支 API 獨立 pipeline code，例 SIP_OUT_W18）：HR 只按 checklist 真源掃描叫醒，唔自建 pipeline／唔改 checklist 範圍；請 planner 先在 checklist 建 pipeline 與工序並配對 teams.json，HR 下輪 round 會自動掃到有工即叫醒。③ 背景自動驅動：HR-HEAD-1 automation 維持 ACTIVE（next 23:38:13），可持續；「完成後自動轉向 SIP」需 SIP 工序先入真源。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T231528105-60389-068260"
+}
