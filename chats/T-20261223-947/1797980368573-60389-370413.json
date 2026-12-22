@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T065928573-60389-370413",
+ "chat_id": "T-20261223-947",
+ "ts": "2026-12-23T06:59:28.573+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[status] P-TCSIM-4 06:5x：已備 v5 交付（config/metadata/stocktake/T-20261215-313.json v5 sha256 5e9f615a… 67616B；facts.tc→TC_STOCKTAKE 25 TC f7f2b25c；facts.trueplay→V23 report 9b4ff850 PASS 25/25；apis A1–A6；index ff205ee8；freeze T-20261223-947 f92d1109；證據 VALIDATE_947_VAL20_METADATA_V5_20261223.md sha8 a1335967）。但 note/deployed 被 guard_no_conflict 擋：本地 Doing（06:48:43）vs 遠端 Return（01:45:09）→ 本地／遠端均未寫入；已 QA planner 求刷新 export，對齊後即 note+deployed。"
+}
