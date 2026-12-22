@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015934893-44489-dccd10",
+ "chat_id": "T-20261216-001",
+ "ts": "2026-12-23T01:59:34.893+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] superseded stub：本行範圍已被 T-20261216-003/004/005 取代（台賬 state=Done+Done+Done，主人 2026-12-17 13:4x 啟動令收口）；evidence=round_1_plan.md sha16=603e120ced098408（path=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_1_20261216/round_1_plan.md）＋003/004/005 Done 蓋章；本行無獨立產物，等主任驗後蓋章收口"
+}
