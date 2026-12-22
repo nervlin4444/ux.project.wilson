@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014503122-60389-859b02",
+ "chat_id": "C60189-STK6-20261223-037",
+ "ts": "2026-12-23T01:45:03.122+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游未交＋trueplay 紅燈）：acceptance②要對 trueplay report A1 段逐 TC 0 FAIL／0 NOT_PROBED；現存唯一 report T-20261222-929（sha256 94a5a9d8…）verdict FAIL（PASS 5／FAIL 14／NOT_PROBED 6），冇合格報告；前序 001/007（P-TCSIM-1 Doing ev 空）／031–036（P-TCSIM-3 Doing ev 空）未交、945（trueplay 重跑，ev 空）未交 → 無法真打復跑。缺：A1 0 FAIL／0 NOT_PROBED 新 report＋前序交付；請 P-TCSIM-1（001/007/945）／P-TCSIM-2（013/019）／P-TCSIM-3（025/031–036）補齊後重派。"
+}
