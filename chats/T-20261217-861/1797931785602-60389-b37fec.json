@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T172945602-60389-b37fec",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-22T17:29:45.602+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1 17:30 重核（主人令重行 17:23:34 Doing）：861 前置 ①映射 v4 ②素材 v1 ③工單5886 本機仍 0 檔；子工序 922 Doing／923 Doing／924 Return(rc1)／925 Done → 未全 Done。實查：ux-testkit-simulator/references 6 檔無 IFACE_MSSQL_MAP_v4；ux-testcase-simulator/assets 無 S2S_S2W_DB_TABLE_MAP_v1；本地 wilson.db 0 命中（924 已證）；testkit_root=/Users/kevinlinz/.workbuddy/skills/ux-testkit-projector ✓。922/923 已 deployed 但路徑在 /Users/uxsoft/…（本機無 /Users/uxsoft，讀唔到）。缺口報告 BUILD_861_TESTKIT_SIM_GAP_20261222.md（sha8 21c407a2）。補：planner/MAIN 蓋 922/923 Done、裁 924（採 uxsoft 副本）、把三件副本落本機可讀路徑＋note 記路徑 sha256 → 重開 861。隨即 --return（真缺料，已核實 locator＋sha）。"
+}
