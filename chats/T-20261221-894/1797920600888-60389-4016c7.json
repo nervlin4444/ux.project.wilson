@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T142320888-60389-4016c7",
+ "chat_id": "T-20261221-894",
+ "ts": "2026-12-22T14:23:20.888+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] AAP-TRF-04 出口判定 FAIL — 檔 Claw/docs/AAP-TRF-04_EXIT_VERDICT_20261222.md（3462 B，sha8 dc2824c3）。acceptance 逐條：① 一行判定 FAIL＋依據：3 件交付 0/3（891 Return rc4 無 REQUEST_SAMPLES、892 無樣本/契約可核、893 Todo）＋TRF-02 無從達 0 差異（依 acceptance 唔放寬）；② PASS 條件核：3 件交付齊✗、TRF-02 0 差異✗；③ FAIL 指名 Extract：T-20261221-904→AB-20261212-001.json、905→005、906→009、907→013、908→017、909→021、910→025、911→029、912→033、913→037、914→041、915→045、916→049、917→053、918→057 全 Doing／P-TCSIM-2 未落盤，缺欄 method／path／必填參數／枚舉值域／headers（全檔缺）；契約目錄 0 檔。依據 snapshot 26e679e4／updated 14:07:39／929 行。"
+}
