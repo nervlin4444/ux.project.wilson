@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T235127666-60389-8445d1",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-22T23:51:27.666+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：前置未齊（2026-12-22 23:56 重核，snapshot c10ee71c/944 行）——子工序 T-20261222-922（映射定版 v4，E-TCRPT-1）Todo、T-20261222-923（素材 v1，E-TCRPT-1）Doing 未 Done、T-20261222-924（工單 5886 原文，E-TCRPT-1）Return rc=1、T-20261222-925（testkit_root）Done ✓；本機實查：ux-testkit-simulator/references 6 檔無 IFACE_MSSQL_MAP_v4、ux-testcase-simulator/assets 46 檔無 S2S_S2W_DB_TABLE_MAP_v1、wilson.db 12 表 5886/S2S-S2W 0 命中；依 acceptance『子工序 922–925 全部 Done；缺一項即 Return』唔自造映射。缺：①映射 v4 落盤（922）②素材 v1 落盤（923）③工單 5886 原文落盤（924）。補：E-TCRPT-1 完成 922／923／924 後重開 861。"
+}
