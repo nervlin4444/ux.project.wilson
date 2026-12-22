@@ -1,0 +1,146 @@
+{
+  "schema": "doc-pipeline-doc/2",
+  "updated_at": "2026-12-22T23:20:00+08:00",
+  "pipelines": [
+    {
+      "code": "STOCKTAKE_API",
+      "team": "P",
+      "name": "Wilson POS Stocktake API 四素材生產線",
+      "owner": "planner（P 隊；P-HEAD-1 統籌）",
+      "version": "v1.0",
+      "status": "active",
+      "description": "Planner 處理 Wilson POS Stocktake API 需求（A1–A6，v2.2）的整條生產線：由需求真源同裁定出發，逐段整理成 REC 需求工單、TC 測試用例、trueplay report、testkit simulator 四件素材，交 checker 以同一 code 上傳自己嘅 pipeline；任何素材缺或 trueplay 未全 PASS，由 loop 返回重做，直至四素材齊備並完成成品。",
+      "input": [
+        {
+          "name": "需求真源：docs/STOCKTAKE_API_v2.2_REQUIREMENTS_20261222.docx（v2.2，A1–A6，R-15..R-24）",
+          "path": "docs/STOCKTAKE_API_v2.2_REQUIREMENTS_20261222.docx",
+          "sha256": "45d0ab2deacd57e15a985859fd09179da669f47bbc6740d945c20a58b8c1056a"
+        },
+        {
+          "name": "Checker 10 問裁定（R-15..R-24 口徑）",
+          "path": "docs/STOCKTAKE_CHECKER_10Q_RULING_20261222.md",
+          "sha256": "9b92d1ad90a2ab1d3072aa0a063b9c4e8fdae268b03e3a6b750020e9a8820367"
+        },
+        {
+          "name": "Stocktake checklist（P 隊工序、v2.2：T-20261222-926..929）",
+          "path": "~/.workbuddy/skills/ux-testkit-governor/state/api_admission_checklist.json"
+        },
+        {
+          "name": "工單 manifest（REC＋TC、2 tickets、cases=25）",
+          "path": "output/stocktake/workorder_manifest.json",
+          "sha256": "54455fcca6c80dfae24a088020cf4ff43b45133532e2d5d0987b4ccb98f20f71"
+        }
+      ],
+      "process": [
+        {
+          "step": 1,
+          "name": "需求整理與口徑凍結",
+          "description": "把需求真源 v2.2 同 Checker 10 問裁定整理成單一口徑：A1–A6 請求／回應、MIXED 批次 410060、A6 上傳當下 acclot 分類、多架差異 rule、count_seq_no 鍵（closing_id＋device_id）、成本門檻 vs 零售金額。",
+          "done_when": "需求條文同裁定落 checklist，0 矛盾；後續交付一律以此為唯一真源。",
+          "outputs": [
+            "需求裁定 R-15..R-24"
+          ]
+        },
+        {
+          "step": 2,
+          "name": "產出 REC 需求工單",
+          "description": "用 transform_projector_workorder.py 產生 REC 需求工單（R-01..R-24）同 manifest：單一 MIXED 批次 410060、A1 一次盤點、A6 上傳當下 acclot 拆盤點單（後綴 DOA／TI）、多架差異 rule（DOA 優先、其餘入 SOH）。",
+          "done_when": "self-test rc0、cases=25、tickets=2、0 殘留佔位符；REC 同 manifest 記 path＋sha256。",
+          "outputs": [
+            "REC",
+            "workorder_manifest.json"
+          ]
+        },
+        {
+          "step": 3,
+          "name": "產出 TC 測試用例",
+          "description": "用同一真源產生 TC 測試用例（TC-01..TC-25）：覆蓋 REC R-01..R-24 同 Checker 10 問（TC-19..TC-25 覆蓋 R-15..R-24），逐條寫期望、前置、輸入。",
+          "done_when": "TC-01..TC-25 齊、覆蓋矩陣 0 漏；TC 記 path＋sha256。",
+          "outputs": [
+            "TC"
+          ]
+        },
+        {
+          "step": 4,
+          "name": "對齊 testkit simulator 並產出 trueplay report",
+          "description": "更新 ux-testkit-simulator 至 v2.2（單一 MIXED 批次 410060、A2 一次一個 closing_id、A6 上傳當下 acclot 拆單、line_result 8 欄、零售價計 var_amt、count_seq_no 唯一鍵）；以自給自足真打（自起 HTTP server＋SQLite／fixture，唔依賴 UAT／VPN）逐 TC 落 expected／actual／verdict，寫固定模板 trueplay report。",
+          "done_when": "testkit 可重跑；trueplay report 25 TC 全部 PASS（0 FAIL、0 NOT_PROBED）；否則 loop 返本步重做。",
+          "outputs": [
+            "TESTKIT_SIMULATOR",
+            "TRUEPLAY_REPORT"
+          ]
+        },
+        {
+          "step": 5,
+          "name": "四素材核對與交接",
+          "description": "核對 REC／TC／trueplay report／testkit simulator 四件素材 path＋sha256，整理 checker 接手所需輸入同缺口；四件齊備即以同一 code STOCKTAKE_API 交 checker。",
+          "done_when": "四素材 path＋sha256 齊；checker 可單憑四素材以同一 code 上傳自己 pipeline；0 缺件。",
+          "outputs": [
+            "四素材交接包（REC／TC／TRUEPLAY_REPORT／TESTKIT_SIMULATOR）"
+          ]
+        }
+      ],
+      "output": [
+        {
+          "artifact_id": "REC",
+          "kind": "rec",
+          "name": "REC_STOCKTAKE_20261222.md — 需求工單（R-01..R-24）",
+          "path": "output/stocktake/REC_STOCKTAKE_20261222.md",
+          "sha256": "023cb4a0fc8c7eded0081572cb043142c42ecf6734708023b33cf14e9ae12680",
+          "required": true,
+          "status": "ready",
+          "notes": "generator self-test rc0、cases=25、2 tickets、0 佔位符；含 v2.2 MIXED 批次 410060、A6 上傳當下 acclot 拆單、多架差異 rule"
+        },
+        {
+          "artifact_id": "TC",
+          "kind": "tc",
+          "name": "TC_STOCKTAKE_20261222.md — 測試用例（TC-01..TC-25）",
+          "path": "output/stocktake/TC_STOCKTAKE_20261222.md",
+          "sha256": "f7f2b25ca1a0d6ef12d0cb3315acd34c593532f55255bd68c222d3531c57daf4",
+          "required": true,
+          "status": "ready",
+          "notes": "25 cases；TC-19..TC-25 覆蓋 Checker 10 問裁定"
+        },
+        {
+          "artifact_id": "TRUEPLAY_REPORT",
+          "kind": "trueplay_report",
+          "name": "trueplay 覆核 v2.2 report（固定模板）",
+          "path": "../automation-2026-12-13-02-07-17/P-TCSIM-2/out/T-20261222-929_AUDIT15_TRUEPLAY_V22_20261222.md",
+          "sha256": "94a5a9d8ff8f9253e11610f155d13a4fde848e199fcd395e89203b03b0a68e94",
+          "required": true,
+          "status": "ready",
+          "verdict": "FAIL — 25 TC：PASS 5／FAIL 14／NOT_PROBED 6；需 loop 返 step 4 修 testkit 重跑",
+          "notes": "T-20261222-929；自給自足 testkit（無 UAT／VPN）；loop 條件未滿足（路徑相對 Claw 根）"
+        },
+        {
+          "artifact_id": "TESTKIT_SIMULATOR",
+          "kind": "testkit_simulator",
+          "name": "testkit simulator（ux-testkit-simulator v0.3.12221400；st_server＋SQLite＋DDL v22）",
+          "path": "~/.workbuddy/skills/ux-testkit-simulator/",
+          "sha256": "fa32fc0ad50627c8600a4d99f45dbf5bdde48d19e6367ae456060e0918a89941",
+          "sha256_of": "assets/ddl/stocktake_v22_20261222.sql",
+          "required": true,
+          "status": "ready",
+          "notes": "scripts/_bin/st_server.py、st_chain.py、st_layer_test.py、st_selftest.py；assets/ddl/stocktake_v22_20261222.sql"
+        }
+      ],
+      "loop": {
+        "enabled": true,
+        "max_iterations": 3,
+        "on_fail_step": 4,
+        "exit_when": "四素材齊（path＋sha256）；trueplay report 全部 25 TC PASS（0 FAIL、0 NOT_PROBED）；checker 可單憑四素材以同一 code STOCKTAKE_API 上傳自己 pipeline 並完成成品。"
+      },
+      "handoff": {
+        "to_team": "C",
+        "instruction": "checker 用同一 code STOCKTAKE_API 上傳自己嘅 C 隊 pipeline：以 REC 做需求基準、TC 做測試用例、trueplay report 做現況差距證據、testkit simulator（自給自足 server＋SQLite＋DDL v22）做可重跑 fixture；建立自己 pipeline（input／process／output）；缺料或 FAIL 以 Return 回 P 並指名缺哪件／哪條 R／TC。",
+        "provides": [
+          "REC",
+          "TC",
+          "TRUEPLAY_REPORT",
+          "TESTKIT_SIMULATOR"
+        ]
+      },
+      "updated_at": "2026-12-22T23:20:00+08:00"
+    }
+  ]
+}
