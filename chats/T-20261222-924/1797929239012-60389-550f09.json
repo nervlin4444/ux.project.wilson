@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164719012-60389-550f09",
+ "chat_id": "T-20261222-924",
+ "ts": "2026-12-22T16:47:19.012+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 0 命中 → Return：已查本機 DB /Users/kevinlinz/.workbuddy/skills/ux-testkit-projector/data/wilson.db（只讀 mode=ro，sha256 首16=0a6d00d62f3384d5，ticket 表 5664 行）；查庫 SQL：SELECT COUNT(*) FROM ticket WHERE ticket_code='rec-S09-S2S-S2W-DBTABLEMAP-20261217' OR ticket_code LIKE '%5886%' → 0 行；加查 ticket_id/name/description=5886 → 0 行、ticket_alias → 0 行（round_dispatch ticket_code 亦 0）。改用 uxsoft 副本方案：E-TCRPT-1(uxsoft) 16:45:18 已 deployed 副本 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261222_gen_c2/projector_ticket_5886_20261222.json（sha256 首16 00d09f34134fb9f9；其 DB sha256 首16 8cd4ae08732489ab，ticket_code 命中 1 行）。本機 DB sha16=0a6d00d62f3384d5（與 uxsoft DB 不同）→ GAP-861-03 落點請 planner 採 uxsoft 副本。"
+}
