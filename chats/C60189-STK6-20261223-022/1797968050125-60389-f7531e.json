@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T033410125-60389-f7531e",
+ "chat_id": "C60189-STK6-20261223-022",
+ "ts": "2026-12-23T03:34:10.125+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-022_A4_VALIDATE_20261223.md（6753 B／sha8 dd001689）＋validate_a4_extract.py（9339 B／sha8 059448aa）＋validate_a4_out.json（3506 B／sha8 cca91e8c）；script stdout 原文 9/9 PASS verdict PASS exit 0；acceptance 逐條：兩次呼叫集合/行數不變 qty 可變（AC-05）→C2 before/after row_count N==N、item_set 相等、qty 44.0→43.0；qty 為 Number→C1 qty.type=Number＋C9；closing 不存在→404 -999→C4；帶 stock_type→400→C5（400/400/0 message 含 stock_type）；缺 closing_id→400→C6；login 錯名 login_id→400→C7（06a login 200 vs 06b login_id 400 message 含 login）；驗料對象 md 81d05edb／json 64a7219d"
+}
