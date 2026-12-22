@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015936951-44489-a3a702",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-23T01:59:36.951+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[更正] 上條 [batch-done] 計數修正：T-20261222-923 首deployed被閘要求補 note(檔名+sha8)→已補後 deployed；T-20261216-001 撞 409 版本競態→chat-download 對齊後重deployed。本輪終態：deployed 3（001/002/923）＋return 1（848 [Return#3] v4 缺料）＋chat-ask 1。"
+}
