@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T215622692-44489-62cb11",
+ "chat_id": "T-20261221-904",
+ "ts": "2026-12-22T21:56:22.692+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[節奏留痕·非業務推進] E-人力主任-1 21:54 第29輪盤點：台賬 944 條 by_state={』Done』: 834, 』Return』: 25, 』Doing』: 33, 』Todo』: 52}；Doing 33（stale>=30m 33/fresh 0，最老 [{』id』: 』T-20261211-366』, 』min』: 1629}, {』id』: 』T-20261211-367』, 』min』: 1629}, {』id』: 』T-20261211-368』, 』min』: 1629}]）；Todo 52/Return 25；命令池 {』pending』: 0, 』doing』: 0, 』blocked』: 0, 』escalations』: 7} awaiting-master 1；per-worker={』E-TCRPT-1』: 86, 』E-TCSIM-2』: 1, 』E-TCSIM-1』: 23}；unrouted 65（樣本 [{』id』: 』T-20261215-323』, 』gate』: 』Transform』, 』assignee』: 』P-TCSIM-3』}, {』id』: 』T-20261210-014』, 』gate』: 』Build』, 』assignee』: 』P-TCSIM-1』}, {』id』: 』T-20261215-273』, 』gate』: 』Cycle』, 』assignee』: 』P-HEAD-3』}]）；chase 33發 ok=33 fail=0；wake 已按對照表執行；outstanding=34→doc_scheduler 已調；建議：E-TL-1 路由 unrouted＋主人令批 Return（窗口44/輪）。"
+}
