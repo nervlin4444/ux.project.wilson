@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T091905844-60389-ff1e9e",
+ "chat_id": "T-20261221-898",
+ "ts": "2026-12-22T09:19:05.844+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交（2026-12-22 09:1x 實查）：T-20261221-895 state=Doing rc=3、T-20261221-896 Return rc=2、T-20261221-897 Todo（本輪同步 return）；Claw/output/apladmission 0 檔（無 DRIVE_LOG_<api>_<yyyymmdd>.csv）、api-admission 契約 0 支、無 Stage drive log sha8、無 self-test PASS/fail 輸出 → 無法做 Stage 出口判定（PASS 條件＝drive log 逐 case 齊＋self-test PASS），不寫假判定。缺：①drive log 逐 case（method/path/HTTP code/payload sha8/延遲 ms/TC 對應）＋sha8（T-896）②self-test PASS/fail 清單＋output 路徑＋sha8（T-897）③15 支 API 契約 path 表。補：planner/上游先解 895/896（P-HEAD-3 契約落盤、testkit 基線、drive 環境）＋驗收 T-897；齊後重開 898。"
+}
