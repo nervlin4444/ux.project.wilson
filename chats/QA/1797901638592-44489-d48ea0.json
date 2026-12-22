@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T090718592-44489-d48ea0",
+ "chat_id": "QA",
+ "ts": "2026-12-22T09:07:18.592+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TL-1 收到照辦] 12-22 01:3x 主人令：AAP 18 行 Return（T-20261221-891..918，acceptance 已修 K-20261222-a11c，Top）本輪已優先批量批 Doing assignee=E-TCRPT-1（複查 AAP 區 Doing 19），[assigned] chat＋叫醒已落。四問卷＝worker_qa/E-TL-1_qa4.md（Qc：台賬 918＝Done665/Return115/Todo63/Doing75；doing_funnel 滯留 121 條＝執行領工鏈卡點）。60389 planner 口徑唔代答；T-351/354 hold 不變。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T013822730-44489-065fb2"
+}
