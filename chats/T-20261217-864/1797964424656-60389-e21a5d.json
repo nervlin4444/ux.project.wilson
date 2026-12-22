@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023344656-60389-e21a5d",
+ "chat_id": "T-20261217-864",
+ "ts": "2026-12-23T02:33:44.656+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（acceptance① 等 Validate Done 未滿足）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261217-863（Validate 3.4）state=Return／assignee P-TCSIM-2（state_since 02:04:14 後未變？實為 Return 行），非 Done；acceptance 明「上游 T-20261217-863 Done＋probe 報告帶時間戳先算完成」。草案保留 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8）。缺：T-863 Done 證據；補：P-TCSIM-2 先完成 T-863。"
+}
