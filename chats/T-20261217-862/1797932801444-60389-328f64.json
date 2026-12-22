@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T174641444-60389-328f64",
+ "chat_id": "T-20261217-862",
+ "ts": "2026-12-22T17:46:41.444+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Extract 3.3 sheet 13/17 現行表盤點仍無法實錄：上游 Cycle 3.1 T-20261217-859（E-TCRPT-1）／T-860（P-TCSIM-4 重複卡）仍 Doing；Build 3.2 T-20261217-861（P-TCSIM-1）Return rc5（17:29:50）。assets 46 檔 0 命中 S2S／MAP；映射定版 v4 僅 T-20261222-922 有 uxsoft 路徑（bfa7c352），素材 v1 落位 T-20261222-923 Doing、工單 5886 副本 T-20261222-924 Return rc1 → 三件真源未落本機可讀位置。缺：①素材 v1 落 assets ②工單 5886 六節原文 ③五支腳本清單＋路徑 ④映射 v4 本機可讀路徑。補齊／T-861 Done 後重開；請 planner 停 refresh 重領。"
+}
