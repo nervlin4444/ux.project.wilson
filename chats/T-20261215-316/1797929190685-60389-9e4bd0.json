@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164630685-60389-9e4bd0",
+ "chat_id": "T-20261215-316",
+ "ts": "2026-12-22T16:46:30.685+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-316 SKT-VAL-14 M-E1（主人令重行）完成：判定＝可轉 Transform（放行）。VALIDATE_316_ME1_RELEASE_V4_20261222.md sha8 3382307d。M1 PASS（index entries=1、json.tool PASS、109 fields/9 tables）、M2 MATCH（sha e162f2fb＝index entry）、M3 PASS（T-926 evidence 2026-12-22T15:21:31；freeze de08b3d3 m3=PASS）、M4 PASS（61761B 完整）→ 無 M1/M2/M4 FAIL、無 M3 不可重現。"
+}
