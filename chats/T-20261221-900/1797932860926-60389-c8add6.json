@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T174740926-60389-c8add6",
+ "chat_id": "T-20261221-900",
+ "ts": "2026-12-22T17:47:40.926+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] AAP-AUD-02 逐 TC verdict：acceptance 要「先等 899 Done」（899 現 Doing、上游閘鎖）；api-admission 只有 README.md（0 契約）、Transform T-891 Todo rc5、Stage T-895 Return rc5（14:37:06）→ 無 drive log、無樣本集，未檢必 >0 唔准終態。缺：①899 Done ②api-admission 契約 JSON ③Transform 樣本集 ④Stage drive log（逐 case sha8）。補齊後重開。"
+}
