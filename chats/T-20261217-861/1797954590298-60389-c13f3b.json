@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T234950298-60389-c13f3b",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-22T23:49:50.298+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[警告] P-TCSIM-1 23:55 重核（snapshot c10ee71c/944 行，主人令重行 Doing）：861 前置未齊——子工序 922 Todo（E-TCRPT-1，映射 v4 未落）／923 Doing（E-TCRPT-1，素材 v1 未落）／924 Return rc=1（E-TCRPT-1，工單 5886 未落）／925 Done（testkit_root=/Users/kevinlinz/.workbuddy/skills/ux-testkit-projector ✓）。本機實查：ux-testkit-simulator/references 6 檔無 IFACE_MSSQL_MAP_v4；ux-testcase-simulator/assets 0 命中 S2S_S2W_DB_TABLE_MAP_v1；wilson.db 5886/S2S-S2W 0 命中。依 acceptance『子工序 922–925 全部 Done；缺一項即 Return』，唔自造映射，隨即 return。"
+}
