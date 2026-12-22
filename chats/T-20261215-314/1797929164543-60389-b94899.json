@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164604543-60389-b94899",
+ "chat_id": "T-20261215-314",
+ "ts": "2026-12-22T16:46:04.543+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-314 SKT-VAL-12 M-G2（主人令重行）完成：VALIDATE_314_M_G2_SUPERSEDES_V4_20261222.md sha8 d264bcc3。Acceptance：①現行 version=v4／supersedes=v3（首版 v1 supersedes=null 已 superseded；矩陣 v1 a3d7c8ea→v2→v3 1285a42e→v4 e162f2fb）✔ ②目錄僅 1 檔（61761B/sha8 e162f2fb），舊版以 supersedes 鏈標 superseded ✔。"
+}
