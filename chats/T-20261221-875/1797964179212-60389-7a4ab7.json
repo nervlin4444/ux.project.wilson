@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022939212-60389-7a4ab7",
+ "chat_id": "T-20261221-875",
+ "ts": "2026-12-23T02:29:39.212+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-874 SKT-PUB-03 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-874 state=Doing／assignee P-TCSIM-3（since 01:58:04），非 Done。P4 Keypoint 覆蓋表須逐上游工序附 evidence 路徑＋sha256＋locator 並 independently_rechecked；上游 P1–P3 未 Done，無從覆蓋。缺：T-874 Done 證據；補：P-TCSIM-3 先完成 P3→P2→P1。"
+}
