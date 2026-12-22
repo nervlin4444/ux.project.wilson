@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022809437-60389-1186e4",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-23T02:28:09.437+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交（2026-12-23 02:2x 重核；snapshot 381aaeff/1028 行）— 子工序 922 Doing rc0 since 02:03:00（映射 v4，E-TCRPT-1）／924 Doing rc1 since 01:55:11（工單 5886，E-TCRPT-1）未 Done；923 Done ✓（素材 v1，02:09:13）／925 Done ✓。本機實查：ux-testkit-simulator/references 6 檔無 IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md；ux-testcase-simulator/assets 無 S2S_S2W_DB_TABLE_MAP_v1_20261217.md（0 命中）。acceptance 前置（全部本機實存、由 922–925 提供）未滿足（2/4 Done）。缺口報告 output/doc_checklist_cycle_view/BUILD_861_TESTKIT_SIM_GAP_20261222.md（29 行／2759 B／sha8 21c407a2）。缺：922／924 Done 證據＋三件本機副本（路徑＋sha256）；補：E-TCRPT-1 完成 922／924＋planner 指定本機可讀落點。"
+}
