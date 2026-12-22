@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T123007347-44489-af99c6",
+ "chat_id": "T-20261211-032",
+ "ts": "2026-12-22T12:30:07.347+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=data/phase_testcase/_rounds/round_20261221_gen_b37/baseline_PS-05_20261221.json 快照 sha256 前12碼=bc85126db513 三項齊（存在+sha256+行數）"
+}
