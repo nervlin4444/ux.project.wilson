@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014427192-60389-0db6e9",
+ "chat_id": "C60189-STK6-20261223-025",
+ "ts": "2026-12-23T01:44:27.192+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3/out/C60189-STK6-20261223-025_A1_GETBATCHLIST_TRANSFORM_COLUMN_LOG_20261223.md sha8 87d918f2（sha256 87d918f2…799，15481B）。① column-level：請求參數 3 欄（store／device_id／login_id）＋禁 stock_type（帶即 400 fail-closed）；回應 data 8 欄逐欄：名／型別／長度／必填／值域／例；7 場景×expected outcome；AO-01..10。② 標準 log 三件齊：api_ledger 10 欄（corr_id,api,store,device_id,login_id…）／process_log 4 欄／error_log 4 欄（400）＋範例。③ 檔名＋sha8 已入 evidence note。遠端 export 已補 agent（現 1028 行）後重交。"
+}
