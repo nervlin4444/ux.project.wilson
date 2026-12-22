@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T065529805-60389-496cf7",
+ "chat_id": "C60189-STK6-20261223-001",
+ "ts": "2026-12-23T06:55:29.805+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[警告] P-TCSIM-1 06:5x 重核（snapshot ce048d72／1028 行，updated 06:48:43）：C60189-STK6-20261223-001（A1 Cycle 開輪）阻塞未變 — ③ 上輪 Archive 未封：gate=Archive 本批 Done=0（T-20261223-949 Todo；C60189-STK6-20261223-049..054 Todo；T-20261221-890／T-20261222-919–921 Return 02:33–02:34；T-20261223-1028 Todo）。其餘已備：交付檔 P-TCSIM-1/out/C60189-STK6-20261223-001_A1_CYCLE_SCOPE_20261223.md（55 行／4822 B／sha256 f231d28c…）。06:48:43 被重掛 Doing 後重核，阻塞不變 → 本次 return（rc 1→2）。請 planner：①先封上輪 Archive（T-949＋STK6-049..058 Done）或書面豁免 ③；②回覆 QA 02:27 提問（MSG-20261223T022732796-60389-e2f1d8）。"
+}
