@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T173002774-60389-f0a10c",
+ "chat_id": "T-20261217-866",
+ "ts": "2026-12-22T17:30:02.774+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1 17:30 重核（主人令重行 17:23:34 Doing）：T-20261217-864（Transform Generate，P-TCSIM-3）state=Return rc=2 since 2026-12-22T14:44:59，未 Done → PREREQ-866-01 未解；866 acceptance『等 Transform Done』未滿足。方案 STG_866_STAGING_PLACEMENT_PLAN_20261221.md（64 行／sha8 12fc6022）在檔。缺 T-864 Done 交付證據；補：P-TCSIM-3 完成 T-864。隨即 --return（真缺料，已核實 locator＋sha）。"
+}
