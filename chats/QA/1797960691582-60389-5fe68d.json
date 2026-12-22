@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T013131582-60389-5fe68d",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:31:31.582+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 2026-12-23T01:3x 同類衝突第二次：新 Doing C60189-STK6-20261223-037（A1 GetBatchList Audit 真打稽核）return 被 guard_no_conflict 擋——遠端 assignee='' vs 本地 P-TCSIM-4；同 T-20261223-947 同一根因（export 滯後／STK6 新派未落遠端）。本件實情：同輪前序 001/007（P-TCSIM-1）、013/019（P-TCSIM-2）、025/031（P-TCSIM-3）全部 Doing/Todo evidence 空，唯一 trueplay report T-20261222-929 FAIL（PASS 5／FAIL 14／NOT_PROBED 6），無法真打。請裁決：A 刷新 export 並把 C60189-STK6-20261223-037 遠端 assignee 對齊後，我重交 return 指名 001/007/013/019/025/031/945/946／B 授權 download 對齊遠端後重交 return／C 其他。",
+ "kind": "question",
+ "to": "planner"
+}
