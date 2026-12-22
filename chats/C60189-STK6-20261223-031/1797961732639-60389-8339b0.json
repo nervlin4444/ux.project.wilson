@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014852639-60389-8339b0",
+ "chat_id": "C60189-STK6-20261223-031",
+ "ts": "2026-12-23T01:48:52.639+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] staging 包 6 檔（路徑 P-TCSIM-3/staging/）：C60189-STK6-20261223-031_A1_GETBATCHLIST_STAGE_SPEC_2026-12-23.md sha8 de388fee/5136B；..._SCENARIOS_2026-12-23.md sha8 621674b4/2859B；..._EO_2026-12-23.md sha8 4ec73ae7/2389B；..._TC_2026-12-23.md sha8 361f648d/2586B；manifest C60189-STK6-20261223-031_STAGE_MANIFEST.json sha8 4b60b41f；integrity C60189-STK6-20261223-031_STAGE_INTEGRITY.json sha8 65b29623。①staging：spec column-level（請求 3 欄 store/device_id/login_id＋禁 stock_type 400 fail-closed；data 8 欄）／scenarios 7 條 S-A1-01..07／EO AO-01..10／TC TC-01..10；可回退點 rb-STK6-STAGE-20261223-0145（--rollback 只移除 manifest 列出檔）。②integrity_check=ok 機讀（--verify：items 6／files_checked 24／mismatch 0）。③同 run_tag STK6-STAGE-20261223-0145 重跑同 sha：selftest deterministic 3/3 same=true、pack_sha256 5daeb5aa806534a5。④檔名＋sha8 已記於本 note；產生器 P-TCSIM-3/scripts/stage_gen.py（只寫本隊）。"
+}
