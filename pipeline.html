@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wilson Pipeline/Checklist 2026-12-07</title>
+<title>Wilson POS Stocktake API 四素材生產線</title>
 <style>
 :root{--fg:#1f2328;--muted:#656d76;--line:#d0d7de;--bg:#fff;--accent:#0969da}
 *{box-sizing:border-box}
@@ -29,41 +29,72 @@ color:var(--muted);font-size:12px}
 </head>
 <body>
 <header>
-  <h1>Wilson Pipeline/Checklist 2026-12-07</h1>
-  <p class="meta">Generated 2026-12-07 13:05 HKT</p>
+  <h1>Wilson POS Stocktake API 四素材生產線</h1>
+  <p class="meta">Generated 2026-12-23 00:00 HKT</p>
 </header>
 <main>
-<h2>Pipeline ＋ Checklist（2026-12-07 13:05 實時版）</h2>
-<h3>一、Pipeline（五段制）</h3>
-<p>1 真打 → 2 審核 → 3 驗收 → 4 公測 → **5 跟進（A 腿＝Jira）**</p>
-<h3>二、Outstanding（audit 側）</h3>
-<table><thead><tr><th>類</th><th>數</th><th>狀態</th></tr></thead><tbody>
-<tr><td>v2 批次（24 張）</td><td>4 張 v3 已上載（1336／1337／1339／1340；12:30；append-only；Return；未當完成）——待業務方逐件批；20 張＝WIL-1335 v3 已停手，等業務方回 13:01 三問（a/b/c）</td><td>A 出稿→業務方逐件批（13:01 起自動化只讀＋報告，Jira 零寫入）</td></tr>
-<tr><td>5 張「可判完成」轉狀態</td><td>5</td><td>待業務方定（無 Return→Done 直達）</td></tr>
-<tr><td>escalate</td><td>4</td><td>待裁決（XN01WP／B01_SS20／003／004）</td></tr>
-<tr><td>WIL-1275 draft</td><td>1</td><td>待批</td></tr>
-<tr><td>D-144 planner</td><td>1</td><td>等 planner 回覆</td></tr>
+<h2>Wilson POS Stocktake API 四素材生產線</h2>
+<ul>
+<li>schema：`doc-pipeline-doc/2`｜registry updated_at：2026-12-22T23:20:00+08:00｜產生時間：2026-12-23T00:00:27+08:00</li>
+<li>收錄 pipeline 數：**1**（code=STOCKTAKE_API）（team=P）</li>
+<li>每隊只上傳自己嘅 pipeline；同一條生產線用**同一個永久 `code`** 綁在一起；`name` 永久、唔帶日期／參數。</li>
+<li>內容一律用 **Input → Process → Output** 描述整條生產線。</li>
+</ul>
+<h3>一、Pipeline 索引</h3>
+<table><thead><tr><th>code</th><th>team</th><th>name</th><th>status</th><th>owner</th><th>process</th><th>output</th></tr></thead><tbody>
+<tr><td>`STOCKTAKE_API`</td><td>P</td><td>Wilson POS Stocktake API 四素材生產線</td><td>active</td><td>planner（P 隊；P-HEAD-1 統籌）</td><td>5</td><td>4</td></tr>
 </tbody></table>
-<h3>三、群組團隊狀態（是否在工作中）</h3>
-<table><thead><tr><th>團隊</th><th>現況</th><th>證據</th></tr></thead><tbody>
-<tr><td>G-團隊主管＋Generator</td><td>支援 4/4 全收＋匯總（G_SUPPORT_AGG_20261207.md 6,851B）；交料 DDL v2＋testkit v2 已交</td><td>Generator 群組 seq 36／46／50</td></tr>
-<tr><td>E-團隊主管＋Evaluator</td><td>文件級 PASS（12:18）；執行級 BLOCKED＝等真 ES# 或 mock（ARB-014）</td><td>主管群組 seq 136</td></tr>
-<tr><td>A-團隊主管</td><td>13:01 起只讀＋報告；4 張 v3 已上載（12:30），Jira 零改動</td><td>主管群組 seq 140；Jira 六單回讀 12:30 後零變</td></tr>
-<tr><td>UX Jira</td><td>7/7 現況＋追加兩項完成；候命</td><td>Generator 群組 seq 33</td></tr>
-<tr><td>UX Source</td><td>11 接口 source＋L3 規則 13 檔交付</td><td>Generator 群組 seq 42／46</td></tr>
-<tr><td>UX Backend</td><td>11 接口 Swagger／認證 2 檔交付</td><td>Generator 群組 seq 45</td></tr>
-<tr><td>UX Database</td><td>L2 staging／L5 uxdoc 11 檔交付</td><td>Generator 群組 seq 38</td></tr>
-<tr><td>SVU</td><td>候命（兩頁可隨時代跑；A 已按 LIVE 真寫）</td><td>Auditor seq 152</td></tr>
-<tr><td>TKPROJ</td><td>33 欄契約對照表已交；待命</td><td>D26</td></tr>
+<h3>Code `STOCKTAKE_API`</h3>
+<ul>
+<li>已上傳隊伍：P｜未上傳（由該隊自行用同一 code `STOCKTAKE_API` 上傳綁定）：C, G, E, A</li>
+</ul>
+<h4>Wilson POS Stocktake API 四素材生產線（code `STOCKTAKE_API`｜team P）</h4>
+<ul>
+<li>code：`STOCKTAKE_API`（永久唯一識別；同 code 各隊自行上傳綁定）</li>
+<li>team：**P**（planner（統籌／pipeline owner））｜status：**active**｜version：v1.0</li>
+<li>owner：planner（P 隊；P-HEAD-1 統籌）</li>
+<li>描述：Planner 處理 Wilson POS Stocktake API 需求（A1–A6，v2.2）的整條生產線：由需求真源同裁定出發，逐段整理成 REC 需求工單、TC 測試用例、trueplay report、testkit simulator 四件素材，交 checker 以同一 code 上傳自己嘅 pipeline；任何素材缺或 trueplay 未全 PASS，由 loop 返回重做，直至四素材齊備並完成成品。</li>
+</ul>
+<h4>Input</h4>
+<ul>
+<li>需求真源：docs/STOCKTAKE_API_v2.2_REQUIREMENTS_20261222.docx（v2.2，A1–A6，R-15..R-24）（`docs/STOCKTAKE_API_v2.2_REQUIREMENTS_20261222.docx`；sha256 `45d0ab2deacd57e1…`）</li>
+<li>Checker 10 問裁定（R-15..R-24 口徑）（`docs/STOCKTAKE_CHECKER_10Q_RULING_20261222.md`；sha256 `9b92d1ad90a2ab1d…`）</li>
+<li>Stocktake checklist（P 隊工序、v2.2：T-20261222-926..929）（`~/.workbuddy/skills/ux-testkit-governor/state/api_admission_checklist.json`）</li>
+<li>工單 manifest（REC＋TC、2 tickets、cases=25）（`output/stocktake/workorder_manifest.json`；sha256 `54455fcca6c80dfa…`）</li>
+</ul>
+<h4>Process</h4>
+<ol>
+<li>**需求整理與口徑凍結** — 把需求真源 v2.2 同 Checker 10 問裁定整理成單一口徑：A1–A6 請求／回應、MIXED 批次 410060、A6 上傳當下 acclot 分類、多架差異 rule、count_seq_no 鍵（closing_id＋device_id）、成本門檻 vs 零售金額。｜完成條件：需求條文同裁定落 checklist，0 矛盾；後續交付一律以此為唯一真源。｜產出：需求裁定 R-15..R-24</li>
+<li>**產出 REC 需求工單** — 用 transform_projector_workorder.py 產生 REC 需求工單（R-01..R-24）同 manifest：單一 MIXED 批次 410060、A1 一次盤點、A6 上傳當下 acclot 拆盤點單（後綴 DOA／TI）、多架差異 rule（DOA 優先、其餘入 SOH）。｜完成條件：self-test rc0、cases=25、tickets=2、0 殘留佔位符；REC 同 manifest 記 path＋sha256。｜產出：REC, workorder_manifest.json</li>
+<li>**產出 TC 測試用例** — 用同一真源產生 TC 測試用例（TC-01..TC-25）：覆蓋 REC R-01..R-24 同 Checker 10 問（TC-19..TC-25 覆蓋 R-15..R-24），逐條寫期望、前置、輸入。｜完成條件：TC-01..TC-25 齊、覆蓋矩陣 0 漏；TC 記 path＋sha256。｜產出：TC</li>
+<li>**對齊 testkit simulator 並產出 trueplay report** — 更新 ux-testkit-simulator 至 v2.2（單一 MIXED 批次 410060、A2 一次一個 closing_id、A6 上傳當下 acclot 拆單、line_result 8 欄、零售價計 var_amt、count_seq_no 唯一鍵）；以自給自足真打（自起 HTTP server＋SQLite／fixture，唔依賴 UAT／VPN）逐 TC 落 expected／actual／verdict，寫固定模板 trueplay report。｜完成條件：testkit 可重跑；trueplay report 25 TC 全部 PASS（0 FAIL、0 NOT_PROBED）；否則 loop 返本步重做。｜產出：TESTKIT_SIMULATOR, TRUEPLAY_REPORT</li>
+<li>**四素材核對與交接** — 核對 REC／TC／trueplay report／testkit simulator 四件素材 path＋sha256，整理 checker 接手所需輸入同缺口；四件齊備即以同一 code STOCKTAKE_API 交 checker。｜完成條件：四素材 path＋sha256 齊；checker 可單憑四素材以同一 code 上傳自己 pipeline；0 缺件。｜產出：四素材交接包（REC／TC／TRUEPLAY_REPORT／TESTKIT_SIMULATOR）</li>
+</ol>
+<h4>Output</h4>
+<table><thead><tr><th>artifact_id</th><th>kind</th><th>名稱</th><th>路徑</th><th>sha256（前16）</th><th>required</th><th>status</th></tr></thead><tbody>
+<tr><td>REC</td><td>rec</td><td>REC_STOCKTAKE_20261222.md — 需求工單（R-01..R-24）</td><td>output/stocktake/REC_STOCKTAKE_20261222.md</td><td>023cb4a0fc8c7ede</td><td>yes</td><td>ready</td></tr>
+<tr><td>TC</td><td>tc</td><td>TC_STOCKTAKE_20261222.md — 測試用例（TC-01..TC-25）</td><td>output/stocktake/TC_STOCKTAKE_20261222.md</td><td>f7f2b25ca1a0d6ef</td><td>yes</td><td>ready</td></tr>
+<tr><td>TRUEPLAY_REPORT</td><td>trueplay_report</td><td>trueplay 覆核 v2.2 report（固定模板）</td><td>../automation-2026-12-13-02-07-17/P-TCSIM-2/out/T-20261222-929_AUDIT15_TRUEPLAY_V22_20261222.md</td><td>94a5a9d8ff8f9253</td><td>yes</td><td>ready</td></tr>
+<tr><td>TESTKIT_SIMULATOR</td><td>testkit_simulator</td><td>testkit simulator（ux-testkit-simulator v0.3.12221400；st_server＋SQLite＋DDL v22）</td><td>~/.workbuddy/skills/ux-testkit-simulator/</td><td>fa32fc0ad50627c8</td><td>yes</td><td>ready</td></tr>
 </tbody></table>
-<p>六群組本輪（13:05）after-seq 實查全空。</p>
-<h3>四、一輪一問（本輪 13:05）</h3>
-<p>**問題：E 執行級測試要真 ES# 樣本單**（12:45 已問未答，本輪追問；最阻塞）：</p>
-<p>a) 業務方畀 3 張（未提貨／已提貨／可退款各一）</p>
-<p>b) 准 E 先用 mock 數跑</p>
-<p>答 a 或 b 即可。</p>
-<p>---</p>
-<p>更新：2026-12-07 13:05（A-60589 20min 循環；內容源＝本檔；含 13:01 主會話收緊「只讀＋報告、Jira 零寫入」＋13:05 輪報；Jira 六單 12:30 後零改動）</p>
+<h4>Loop｜max_iterations=3｜失敗返回 step 4｜退出條件：四素材齊（path＋sha256）；trueplay report 全部 25 TC PASS（0 FAIL、0 NOT_PROBED）；checker 可單憑四素材以同一 code STOCKTAKE_API 上傳自己 pipeline 並完成成品。</h4>
+<h4>Handoff｜下一隊：C（同 code `STOCKTAKE_API` 綁定）</h4>
+<ul>
+<li>交接說明：checker 用同一 code STOCKTAKE_API 上傳自己嘅 C 隊 pipeline：以 REC 做需求基準、TC 做測試用例、trueplay report 做現況差距證據、testkit simulator（自給自足 server＋SQLite＋DDL v22）做可重跑 fixture；建立自己 pipeline（input／process／output）；缺料或 FAIL 以 Return 回 P 並指名缺哪件／哪條 R／TC。</li>
+<li>提供素材：REC, TC, TRUEPLAY_REPORT, TESTKIT_SIMULATOR</li>
+</ul>
+<h3>二、操作方式</h3>
+<pre><code>
+python scripts/doc_pipeline_registry.py --registry &lt;registry.json&gt; validate --json
+python scripts/doc_pipeline_registry.py --registry &lt;registry.json&gt; register --file &lt;pipeline.json&gt; [--replace]
+python scripts/doc_pipeline_registry.py --registry &lt;registry.json&gt; render --out &lt;pipeline.md&gt; [--code X] [--team P]
+python scripts/doc_pipeline_registry.py --registry &lt;registry.json&gt; check --owner O --repo R --code X --team P --audience internal
+python scripts/doc_pipeline_registry.py --registry &lt;registry.json&gt; publish --owner O --repo R --code X --team P --audience internal [--pages]
+</code></pre>
+<ul>
+<li>`check` 只跑 doc_pipeline 五項檢查、零寫入；`publish` 才真寫（要主管明確執行）。</li>
+<li>每隊每條 pipeline 用永久 `code`；同 code 多隊 doc 自動綁成 P→C→G→E→A 接力；唔准用日期／參數做識別。</li>
+</ul>
 </main>
 <footer>Automated publication. Content owner is responsible for accuracy.</footer>
 </body>
