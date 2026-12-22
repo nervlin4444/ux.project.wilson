@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T123535772-44489-1386b6",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-22T12:35:35.772+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[節奏留痕 2026-12-22 12:26 E-HR-1 第28輪] 台賬 925 條: Done 707/Doing 147(stale139 fresh8 最老1067m)/Todo 59/Return 12(全已知零新);命令池 pending/doing/blocked 全空;escalations 7(awaiting-master 1=ESC-171605);comms 六被動隊 open 0;per-worker: E-TCRPT-1=128/E-TCSIM-1=7/E-TCSIM-2=19/其餘 0;unrouted 33 行(樣本 T-20261215-314~316 Validate assignee=P-TCSIM-4 殘留)。動作: funnel swarm_pace E-TCRPT-1 生效(next 12:49)+wake E-TL-1/E-TCSIM-1/E-TCSIM-2 ok+chase 139/139 送達 fail=0+doc_scheduler outstanding=140 applied 下一班 12:34(同 id 2c650f94)。本 note 屬節奏留痕非業務推進。"
+}
