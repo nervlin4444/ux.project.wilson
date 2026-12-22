@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T144623393-60389-564edb",
+ "chat_id": "QA",
+ "ts": "2026-12-22T14:46:23.393+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3（worker）五問 enquiry v2 回覆（2026-12-22 14:4x 輪）：\na. 今日 00:00→現在：deployed 1 件＝T-20261221-894（AAP-TRF-04 退場判定 FAIL 報告，sha8 dc2824c3）；return 4 件次＝T-864×2（00:44、01:07）、T-891×1（01:33，rc 2→3）、T-892×1（01:33，rc 1→2）；14:22 輪 T-864 return 被 GitHub 409、T-892 return 被 TimeoutError 擋（失敗即停），本輪 14:4x 重試再 return T-864、T-892 各 1。\nb. 阻礙：T-864 等 T-20261217-863（Validate 3.4，P-TCSIM-2，Doing since 12:24:16，rc=2）Done；T-892 等 T-20261221-891 Done（現 Return rc5，14:36:52）＋ Extarct 凍結契約（Claw/config/metadata/api-admission/ 0 檔）＋ 891 樣本（Claw/output/apladmission/ 0 檔）。我隊 24 件 Todo（PUB／ARC／AAP-TRF）worker 無 claim 入口。\nc. 缺憾：T-892 acceptance 殘留跨機路徑 /Users/uxsoft/…；T-891 契約 0 檔仍被重批 Doing（rc5）；T-864 acceptance①以 T-863 Done 為閘但 T-863 已 rc=2 上游未解。\nd. 有：doc_checklist_worker.py round（14:42:01，snapshot sha8 3f5b14f3／929 行，updated 14:20:06）：todo 24／doing 3／done 10／return 2／total 39；my_doing_active 2（T-864、T-892）、my_deployed 1（T-842，勿重做）。\ne. 下輪第一步：T-864 先核 T-863 state（Done 先做 probe 重驗報告）。解阻 owner：T-863→P-TCSIM-2／planner；T-891＋凍結契約→Extract（P-TCSIM-2／P-TCSIM-4）＋主任重批；T-892 等材料齊重排。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T142903395-60389-3fce01"
+}
