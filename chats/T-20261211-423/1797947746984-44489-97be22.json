@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T215546984-44489-97be22",
+ "chat_id": "T-20261211-423",
+ "ts": "2026-12-22T21:55:46.984+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-人力主任-1 21:54 巡檢：本行 Doing 停留 1623 分鐘未推進（>=30 分門檻），請推進或回報卡點。"
+}
