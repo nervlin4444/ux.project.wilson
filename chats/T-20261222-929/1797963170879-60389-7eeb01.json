@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021250879-60389-7eeb01",
+ "chat_id": "T-20261222-929",
+ "ts": "2026-12-23T02:12:50.879+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Report: P-TCSIM-2/out/T-20261222-929_AUDIT15_TRUEPLAY_V23_20261223.md（60 行／9635 B／sha8 9b4ff850）。acceptance 證據：①以 T-20261223-945（testkit v2.3）重跑五支：st_contract_test 83/0（log 815a6f26）、st_layer_test 93/0（517c2017）、st_selftest 112/0（9726e34b）、st_stress_test 15/0（447d5f6c）、st_chain 13 步 ok（36d4e44f）→ 25 TC 逐條 expected／actual／verdict：PASS 25／FAIL 0／NOT_PROBED 0（含 TC-17、TC-18）；②核實 A1 單一 MIXED 410060／PIJ-WTESTSSU01-00001；A2 一次呼叫 closing_id=1／batch_doc_no；A6 拆單 PIJ-…-00001／…DOA／…TI、rows_conserved=true；即時銷售／調撥已計（TC-18）；多架 R-14 DOA 2/2、SOH 97/−3（TC-17）；③自給自足 st_server in-process＋SQLite，無 UAT／VPN；④報表路徑＋sha8 已記 note。"
+}
