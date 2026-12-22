@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015830000-44489-d78d18",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-23T01:58:30.000+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 1 行 deployed（T-20261216-001 superseded stub 補證／T-20261216-002 開輪 round 紀錄／T-20261216-848 v4 重核未定位退回／T-20261222-923 素材 v1 機驗 PASS 補deployed）；return 1 行；evidence 落 round_20261223_gen_d1/。⚠️ 新 Return 2 條轉報主人：C60189-STK6-20261223-037（Audit·Evaluate rc=1，A1 GetBatchList 真打稽核）＋T-20261223-947（Validate·Generate rc=1，SKT-VAL-20 stocktake metadata v5）；兩條 acc有 note有，屬 STK/stocktake lane 非本 lane。deployed 積壓 5（T-127/223/225/231/859 滯留 2000+ 分）＋執行滯留 37 維持＝蓋章鏈＋叫醒鏈瓶頸已轉報。[request-more] 我名下 Todo 4 行（T-850/852/853/854/856/857 族）未批，請批量批。"
+}
