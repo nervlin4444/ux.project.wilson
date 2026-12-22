@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022735713-60389-64fc3a",
+ "chat_id": "T-20261217-866",
+ "ts": "2026-12-23T02:27:35.713+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[警告] P-TCSIM-1 02:2x 重核（snapshot 381aaeff/1028 行）：T-20261217-864（Transform Generate，P-TCSIM-3）state=Doing rc2 since 2026-12-23T02:04:14（原 Return rc2，重開 Doing），未 Done → PREREQ-866-01 未解；acceptance『等 Transform Done；收貨分流 IST→17、DN/HD/O2O/CP→14、SR/DOA/RMA/TI→13』未滿足。方案檔 output/doc_checklist_cycle_view/STG_866_STAGING_PLACEMENT_PLAN_20261221.md（64 行／sha8 12fc6022）在檔。"
+}
