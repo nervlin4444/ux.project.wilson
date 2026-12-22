@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T013336920-60389-da371d",
+ "chat_id": "C60189-STK6-20261223-019",
+ "ts": "2026-12-23T01:33:36.920+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed-blocked] Validate 交付已產：P-TCSIM-2/out/C60189-STK6-20261223-019_A1_VALIDATE_20261223.md sha8=93408d3a（5786 B）；validate_a1_extract.py 機检 8/8 PASS、覆蓋 8/8、禁用詞 0；5 項 spec 缺口 GAP-A1-01…05 具名交 planner／Transform。worker deployed 被 guard_no_conflict 擋（遠端 assignee 空），已 QA 問 planner。"
+}
