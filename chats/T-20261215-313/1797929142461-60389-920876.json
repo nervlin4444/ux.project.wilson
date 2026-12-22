@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164542461-60389-920876",
+ "chat_id": "T-20261215-313",
+ "ts": "2026-12-22T16:45:42.461+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-313 SKT-VAL-11 M-G1（主人令重行）補盤完成：config/metadata/stocktake/T-20261215-313.json 已自 ux-testkit-governor 樹 byte-identical 復原到 Claw 樹（原缺盤），61761B/sha256 e162f2fb855f2789265bf98d72b53a2e3634884f3c6f23d01d382b749a9143de/sha8 e162f2fb（v4，supersedes v3）；index.json sha8 d266f0ca、README sha8 39ab4563；json.tool PASS（109 fields/9 tables）。Acceptance：①檔存在＋json.tool＋sha8 ✔ ②schema stocktake 分支存在 ✔ ③source 自給自足（testkit DDL，v4 沿 T-926 v2.2 更新）✔ ④逐 field 出處繼承 v3/T-926 ✔。證據 VALIDATE_313_MG1_METADATA_V4_RERUN_20261222.md sha8 908d7d70。"
+}
