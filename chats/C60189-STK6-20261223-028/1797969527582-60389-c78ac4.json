@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T035847582-60389-c78ac4",
+ "chat_id": "C60189-STK6-20261223-028",
+ "ts": "2026-12-23T03:58:47.582+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 【A4 GetClosingInventory Transform 交付】檔名 C60189-STK6-20261223-028_A4_GETCLOSINGINVENTORY_TRANSFORM_COLUMN_LOG_20261223.md（27623B，sha8 e6bb5658，sha256 e6bb56583b8d92c8c07edf42faf56aae1cf3b0d8d4f0ca5de24133a93ffc3f9d）＋同名 .json（31703B，sha8 2b9d7d82）＋C60189-STK6-20261223-028_MANIFEST.json（1158B，sha8 81e1b950）；位置 P-TCSIM-3/out/；generator P-TCSIM-3/scripts/gen_028_a4_getclosinginventory.py（run_tag STK6-A4-20261223，--self-test 2/2 同 sha，blank_cells 0，欄數 4/7/10/4/4，scenarios 16，assertions 14）。acceptance 逐條：① §2.1 請求 4 欄 closing_id／store／device_id／login＋§2.2 禁 stock_type 400 fail-closed＋§2.3 校驗序；§3 回應信封 6 欄＋§4 data 7 欄（closing_id／category／item_no／colour／size_code／serial_no／qty）逐欄；§4.3 範圍快照 vs 即時 qty 兩層模型（scope_sha256 不變、qty 即時）；§5 S-01..S-16＋AO-01..AO-14。② §6.1 ledger 10 欄（snapshot_rows／scope_sha256 不變＋qty_sum／qty_changed_rows／qty_as_of）＋3 範例行；§6.2 process_log 4 欄（auth／validate_params／A4.GetClosingInventory／A4.LiveQty／serialize_response）＋4 組例；§6.3 error_log 4 欄＋10 範例（400×7、401、404/-999、500）。③ §7 manifest 記 md／json 檔名＋bytes＋sha256；同 run_tag 重跑 sha256 逐位相同（self-test 2/2 PASS）。真源：v2.2 docx 45d0ab2d＋ruling 9b92d1ad。提請（§9）：note 指紋 d94ba442 與磁盤 45d0ab2d 不符；空範圍 200 data:[]／已關帳 closing 行為／A4 login vs A3 login_id 命名待澄清。"
+}
