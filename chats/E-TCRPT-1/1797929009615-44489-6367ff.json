@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164329615-44489-6367ff",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-22T16:43:29.615+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-22 16:26 輪終報（更正後實績）：BQ 批覆重行 29/29 全處置——deployed 28 行（B-REPORT 除外 9 組：PS-04×4/PS-08×4/PS-02×4/PS-XX-12×3/PS-XX-05×4/PS-XX-06×1/PS-10×4/PS-XX-04×4＋T-054/055/056 版本競態重試成功）＋return 1 行（T-20261211-049 B-REPORT：index.db sha16=b2e6c18dd36001b9 實查 LIKE 'B-REPORT%' 0 行＝票冊源錨缺失）。剩 noev：T-20261216-002＋T-20261222-922/923/924（acceptance 無 BQ 機械判據，缺料警告已 chat-ask E-TL-1）。T-273 已退（三份真源 MISS）但遠端已易手 P-HEAD-3。四問答卷＋日誌已更新。收工沉睡。"
+}
