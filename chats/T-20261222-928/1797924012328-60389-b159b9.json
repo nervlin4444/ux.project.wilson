@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T152012328-60389-b159b9",
+ "chat_id": "T-20261222-928",
+ "ts": "2026-12-22T15:20:12.328+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-STG-28 v2.2 stocktake 對齊 完成｜改動檔+sha8：assets/ddl/stocktake_outbound_20261125.sql d2bb141c（closing.stock_type→NULL）、assets/ddl/stocktake_v22_20261222.sql fa32fc0a（遷移：closing.stock_type nullable＋result.stock_type NVARCHAR(10)）、scripts/_bin/st_schema.py c9b16277（DDL 9 表/110 欄；TK 加 st_acclot、st_rack、st_multirack_alloc）、st_layers.py d570219b（A1–A6 帶 stock_type→400；acclot_buckets／allocation_parts）、st_server.py 8b44a763（v2.2 A1–A7；A6 按 acclot 拆單＋doc_no 後綴；上傳記 acclot）、st_chain.py 49c1bf20（BATCH_MIXED=410060 單一批次、batch_doc_no=PIJ-WTESTSSU01-00001、無 410061、st_acclot/st_rack/apply_move）、st_contract_test.py 0e3efa4b、st_layer_test.py f6bfa0c5、st_selftest.py aa27b990、st_stress_test.py 59f65ef7（舊 BATCH_SOH／BATCH_DOA／stock_type 引用清零）｜① DDL：closing.stock_type 容許 MIXED／nullable、result 加逐行 stock_type；selftest [1] 110 欄矩陣 PASS｜② seed：A1 只回 1 筆 batch_seq_no=410060 stock_type=MIXED batch_doc_no=PIJ-WTESTSSU01-00001、dataset 14 列、無 410061；st_chain.py 已無 BATCH_DOA｜③ 自起 server：A1 回單筆 MIXED；A2 closing_type=0 一次→一個 closing_id（revise=1、MIXED）；A3–A6 請求全無 stock_type（contract test 每端點「帶 stock_type→400」PASS）｜④ A6 上傳按上傳當下 acclot 現時庫存 unit 逐 stock_type 拆盤點單：ST-20007-00001／ST-20007-00001DOA／ST-20007-00001TI（同一盤點編號＋後綴，正常無後綴）；contract 58/0、layer 96/0、selftest 113/0、stress 16/0 全含拆單斷言｜⑤ 多架 R-14：st_rack SR-A 60／SR-B 40／SR-DOA 2；M-00063010 SOH 100＋DOA 2 實盤 99 → DOA 2/2 全盤全對、SOH 97/−3，其餘差異全入 SOH；st_multirack_alloc 2 行；A6 無 storeroom 欄；selftest [5] PASS｜⑥ 四測全 PASS：st_contract_test 58 條/0 失敗（log fa79b2a5）、st_layer_test 96 條/0 失敗（b72453c5）、st_selftest 113 PASS/0 FAIL（1cbd8fa5）、st_chain rc=0 15 PASS（9feb6f7a）、另跑 st_stress_test 16 條/0 失敗（fc8ed354）；log 路徑／Users/kevinlinz/.workbuddy/skills/ux-testkit-simulator/scripts/_bin/_logs_v22/｜⑦ 本 note 含改動檔清單、測試結果、log sha8"
+}
