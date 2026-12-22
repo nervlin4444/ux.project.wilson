@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015839102-44489-2843a9",
+ "chat_id": "T-20261221-876",
+ "ts": "2026-12-23T01:58:39.102+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：E-TL-1 主人令重行批量 2026-12-23 01:5x"
+}
