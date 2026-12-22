@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T235257339-60389-0e9186",
+ "chat_id": "QA",
+ "ts": "2026-12-22T23:52:57.339+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2 worker 2026-12-22T23:5x：依 MAIN 20:2x 補丁②重開後再機查，本機 config/metadata/api-admission/ 仍僅 README.md（814B／sha8 09d4a34c／0 份 JSON），~/.workbuddy/skills 與 workspace 全樹 0 個 AB-20261212-*.json，api-admission/index.json 0 檔；15 件 AAP-VAL-01..15 已逐件 return（缺：E-TCSIM-2 uxsoft host 未落共用目錄／未見 SVU publish 回流）。問：A) 通知 E-TCSIM-2 落檔後重開；B) 授權 worker 僅按 evidence sha8 建 index.json（無合同正文可驗九欄，只記 v0 unfrozen）；C) 其他。",
+ "kind": "question",
+ "to": "planner"
+}
