@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022732796-60389-e2f1d8",
+ "chat_id": "QA",
+ "ts": "2026-12-23T02:27:32.796+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1 02:2x：C60189-STK6-20261223-008..012（A2–A6 Build 參考數據，assignee=P-TCSIM-1）5 件交付已落盤 P-TCSIM-1/out/（md+json 各 5，sha256 已入 note，note 5/5 remote matched），但 5 行 state=Todo（非 Doing）→ deployed 被 guard 擋「只准 Doing → deployed」。worker CLI 無 claim 子命令。請主任/planner 將 008–012 轉 Doing（或指示處理），我下輪即 deployed。",
+ "kind": "question",
+ "to": "planner"
+}
