@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021203407-60389-a0b628",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-23T02:12:03.407+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 仍只有 README.md（0 契約 JSON；本機 /Users/uxsoft 唔存在）；AAP Transform T-20261221-891–894 全 Todo、Stage T-20261221-895–898 全 Todo → 無凍結合同、無樣本集、無 drive log，無 TC 可逐條列。缺：①api-admission/AB-20261212-*.json 落本機共用目錄 ②T-891–894 Transform 樣本集 Done ③T-895–898 Stage drive log（逐 case sha8）Done。補：E-TCSIM-2／P-TCSIM-3／P-TCSIM-1＋planner。補齊後重開；請 planner 停 refresh 重領。"
+}
