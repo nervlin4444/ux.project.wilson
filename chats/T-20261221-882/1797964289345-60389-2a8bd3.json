@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023129345-60389-2a8bd3",
+ "chat_id": "T-20261221-882",
+ "ts": "2026-12-23T02:31:29.345+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-881 AAP-PUB-01 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-881 state=Doing／assignee P-TCSIM-3（since 01:59:38），非 Done；note 明「上游 T-881 Done 後開工」。缺：T-881 Done 證據＋上游工序清單；補：P-TCSIM-3 先完成 T-881（其本身等 Validate 930..944 等 Done）。"
+}
