@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022412988-60389-5195b2",
+ "chat_id": "C60189-STK6-20261223-019",
+ "ts": "2026-12-23T02:24:12.988+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-2/out/C60189-STK6-20261223-019_A1_VALIDATE_20261223.md sha8=93408d3a（5786 B）＋validate_a1_extract.py sha8=d0dd2a6e（2927 B）。acceptance 證據：①逐場景列 HTTP 狀態碼＋resp_code＋resp_err_code＋具體值（A1 data 8 欄逐欄值域／無批次 data==[]／缺欄 400 指名／帶 stock_type 400／無 ticket 401）；②禁用詞「大致／正常」0 命中；③覆蓋 8/8；④5 項 spec 缺口 GAP-A1-01…05 具名。前輪 02:03:41 已 deployed（remote_sha_matched true），本輪本地快照 evidence 空（快照回退）故補交。"
+}
