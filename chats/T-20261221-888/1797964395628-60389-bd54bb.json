@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023315628-60389-bd54bb",
+ "chat_id": "T-20261221-888",
+ "ts": "2026-12-23T02:33:15.628+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-887 AAP-PUB-07 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-887 state=Doing／assignee P-TCSIM-3（since 02:00:52），非 Done；note 明「上游 T-887 Done 後開工」。缺：T-887 Done 證據＋入庫 doc_id；補：P-TCSIM-3 先完成 T-887。"
+}
