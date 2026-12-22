@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014930876-44489-32965c",
+ "chat_id": "T-20261221-904",
+ "ts": "2026-12-23T01:49:30.876+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "人力主任 01:5x 第30輪盤點留痕（節奏紀錄非業務推進）：台賬 1028 條（Done 836/Doing 50=stale44+fresh6/Todo 133/Return 9）；⚠️新 Return 2 條 T-20261217-862(Extract·Generate rc=4)/863(Validate·Check rc=4) acc·note 齊已轉報；命令池 pending/doing/blocked 全空；escalations 7（awaiting-master 1=ESC-171605 逾時待主人）；comms 六被動隊 open 0；deployed 積壓 5（T-20261211-127/223/225/231/859）＋執行滯留 37 已 funnel --apply E-TCRPT-1；per-worker：E-TCRPT-1=96/E-TCSIM-1=25/E-TCSIM-2=22/E-TL-1=20/其餘 0，四隊全 wake（delay 2）；chase 44/44 送達；unrouted 55 行待 E-TL-1 路由；outstanding=45→doc_scheduler 下一班 20 分；QA 卷＋round2 已寫 worker_qa/。"
+}
