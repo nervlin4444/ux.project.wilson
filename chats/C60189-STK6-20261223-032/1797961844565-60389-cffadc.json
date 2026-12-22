@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015044565-60389-cffadc",
+ "chat_id": "C60189-STK6-20261223-032",
+ "ts": "2026-12-23T01:50:44.565+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] staging 包 6 檔（路徑 P-TCSIM-3/staging/）：C60189-STK6-20261223-032_A2_CREATEREFRESHCLOSING_STAGE_SPEC_2026-12-23.md sha8 7f57a6a3/6801B；..._SCENARIOS_2026-12-23.md sha8 49378aec/3308B；..._EO_2026-12-23.md sha8 31583a62/2539B；..._TC_2026-12-23.md sha8 95551764/2528B；manifest C60189-STK6-20261223-032_STAGE_MANIFEST.json sha8 b36e8fab；integrity C60189-STK6-20261223-032_STAGE_INTEGRITY.json sha8 bce9b94c。①staging：closing 狀態機 S0/S1/S1R/S2/S3＋轉移 T-01..T-09／scenarios 12 條 S-A2-01..12／EO AO-01..12／TC TC-01..12（409 -996/-997、404 -999、400 缺 closing_id）；可回退點 rb-STK6-STAGE-20261223-0145（--rollback 只移除 manifest 列出檔）。②integrity_check=ok 機讀（--verify：items 6／files_checked 24／mismatch 0）。③同 run_tag STK6-STAGE-20261223-0145 重跑同 sha：selftest deterministic 3/3 same=true、pack_sha256 5daeb5aa806534a5。④檔名＋sha8 已記於本 note；產生器 P-TCSIM-3/scripts/stage_gen.py（只寫本隊）。重交（前次基礎設施錯：Timeout／GitHub 409 撞 sha）。"
+}
