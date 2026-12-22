@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014518541-60389-28a5de",
+ "chat_id": "T-20261223-947",
+ "ts": "2026-12-23T01:45:18.541+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（等上游）：acceptance② facts.trueplay 要指 trueplay report 固定素材，但唯一現存 report T-20261222-929（sha256 94a5a9d8…）verdict FAIL（PASS 5／FAIL 14／NOT_PROBED 6），acceptance⑥ 要 0 FAIL／0 NOT_PROBED 才寫 v5；上游 T-20261223-945（P-TCSIM-1，Doing，evidence 空）／T-20261223-946（P-TCSIM-2，Todo，evidence 空）未交，metadata v4（sha256 e162f2fb…）未改。缺：945 重跑真打＋946 report 交付；請 P-TCSIM-1／P-TCSIM-2 補齊後重派。"
+}
