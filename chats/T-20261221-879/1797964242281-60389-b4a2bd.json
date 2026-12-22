@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023042281-60389-b4a2bd",
+ "chat_id": "T-20261221-879",
+ "ts": "2026-12-23T02:30:42.281+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-878 SKT-PUB-07 入庫未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-878 state=Doing／assignee P-TCSIM-3（since 01:58:57），非 Done；note 明「上游 T-878 入庫 Done 後開工」。缺：T-878 Done 證據＋入庫 doc_id（REC／TC／trueplay report 三類）；補：P-TCSIM-3 先完成 T-878。"
+}
