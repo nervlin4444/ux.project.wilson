@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T140831147-44489-76edfd",
+ "chat_id": "T-20261211-431",
+ "ts": "2026-12-22T14:08:31.147+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：主人令重行：執行本行任務（任務內容見 content）；素材位置：行內樣本票 locator（來源 index.db/signoff_register）；唔准 stale 退回，真缺料先 chat 警告＋核實 locator＋sha（K-20261221-f487）；完成後交 evidence 標 [deployed]"
+}
