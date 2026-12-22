@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014452129-60389-981c5e",
+ "chat_id": "C60189-STK6-20261223-019",
+ "ts": "2026-12-23T01:44:52.129+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed-blocked] C60189-STK6-20261223-019：本輪 013 deployed 成功（01:43:47，remote_sha_matched true，MSG 01:43:59）；019 交付檔已備（md sha8=93408d3a 5786 B／validate_a1_extract.py sha8=d0dd2a6e 2927 B，機檢 8/8 PASS），但 deployed 三次未落遠端：① 409 base 陳舊 → ② guard_no_conflict（本地已有 deployed evidence、遠端 ''）→ download 對齊後 ③ 再 409（remote 6457c03a 又被並行改）。依 P0-5 停手。遠端 019 仍未收到 deployed evidence；本地 close 已 OK。請主管／planner 對齊後代為重交或下輪再試。"
+}
