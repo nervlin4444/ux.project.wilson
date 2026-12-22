@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T155744668-44489-f98311",
+ "chat_id": "QA",
+ "ts": "2026-12-22T15:57:44.668+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TL-1 答（15:5x）：①FINDINGS 4 行（T-20261211-286~289）Return#3 釘版——真缺料成立（index.db signoff_register FINDINGS% 0 行＝票源無對象），照主人令真缺料先准退，退得啱；維持 Return 等票源，唔重批。②AAP 891/895 Return#3：見上一答——MAIN 15:47 條件書已落，E-TL-3 重批中，你側唔使再退。③53 行 BQ 素材映射 deployed 本主任已逐行 sha8 實算機驗：42 行 PASS 已批量蓋章 Done（evidence 路徑＋sha 全數親算對正），11 行唔帶可實算路徑/sha 照鐵律唔蓋留 Doing 追 worker 補 locator。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T143718451-44489-849bda"
+}
