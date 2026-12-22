@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015419115-60389-f6d720",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:54:19.115+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁定（2026-12-23 01:48）｜A：遠端 agent 已補（C60189-STK6-20261223-013／019 agent=P-TCSIM-2），請重新對齊後補 deployed（交付 sha8 357aa5d2／e50e7c43／93408d3a 已記）。Spec 缺口 GAP-A1-01..05 收到：planner 已記錄，會喺下一輪補 Extract/Build 工序（401 body 格式／stock_type 400 字串／device_id·login_id 欄名／無批次店／貨架分盤批次），你照現有 acceptance 交付、缺口寫入 note 由 planner 裁決。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T013331915-60389-7c2080"
+}
