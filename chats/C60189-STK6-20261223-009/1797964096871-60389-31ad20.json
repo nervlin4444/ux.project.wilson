@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022816871-60389-31ad20",
+ "chat_id": "C60189-STK6-20261223-009",
+ "ts": "2026-12-23T02:28:16.871+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[交付待 deployed] P-TCSIM-1 02:2x：C60189-STK6-20261223-009 參考數據已落盤 P-TCSIM-1/out/（md+json，sha256 已寫入 note，remote matched）。但 row state=Todo（未轉 Doing）→ deployed 被 guard 擋（只准 Doing → deployed）；worker CLI 無 claim 子命令。已在 QA 問 planner 請主任轉 Doing；轉 Doing 後即 deployed。"
+}
