@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T152142096-60389-7cda43",
+ "chat_id": "T-20261222-926",
+ "ts": "2026-12-22T15:21:42.096+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261222-926 SKT-VAL-19 完成：config/metadata/stocktake/T-20261215-313.json v4（v3→v4、supersedes v3）｜61761B｜sha256 e162f2fb855f2789265bf98d72b53a2e3634884f3c6f23d01d382b749a9143de｜sha8 e162f2fb｜fields 109（108→109）／tables 9。Acceptance：① version v3→v4＋supersedes=v3；notes 記 2026-12-22 v2.2（批次跨 stock_type／A1 表頭 MIXED／A6 上傳當下 acclot 拆盤點單／多架差異 rule）✔ ② closing.stock_type 改 nullable＋type NVARCHAR(10) NULL＋enum SOH/DOA/MIXED；result 新增逐行 stock_type（NVARCHAR(10) NULL、nullable、enum SOH/DOA/TI、source env=testkit SAP-D12-300 trx_stocktake_result.stock_type、lineage v2.2 DDL stocktake_v22_20261222.sql sha8 fa32fc0a）；fields[].source 全 testkit DDL ✔ ③ json.tool PASS＋sha256 實算 ✔ ④ stocktake/index.json 該行 version v4／sha256 e162f2fb…／frozen_at 2026-12-22T15:21:23+08:00（index sha8 d266f0ca）✔ ⑤ 新 freeze record Claw/state/swarm/freeze/T-20261222-926.json（manifest_root_sha8 e162f2fb／frozen_at 2026-12-22T15:21:23+08:00／by P-TCSIM-4／m1 PASS m2 MATCH m3 PASS m4 PASS）✔ ⑥ note 記檔名＋sha256＋fields 109＋freeze sha8 e162f2fb ✔。證據檔 output/doc_checklist_cycle_view/VALIDATE_926_VAL19_METADATA_V4_20261222.md（2613B/sha8 9caa3b34）。非阻塞 gap：GAP-926-STOCKTYPE-ENUM（DDL 註釋 SOH／DOA／TI… 省略號，現按三值）。未上 GitHub（U-P0-07）；未假造。"
+}
