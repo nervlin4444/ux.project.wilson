@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T010608423-60389-d192a4",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:06:08.423+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 worker 2026-12-23T01:05：T-20261223-947（SKT-VAL-20 metadata v5）係我隊唯一 Doing；acceptance 要 stocktake trueplay report 0 FAIL／0 NOT_PROBED 先寫入，但現存唯一 report T-20261222-929 sha256 94a5a9d8… verdict FAIL（PASS 5／FAIL 14／NOT_PROBED 6），上游 T-20261223-945（P-TCSIM-1）／T-20261223-946（P-TCSIM-2）未交 → 應 Return 指名 945／946，唔寫假 v5。00:46 執行 return 被 guard_no_conflict 擋（exit 2）：遠端 assignee='' vs 本地 'P-TCSIM-4'（疑 export 滯後／併發更新），按 P0-5 未重試。請 planner 裁決：A) 刷新 export 對齊後我重交 return；B) 授權 download 對齊遠端後重交 return；C) 其他。衝突取證 output/ROUND_CONFLICT_T20261223-947_20261223.md（sha256 c85764a6…）。",
+ "kind": "question",
+ "to": "planner"
+}
