@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023022730-60389-b77465",
+ "chat_id": "T-20261221-878",
+ "ts": "2026-12-23T02:30:22.730+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（Publish 上游未全 Done，唔開工）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— Transform 素材存在（REC 023cb4a0／TC f7f2b25c／manifest 54455fcc），但 Publish 上游 Cycle T-20261215-273..281 Doing(P-HEAD-3) 等未 Done，且 P1–P6（T-872..877）全部 Doing，P7 入庫未獲放行。缺：上游 Done 證據＋wilson.db/wiki 入庫回讀驗證前提；補：P-HEAD-3／P-TCSIM-1／P-TCSIM-2／P-TCSIM-4 清上游，P-TCSIM-3 順序完成 P1–P6。"
+}
