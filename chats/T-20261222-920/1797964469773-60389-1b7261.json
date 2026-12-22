@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023429773-60389-1b7261",
+ "chat_id": "T-20261222-920",
+ "ts": "2026-12-23T02:34:29.773+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 A1–A3 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-890／T-20261222-919 均 Doing，未 Done；A4 須按錯歸類結果開 Publish 強化工序、A5 cleanup 清單須基於掃描結果；現無錯歸類清單可依。缺：A1–A3 Done 證據（規則表＋掃描報告）；補：P-TCSIM-3 先完成 T-890→T-919（其等 Publish 入庫批）。"
+}
