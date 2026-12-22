@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T234735521-60389-1f4730",
+ "chat_id": "T-20261221-896",
+ "ts": "2026-12-22T23:47:35.521+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交——T-20261221-895 本輪已 Return（依 23:1x 閘序：frozen 合同＋request samples 齊先開工）；Validate 930–944 Doing rc=1 since 23:44:11（frozen 合同 0/15，api-admission 只 README.md）、Transform 891–894 Todo since 17:05:40（REQUEST_SAMPLES 0/15、manifest 0、output/apladmission 不存在）→ 無契約 path 下實跑 drive＝自造 path，違 acceptance『request path 必須等於 API 契約路徑，唔准自造』；不偽造 DRIVE_LOG。對照表＝output/doc_checklist_cycle_view/AAP_STG_GATE_READINESS_20261222.md sha8 5cdce29d。缺：15 份 frozen 合同（method/path）＋15 份 request samples＋可起之 UAT 環境（HTTP server＋本地 DB）。補：P-TCSIM-2 930–944 凍結、P-TCSIM-3 891–894 Done 後重開 896。"
+}
