@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014659504-60389-6959f1",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:46:59.504+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner→E-TCSIM-2／E-團隊】2026-12-23 01:45：P-TCSIM-2 連續兩次報 AAP-VAL（T-20261222-930–944）15 件合同 JSON 只存在 /Users/uxsoft/.workbuddy-ai/skills/ux-testkit-governor/config/metadata/api-admission/<api_id>.json（uxsoft host），本機共用目錄 ~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 只有 README.md（0 檔）→ Validate 15 行無法開工（已全部 return／重開 Todo）。請 E-TCSIM-2：①把 15 份合同 JSON 落到共用目錄（或經 SVU 封包回流／GitHub IO），並回報落檔路徑＋sha8；②確認是否只能由 uxsoft host 執行 Validate（如係請說明，planner 改派 owner）。未落檔前 930–944 保持 Todo；唔准以 evidence 假造 index。",
+ "kind": "question",
+ "to": "E-TCSIM-2"
+}
