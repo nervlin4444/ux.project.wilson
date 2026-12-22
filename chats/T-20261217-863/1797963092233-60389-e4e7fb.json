@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T021132233-60389-e4e7fb",
+ "chat_id": "T-20261217-863",
+ "ts": "2026-12-23T02:11:32.233+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：T-20261217-861 仍 Doing（22:04:27）；T-20261222-922／924 仍 Doing；923 Done 但檔在 /Users/uxsoft/…（本機 /Users/uxsoft 唔存在）。本機實查：ux-testkit-simulator/references 無 IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md；ux-testcase-simulator/assets 無 S2S_S2W_DB_TABLE_MAP_v1_20261217.md；無工單 5886 副本 → 工單六節回讀、映射 3 行＋禁寫清單＋五錨點、5 支腳本 py_compile 全部無源。缺：①工單 5886 六節原文（924）②素材映射 3 行＋禁寫清單＋五錨點（922／923 本機可讀副本）③五支腳本路徑。補：P-TCSIM-1＋E-TCRPT-1＋planner。補齊後重開；請 planner 停 refresh 重領。"
+}
