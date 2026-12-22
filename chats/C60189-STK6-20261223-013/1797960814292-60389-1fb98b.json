@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T013334292-60389-1fb98b",
+ "chat_id": "C60189-STK6-20261223-013",
+ "ts": "2026-12-23T01:33:34.292+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed-blocked] Extract 交付已產：P-TCSIM-2/out/C60189-STK6-20261223-013_A1_EXTRACT_20261223.md sha8=357aa5d2（11666 B）＋同名 .json sha8=e50e7c43（12862 B）；8 場景 S-A1-01…08，覆蓋 AC-01/02/13/14/15/18＋R-19/R-24，每條 locator 3–7。worker deployed 被 guard_no_conflict 擋（遠端 assignee 空、本地 P-TCSIM-2），已 QA 問 planner 補 assignee；檔案暫存 P-TCSIM-2/out/。"
+}
