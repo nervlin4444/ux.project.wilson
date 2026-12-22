@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T020721612-60389-f69bb3",
+ "chat_id": "T-20261223-945",
+ "ts": "2026-12-23T02:07:21.612+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261223-945 SKT-TRF-20 trueplay rework 完成：BUILD_945_TESTKIT_SIM_V23_REWORK_20261223.md（59 行／5821 B／sha8 106f32a8／sha256 106f32a861b345bddd48a5d55e6ddd5fb2220b82c93ea85e3b2f664bdd2fa1ee）＋ output/t945_logs/ 6 檔。逐條 acceptance：①14 FAIL＋6 NOT_PROBED 逐條修（TC-03/05/06/07/09/11/12/13/15/16/19/21/24/25＋TC-08/10/14/20/22/23，對應表見 note §3）；②ux-testkit-simulator 更新：st_schema d7e2a581／st_layers f5ec5fa5／st_server 1cd7c824／st_layer_test v2.3 全檔／st_selftest 41a28f9c／st_stress_test 2f67bd6f（A6 line_result 8 欄、item_type/not_received、零售價 var_amt、count_seq_no 唯一鍵、A7=404、拆單後綴 PIJ-）；③自給自足真打（st_server.dispatch in-process＋SQLite，無 UAT／VPN）；④五支全綠：contract 83/0、layer 93/0、selftest 112/0、stress 15/0、chain ok 13/13；log sha8 815a6f26／517c2017／9726e34b／447d5f6c／36d4e44f；⑤note 已記改動檔清單＋測試結果＋log sha8。"
+}
