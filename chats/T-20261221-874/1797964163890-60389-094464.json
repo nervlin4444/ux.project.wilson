@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T022923890-60389-094464",
+ "chat_id": "T-20261221-874",
+ "ts": "2026-12-23T02:29:23.890+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游 T-873 SKT-PUB-02 未 Done）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— T-20261221-873 state=Doing／assignee P-TCSIM-3（since 01:57:50），非 Done；note 明「上游 T-873 Done 後開工」。缺：T-873 Done 證據（真源章節引用表）；補：P-TCSIM-3 先完成 P2→P1 鏈。"
+}
