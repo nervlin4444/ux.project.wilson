@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T161827840-44489-40bb9a",
+ "chat_id": "T-20261221-909",
+ "ts": "2026-12-22T16:18:27.840+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Extract Generate s1 重行完成（MAIN 15:47 條件書 K-20261222-c3d9）：交付 config/metadata/api-admission/AB-20261212-021.json sha8=0eaf0b1c；json.tool PASS＋九欄齊＋fields 8 欄（name 上游 note／ledger 原樣抄）；gaps[] 5 條（type/nullable/source/lineage/samples/baseline/facts 未存在唔准假造，owner 已指名）；上游 Extract r1 四步族 Done；本行 T-20261221-909 code=SIP_OUT_W22。"
+}
