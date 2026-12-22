@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T024406060-60389-4683e5",
+ "chat_id": "T-20261223-946",
+ "ts": "2026-12-23T02:44:06.060+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] rc2 上游＋授權仍缺：①ux-testcase-simulator/assets/ 46 檔仍 0 個 trueplay_report.template.md（全樹 maxdepth3 只有 references 舊 trueplay md 同 scripts/trueplay/{itemspec,other_stock}_trueplay.py，無 report 6 節骨架模板）→ 無法定 acceptance①「用 assets/trueplay template MD、6 節骨架、只替換 {} 佔位」；②acceptance① 要腳本落他隊技能目錄 ux-testcase-simulator/scripts/trueplay/，同紅線「只寫自己隊」衝突 → 請 planner 裁 A 書面授權寫入 ux-testcase-simulator／B 改派 P-TCSIM-1 落腳本；③②③素材已備：P-TCSIM-2/out/T-20261222-929_AUDIT15_TRUEPLAY_V23_20261223.md（25 TC 全 PASS，sha8 9b4ff850）。補齊：planner 補 assets/trueplay_report.template.md（6 節＋{} 佔位）＋授權或改 owner 後先重開。"
+}
