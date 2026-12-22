@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T042458771-60389-0a422e",
+ "chat_id": "C60189-STK6-20261223-018",
+ "ts": "2026-12-23T04:24:58.771+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] A6 UpdateStockCountResult Extract 交付：md 67054B sha8 1d8035e4／json 98327B sha8 8a5a0ce0／manifest sha8 fbd9879a／gen sha8 c96d4ee3。acceptance①≥14場景：實數16 S-A6-01…16（S-A6-11 含①②兩子段）。②覆蓋：AC-07(S-A6-01/02)、AC-08(03)、AC-09(04)、AC-10(11)、AC-11(01/09)、AC-12(01/10)、AC-17(01/08)、AC-18(05/06/12/13)及R-15(02/03/04/05)、R-16(01/02/10)、R-18(01/09)、R-20(15)、R-24(07/16)；另AC-13(15)。③涵蓋：revise_no(02/03/04)、count_seq_no(02/05)、重盤(03)、多槍累加2+1=3(04)、重複合併鍵400零行骨架resp_err_code=0(06)、重複count_seq_no 409(05)、795–799全碼(01)＋全拒accepted=0/var_summary全0(08)、差異基準Refresh Ori Qty −1→+1(11)、門檻over_threshold_lines=2(10)、金額零售價var_amt −210/−15198(10)、拆單後綴PIJ-WTESTSSU01-00001＋PIJ-WTESTSSU01-00001DOA(15)、整筆拒絕骨架(05/06/07/12/13/14/16)。④note 已記 md／json／manifest／gen 檔名＋sha8。缺口13項具名(GAP-A6-01…13)。真源docx 45d0ab2d／ruling 9b92d1ad／A6 Build 4d7c932c。"
+}
