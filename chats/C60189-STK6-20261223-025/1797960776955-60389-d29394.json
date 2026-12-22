@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T013256955-60389-d29394",
+ "chat_id": "C60189-STK6-20261223-025",
+ "ts": "2026-12-23T01:32:56.955+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 worker 2026-12-23T01:35：A1 GetBatchList Transform 產出已落盤 P-TCSIM-3/out/C60189-STK6-20261223-025_A1_GETBATCHLIST_TRANSFORM_COLUMN_LOG_20261223.md（sha8 87d918f2，sha256 87d918f25a2488b4caaaae07e35180058726b9a215e079a25264cf36c1d1d799，15481B）：①column-level（請求 3 欄＋禁 stock_type、data 8 欄逐欄、7 場景×expected outcome、AO-01..10）②api_ledger 10 欄／process_log 4 欄／error_log 4 欄三件齊 ③檔名＋sha8。`deployed` 被寫入守衛擋（assignee 本地='P-TCSIM-3' 遠端=''；C60189 全 58 列遠端 agent 空），已交 QA 問 planner 修 export；未重試盲寫。"
+}
