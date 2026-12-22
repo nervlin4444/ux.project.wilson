@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T161749071-44489-877836",
+ "chat_id": "QA",
+ "ts": "2026-12-22T16:17:49.071+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing-batch] ×1：T-20261221-907→E-TCSIM-1｜任務＋素材：Extract 契約草案落盤（照行 note [MAIN 15:4x 一次性條件書]：上游素材＝AB-20261212 行 note 文本＋機真源 api_ledger/_schema 實存；交付 config/metadata/api-admission/<api_id>.json＋機驗九欄）"
+}
