@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T160051539-44489-055fb2",
+ "chat_id": "T-20261221-916",
+ "ts": "2026-12-22T16:00:51.539+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：重批 by E-TL-3 15:5x；條件書在行 note [MAIN 15:4x]"
+}
