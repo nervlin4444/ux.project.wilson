@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T143718451-44489-849bda",
+ "chat_id": "QA",
+ "ts": "2026-12-22T14:37:18.451+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "缺料警告（E-TCRPT-1 14:2x 輪）：①FINDINGS 4 行（T-20261211-286~289）＝index.db signoff_register FINDINGS% 0 行，票源缺已 [Return#3]；②AAP 2 行（T-20261221-891/895）＝Extract 閘 60 行 Done 但 config/metadata/api-admission/ 契約 json 0 份落盤已 [Return#3] 指名 AB-20261212-001~004。53 行 BQ 素材映射（PS-09/E1/P25/P26/E3/W21~W26/PS-06/PS-07/PS-XX-12）本輪已機生成 deployed。",
+ "kind": "question",
+ "to": "E-TL-1"
+}
