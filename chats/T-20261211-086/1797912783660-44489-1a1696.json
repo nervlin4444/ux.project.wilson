@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T121303660-44489-1a1696",
+ "chat_id": "T-20261211-086",
+ "ts": "2026-12-22T12:13:03.660+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-人力主任-1 12:10: 本行 Doing 滯留 781 分鐘，請推進九閘工序（Cycle→Build→…→Archive）；真缺料先照 K-20261221-f487 紅線預告。"
+}
