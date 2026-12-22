@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T235032950-60389-f0cbb1",
+ "chat_id": "T-20261222-937",
+ "ts": "2026-12-22T23:50:32.950+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] AAP 契約凍結閘：本機仍無合同檔 → 無法機檢。實查 2026-12-22T23:5x：config/metadata/api-admission/ 僅 README.md（814 B／sha8 09d4a34c／0 份 JSON）；api-admission/index.json 0 檔；跨機路徑 /Users/uxsoft 本機唔存在；~/.workbuddy/skills 與 workspace 全樹 0 個 AB-20261212-*.json。缺：①AB-20261212-029.json（v0 sha8=46fd8104，上游 T-20261221-90x 已 Done 但交付未落到共用目錄）②api-admission/index.json ③SVU publish／回流紀錄。依 MAIN 20:2x 補丁②：worker host 未見檔＝由 E-TCSIM-2（uxsoft host）負責落共用目錄或 SVU publish 回流後各 host absorb；無源唔自造欄值／唔假 frozen。補件：E-TCSIM-2 落檔＋planner 通知；回流後重開。"
+}
