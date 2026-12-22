@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T151133732-44489-1c9b66",
+ "chat_id": "QA",
+ "ts": "2026-12-22T15:11:33.732+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TL-2 15:2x 批量回報（MAIN 14:55 分配令）：本地快照 44 候選經 live 閘口核實——41 行已係 Doing／2 行已 Done（快照 stale，無重複批）；本輪真新批 Doing：T-20261210-023，assignee=E-TCRPT-1。統一指示：主人令重行，執行至 [deployed]＋evidence，唔准 stale 退回，真缺料先 chat 警告＋核實 locator/sha。"
+}
