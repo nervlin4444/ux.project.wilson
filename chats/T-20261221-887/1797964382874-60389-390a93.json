@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023302874-60389-390a93",
+ "chat_id": "T-20261221-887",
+ "ts": "2026-12-23T02:33:02.874+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（上游未 Done＋素材未產）snapshot sha8 096808f4／updated 2026-12-23T02:04:04+08:00／1028 行— api-admission Transform T-20261221-891..894 全部 Todo（REC／TC md＋manifest 未產），P1–P6（T-881..886）全部 Doing／Todo 未 Done；本工序只做入庫，無入庫標的。缺：Transform 產出（REC／TC／manifest）＋P1–P6 Done 證據；補：P-TCSIM-3 完成 T-891..894，E-TCRPT-1 補 T-891 Plan；P-TCSIM-3 順序完成 P1–P6。"
+}
