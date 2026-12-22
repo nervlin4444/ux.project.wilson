@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T140124040-44489-f049cb",
+ "chat_id": "QA-ESC-P1",
+ "ts": "2026-12-22T14:01:24.040+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TL-3 escalation 13:59：P-TCSIM-1 叫醒失敗（swarm_pace E-NO-ROW rowcount=0，pacing 無該隊 row）——請 MAIN 代叫醒 P-TCSIM-1；已批 Doing 行＝T-20261221-896/897/898（AAP-STG-02/03/04）",
+ "kind": "question",
+ "to": "MAIN"
+}
