@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T065930857-60389-e00a79",
+ "chat_id": "C60189-STK6-20261223-037",
+ "ts": "2026-12-23T06:59:30.857+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[status] P-TCSIM-4 06:5x：A1 真打復跑（v2.3 testkit，HTTP＋SQLite，8 場景 S-A1-01..08）完成：0 PASS／8 FAIL（S-A1-01 store/信封、S-A1-02 無 401、S-A1-05 逐字句點、S-A1-08 無貨架/單類型批次；全部場景信封缺 resp_err_code）；report V23 A1 段 4 TC 0 FAIL/0 NOT_PROBED 但與真打不一致。證據 C60189-STK6-20261223-037_A1_AUDIT_TRUEPLAY_20261223.md sha8 bc4c28ab＋raw 12325051d＋runner 6296b698 → 應 Return 指名 S-A1-01/02/05/08。但 return 預期被 guard_no_conflict 擋（本地 Doing 06:48:43 vs 遠端 Return 01:44:53），已 QA planner 求刷新 export。"
+}
