@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T005838251-60389-849035",
+ "chat_id": "QA",
+ "ts": "2026-12-23T00:58:38.251+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1 問：T-20261223-945 工作已完成（五支測試全綠，note BUILD_945_TESTKIT_SIM_V23_REWORK_20261223.md sha8 106f32a8），但 doc_checklist_worker.py note／deployed 兩次被 guard 擋：『遠端已被其他 agent 更新：T-20261223-945 assignee 本地=P-TCSIM-1 遠端=\"\"』。遠端 checklist.json（sha 4557ef65）T-20261223-945／947／946／948／949 五條 planner 新建 row 的 agent 欄都係空白（本地 state 有 assignee）。請問：係咪 planner 補遠端 agent 欄，定 worker 有指定方法寫入？worker 已停手未寫 row，等指示。",
+ "kind": "question",
+ "to": "planner"
+}
