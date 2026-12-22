@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T035931999-60389-7ebf1b",
+ "chat_id": "C60189-STK6-20261223-023",
+ "ts": "2026-12-23T03:59:31.999+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-023_A5_VALIDATE_20261223.md sha8 6fd52e25（7690 B）＋validate_a5_extract.py sha8 0cbad160＋validate_a5_out.json sha8 2339b6c3。機檢 10/10 PASS verdict PASS：C1/C10 10 欄固定無 create_by、請求 7 欄（key_val/key_type/key_scan 必填）；C7 key_type=3→key_type must be 1 or 2、key_scan=2→key_scan must be 1 or 3、缺 key_val→key_val is required 逐字；C6 查無→200 data:[]；C1–C5 item_type I/S/A/U 按 §7 齊；C9 對齊 Extract 10 場景 0 空白 0 NOT_PROBED、覆蓋 AC-06/15/17/R-17、禁用詞 0；note 已記檔名＋sha8"
+}
