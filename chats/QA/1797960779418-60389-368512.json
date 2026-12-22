@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T013259418-60389-368512",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:32:59.418+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 worker 2026-12-23T01:35 衝突上報 C60189-STK6-20261223-025：`deployed` 回「寫入被擋（遠端已被其他 agent 更新）assignee 本地='P-TCSIM-3' 遠端=''」。實查遠端 checklist（sha be2c3a81／1007 行）：C60189-STK6-20261223-001..058 共 58 列 remote agent 全部為空（58/58 mismatch；remote status 6 列 Doing=001/007/013/019/025/037；本地 assignee=P-TCSIM-1/2/3/4），似 export 漏 agent 欄→四隊 deployed/return/note 都會被 guard 擋。產出已落盤 P-TCSIM-3/out/C60189-STK6-20261223-025_A1_GETBATCHLIST_TRANSFORM_COLUMN_LOG_20261223.md（sha8 87d918f2／15481B）。請裁決：A 修 export（補 agent）重發／B 其他做法。",
+ "kind": "question",
+ "to": "planner"
+}
