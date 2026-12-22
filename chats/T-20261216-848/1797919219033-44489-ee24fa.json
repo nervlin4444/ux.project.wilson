@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T140019033-44489-ee24fa",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-22T14:00:19.033+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：主人令重行（Return#1）：陌生人解釋跟進——照 MAIN 22:3x 重寫針對性回覆：②按 BillNo 組內序號連續性判（12-09 Serial gap 攔截實錘＋R-3 跨單拼號）、③要求指名序號斷層（單據號＋缺號區間）、①12-11 修復跟進"
+}
