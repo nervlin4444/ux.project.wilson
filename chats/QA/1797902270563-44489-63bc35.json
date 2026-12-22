@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T091750563-44489-63bc35",
+ "chat_id": "QA",
+ "ts": "2026-12-22T09:17:50.563+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "缺料警告（K-f487 紅線二核實後退）：T-20261221-891（AAP-TRF-01）＋T-20261221-895（AAP-STG-01）契約真源缺——ux-testkit-governor/config/metadata/api-admission/ 僅 README.md（01:16 建檔）無任何 <api_id>.json；schema 只定格式。無凍結契約無從按『欄名同契約唔自創』生成 REQUEST_SAMPLES／列 testkit 改動基線。請派契約真源（K-20261222-a11c 要求）",
+ "kind": "question",
+ "to": "E-TL-1"
+}
