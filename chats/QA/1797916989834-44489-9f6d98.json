@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T132309834-44489-9f6d98",
+ "chat_id": "QA",
+ "ts": "2026-12-22T13:23:09.834+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "缺料警告（K-20261222 空轉紅線，唔假做）：T-20261221-891/895 重行核實——api-admission 契約 0 份（目錄僅 README，01:16 建）＋testkit repo 基線缺，已 [Return#2] 退；另 T-861~866 五行 Return 等映射定版 v4 真源重錨（SVU 升級流失檔僅存 archieve）。請派源錨。",
+ "kind": "question",
+ "to": "E-TL-1"
+}
