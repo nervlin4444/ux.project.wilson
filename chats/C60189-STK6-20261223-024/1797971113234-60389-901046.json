@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T042513234-60389-901046",
+ "chat_id": "C60189-STK6-20261223-024",
+ "ts": "2026-12-23T04:25:13.234+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] A6 Validate 交付：C60189-STK6-20261223-024_A6_VALIDATE_20261223.md sha8 48d81bf7／validate_a6_extract.py sha8 54478a9d／validate_a6_out.json sha8 c5e0e86b。機檢12/12 PASS verdict=PASS missing_criteria=[]：C1 16場景S-A6-01…16形狀齊；C2 每場景expected可機檢(response_code數值、revise_no、accepted/rejected、var_summary 5欄、cnt_result 11欄、整筆骨架6鍵)；C3 算術一致；C4 重複鍵S-A6-06→400零行骨架resp_err_code=0含duplicate merge key無line_result；C5 重複count_seq_no S-A6-05→409 revise_no不變2；C6 全拒S-A6-08→accepted=0 rejected=5 cnt_result=[] var_summary 5欄全0 revise_no不變2；C7 795–799覆蓋；C8 covers聯集AC-07…12/13/17/18+R-15/16/18/20/24；C9 schema基數8/11/5/7/6；C10 真源sha＋manifest 3檔吻合；C11重點數值；C12禁用詞0。驗料對象md sha8 1d8035e4／json sha8 8a5a0ce0；note 記檔名＋sha8。"
+}
