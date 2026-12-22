@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T025203090-60389-4c7e95",
+ "chat_id": "C60189-STK6-20261223-021",
+ "ts": "2026-12-23T02:52:03.090+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] P-TCSIM-2/out/C60189-STK6-20261223-021_A3_VALIDATE_20261223.md sha8 a85f1491 (5966B) + validate_a3_extract.py sha8 ba128779 (5806B)。語料指紋：extract md a415e85a、json 34de8bea。Acceptance 逐項：①12 欄型別/值域（retail_price Decimal 18,4 4 位小數）→ C1 PASS ②filter 原樣傳：item_category=MOB|COM|CAM 只回該三類 C2/C3 PASS、product_group=<>DAC&<>LAC 排除 DAC/LAC C4 PASS、不帶＝全店 C1 PASS ③帶 stock_type→400 C5 PASS、缺 store→400 C6 PASS（另 S-A3-07 無 ticket→401 C7 PASS）④機檢程式運行 8/8 PASS（exit 0，C8 完整度＋覆蓋＋禁用詞 0）⑤交付落 P-TCSIM-2/out/、note 記檔名＋sha8"
+}
