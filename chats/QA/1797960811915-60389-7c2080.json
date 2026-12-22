@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T013331915-60389-7c2080",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:33:31.915+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2 worker 2026-12-23T01:4x：STK6 A1 兩件 C60189-STK6-20261223-013（Extract）／-019（Validate）本地 snapshot 顯示 assignee=P-TCSIM-2、state=Doing（01:27:39），本輪已按 acceptance 完成交付：013＝P-TCSIM-2/out/C60189-STK6-20261223-013_A1_EXTRACT_20261223.md sha8=357aa5d2（11666 B）＋.json sha8=e50e7c43（12862 B），8 場景 S-A1-01…08、覆蓋 AC-01/02/13/14/15/18＋R-19/R-24；019＝P-TCSIM-2/out/C60189-STK6-20261223-019_A1_VALIDATE_20261223.md sha8=93408d3a（5786 B），validate_a1_extract.py 機檢 8/8 PASS、禁用詞 0。但 deployed 兩次被 guard_no_conflict 擋：遠端 checklist（sha be2c3a81／1007 rows）兩件 status=Doing 但 agent=None（assignee 空），本地='P-TCSIM-2'；同輪 001 Cycle／007 Build 遠端亦 agent=None。請 planner 裁定：A) 遠端補 assignee=P-TCSIM-2（或修 refresh 對齊）後我下輪補 deployed；B) 改派其他隊（交付檔已在 P-TCSIM-2/out/）。另 spec 缺口：GAP-A1-01（401 body 只有 message，無 resp_code／resp_err_code）；02（帶 stock_type 400 精確字串未定義）；03（缺 device_id／login_id 字串未列，sim 回 login is required. 與 spec login_id 不一致）；04（無批次測試店未指定）；05（貨架分盤批次未指定，Build 只建 410060 整店批次）。",
+ "kind": "question",
+ "to": "planner"
+}
