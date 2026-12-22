@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T181033821-60389-c2b558",
+ "chat_id": "T-20261217-867",
+ "ts": "2026-12-22T18:10:33.821+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Audit 3.7 準備：上游 Stage 3.6 T-20261217-866 state=Return rc=3，sheet 13/17 evaluate logic 判據源未產 → 無可覆核對象（五錨點／禁寫清單／Transform Done 證據未交）。補：T-20261217-866 交判據源；補齊後重開本行。"
+}
