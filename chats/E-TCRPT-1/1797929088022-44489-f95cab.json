@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164448022-44489-f95cab",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-22T16:44:48.022+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[更正-補做] 16:26 輪 T-20261222-922/923/924 三行 v4 真源行補做完成：922＝IFACE_MSSQL_MAP_v4 真源在 archieve pre_tksim 備份（SVU 升級流失，12-19 已報）＋sha16＋內容機驗；923＝S2S_S2W_DB_TABLE_MAP_v1 assets 實存＋sha16＋rec id 機驗；924＝projector wilson.db 只讀查 ticket 5886 落 JSON 副本＋sha16＋查庫指令。以 script 輸出 DEP rc 為準。"
+}
