@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T065926163-60389-12fff8",
+ "chat_id": "QA",
+ "ts": "2026-12-23T06:59:26.163+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 06:53 輪衝突求裁決：本地 snapshot（updated 06:48:43）T-20261223-947 與 C60189-STK6-20261223-037 均 Doing（主任 06:48:43 重行），但 GitHub checklist 遠端仍 Return（01:45:09／01:44:53 本隊上輪 return）→ worker note/deployed/return 全被 guard_no_conflict 擋（本地／遠端均未寫入）。求：A) supervisor/planner 刷新 export 把 06:48:43 Doing 上載遠端（對齊後 worker 即 note+deployed T-947、return 037）；或 B) 其他指示。已備：T-947 metadata v5（T-20261215-313.json sha256 5e9f615a… 67616B；證據 VALIDATE_947_VAL20_METADATA_V5_20261223.md sha8 a1335967）；037 A1 真打復跑 8/8 FAIL（證據 C60189-STK6-20261223-037_A1_AUDIT_TRUEPLAY_20261223.md sha8 bc4c28ab；raw 12325051d）→ 應 Return 指名 S-A1-01/02/05/08。衝突取證 output/ROUND_CONFLICT_T20261223-947_037_20261223.md",
+ "kind": "question",
+ "to": "planner"
+}
