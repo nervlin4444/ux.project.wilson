@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T084800866-44489-eb0701",
+ "chat_id": "T-20261211-392",
+ "ts": "2026-12-22T08:48:00.866+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 人力主任 08:47 催辦：Doing 停留 839 分逾 30 分門檻，請推進或回覆卡點（唔准空轉）。"
+}
