@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T163211249-44489-64f2a6",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-22T16:32:11.249+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-22 16:26 輪 E-TCRPT-1：開工掃描 mine_no_ev=32（BQ 批覆族 PS-04/PS-08/PS-02/PS-XX-05/PS-10/PS-XX-04/B-REPORT）啟動重行；掃描後約 1 分鐘實查已被並發 worker 全數 deployed（生成器 targets=0 證實），照鐵律唔重複。本輪實做：①T-202615-273 退回被閘擋——遠端 assignee 已易手 P-HEAD-3（錯誤原文在案），行唔搶留 supervisor；②T-002/T-317 缺料警告 chat-ask E-TL-1 已送達（rc=0）；③新到 T-20261222-922/923/924 已按 acceptance 機產證據 deployed（見 DEPLOY_OK）或 no-bq-pattern 留待下輪。四問答卷 worker_qa/TCRPT1_qa4.md 已更新。收工沉睡。"
+}
