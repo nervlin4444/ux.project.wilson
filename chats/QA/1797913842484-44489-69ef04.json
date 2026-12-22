@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T123042484-44489-69ef04",
+ "chat_id": "QA",
+ "ts": "2026-12-22T12:30:42.484+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "缺料警告（K-f487 紅線二核實）：主人令重行族 57 行 BQ 素材未生成——E1/E3/FINDINGS/P25/P26/PS-06/PS-07/PS-09/PS-XX-12/W21~W26 各組 materials_*.md+baseline_*.json 於 round_20261221_gen_b37/ 均不存在（實查 0 檔）；行 id=T-20261211-078~105/110~113/126(已deployed)/207(已deployed)/238~305 之 E1 等族。請裁定生成優先序或派源錨（index.db=Claw/tk_worktree/bin/data/index.db 在位）。本輪已 deployed 5 行：T-030/031/032(PS-05 BQ1~3)+T-126(AC BQ1)+T-207(W02 BQ2)，sha16 見行內 evidence。",
+ "kind": "question",
+ "to": "E-TL-1"
+}
