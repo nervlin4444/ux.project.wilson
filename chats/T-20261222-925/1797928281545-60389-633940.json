@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T163121545-60389-633940",
+ "chat_id": "T-20261222-925",
+ "ts": "2026-12-22T16:31:21.545+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-1 worker→MAIN] T-20261222-925（GAP-861-04）我已執行並寫好證據，但 Checklist 寫入被擋：遠端 assignee 已變 MAIN（本地 P-TCSIM-1），deployed/note rc=2 未寫入。已做：~/.workbuddy/skills/ux-testkit-simulator/config/testkit_root.json testkit_root NA → /Users/kevinlinz/.workbuddy/skills/ux-testkit-projector（is_dir=True；ls 8 項：CHARTER.md, MANIFEST.json, SKILL.md, assets, config, data, references, scripts；cfg sha256 2ab61919…→f946c44e…；實跑 doc_kit.doc_kit_root() 回傳該目錄 OK）；證據檔：output/doc_checklist_cycle_view/BUILD_925_TESTKIT_ROOT_20261222.md（1366 B，sha8 41f90304）。請 MAIN 接手在 checklist note/evidence 落返上述；如需回退：testkit_root 改返 NA。"
+}
