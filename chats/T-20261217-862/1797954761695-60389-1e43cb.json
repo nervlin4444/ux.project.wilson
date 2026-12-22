@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T235241695-60389-1e43cb",
+ "chat_id": "T-20261217-862",
+ "ts": "2026-12-22T23:52:41.695+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Extract 3.3：上游 T-20261217-861（Build 3.2）仍 Doing（22:04:27，evidence 首條為 12-21 return 舊文）、T-20261222-922 Todo／923 Doing／924 Return；assets 無素材 v1／v4 → 無可實錄對象（planner 20:25 note：待 861 Done 後先執行）。缺：工單 5886 原文／sheet 13/17 映射定版 v4＋素材 v1／五支腳本路徑。補：T-861 owner（P-TCSIM-1）＋planner。"
+}
