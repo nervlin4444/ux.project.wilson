@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T180529438-60389-8769a5",
+ "chat_id": "T-20261222-927",
+ "ts": "2026-12-22T18:05:29.438+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed 覆核 PASS] SKT-TRF-19 v2.2 REC／TC／manifest（20261222）逐條 acceptance：① self-test --date 20261222 實跑 rc0；ok=true；deterministic 3/3 true；placeholders 3/3 false；cases=25；tickets=2。註：self-test tc_sha8=9afe0643 與磁盤 TC f7f2b25c 不同，因 TC 內文嵌入 temp 目錄 REC 路徑（diff 證 temp REC a34075bc…），屬 self-test 機制；磁盤 TC sha 與 manifest ticket raw_sha256 一致。② 三檔存在，sha256：REC_STOCKTAKE_20261222.md 023cb4a0fc8c7eded0081572cb043142c42ecf6734708023b33cf14e9ae12680（sha8 023cb4a0）；TC_STOCKTAKE_20261222.md f7f2b25ca1a0d6ef12d0cb3315acd34c593532f55255bd68c222d3531c57daf4（sha8 f7f2b25c）；workorder_manifest.json 54455fcca6c80dfae24a088020cf4ff43b45133532e2d5d0987b4ccb98f20f71（sha8 54455fcc）；三檔＋腳本同為 17:44:48；manifest 內 tickets raw_sha256 REC=023cb4a0…／TC=f7f2b25c… 對齊磁盤。③ REC 含 R-01（MIXED 表頭分類）、R-02（一次盤點＝一個批次）、R-09（MIXED 唔限制範圍）、R-10（上傳當下 acclot 即時銷售／調撥、後綴 DOA/TI）、R-14（DOA 優先全盤全對、其餘撥入 SOH）齊。④ TC 含 TC-01／TC-02／TC-12／TC-17／TC-18；前置條件單一跨 stock_type 批次 410060（MIXED），410061 0 命中。⑤ 舊字眼 4 詞（410061／每張 closing 只屬一個 stock_type／各自批次／契約）於 REC、TC、manifest 實測各 0 命中。⑥ 上述 sha256＋self-test 輸出已記本 note。未上 GitHub（U-P0-07）；未碰原始 docx；未改別隊。"
+}
