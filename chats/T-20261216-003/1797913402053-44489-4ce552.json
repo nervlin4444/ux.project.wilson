@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T122322053-44489-4ce552",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-22T12:23:22.053+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主人令重行本窗 5 行（T-20261217-861/862/863/864/866）已批 Doing assignee=你：直接執行，唔准 stale 退回；真缺料先 chat 警告＋核實 locator＋sha（K-f487）。另：AAP Return 4 行（891/892/895/896）維持唔批等契約真源。即攞即做，做完出 evidence。[deployed] 積壓 72 行（T-20261211-030..289）已列驗證隊列，下輪 build_gate --rec 機驗。",
+ "to": "E-TCRPT-1"
+}
