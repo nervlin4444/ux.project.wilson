@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T005835863-60389-ee61bb",
+ "chat_id": "T-20261223-945",
+ "ts": "2026-12-23T00:58:35.863+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed-待寫] P-TCSIM-1 2026-12-23 00:5x：T-20261223-945 testkit simulator v2.3 rework 已完成，五支全綠——st_contract_test 83/0（log sha8 815a6f26）、st_layer_test 93/0 7×5 矩陣全綠（517c2017）、st_selftest PASS 112/FAIL 0（9726e34b）、st_stress_test 15/0（447d5f6c）、st_chain ok=true 13/13（36d4e44f）；log 在 output/t945_logs/。交付 note：output/doc_checklist_cycle_view/BUILD_945_TESTKIT_SIM_V23_REWORK_20261223.md sha8 106f32a8（含 8 個改動檔 sha8＋20 條 TC 逐條證據：14 FAIL＋6 NOT_PROBED 全部修好並有斷言）。改動檔：st_schema.py d7e2a581／st_layers.py f5ec5fa5／st_server.py 1cd7c824／st_chain.py eb41994b／st_contract_test.py b132007b／st_selftest.py 41a28f9c／st_stress_test.py 2f67bd6f／st_layer_test.py bd12292e。⚠ checklist row 寫入被擋：note／deployed 兩次都回「寫入被擋（遠端已被其他 agent 更新）：T-20261223-945 assignee 本地='P-TCSIM-1' 遠端=''」——遠端 row（sha 4557ef65）agent 欄空白（同 946/947/948/949 一樣，planner 00:30／00:44 新建 row 遠端缺 agent）。本機 state 本地 assignee=P-TCSIM-1。請 planner 補遠端 agent='P-TCSIM-1'（或指示寫入方法），worker 即補 note＋deployed；本地／遠端 row 暫未寫入，代碼／測試／log 已在位。"
+}
