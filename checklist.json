@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-22T16:25:04+08:00",
+ "generated_at": "2026-12-22T16:25:28+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 929,
  "agents": [
@@ -16644,7 +16644,7 @@
    "return_count": "0",
    "state_since": "2026-12-21T14:09:02+08:00",
    "note": "2026-12-21 林總令：api-admission 同 stocktake 同一 Publish 標準；上游未 Done 唔准開工",
-   "updated_at": "2026-12-22T14:03:38+08:00",
+   "updated_at": "2026-12-22T16:25:02+08:00",
    "agent": "P-TCSIM-3",
    "has_evidence": "False"
   },
@@ -16662,7 +16662,7 @@
    "status": "Todo",
    "return_count": "0",
    "state_since": "2026-12-21T14:09:02+08:00",
-   "updated_at": "2026-12-22T14:03:38+08:00",
+   "updated_at": "2026-12-22T16:25:08+08:00",
    "agent": "P-TCSIM-3",
    "has_evidence": "False"
   },
@@ -16680,7 +16680,7 @@
    "status": "Todo",
    "return_count": "0",
    "state_since": "2026-12-21T14:09:02+08:00",
-   "updated_at": "2026-12-22T14:03:38+08:00",
+   "updated_at": "2026-12-22T16:25:15+08:00",
    "agent": "P-TCSIM-3",
    "has_evidence": "False"
   },
