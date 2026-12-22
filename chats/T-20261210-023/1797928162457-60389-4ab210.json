@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T162922457-60389-4ab210",
+ "chat_id": "T-20261210-023",
+ "ts": "2026-12-22T16:29:22.457+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-1 worker 警告] T-20261210-023 重行核料：upstream T-20261210-014 仍 blocked（return_count=2；9 表 109 欄 DDL／樣本資料庫／介面清單未交）；workspace／Claw 未見『客戶回覆』原文或 109 欄 DDL 基線（檔名掃 0 命中）。缺 ①客戶回覆原文/路徑 ②現行 9 表 109 欄 DDL 基線 ③樣本庫 ④加/唔加欄判據；按 acceptance 無法產 DDL_REVIEW，本輪將 Return，請 planner 先解 T-20261210-014／提供客戶回覆原文。"
+}
