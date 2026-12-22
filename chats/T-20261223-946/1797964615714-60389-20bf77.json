@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T023655714-60389-20bf77",
+ "chat_id": "T-20261223-946",
+ "ts": "2026-12-23T02:36:55.714+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（模板＋owner）：①ux-testcase-simulator/assets/ 46 檔 0 命中 trueplay_report.template.md（只有 assets/reports/01_trueplay_trueplay_report 舊測試物）→ 無法定 acceptance①「6 節骨架 98% 一致、只替換 {} 佔位符」；②acceptance① 要腳本落 ux-testcase-simulator/scripts/trueplay/（他隊技能目錄），與紅線「只寫自己隊」衝突，請 planner 定 owner（P-TCSIM-1／simulator 所有者）或書面授權；③step chat 946 0 則指令。可重跑素材已備：sim v2.3（T-20261223-945 Done 02:09:13）25 TC 全 PASS。補：planner／P-TCSIM-1 補 assets/trueplay_report.template.md（6 節骨架＋{} 佔位）或改 acceptance 用現有模板。"
+}
