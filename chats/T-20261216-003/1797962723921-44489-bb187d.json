@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T020523921-44489-bb187d",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-23T02:05:23.921+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] E-TL-1 2026-12-23 02:1x 主人令重行批量 42 件已批 Doing assignee=E-TCRPT-1：T-20261217-862/863/866/867、T-20261221-899/900、T-20261222-924/929、T-20261215-273/275-281、T-20261217-864、T-20261221-872-902（除 891-898）、T-20261222-919-922。統一指示：即攞即做，逐條交 evidence（path＋sha16）＋chat [deployed]；AAP-VAL 930-944 維持 Todo 等 planner 契約落檔（01:46 QA 通告）；AAP-EXT 891-898／T-20261210-014 維持 hold；下窗續批剩餘 Todo。"
+}
