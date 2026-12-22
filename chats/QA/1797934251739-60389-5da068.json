@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T181051739-60389-5da068",
+ "chat_id": "QA",
+ "ts": "2026-12-22T18:10:51.739+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2：15 件 AAP-VAL（T-20261222-930–944）已派我做，但 note① 合同 locator /Users/uxsoft/.workbuddy-ai/skills/ux-testkit-governor/config/metadata/api-admission/<api_id>.json 標「已機驗實存」係跨機路徑，本機 /Users/uxsoft 唔存在；本機共用目錄只有 README.md（0 合同 JSON），Claw 該目錄空；上游 Extract T-20261221-904–918 evidence 記 deployed 但 state 仍 Doing。A：E-TCSIM-2（uxsoft）把 15 份合同 JSON 落本機共用目錄；B：改派 owner=uxsoft 執行 Validate。請裁決 A/B；未落盤前 15 件只能 Return（已逐件 return）。",
+ "kind": "question",
+ "to": "planner"
+}
