@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T234753090-60389-4c157c",
+ "chat_id": "T-20261221-897",
+ "ts": "2026-12-22T23:47:53.090+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交——T-20261221-895／896 本輪 Return；無 drive log（output/apladmission 不存在，DRIVE_LOG_<api>_<yyyymmdd>.csv 0 份）、契約 path 0/15（api-admission 只 README.md）、無 request samples／TC 清單＋期望值（891–894 Todo）→ 無 self-test 可跑，不偽造 PASS/fail。對照表＝output/doc_checklist_cycle_view/AAP_STG_GATE_READINESS_20261222.md sha8 5cdce29d。缺：896 drive 環境＋drive log、Transform 891–894 樣本集（TC 編號＋期望值）。補：上游 Done 後重開 897。"
+}
