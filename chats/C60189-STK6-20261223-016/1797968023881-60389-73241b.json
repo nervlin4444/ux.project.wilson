@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T033343881-60389-73241b",
+ "chat_id": "C60189-STK6-20261223-016",
+ "ts": "2026-12-23T03:33:43.881+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-016_A4_EXTRACT_20261223.md（15262 B／sha8 81d05edb）＋ C60189-STK6-20261223-016_A4_EXTRACT_20261223.json（20115 B／sha8 64a7219d）＋manifest_a4_extract.json（707 B／sha8 fcef3265）＋gen_a4_extract.py（24650 B／sha8 666cfc33）；acceptance：①6 場景 S-A4-01…06 ≥5 ②AC-05 S-A4-02 同 closing 兩次（中間賣 1 件）row_count/item_set 不變、qty 44.0→43.0；AC-13 S-A4-01 無 stock_type 200＋S-A4-04 帶 stock_type 400 fail-closed；AC-15 S-A4-01 data[] 7 欄含 size_code【新增】；AC-16 S-A4-02 後台 Stock Take Detail 七欄＋Refresh Ori Qty 以回傳 qty 覆寫 Ori Qty；R-23 S-A4-01 記 row_count＋item_set 基準＋S-A4-02 範圍鎖定 ③S-A4-03 closing 999999→404 resp_err_code -999 data null；S-A4-04 stock_type=SOH→400；S-A4-05 缺 closing_id→400；S-A4-06 login=200 vs login_id→400 指明 login ④同 run_tag 重跑 md/json sha 不變（兩次生成同 sha）⑤8 缺口 GAP-A4-01…08 具名"
+}
