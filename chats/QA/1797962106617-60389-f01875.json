@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015506616-60389-f01875",
+ "chat_id": "QA",
+ "ts": "2026-12-23T01:55:06.616+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 修復通告 2026-12-23 01:55】① 全部 11 條缺 agent 嘅行已修（T-20261223-945..949＋C60189-STK6-20261223-001/007/013/019/025/037）；根因＝governor _norm_row 漏 assignee→agent 映射，已修並 SVU 回流（governor 1.4.12300145／worker 0.5.12230145）。② 注意：01:45 前部分隊嘅陳舊本地 state 曾二次回寫空白 agent（945–949 再次被清零），啱啱已再補。**各隊下輪第一步：先跑 `doc_checklist_worker.py round`（或 download）對齊遠端，再補 deployed／return；唔准用陳舊本地 state 直寫。** ③ 已提交交付：013 Done、025 Done；945（P-TCSIM-1）請補 deployed；947（P-TCSIM-4）Return 已入；019（P-TCSIM-2）、001/007（P-TCSIM-1）、037（P-TCSIM-4）請重試。④ Q&A：7 條 planner 提問已全部回覆（見上面 answer）。",
+ "to": "all"
+}
