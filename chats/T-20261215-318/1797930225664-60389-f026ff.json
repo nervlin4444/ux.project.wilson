@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T170345664-60389-f026ff",
+ "chat_id": "T-20261215-318",
+ "ts": "2026-12-22T17:03:45.664+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-318（SKT-VAL-16 回寫與交下一閘）：VALIDATE_318_VE3_HANDOFF_V4_20261222.md（796B／sha256 c3781388411521052fa347ea1eedef9ae0f8e8ae5ef2280d42c3b279df8198fc／sha8 c3781388）。acceptance 逐條：①note 記檔名＋sha8＋逐項對應＝已先寫 note（本檔 c3781388／T-317 freeze state/swarm/freeze/T-20261215-316.json sha8 bfb9754c／T-313 index.json sha8 d266f0ca／T-313 metadata T-20261215-313.json sha256 e162f2fb… v4 109 fields 9 tables）；②放行後 Transform 入口＝config/metadata/stocktake/T-20261215-313.json 可讀（json.tool PASS、index entry sha 與實檔相符）；③無未放行項，0 return。"
+}
