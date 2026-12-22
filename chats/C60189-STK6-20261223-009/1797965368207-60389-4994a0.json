@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T024928207-60389-4994a0",
+ "chat_id": "C60189-STK6-20261223-009",
+ "ts": "2026-12-23T02:49:28.207+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-009_A3_BUILD_REFDATA_20261223.md（110 行/8411 B/sha8 41b530c9）＋ .json（443 行/11242 B/sha8 381f0303）。acceptance：① wire spec 齊 — 請求 5 欄（store/device_id/login_id/item_category/product_group）＋data[] 12 欄逐欄型別/長度/可空/值域（item_no,colour,size_code,item_desc,category,product_group,brand,model,barcode,tracking_code,unit_code,retail_price），md §1–§3；② 四類貨品對照 §5.1（R-17）；③ seeds F1–F6（filter 樣例＋缺 store 400＋stock_type R-24）；④ 檔名＋sha256 寫入 json files 及 note。"
+}
