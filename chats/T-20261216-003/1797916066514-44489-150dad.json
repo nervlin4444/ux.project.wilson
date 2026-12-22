@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T130746514-44489-150dad",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-22T13:07:46.514+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[approved] E-TL-1 機驗 sha16 親算 PASS 蓋 Done：T-20261211-129 T-20261211-206 T-20261211-209 T-20261211-214 T-20261211-215 T-20261211-217 T-20261211-222 T-20261211-230 T-20261211-233（PS-05 素材 3 行＋T-842 對 1db77d3a）"
+}
