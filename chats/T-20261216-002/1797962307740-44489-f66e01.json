@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T015827740-44489-f66e01",
+ "chat_id": "T-20261216-002",
+ "ts": "2026-12-23T01:58:27.740+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261223_gen_d1/round_d1_eval_targets_20261223.md；sha16=1fc0af10372a89ec；baseline=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261223_gen_d1/round_d1_eval_targets_20261223.json；index.db sha16=b2e6c18dd36001b9；signoff_register 1562 行（delivered 462/未收口 1100）＝本輪測試目標已抽；四類報告目標映射已落 round 紀錄，逐票 materials+baseline 照既有生成器承接"
+}
