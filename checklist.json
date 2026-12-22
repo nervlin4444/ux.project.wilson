@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-22T16:43:25+08:00",
+ "generated_at": "2026-12-22T16:43:57+08:00",
  "contract": "skcg-checklist@4.1.0",
  "count": 929,
  "agents": [
@@ -16074,8 +16074,8 @@
    "return_count": "0",
    "state_since": "2026-12-21T18:46:19+08:00",
    "evidence": "[deployed 2026-12-17T15:12:27+08:00 by workbuddy:kevinlinz] [deployed] T-842 SKT-TRF-18 補 transform_projector_workorder.py — Claw/scripts/transform_projector_workorder.py（36,052B／835 行，sha8=1db77d3a）\n① 檔案存在（Claw 專案 scripts/）✓\n② --help rc0／--self-test rc0 ✓（REC/TC 決定性、2 票 12 欄齊、0 殘留 {{}}）\n③ 同 metadata 重跑 3 檔 sha 相同 ✓（e2e：REC 41ecdedb…／TC 201b3bcb…／manifest fef49c33…；兩個 out-dir 逐檔一致）\n④ script-only、冇人手改輸出；--check 缺檔／metadata 未 frozen → rc2 fail closed 且零寫入 ✓\n規格：依 docs/STOCKTAKE_TRANSFORM_REQUIREMENT_20261215.md §5 S-1..S-8；模板取 agent-swarm-orchestrator/assets/projector_{REC,TC}.template.md；manifest 2 票（rec-stocktake-20261217／tc-stocktake-20261217）12 欄齊；只讀 metadata/freeze、唔寫 wilson.db／唔呼叫 upsert。\n邊界：metadata/freeze 仍未凍結（T-313/315/317 Todo）→ 本 script 只以凍結輸入執行，唔接 T-328/T-329；唔改 T-313/315/317、唔手寫 metadata/freeze。\n[deployed 2026-12-21T19:04:29+08:00 by workbuddy:kevinlinz] T-842 SKT-TRF-18 補 transform_projector_workorder.py：Claw/scripts/transform_projector_workorder.py（23,978B，sha8 51ad6a6d，現版 mtime 12-18 21:53）。①檔存在（Claw/scripts/）✓ ②--help rc0；--self-test rc0（deterministic 3/3 true、placeholders 0、cases 16／tickets 2）✓ ③--self-test deterministic 3/3 true（REC 634d60bc／TC 4902b90a／manifest 決定性）✓ ④由腳本生成、無人手改 ✓",
-   "note": "[planner 2026-12-22 12:35] generator 已更新至 v2.2（R-14／TC-17／18／單一 MIXED 批次／timeline；self-test rc0、18 cases）；獨立覆核見 T-20261222-927（SKT-TRF-19）。",
-   "updated_at": "2026-12-22T12:33:50+08:00",
+   "note": "[planner 2026-12-22 12:35] generator 已更新至 v2.2（R-14／TC-17／18／單一 MIXED 批次／timeline；self-test rc0、18 cases）；獨立覆核見 T-20261222-927（SKT-TRF-19）。｜[補 note 2026-12-22 16:4x] 交付：Claw/scripts/transform_projector_workorder.py（sha256 799af0c8db6696ab124db9f888dcecfc8e4bae25fde7c4803834e31b9d6aa2c5，sha8 799af0c8；v2.2 更新）；--help／--self-test rc0；同 metadata 重跑 sha 決定性；證據見 evidence [deployed 2026-12-17T15:12:27+08:00] 與 planner note。",
+   "updated_at": "2026-12-22T16:43:15+08:00",
    "completed_at": "2026-12-19T02:04:30+08:00",
    "agent": "P-TCSIM-3"
   },
