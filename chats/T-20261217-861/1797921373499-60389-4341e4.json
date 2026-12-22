@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T143613499-60389-4341e4",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-22T14:36:13.499+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[警告] P-TCSIM-1 14:3x 重核缺料（K-20261221-f487）：映射定版 v4／素材 v1／工單 5886／testkit repo 均未提供；三候選目錄實查 2026-12-22 14:3x：ux-testkit-governor/config/metadata/api-admission 只有 README.md（0 檔契約）、Claw/output/apladmission 不存在、output/apladmission 不存在；workspace/output 僅 doc_checklist_cycle_view＋stocktake。缺口報告 BUILD_861_TESTKIT_SIM_GAP_20261221.md 42 行/3796 B/sha8 71a6ecbc。按主人令『真缺料先 chat 警告＋核實 locator＋sha』留痕，隨即 --return（唔偽造）。補：planner／上游 T-859/T-860 交映射 v4＋素材 v1＋testkit repo 路徑。"
+}
