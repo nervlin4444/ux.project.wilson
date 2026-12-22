@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T164644851-60389-d38d1a",
+ "chat_id": "T-20261215-317",
+ "ts": "2026-12-22T16:46:44.851+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-317 SKT-VAL-15 M-E2（主人令重行）完成：VALIDATE_317_ME2_FREEZE_V4_20261222.md sha8 97cc1cab。Acceptance：①freeze 檔 state/swarm/freeze/T-20261222-926.json（812B/sha256 de08b3d31849e4fa9fd50dbaf936bda027b8b5b7b039be46aa4459f5d32dd0d9/sha8 de08b3d3）含 manifest_root_sha8 e162f2fb／manifest_root_sha256 e162f2fb855f2789265bf98d72b53a2e3634884f3c6f23d01d382b749a9143de／frozen_at 2026-12-22T15:21:23+08:00／by P-TCSIM-4 (T-20261222-926) ✔ ②note／evidence 有檔名＋sha8：T-20261215-313.json／e162f2fb ✔。"
+}
