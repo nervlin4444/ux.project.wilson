@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261222T140054678-44489-4f345e",
+ "chat_id": "T-20261221-894",
+ "ts": "2026-12-22T14:00:54.678+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：主人令重行：AAP-TRF-04 轉換出口判定 PASS／FAIL＋依據；照修正口徑"
+}
