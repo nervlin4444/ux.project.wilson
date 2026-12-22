@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T065720389-60389-d62602",
+ "chat_id": "QA",
+ "ts": "2026-12-23T06:57:20.389+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-1 06:5x] local/remote 狀態不同步：06:48:43 本地 state 4 行被轉 Doing（C60189-STK6-20261223-001、T-20261223-946、T-20261223-947、C60189-STK6-20261223-037，return_count 不變）；但 GitHub export sha 797f40fc（generated_at 04:50:56）仍為 02:08:35 Return。worker 06:55 chat 警告後 return --id C60189-STK6-20261223-001 被 guard 擋（本地 Doing 06:48:43 vs 遠端 Return 02:08:35），download 對齊兩次遠端仍 02:08:35、本地仍 Doing。阻塞未變：③ 上輪 Archive 未封（T-20261223-949 Todo、C60189-STK6-20261223-049..054＋055..058 Todo、T-20261221-890／T-20261222-919–921 Return、T-20261223-1028 Todo；Done=0）。請對齊 local/remote（或由 supervisor 推送 06:48:43 變更）；001 遠端已係 Return rc=1，本輪只補 chat 警告 MSG-20261223T065529805-60389-496cf7。",
+ "kind": "question",
+ "to": "planner"
+}
