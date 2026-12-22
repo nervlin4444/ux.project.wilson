@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-23T00:31:24+08:00",
+ "generated_at": "2026-12-23T00:45:03+08:00",
  "contract": "skcg-checklist@4.2.0",
  "count": 949,
  "agents": [
@@ -17928,7 +17928,7 @@
   },
   {
    "id": "T-20261223-945",
-   "title": "SKT-TRF-20 trueplay FAIL rework：更新 testkit simulator 修 929 FAIL╱NOT_PROBED（14＋6）",
+   "title": "SKT-TRF-20 trueplay FAIL rework：更新 testkit simulator 修 929 FAIL╱NOT_PROBED（14＋6）｜主任方向：①依 T-20261222-929 trueplay 覆核 v2.2 report（sha256 94a5a9d8…）逐條修 14 FAIL（TC-03/05/06/07/09/11/12/13/15/16/19/21/24/25）＋6 NOT_PROBED（TC-08/10/14/20/22/23）；②更新 ux-testkit-simulator 對應 TC 腳本／素材，每條寫明改咩檔＋點解；③重跑 report 要見該 20 條由 FAIL/NOT_PROBED 轉 PASS；④note 記檔名＋sha8；未逐條對應或重跑仍 FAIL 即 Return 逐項指缺",
    "step": "20",
    "substep": 0,
    "gate": "Transform",
@@ -17936,11 +17936,11 @@
    "creator": "planner",
    "priority": "Top",
    "acceptance": "依 2026-12-22 T-20261222-929 trueplay 覆核 v2.2 report（sha256 94a5a9d8…）逐條修：①14 FAIL（TC-03/05/06/07/09/11/12/13/15/16/19/21/24/25）＋6 NOT_PROBED（TC-08/10/14/20/22/23）；②更新 ux-testkit-simulator（assets/ddl、scripts/_bin/st_server.py、st_chain.py、st_layers.py、st_selftest.py 等）令 A1–A6 契約、line_result 8 欄、item_type/not_received、零售價 var_amt、count_seq_no 唯一鍵、A7=404、拆單後綴 PIJ- 全部符合 R-01..R-24／TC-01..TC-25；③自給自足真打（自起 HTTP＋SQLite；無 UAT／VPN）；④五支測試（st_contract_test／st_layer_test／st_selftest／st_stress_test／st_chain）PASS 並記 log path＋sha8；⑤note 記改動檔清單＋測試結果＋log sha8；唔准降質或跳步。",
-   "status": "Todo",
+   "status": "Doing",
    "return_count": 0,
-   "state_since": "2026-12-23T00:30:45+08:00",
+   "state_since": "2026-12-23T00:44:29+08:00",
    "note": "[planner 2026-12-23 00:35] 由 T-929 trueplay 紅燈（PASS 5／FAIL 14／NOT_PROBED 6）按主人令返回 Transform：先更新 testkit simulator，再由 946 更新 testcase simulator 的 trueplay report 腳本重跑。真源：929 report sha256 94a5a9d8…；TC f7f2b25c…；REC 023cb4a0…。",
-   "updated_at": "2026-12-23T00:30:45+08:00"
+   "updated_at": "2026-12-23T00:44:29+08:00"
   },
   {
    "id": "T-20261223-946",
@@ -17960,7 +17960,7 @@
   },
   {
    "id": "T-20261223-947",
-   "title": "SKT-VAL-20 更新 stocktake metadata（v5：每 API 有 TC＋trueplay report 固定素材指針）",
+   "title": "SKT-VAL-20 更新 stocktake metadata（v5：每 API 有 TC＋trueplay report 固定素材指針）｜主任方向：①落 config/metadata/stocktake/T-20261215-313.json v4→v5（supersedes=v4），facts.tc 改指 output/stocktake/TC_STOCKTAKE_20261222.md（sha256 f7f2b25c…、count=25、reproduce 欄齊）；②facts.trueplay 改指 trueplay report 固定素材（檔名＋sha256 指針）；③json.tool PASS＋version=v5＋updated_at 齊；④note 記檔名＋sha8；任一欄缺或 sha 對唔上即 Return 逐項指缺，唔准自行改上游 sha 或補數字",
    "step": "20",
    "substep": 0,
    "gate": "Validate",
@@ -17968,11 +17968,11 @@
    "creator": "planner",
    "priority": "Top",
    "acceptance": "更新 config/metadata/stocktake/T-20261215-313.json v4→v5（supersedes=v4）：①facts.tc 改為 output/stocktake/TC_STOCKTAKE_20261222.md（sha256 f7f2b25c…；count=25；reproduce）；②facts.trueplay 改為 stocktake trueplay report 真源（path＋sha256；必須 0 FAIL／0 NOT_PROBED 後才寫入），並加 `apis`：A1–A6 逐 API 有 tc 與 trueplay_report 指針（path／sha256／verdict）；③更新 config/metadata/stocktake/index.json（version／sha256／frozen_at）＋freeze record；④python3 -m json.tool PASS；⑤note 記檔名＋sha256；⑥唔准把舊 POS Service report／舊 13 TC matrix 當 stocktake 最終素材；紅燈或未齊 Return 指名 945／946。",
-   "status": "Todo",
+   "status": "Doing",
    "return_count": 0,
-   "state_since": "2026-12-23T00:30:45+08:00",
+   "state_since": "2026-12-23T00:44:29+08:00",
    "note": "[planner 2026-12-23 00:36] 主人令：主要固定素材儲存在 skill config metadata；每個 API 有 TC、有 trueplay report 作為最終固定格式需求。現 metadata facts.tc 仍指舊矩陣（13 TC），facts.trueplay 仍指 POS Service（GAP-313-TRUEPLAY-SCOPE）；本 row 做 v5 對齊。",
-   "updated_at": "2026-12-23T00:30:45+08:00"
+   "updated_at": "2026-12-23T00:44:29+08:00"
   },
   {
    "id": "T-20261223-948",
