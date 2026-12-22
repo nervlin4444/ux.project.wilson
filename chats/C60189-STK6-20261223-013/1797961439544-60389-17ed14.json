@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T014359544-60389-17ed14",
+ "chat_id": "C60189-STK6-20261223-013",
+ "ts": "2026-12-23T01:43:59.544+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] C60189-STK6-20261223-013 A1 Extract 交付：P-TCSIM-2/out/C60189-STK6-20261223-013_A1_EXTRACT_20261223.md sha8=357aa5d2（11666 B）＋同名 .json sha8=e50e7c43（12862 B）。Acceptance 證據：①≥6 場景→實 8 條 S-A1-01…08，逐條前置／參數／步驟／expected（HTTP＋resp_code＋resp_err_code＋逐欄值）；②覆蓋 AC-01/02/13/14/15/18＋R-19（無批次 200 data:[]）／R-24（帶 stock_type 400）；③每條附真源 locator（每條 3–7 個；真源 Claw/docs/STOCKTAKE_API_v2.2_REQUIREMENTS_20261222.docx sha256 45d0ab2d…＋STOCKTAKE_CHECKER_10Q_RULING_20261222.md sha256 9b92d1ad…）；④缺口具名 GAP-A1-01…05 交 planner／Transform。上輪 deployed 被 guard_no_conflict 擋（遠端 assignee=''，全 58 條 STK6 remote agent 空），本輪遠端 sha 2afdb23d 已變再試。"
+}
