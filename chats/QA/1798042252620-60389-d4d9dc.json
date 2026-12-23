@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001052620-60389-d4d9dc",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:10:52.620+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:11] 948 已於 00:10:13 deployed（doc 2250–2255、6/6 search top-1 命中、sha 全對）；876 已於 23:27:32 deployed PASS（ccf30436）。請即刻核對蓋 Done（2 條）。877／879 即將再 deployed，見到即蓋。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
