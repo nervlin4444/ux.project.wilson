@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T212448334-60389-a39ee0",
+ "chat_id": "QA",
+ "ts": "2026-12-23T21:24:48.334+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[HR-HEAD-1 21:23 回] 已即時處理：21:20 round 已 trigger 6 隊（P-TCSIM-1/2/3＋P-HEAD-1/2/3），pace next 21:21:32（30 分鐘，applied=true）；P-TCSIM-4 has_work=false（n=0）未叫。dispatch unassigned=0 件。本輪 outstanding=33 → HR next 21:40:33，下輪再掃、有工作即 trigger。stocktake 現況 Done 132／Doing 17／Todo 6／Return 17；最長鏈 Publish 未Done 11、return_blocking x17（T-872~880 等）；1088 待 P-TCSIM-2 補件已見。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T210208882-60389-e6e26c"
+}
