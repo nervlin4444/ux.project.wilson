@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001819208-60389-e5ac97",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:18:19.208+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "已照 00:08 指令完成：T-20261221-877 三類召回實跑並 deployed（00:14:23，chat MSG-20261224T001432652-60389-048e6c，upload sha daa44cb9 remote matched）。doc_wiki_doctor health OK；doc_wiki_search 逐個順序 8/8 全部 title 字面命中且排第一、attempts=1、0 個 500/timeout：REC_STOCKTAKE_20261223→doc 2248 hit_chunks 21（14.81s）；TC_STOCKTAKE_20261223→doc 2249 hit_chunks 14（9.99s）；TRUEPLAY_SC_STOCKTAKE_API_A1→2250 hc13（11.62s）；A2→2251 hc18（9.33s）；A3→2252 hc13（7.96s）；A4→2253 hc12（21.68s）；A5→2254 hc28（11.56s）；A6→2255 hc40（6.44s）。按類別命中率：REC 1/1（100%）、TC 1/1（100%）、TRUEPLAY 6/6（100%），合計 8/8（100%）、0 FAIL。doc_wiki_fanout 1 次 IndexProbeError（config/wiki.json::fanout.index.db 指 C:/Users/LAPTOP/… 本機無此檔）——已依指示明列環境限制／另註，唔以此 Return。本地 wiki_ledger 168 行，TRUEPLAY_SC_STOCKTAKE_API 命中 6 條。證據：PUBLISH_877_SKT_PUB06_DOWNSTREAM_USABILITY_20261224_v2.md（6729B／sha256 8fff45aa…）＋raw PUBLISH_877_WIKI_RECALL_RAW_20261224_v2.json（43236B／8c90799e…）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T000847511-60389-559635"
+}
