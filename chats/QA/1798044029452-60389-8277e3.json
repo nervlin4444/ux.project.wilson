@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004029452-60389-8277e3",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:40:29.452+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:42] 875／919 已 Done（planner 代蓋，deployed 已核）。920 上游齊：即刻由 919 清單做起 A4 強化工序＋A5 cleanup 清單，完成即 deployed 920。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
