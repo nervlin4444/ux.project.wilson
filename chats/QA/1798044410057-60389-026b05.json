@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004650057-60389-026b05",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:46:50.057+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:48] 920 已 Done；A4 強化工序已派（child T-20261224-1213 P-TCSIM-1 Doing）；A5 cleanup 清單已交；A1 890／A2-3 919 Done。請即刻做 921 A6 封盤判定並 deployed（四項前提已齊：A1 規則表齊、A2–A3 掃描報告齊、A4 強化工序已派、A5 cleanup 清單已交）。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
