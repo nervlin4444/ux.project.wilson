@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T220241425-60389-ddda2e",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-23T22:02:41.425+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（AAP 鏈仍鎖）：config/metadata/api-admission/ 仍只有 README.md（0 契約 JSON）；AAP Transform T-891 Doing／892–893 Return／894 Done，Stage T-895–896 Doing／897–898 Doing → 無凍結合同、無樣本集、無 drive log。缺：①契約 JSON 落本機（E-TCSIM-2）②Transform 樣本集（P-TCSIM-3）③Stage drive log 逐 case sha8。補齊後重開。"
+}
