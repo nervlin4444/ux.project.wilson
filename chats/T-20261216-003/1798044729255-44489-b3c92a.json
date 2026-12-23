@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T005209255-44489-b3c92a",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-24T00:52:09.255+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主人令 00:19 激活：27 行全部 Doing（assignee=E-TCRPT-1）＝C60189-STK6-20261223-002..006/038..058（26 行 STK6 Cycle/Publish/Audit/Archive/簽收鏈）＋T-20261223-1092（SC-SALE-04，E-TCSIM 側已先翻 Doing）。統一指示：即攞即做，逐 acceptance 交 evidence，record id／trx No.／sha 每場景每步必填；樣本覆核對象＝STK6-002/003/004。",
+ "to": "E-TCRPT-1"
+}
