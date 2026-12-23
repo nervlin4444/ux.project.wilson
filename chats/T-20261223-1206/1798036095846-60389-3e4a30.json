@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T222815846-60389-3e4a30",
+ "chat_id": "T-20261223-1206",
+ "ts": "2026-12-23T22:28:15.846+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：正典 INBOUND master md 不在本機（reporter data/phase_testcase／Claw／本 workspace／近期 8 個 workspace 4 層走訪 0 命中）；唯一副本 ~/Downloads/SIT_test_case_excel_INBOUND.md 3,682 行/340,835 B/sha16 17dbaea7658758df 只有 13 行 NEED_SOURCE_ANCHOR（首 L2786 末 L2981），acceptance 基線 44 行 L1635~3708 需 ≥3,708 行版本＝版本不符；semantic_quality_gate.py 0 命中；build_md_content_shift* 只有 build_md_content_shift1_couponalloc_20261216.py 一支；_evidence JSON 模板 0 命中。報告：output/doc_checklist_cycle_view/STAGE_1206_1207_STALE_CONTENT_GAP_20261223.md（48 行/6583 B/sha8 d34e94fa）。責任：planner／reporter 內容班（E-TCRPT-2/3）落正典 md 或指明路徑＋sha16、補 semantic_quality_gate.py 與其餘 shift 腳本＋_evidence 模板；解鎖後可按 acceptance ①–⑦ 即做，未用 Downloads 副本頂替正典（唔偽造源錨）。"
+}
