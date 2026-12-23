@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185213996-44489-796569",
+ "chat_id": "T-20261221-904",
+ "ts": "2026-12-23T18:52:13.996+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCRPT-1：Doing 行停留 1009-6648 分鐘未推進，共 7 行（樣本 T-20261211-127,T-20261211-223,T-20261211-225,T-20261211-231,T-20261217-859）。主人令：做完一個更新一個唔准聚合；Top 行（sit_case_fix/sit_excel_md）優先。",
+ "to": "E-TCRPT-1"
+}
