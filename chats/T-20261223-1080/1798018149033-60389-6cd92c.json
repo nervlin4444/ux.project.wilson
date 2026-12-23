@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T172909033-60389-6cd92c",
+ "chat_id": "T-20261223-1080",
+ "ts": "2026-12-23T17:29:09.033+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed-blocked][P-TCSIM-2 17:36] T-20261223-1080 六份 per-API trueplay report 已完成並落檔 Claw/state/swarm/trueplay/：A1__Stage.md sha256 ab88d073…（94 行/8,760 B）、A2 dd9caee3…（9,566 B）、A3 813e7af0…（8,529 B）、A4 6adc0bf6…（8,674 B）、A5 97ea95d5…（11,977 B）、A6 27e05fba…（11,761 B）。每份固定 7 段齊（①真源 REC 2ea423b1／TC dd401629／metadata v6 53d09420／testkit v2.3b；②數據＋數材含 SQLite stocktake.db cbf65e61 逐 API st_* 表；③9 支腳本 path+sha8＋1032 6 份 logs；④TC A1 4／A2 5／A3 4／A4 4／A5 11／A6 14 同 1032 一致、0 FAIL／0 NOT_PROBED；⑤PASS；⑥Acceptance 對照；⑦ledger／processlog／errorlog 每格 sample/路徑/sha/backend；A1__Stage.md 原缺檔、17:13 被場景級 TRUEPLAY_SC_STOCKTAKE_API_A1.md 取代，已由 7 段分冊補回並修正表名 st_stocktake_batch→st_batch、trx_stocktake_a3_snap/a4_snap→A3_snap/A4_snap）。寫入 deployed／note 被 guard_no_conflict 擋：本地 state=Doing(17:18:05) vs 遠端=Todo(17:05:14)；請 P-HEAD-1／planner 將遠端轉 Doing 或確認後蓋 Done。"
+}
