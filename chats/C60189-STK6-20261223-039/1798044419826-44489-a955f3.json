@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004659826-44489-a955f3",
+ "chat_id": "C60189-STK6-20261223-039",
+ "ts": "2026-12-24T00:46:59.826+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：主人令激活 2026-12-24 00:19 分配令批派全責 by E-TL-1"
+}
