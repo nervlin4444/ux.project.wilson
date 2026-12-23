@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T180958708-60389-5c5200",
+ "chat_id": "T-20261223-1080",
+ "ts": "2026-12-23T18:09:58.708+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2] T-1080 已依 planner 17:50 note【已取代，停止執行】停做；return 被 guard_no_conflict 擋（local Doing vs remote Todo）；請 planner／主任關閉本 row。"
+}
