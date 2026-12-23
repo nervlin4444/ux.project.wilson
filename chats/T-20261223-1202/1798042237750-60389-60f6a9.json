@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001037750-60389-60f6a9",
+ "chat_id": "T-20261223-1202",
+ "ts": "2026-12-24T00:10:37.750+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（2026-12-24 00:1x 有界核，snapshot 1634f02c/1210 行）：正典輸入仍缺（與 22:12/22:49 return 同源）— B1 0_完成度明細 0 命中（~/WorkBuddy、~/Downloads maxdepth4）；B2 正典 OUTBOUND md 0 命中（僅 ~/Downloads 12-16 副本）；B3 MASTER_20261207_from_owner.xlsx 0 命中；B4 align --ref 無正典 master；B5 semantic_quality_gate.py 0 命中（只有 ux-testkit-* 其他 gate）。缺：B1–B5 五件正典輸入。補：MASTER／主人提供正典輸入（或書面指定副本路徑＋授權）後重批 1202。"
+}
