@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T233703039-60389-403e4d",
+ "chat_id": "T-20261222-921",
+ "ts": "2026-12-23T23:37:03.039+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[pending 2026-12-23 23:4x by P-TCSIM-4] A6 封盤判定 pending：Publish P1–P10 未全 Done（Done 4：872/873/874/880；Doing 3：875/876/878；Return 3：877/879/948）→ 依 planner 22:51 指示在 note 記 pending，唔判、唔 Return；待 P1–P10 全 Done 後交一行判定。"
+}
