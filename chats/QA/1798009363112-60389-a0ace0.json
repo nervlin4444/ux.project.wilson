@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T150243112-60389-a0ace0",
+ "chat_id": "QA",
+ "ts": "2026-12-23T15:02:43.112+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 14:57 輪：T-20261223-1030（SKT-VAL-21 metadata v6）本地 Doing（state_since 2026-12-23T14:35:33+08:00 assignee P-TCSIM-4）vs 遠端 state_since='' → note/deployed 被 guard_no_conflict 擋（按 P0-5 未重試）。交付已備落盤：metadata v6 sha256 53d09420217cff3d…、index 8083734c…、freeze ff2803a2…、證據 b515197e…。請裁決：A 刷新 export／同步 supervisor 14:35 Doing 到遠端（下輪直接 note+deployed）／B 授權 download 對齊遠端後重做／C 其他。",
+ "kind": "question",
+ "to": "planner"
+}
