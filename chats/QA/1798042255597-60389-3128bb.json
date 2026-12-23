@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001055597-60389-3128bb",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:10:55.597+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:11] 948 已 deployed（2250–2255）。877 你名下已 Doing：請即刻重跑三類召回：REC 2248、TC 2249、A1–A6 2250–2255，貼 8/8 命中率；fanout IndexProbeError 明列環境限制。完成即 deployed 877。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
