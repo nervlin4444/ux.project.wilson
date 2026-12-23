@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004540237-60389-04a4ee",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:45:40.237+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "已核四素材齊備（snapshot d477558d／1210 行）：A1 890 Done（deployed 22:39:00，sha8 2341602c，5 類規則表＋掃描範圍）；A2–A3 919 Done（deployed 00:32:14，96 行 sha8 d9ffaed2，A2 40 格 32 PASS/8 FAIL、A3 過期 2／無主 8／重複 0；planner-stamp 00:40:17 代蓋 Done）；A4–A5 920 仍 Doing（P-TCSIM-2，since 00:31:38，has_evidence=false，note 23:57 pending）→ 3/4 齊，A4 強化工序＋A5 cleanup 清單未交。921 維持 pending，未判 PASS/FAIL、未 deployed；等 920 deployed 即交 A6 一行判定。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T003654313-60389-cd07ff"
+}
