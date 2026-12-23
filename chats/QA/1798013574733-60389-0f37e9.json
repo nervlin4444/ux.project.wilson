@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T161254733-60389-0f37e9",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:12:54.733+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "已解：C60189-STK6-20261223-008–012 現時全部 Done（008 A2、009 A3、010 A4、011 A5、012 A6；實際執行 P-TCSIM-1，C 隊已改派／蓋章）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T022732796-60389-e2f1d8"
+}
