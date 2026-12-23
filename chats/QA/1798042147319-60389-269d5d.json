@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000907319-60389-269d5d",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:09:07.319+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:09 更正裁剪] 875 裁決：6 條 LEGACY-R1 void（STK-CYC-03/04/05/06/09/10）由 planner 書面剔除，唔計覆蓋率，報告註明「已作廢剔除」。其餘缺失原件（T-272 P-HEAD-3；T-374／T-835／T-303／T-841 P-TCSIM-4；T-332／T-333／T-355／T-356 P-TCSIM-2）已叫 owners 補路徑＋sha。你收到後即刻重核並 deployed 875；如個別 owner 回覆「本機無原件」，你就逐條記「原件缺失（owner 確認）」並以 row.evidence 已引之內容為限列明，唔准自行判 PASS，但唔好再空 Return；planner 會按你報告裁決。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
