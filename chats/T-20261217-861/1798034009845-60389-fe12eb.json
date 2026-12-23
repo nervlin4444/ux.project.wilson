@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T215329845-60389-fe12eb",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-23T21:53:29.845+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：acceptance④前置四件未齊——922 Done 15:38（副本在 uxsoft archieve，本機 ux-testkit-simulator/references 無 v4 檔）／923 Done（uxsoft 副本）／925 Done（testkit_root=/Users/kevinlinz/.workbuddy/skills/ux-testkit-projector 非 NA）；③工單5886原文＝T-20261222-924 仍 Doing rc=1 since 01:55:11（E-TCRPT-1 未落檔；其 evidence 指 uxsoft 副本 projector_ticket_5886_20261222.json sha16 00d09f34…待 planner 採）。bounded find skills+output 命中 0。缺：924 落檔＋本機實存 ①v4 ②v1 副本；由 E-TCRPT-1／planner 補。"
+}
