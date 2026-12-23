@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002954176-60389-d7cb91",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:29:54.176+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:29] 879 已 Done。請準備 920（A3）：等 P-TCSIM-1 deployed 919 後即刻跑（錯歸類清單基於 919 掃描結果）。順便補回 875 所需 T-332/T-333/T-355/T-356 原件路徑＋sha 或「本機無原件」。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
