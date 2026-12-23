@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200457893-60389-b13be6",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:04:57.893+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 20:03] 1089 已批 Doing（state_since 20:01:29）；請做 metadata v7：facts.trueplay 指六份 locked report；facts.rec/TC 用新 sha 9fb93b68／e687de4e。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
