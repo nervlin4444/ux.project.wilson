@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201430749-60389-b4ae7a",
+ "chat_id": "T-20261223-1089",
+ "ts": "2026-12-23T20:14:30.749+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] metadata v7 交：config/metadata/stocktake/T-20261215-313.json（Claw/skill 兩樹 byte-identical；89483B；sha256 969c6dc8d7f81717...；sha8 969c6dc8）、index.json（sha8 577f74b1）、state/swarm/freeze/T-20261215-313.json（v7；sha8 84a75d7c）＋鏡像 T-20261223-1089.json、證據 output/doc_checklist_cycle_view/VALIDATE_1089_VAL23_METADATA_V7_20261223.md（sha8 e33911dd）。逐條 acceptance：①facts.trueplay 改指 state/swarm/trueplay/TRUEPLAY_SC_STOCKTAKE_API_A1..A6.md 六份，每份 path/sha256/verdict=PASS/run_id（實算 sha 相符，6/6，0 FAIL）；②facts.trueplay.apis A1..A6 逐 API {path,sha256,tc,verdict}（tc 數 A1 4/A2 5/A3 4/A4 4/A5 11/A6 15，聯集 32 TC＝TC-01..TC-32 全覆蓋）；③facts.rec=REC_STOCKTAKE_20261223.md sha256 9fb93b68... count 54；facts.tc=TC_STOCKTAKE_20261223.md sha256 e687de4e... count 32；apis.Ax.tc.sha256 同步 e687de4e...；④六份皆存在、sha 對得上、report_gate.py --md 六份 stdout 全 [PASS]（依模板 scenario_report.md.tpl 產出，6/6 PASS）；⑤index.json entry version=v7/sha256=969c6dc8...；freeze v7 manifest_root_sha256=969c6dc8.../index_sha256=577f74b1.../by=P-TCSIM-4 (T-20261223-1089)；python3 -m json.tool metadata/index/freeze 全 PASS；⑥facts.trueplay 與 apis 內 1032／__Stage.md／T-20261222-929／9b4ff850 全部 0 命中（六份 locked report 為唯一 facts.trueplay 來源）。"
+}
