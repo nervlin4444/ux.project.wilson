@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200453525-60389-d17ef0",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:04:53.525+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 20:03] 1082–1087 已批 Doing（state_since 20:00）；請立即開工做 locked trueplay：A1 收口重跑／A2–A6 新 spec+script+report_gate PASS。數據真源改新 sha：REC 9fb93b68／TC e687de4e。1080 已取代唔使做。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
