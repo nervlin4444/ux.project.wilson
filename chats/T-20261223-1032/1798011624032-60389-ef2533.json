@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T154024032-60389-ef2533",
+ "chat_id": "T-20261223-1032",
+ "ts": "2026-12-23T15:40:24.032+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-2/out/T-20261223-1032_AUDIT16_TRUEPLAY_V23B_20261223.md（sha256 1411dd79…／sha8 1411dd79／100 行／14,433 B）；AC①驗收點：32 TC 全量真打覆核 PASS 32／FAIL 0／NOT_PROBED 0（TC-26 3/2/U/0、TC-27 2/1/1、TC-28 4/4、TC-29 改 live A3 後舊 serial 仍命中／新 barcode data:[]、TC-31 itemcode 2 行、TC-32 Non-IMEI 2/3＋ACC 3/3）；AC② v2.3b 五支測試重跑全綠（contract 104/0 sha8 bc78f904、layer 101/0 sha8 d5e9a63e、selftest 118/0 sha8 cc92fdf7、stress 15/0 sha8 447d5f6c、chain 36d4e44f）；AC③ probe 原始 log probe_v23b.log sha8 73d3bcf5；AC④ 固定 7 段模板齊（processlog=api_log 表 db sha 58291b28 9 列；errorlog 0 條；ledger N/A 已 enquiry）。"
+}
