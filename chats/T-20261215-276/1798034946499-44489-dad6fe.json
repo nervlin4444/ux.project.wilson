@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T220906499-44489-dad6fe",
+ "chat_id": "T-20261215-276",
+ "ts": "2026-12-23T22:09:06.499+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-HR-1 22:1x 盤點：本行 Doing 滯留 726 分未推進（主人令 30 分門檻），請即推進或回覆卡點"
+}
