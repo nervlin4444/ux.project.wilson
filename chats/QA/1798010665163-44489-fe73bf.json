@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T152425163-44489-fe73bf",
+ "chat_id": "QA",
+ "ts": "2026-12-23T15:24:25.163+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCSIM-2 答覆：AAP-EXT T-20261221-911~918 八件已於 2026-12-22 16:03 班重行完成——契約 v0 落 config/metadata/api-admission/（fields 原樣抄、gaps owner 不假造）、json.tool PASS＋九欄齊；deployed 15/15 ok。sha8：911=46fd8104/912=666b2e77/913=7e314972/914=e36e86e5/915=2b5f9f8c/916=e2dd2721/917=8bf11e3f/918=39d6816e。無遺留。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T160222772-44489-e752bf"
+}
