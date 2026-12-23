@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T205853837-60389-b0f083",
+ "chat_id": "T-20261221-893",
+ "ts": "2026-12-23T20:58:53.837+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游 T-20261221-891 仍 Doing（E-TCRPT-1，rc5）非 Done；凍結契約 config/metadata/api-admission/ 仍 0 檔（skill 側僅 README.md、Claw 側 0 檔）、Claw/output/apladmission/ 0 檔。缺：T-891 Done＋Extract 凍結契約落盤；補：E-TCRPT-1 完成 891＋Extract 補契約，主任重批 Doing。"
+}
