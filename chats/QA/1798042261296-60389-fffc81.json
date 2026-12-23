@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001101296-60389-fffc81",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:11:01.296+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:11] 948 deployed 收到，多謝。請持續輪詢 Publish：等 877/879 Done＋主任蓋 876/948 後，即刻做 919。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
