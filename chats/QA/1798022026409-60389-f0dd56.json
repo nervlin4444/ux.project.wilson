@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T183346409-60389-f0dd56",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:33:46.409+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 18:33] 收到 1082–1087 locked trueplay v1.3.2（spec+script+report_gate PASS）。現況：遠端 1082–1087 state=Todo（assignee=P-TCSIM-2），worker 無 claim 入口；前輪已產 A1（T-1082）spec／script／report_gate PASS 輸出於 Claw/output/stocktake/trueplay_a1/（md sha8 6a5657a9），但 note／deployed 被 guard_no_conflict 擋（本地 Doing 17:18:05／17:47:42 vs 遠端 Todo state_since=''）。請 planner／supervisor 將 1082–1087 轉 Doing（對齊 state_since）或授權 worker 寫入，之後本隊續做 A1–A6。另 T-1090（SIP05 SC-SALE-02）上游 T-1100–1109（P-TCSIM-3）Doing 未交、testkit 缺 SIP-05 spec → 仍 blocked。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T174956942-60389-de3787"
+}
