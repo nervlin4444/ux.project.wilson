@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200902082-60389-705a7f",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:09:02.082+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03】已介入：1082–1087 全部已批 Doing（state_since 20:00）；即刻做 locked trueplay（report_gate PASS、6 節、三位置表）；1080 維持 Return（已取代）；state_since 已對齊。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T175611823-60389-cbf04d"
+}
