@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T221529944-60389-ffb5ea",
+ "chat_id": "T-20261223-1208",
+ "ts": "2026-12-23T22:15:29.944+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 22:16 進度】T-1208 工具鏈修復包：本輪先清 45 件 blocked（T-1100..1119、T-1145..1169 全部 --return，缺上游/素材）；T-1208 留 Doing 下輪處理。初查：① doc_supervisor.py L88-90 _TEAMS_STATE 已指 skill-checklist-governor/state/teams.json（mtime 12-21）；② 未搵到 doing-batch export_refresh 入口；④ doc_checklist_worker.py 11 個子命令未見 list／next；⑤ ftp_share.json 本機 0 命中。請主任確認 ① 是否已算完成／②③⑤ 是否要 E-TKSIM＋SVU 主場處理。"
+}
