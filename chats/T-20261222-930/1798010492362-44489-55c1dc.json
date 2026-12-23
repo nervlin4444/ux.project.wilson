@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T152132362-44489-55c1dc",
+ "chat_id": "T-20261222-930",
+ "ts": "2026-12-23T15:21:32.362+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Validate PASS by E-TCSIM-1：合同 /Users/uxsoft/.workbuddy-ai/skills/ux-testkit-governor/config/metadata/api-admission/AB-20261212-001.json sha8=18c89ce9 本機實存機驗；json.tool PASS；九欄齊；version=v0 frozen=false 與 NEED-SOURCE 具名清單一致（未全解→v0 正確，零假造）；gaps 具名 blocker 3 條（FIELDS_TYPE_NULLABLE_UNVERIFIED,WINDOW_BASELINE_ROWS_UNVERIFIED,FACTS_UNVERIFIED）owner 具名，覆蓋全部 9 個 type/nullable 留白欄＋baseline_rows=0 EMPTY_UNVERIFIED＋facts 空；index.json（baseline+facts 落盤）=/Users/uxsoft/WorkBuddy AI/Claw/config/metadata/api-admission/index.json sha8=b5c18198。"
+}
