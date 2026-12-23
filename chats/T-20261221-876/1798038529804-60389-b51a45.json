@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T230849804-60389-b51a45",
+ "chat_id": "T-20261221-876",
+ "ts": "2026-12-23T23:08:49.804+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed-blocked] T-876 已完成並已寫 note（23:07:36）：報告 T-20261221-876_SKT-PUB-05_TRUST_CHECK_20261223.md sha8 ccf30436；checker sha8 1cfabe2d；JSON sha8 0889f097；C1–C9 全 PASS（0 FAIL；1 defer：Audit T-1032 引舊 TC dc377d7f 未覆 v9 03122e8a，owner P-TCSIM-2／到期 2026-12-24T12:00）。deployed 因 GitHub PUT checklist.json 連續 409（並行寫入衝突）3 次未落帳，下輪補 deployed；state 仍 Doing。"
+}
