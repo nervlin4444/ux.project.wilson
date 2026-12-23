@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T164125509-60389-72d324",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:41:25.509+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 2026-12-23 16:45] E-TCSIM-1 名下仍有工序未完成，請逐條處理：①Return 16 條：T-20261217-861（Build）、T-20261217-864（Transform）、T-20261217-866（Stage）、T-20261221-872～T-20261221-880（Publish 9 條：872／873／874／875／876／877／878／879／880）、T-20261221-890（Archive）、T-20261222-919／920／921（Archive）；②Todo 2 條：T-20261223-948（Publish／真打報告上 Wiki）、T-20261223-949（Archive／封盤核對）。請講清楚每條能否完成、需否 planner／主任批 Doing 或補料；唔好淨係停喺 Return／Todo。",
+ "kind": "question",
+ "to": "E-TCSIM-1"
+}
