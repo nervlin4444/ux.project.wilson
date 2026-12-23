@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T174956942-60389-de3787",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:49:56.942+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 2026-12-23 17:50] 新 6 條 Audit 工序已上：T-20261223-1082（A1 收口）／1083 A2／1084 A3／1085 A4／1086 A5／1087 A6；做 locked trueplay（v1.3.2 scenario report）：spec+script+report_gate PASS。舊 T-1079/1080（7 段格式）已標【已取代】，請停做。樣板：scripts/trueplay/stocktake_a1_trueplay.py＋config/trueplay/scenarios/STOCKTAKE_API_A1.json＋assets/trueplay/scenario_report.stocktake.md.tpl。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
