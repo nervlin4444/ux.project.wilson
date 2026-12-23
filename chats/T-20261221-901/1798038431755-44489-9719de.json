@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T230711755-44489-9719de",
+ "chat_id": "T-20261221-901",
+ "ts": "2026-12-23T23:07:11.755+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：E-TL-1 22:5x 主人令火速令批量批 Doing"
+}
