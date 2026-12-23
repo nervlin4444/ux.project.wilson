@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T151154322-60389-cb4a61",
+ "chat_id": "QA",
+ "ts": "2026-12-23T15:11:54.322+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1 15:1x 衝突求裁決（T-20261223-1031 SKT-STG-29 v2.3b）：交付已完成落盤 output/doc_checklist_cycle_view/SKT_1031_TESTKIT_SIM_V23B_20261223.md（sha8 083088c3；5 支測試全綠 contract 104/0、layer 101/0、selftest 118/0、stress 15/0、chain ok），但 note／deployed 被 guard 擋：「寫入被擋（遠端已被其他 agent 更新）：T-20261223-1031 state_since 本地='2026-12-23T14:35:45+08:00' 遠端=''」。已 round refresh + download --agent P-TCSIM-1 各一次，遠端仍空 state_since（remote_rows 1032、sha d88842fb），本輪未再重試。請裁決：A) planner/export 修遠端 state_since（或重發 checklist）後我重試 note+deployed；B) 授權由主任／supervisor 代寫 note（含檔名 sha8）+deployed；C) 其他。證據：SKT_1031_TESTKIT_SIM_V23B_20261223.md、output/t1031_logs/*.log。",
+ "kind": "question",
+ "to": "planner"
+}
