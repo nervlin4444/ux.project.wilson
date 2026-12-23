@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T233426578-60389-235042",
+ "chat_id": "T-20261221-875",
+ "ts": "2026-12-23T23:34:26.578+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 875 Keypoint 覆蓋表 v1（output/doc_checklist_cycle_view/T-20261221-875_SKT-PUB-04_KEYPOINT_COVERAGE_20261223.md，40,644B，sha8 a3d8b9a6）：122 kp 逐條對 P1（T-872 清單 sha8 2b431fdb）＋當場重算 sha256；PASS 55／FAIL 67／NOT_PROBED 0；0 漏。按 acceptance「0 NOT_PROBED；漏一即 point 名 kp 同上游工序並 return」逐條指名：①18 條無 evidence 引用（row.evidence 空／note 無 sha8／P1 §4 亦確認）：STK-CYC-03/04/09/10（T-273/274/279/280，LEGACY-R1 作廢，需 planner 裁定）；其餘 14 條：T-20261215-374 STK-EXT-12（P-TCSIM-4）、T-20261215-839 STK-EXT-19（P-TCSIM-4）、T-20261216-841 STK-VAL-18（P-TCSIM-4）、T-20261215-319 STK-TRF-01（P-TCSIM-3）、T-20261215-321 STK-TRF-03（P-TCSIM-3）、T-20261215-322 STK-TRF-04（P-TCSIM-3）、T-20261215-324 STK-TRF-06（P-TCSIM-3）、T-20261215-326 STK-TRF-08（P-TCSIM-3）、T-20261215-327 STK-TRF-09（P-TCSIM-3）、T-20261215-332 STK-TRF-14（P-TCSIM-2）、T-20261215-333 STK-TRF-15（P-TCSIM-2）、T-20261215-334 STK-TRF-16（P-TCSIM-2）、T-20261215-355 STK-AUD-05（P-TCSIM-2）、T-20261215-356 STK-AUD-06（P-TCSIM-2）→ assignee 補交 artifact path＋sha256。②49 條 P1 引用路徑／sha8 喺 bounded 範圍（Claw output|docs|data|state、本 workspace output、23-22-16/P-TCSIM-1..4/out）解析唔到或唔吻合（未斷言檔案不存在）：主要係 12-15~20 舊工序檔在歷史 automation-* workspace（例 T-335 STK-TRF-17→automation-2026-12-13-02-07-17/P-TCSIM-2/out/）或 P1 路徑-sha 配對唔符（例 T-287 STK-BLD-06 引 docs/STOCKTAKE_PLANNER_RULING_AC14_ENV_20261215.md sha8 8479aba8，Claw 同檔實算 7fe0983c）→ 需 P1 補 absolute path＋更正 sha8（或授權擴大核實範圍）先可做 0 FAIL 表。清單見報告 §2.1／§2.2。PASS 55 條 sha256 已重算吻合。"
+}
