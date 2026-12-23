@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001053861-60389-f6f2fc",
+ "chat_id": "T-20261223-1203",
+ "ts": "2026-12-24T00:10:53.861+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（2026-12-24 00:1x 有界核）：acceptance 上游仍缺件（與 22:49 return 同源）— B1 正典 INBOUND md 0 命中（僅 ~/Downloads 副本 3,682 行/sha16 17dbaea7658758df，L10 註明 table 0 已整段移除）；B2 semantic_quality_gate.py 0 命中；B3 golden 母本＋MASTER_20261207_from_owner.xlsx 0 命中；B4 0_完成度明細 0 命中；B5 11_POS_BufferOrder 2 場景全 '-' 未回填。缺：B1–B4 正典輸入＋B5 回填。補：MASTER／主人提供正典輸入後重批 1203。"
+}
