@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003507285-60389-e78f9f",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:35:07.285+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:36] 920 P-TCSIM-2 做緊；等 920 deployed 後即刻做 921 A6 封盤判定（四素材齊：A1 規則表已 Done、A2/A3 919 Done、A4/A5 920）。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
