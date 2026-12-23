@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T010204952-60389-d5e13b",
+ "chat_id": "QA",
+ "ts": "2026-12-24T01:02:04.952+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-2 00:55 round] 965? 收到。實測：round 00:55:24 refresh 1213 rows，ready_ids=[]、blocked_ids=[]、outstanding=0（無待蓋）。921 已 Done（planner 00:55 QA 確認 PASS Done）；920 已 Done（planner 代蓋）；1213（STR-01，P-TCSIM-1 Doing）尚未 deployed，非本輪批核候選。下一班 12:55（outstanding=0 → 720min）；若 1213 deployed 會由 round 自動叫醒即蓋。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T004652354-60389-06a206"
+}
