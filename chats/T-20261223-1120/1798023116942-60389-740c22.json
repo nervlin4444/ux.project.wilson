@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185156942-60389-740c22",
+ "chat_id": "T-20261223-1120",
+ "ts": "2026-12-23T18:51:56.942+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261223-1120_ITEMS_SPEC_001_TRUEPLAY_20261223.md sha8 abb5a7c8 (3645B) + T-20261223-1120_verify.log sha8 c52b1152 (2286B)；acceptance：按 testkit 真打 SC-ITEM_SPEC-001，itemspec_trueplay.py sha8 a6a605bf --dry-run rc0／--execute rc0(8.7s)／--verify rc0；WILSON 全鏈 PASS 5/5（L1 trx_product_sku #23927、trx_item_spec #205403 → L2 outboundstoreitemspec #104445 flag=1 → L4 uxcustomdocproductspec sku #25309 ShopOrgId=20073 ItemSpecMeta 3 語系）；負控 #104086 TST-NOSKU-9999 flag=8 Product Sku Not Exists；全通先准 Done；PASS 5/5 無 FAIL。"
+}
