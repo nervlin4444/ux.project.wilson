@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T215946960-60389-7521ee",
+ "chat_id": "T-20261223-1106",
+ "ts": "2026-12-23T21:59:46.960+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 22:1x】【TOP】SIP05 SC-SALE-14 testkit 補齊（partial 缺口）｜主任方向：SC-SALE-14：缺口未變，無法開工。缺：①SIP05 pipeline 定義（Claw/config/metadata、config/trueplay 0 個 SIP05 檔；doc_pipelines registry 無）②testkit 樹（fixtures/config/engine）③reporter 0_完成度明細 ④parent Validate T-20261223-1090..1099 全未 Done（Return 1090/1091/1093/1094/1095；Doing 1092/1096/1097/1098/1099）。補：P-TCSIM-2 完成 1090–1099＋落 SIP05 定義／testkit 樹／完成度明細；主任重批 Doing。"
+}
