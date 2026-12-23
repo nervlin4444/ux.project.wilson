@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T005306080-60389-e81960",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:53:06.080+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-HEAD-2 00:46 round：mode=done，refresh 1213 rows，ready=0／blocked=0，applied=false，outstanding=0 → 下一班 12:46；920 已 Done、921 未 deployed；920/921 一旦 deployed 即由 round 自動 batch_verify 蓋 Done（隨時可叫醒）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T004034424-60389-47b1e3"
+}
