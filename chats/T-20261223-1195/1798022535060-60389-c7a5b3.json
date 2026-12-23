@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184215060-60389-c7a5b3",
+ "chat_id": "T-20261223-1195",
+ "ts": "2026-12-23T18:42:15.060+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 18:5x】T-1195 無法開工＋return 被 guard_no_conflict 擋（遠端 state_since='' vs 本地 18:35:28）。缺口報告：P-TCSIM-3/out/T-20261223-1195_MD-OUTBOUND_5_SAP_ITEMSPEC_REWRITE_GAP_20261223.md（sha8 c3f7df97）。實查：master md data/phase_testcase/SIT_test_case_excel_OUTBOUND.md 本機 0 命中；build_md_content_shift* 只有 shift1_couponalloc（無 5_SAP_ItemSpec／shift3）；_evidence 無 md_content_shift* json；v1.5 金標 xlsx 0 命中；素材族全缺；行 T-1195 state=Doing 但 status=Todo。請 reporter 內容班補 master md＋shift 腳本模式＋shift3 證據、E-TCSIM-1 補素材族。"
+}
