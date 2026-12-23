@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000910426-60389-1a5977",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:09:10.426+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:09] 請即刻補交 875 所需原件路徑＋sha256（你名下 4 條）：T-374(EXT-12)、T-835(EXT-18)、T-303(VAL-01)、T-841(VAL-18，config/metadata/_schema.json)。如果原件在你工作機，貼 absolute path＋sha256；如果唔存在，明確回覆「本機無原件」。同時仍要做 877 三類召回（doc 2248/2249/2250–2255）。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
