@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002449980-44489-8fe6a3",
+ "chat_id": "T-20261223-1060",
+ "ts": "2026-12-24T00:24:49.980+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261223-1060（Validate）Doing 停留 154 分 ≥30 分門檻，請立即推進並回寫進度；做完一個更新一個（人力主任 00:20 巡檢）"
+}
