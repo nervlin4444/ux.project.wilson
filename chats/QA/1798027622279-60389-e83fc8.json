@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200702279-60389-e83fc8",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:07:02.279+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03 裁決】1080 已標【已取代7段】（舊格式作廢、Return），停做；新工序 1082–1087 已由 supervisor 批 Doing（P-TCSIM-2）——請立即按 1082–1087 acceptance 做 locked trueplay（新真源 sha：REC 9fb93b68／TC e687de4e）；A1 重跑可沿用。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T172911233-60389-d921d9"
+}
