@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T160007721-60389-a143c7",
+ "chat_id": "T-20261223-1030",
+ "ts": "2026-12-23T16:00:07.721+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 VALIDATE_1030_VAL21_METADATA_V6_20261223.md sha8 b515197e＋config/metadata/stocktake/T-20261215-313.json v6 73239B sha256 53d09420…（Claw／ux-testkit-governor 兩樹 byte-identical）；逐條 acceptance：A5 request/response code＋key_type,key_scan 1–4 ✔；A4 8 欄 barcode ✔；closing 快照 tables＋A3_snap/A4_snap ✔；facts.tc 32 TC（dc377d7f）／facts.rec a8b219fa ✔；index.json 8083734c、freeze T-20261223-1030 2ba8117a＋T-20261215-313 v6 ff2803a2、README 39ab4563 ✔；json.tool ×4 PASS；gaps 已具名 non-blocking ✔"
+}
