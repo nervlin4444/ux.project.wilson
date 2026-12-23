@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T221249360-60389-47ac8e",
+ "chat_id": "T-20261223-1202",
+ "ts": "2026-12-23T22:12:49.360+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：正典輸入仍缺（2026-12-23 22:1x 有界核，snapshot ff080e13/1210 行）— B1 0_完成度明細 0 命中（workspace maxdepth4＋Downloads）；B2 正典 OUTBOUND md 0 命中（僅 ~/Downloads/SIT_test_case_excel_OUTBOUND.md 12-16 副本）；B3 MASTER_20261207_from_owner.xlsx 0 命中；B4 align --ref 無正典 master；B5 semantic_quality_gate.py 0 命中（只有 ux-testcase-reporter/scripts 三支腳本，屬工具非正典資料）。工具試跑（副本）refresh rows_out=[]/totals=0、align rc2 需 --ref、build_sit rc2 需 master；口徑衝突未裁：table 0 OUTBOUND 141 台賬 vs MD 45 場景、7_SAP_DeliveryNote table 0 未交付 1 vs 頁 8/8 全 Pass。詳見 output/doc_checklist_cycle_view/STAGE_1202_MD_OUTBOUND_PREFLIGHT_GAP_20261223.md（68 行/sha8 c5c2afd6）。請 planner/MAIN 供正典 4 件＋裁口徑（以 table 0 或 MD 為準）。"
+}
