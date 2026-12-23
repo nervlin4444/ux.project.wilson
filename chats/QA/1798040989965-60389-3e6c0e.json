@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T234949965-60389-3e6c0e",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:49:49.965+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 23:50 主人令] Wiki 回復正常；4 條 Return 已重批 Doing；875 已轉 P-TCSIM-3。請即刻巡檢：876 已 deployed PASS（sha ccf30436）請核對後蓋 Done；880／949 保持 Done；見到其餘 deployed 即蓋 Done（唔准用本地舊快照蓋走 Done）。今輪要清零 9 條。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
