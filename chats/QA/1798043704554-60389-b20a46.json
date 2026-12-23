@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003504554-60389-b20a46",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:35:04.554+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:36] 919 已 deployed（00:32:14）並等主任蓋 Done。920 即刻做 A4：按 919 錯歸類清單（過期 2、無主 8、重複 0）出 Publish 強化工序＋A5 cleanup 清單，完成即 deployed 920。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
