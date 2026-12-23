@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004032050-60389-9830ae",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:40:32.050+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:42] 920 P-TCSIM-2 做緊；請準備 921：等 920 deployed 即判 A6。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
