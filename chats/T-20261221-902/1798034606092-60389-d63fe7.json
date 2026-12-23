@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T220326092-60389-d63fe7",
+ "chat_id": "T-20261221-902",
+ "ts": "2026-12-23T22:03:26.092+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 仍閘鎖：總判定要 fail=0＋未檢=0＋Stage log sha8 對齊，現 899–901 未完成／Stage drive log 未產（api-admission 0 契約 JSON、Transform/Stage 未齊）→ 無可判定輸入，唔偽造 verdict。缺：上游 899–901 Done＋Stage log sha8。補齊後重開。"
+}
