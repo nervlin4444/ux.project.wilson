@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-23T18:01:39+08:00",
+ "generated_at": "2026-12-23T18:02:22+08:00",
  "contract": "skcg-checklist@4.2.0",
  "count": 1119,
  "agents": [
@@ -19799,7 +19799,8 @@
    "acceptance": "①reporter 0_完成度明細 SC-SALE-03 行：已交付=1／未交付=0＋alpha §二=true（機驗重讀 xlsx）。②wiki 兩冄 9_POS_Sales 對應場景執行結果回填（record id／trx No. 齊）。③parent=T-20261223-1091（同案 Validate 行）。④owner：執行=E-TCSIM-2；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序——交付數字即時反映，唔准聚合（主人令）。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:36+08:00"
+   "updated_at": "2026-12-23T18:01:34+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1112",
@@ -19814,7 +19815,8 @@
    "acceptance": "①reporter 0_完成度明細 SC-SALE-04 行：已交付=1／未交付=0＋alpha §二=true（機驗重讀 xlsx）。②wiki 兩冄 9_POS_Sales 對應場景執行結果回填（record id／trx No. 齊）。③parent=T-20261223-1092（同案 Validate 行）。④owner：執行=E-TCSIM-1；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序——交付數字即時反映，唔准聚合（主人令）。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:36+08:00"
+   "updated_at": "2026-12-23T18:01:42+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1113",
@@ -19829,7 +19831,8 @@
    "acceptance": "①reporter 0_完成度明細 SC-SALE-05 行：已交付=1／未交付=0＋alpha §二=true（機驗重讀 xlsx）。②wiki 兩冄 9_POS_Sales 對應場景執行結果回填（record id／trx No. 齊）。③parent=T-20261223-1093（同案 Validate 行）。④owner：執行=E-TCSIM-2；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序——交付數字即時反映，唔准聚合（主人令）。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:36+08:00"
+   "updated_at": "2026-12-23T18:01:49+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1114",
@@ -19844,7 +19847,8 @@
    "acceptance": "①reporter 0_完成度明細 SC-SALE-09 行：已交付=1／未交付=0＋alpha §二=true（機驗重讀 xlsx）。②wiki 兩冄 9_POS_Sales 對應場景執行結果回填（record id／trx No. 齊）。③parent=T-20261223-1094（同案 Validate 行）。④owner：執行=E-TCSIM-1；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序——交付數字即時反映，唔准聚合（主人令）。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:36+08:00"
+   "updated_at": "2026-12-23T18:01:57+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1115",
@@ -19859,7 +19863,8 @@
    "acceptance": "①reporter 0_完成度明細 SC-SALE-10 行：已交付=1／未交付=0＋alpha §二=true（機驗重讀 xlsx）。②wiki 兩冄 9_POS_Sales 對應場景執行結果回填（record id／trx No. 齊）。③parent=T-20261223-1095（同案 Validate 行）。④owner：執行=E-TCSIM-2；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序——交付數字即時反映，唔准聚合（主人令）。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:36+08:00"
+   "updated_at": "2026-12-23T18:02:07+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1116",
