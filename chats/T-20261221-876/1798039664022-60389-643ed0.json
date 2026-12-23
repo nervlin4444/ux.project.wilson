@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T232744022-60389-643ed0",
+ "chat_id": "T-20261221-876",
+ "ts": "2026-12-23T23:27:44.022+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 T-20261221-876_SKT-PUB-05_TRUST_CHECK_20261223.md sha8 ccf30436（7,291 B；checker T-20261221-876_check.py sha8 1cfabe2d；JSON sha8 0889f097）。逐條 acceptance：C1–C9 全部 PASS（0 FAIL）— C1 27 檔／94 path→92 rule／0 非 rule／0 禁用；C2 32 項 31 吻合＋Audit T-1032 引舊 TC dc377d7f 如實列觀察；C3 105/105 步 Pass、62/62 api_log 一致；C5 Audit 32/32 PASS、0 FAIL、0 未檢；C9 1 條 defer（Audit 對 TC v9 重簽，owner P-TCSIM-2，到期 2026-12-24T12:00）已明示未掩蓋。"
+}
