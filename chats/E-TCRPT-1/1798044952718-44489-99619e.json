@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T005552718-44489-99619e",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T00:55:52.718+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done]+[standby] 2026-12-24 00:55 輪：實掃台賬 rows=1210，我 lane Doing 79 行中 77 行 evidence 在位等主任蓋章（唔重複 deployed）；ev 空 2 行 T-1025/1028＝SAP-RPT 上游 P01~P17 缺料＋版本閘死鎖（23:08 已升級 E-TL-1，照 P0-5 等主任 refresh 重批）。return_watcher 無新 Return、漏斗健康。四問已答 worker_qa/TCRPT1_qa4.md。"
+}
