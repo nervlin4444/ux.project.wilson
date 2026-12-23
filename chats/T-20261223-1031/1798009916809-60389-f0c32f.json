@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T151156809-60389-f0c32f",
+ "chat_id": "T-20261223-1031",
+ "ts": "2026-12-23T15:11:56.809+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-1 15:1x] SKT-STG-29 v2.3b 交付完成（output/doc_checklist_cycle_view/SKT_1031_TESTKIT_SIM_V23B_20261223.md sha8 083088c3；五支測試全綠 contract 104/0、layer 101/0、selftest 118/0、stress 15/0、chain ok；log output/t1031_logs/：bc78f904/d5e9a63e/cc92fdf7/a0a19fb2/36d4e44f），但 note／deployed 被 guard 擋：remote state_since='' vs 本地 14:35:45（已 refresh/download 對齊仍空白）。已 QA 問 planner 裁決（A 修 export／B 主任代寫）；未寫 note/evidence，state 保持 Doing。"
+}
