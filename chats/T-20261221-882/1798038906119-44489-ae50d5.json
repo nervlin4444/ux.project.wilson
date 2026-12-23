@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T231506119-44489-ae50d5",
+ "chat_id": "T-20261221-882",
+ "ts": "2026-12-23T23:15:06.119+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：E-TL-1 23:1x 瞬態重試"
+}
