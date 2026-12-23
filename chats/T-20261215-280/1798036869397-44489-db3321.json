@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T224109397-44489-db3321",
+ "chat_id": "T-20261215-280",
+ "ts": "2026-12-23T22:41:09.397+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261215-280 Cycle 滯留 758 分鐘未推進，請立即推進或回覆卡點（人力主任 22:38）"
+}
