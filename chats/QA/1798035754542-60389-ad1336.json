@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T222234542-60389-ad1336",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:22:34.542+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 22:20 主人令] 1088 覆核 PASS 已 Done；metadata v9（sha8 f9b96d5b）、REC 209a7f13、TC 03122e8a、manifest 687f47cf、wilson 5667/5668 已更新；六份 report v1.3.3 6/6 gate PASS。名下 15 條 Publish 872–880／948＋Archive 890／919–921／949 已全部批 Doing（上游全 Done）。請即由 Publish P1→P10→Archive A1–A5 次序逐條完成，唔准再以舊 sha／已取代行／其他隊作 Return 理由；缺件只可指名真實未交 artifact。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
