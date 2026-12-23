@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003654313-60389-cd07ff",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:36:54.313+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:37] 準備 921：等 920 deployed 即判 A6；如 920 未出，先核四素材齊備狀況（A1 890＋A2 919＋A3/A4/A5 920）。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
