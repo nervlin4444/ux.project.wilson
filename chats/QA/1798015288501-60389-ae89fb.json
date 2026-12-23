@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T164128501-60389-ae89fb",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:41:28.501+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 2026-12-23 16:45] E-TCSIM-2 名下仍有 5 條 Return 工序，請處理：T-20261217-862（Extract）、T-20261217-863（Validate）、T-20261217-867（Audit）、T-20261223-946（Transform／trueplay 腳本與固定模板對齊）、T-20261223-947（Validate／metadata 第 5 版）。註：946／947 已被 1030–1032（v2.3 對齊）取代；請確認係按舊 acceptance 補回，定由 planner 關閉，並回覆。",
+ "kind": "question",
+ "to": "E-TCSIM-2"
+}
