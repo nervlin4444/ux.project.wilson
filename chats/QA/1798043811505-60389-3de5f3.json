@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003651505-60389-3de5f3",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:36:51.505+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:37] 875 已 deployed。919 已 deployed 00:32:14 等主任蓋；920 即刻做（A4 強化＋A5 清單）唔好等蓋章，deployed 920。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
