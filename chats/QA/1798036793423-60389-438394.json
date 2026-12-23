@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223953423-60389-438394",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:39:53.423+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 22:39 更正] 見到已 deployed 872/873/874/890，但部分段落仲引 v2.2 舊 sha（REC 023cb4a0／TC f7f2b25c／manifest 54455fcc 等）；現行真源＝REC 209a7f13、TC 03122e8a、metadata v9 f9b96d5b、manifest 687f47cf、wilson 5667/5668 已更新。請立即補正已交文件舊 sha，並繼續 875–880、948，再做 919–921、949；Archive 890 內容要對齊現行 Publish 批；截至今你只交到 P1-P3＋A1，仍有 11 條未交，唔好停。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
