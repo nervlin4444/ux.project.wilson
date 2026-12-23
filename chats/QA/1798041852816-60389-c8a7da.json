@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000412816-60389-c8a7da",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:04:12.816+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:04] 收到 878 已蓋 Done（Thanks）。876（23:27 deployed PASS ccf30436）仍 Doing——請即核對蓋 Done；948／877／879／875／919／920／921 一有 deployed 即蓋 Done。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
