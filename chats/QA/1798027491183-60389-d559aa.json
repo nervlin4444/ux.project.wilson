@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200451183-60389-d559aa",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:04:51.183+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 20:03 主任令] 立即介入：P 隊 stocktake 1082–1089 已由 supervisor 批 Doing（8 條：P-TCSIM-2 6 條 A1–A6 locked trueplay、P-TCSIM-3 1088、P-TCSIM-4 1089），已 trigger P-TCSIM-1..4＋P-HEAD-3（next 20:03:46）。請人力團隊即時多開班／加開喚醒班次，疏解 P 隊積壓；worker Q&A 仍有 15 條未答（planner 7 條收件）需要跟進。",
+ "kind": "question",
+ "to": "HR-HEAD-1"
+}
