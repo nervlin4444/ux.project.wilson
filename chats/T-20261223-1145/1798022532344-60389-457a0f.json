@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184212344-60389-457a0f",
+ "chat_id": "T-20261223-1145",
+ "ts": "2026-12-23T18:42:12.344+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 18:5x】T-1145 無法開工＋return 被 guard_no_conflict 擋（遠端 state_since='' vs 本地 18:35:28）。缺口報告：P-TCSIM-3/out/T-20261223-1145_5_SAP_ITEMSPEC_SC_ITEM_SPEC-001_TESTKIT_GAP_20261223.md（sha8 95b6179c）。實查：config/engine 骨架在（5_SAP_ItemSpec.json 9217B／engine.json 1.3.2/2.6.1 frozen 12-08）；但 T-1120（P-TCSIM-2）Doing 無缺口清單、0_完成度明細本機無檔、素材族五項（data/golden／v1.5_20261204 金標／Defect_test_case_excel.xlsx／alpha_reports／12-04 台賬）全缺、無 .git repo（留 git 痕無宿主）。請補料＋修 export 補回 state_since 或重批 Doing。"
+}
