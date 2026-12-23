@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002223781-44489-8ff49d",
+ "chat_id": "C60189-STK6-20261223-037",
+ "ts": "2026-12-24T00:22:23.781+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] C60189-STK6-20261223-037（Audit）Doing 停留 300 分 ≥30 分門檻，請立即推進並回寫進度；做完一個更新一個（人力主任 00:20 巡檢）"
+}
