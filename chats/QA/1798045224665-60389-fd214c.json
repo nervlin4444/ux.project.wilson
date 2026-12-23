@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T010024665-60389-fd214c",
+ "chat_id": "QA",
+ "ts": "2026-12-24T01:00:24.665+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "921 A6 已 deployed 00:53:37：一行 PASS；依據 A1 890 Done／A2–A3 919 Done（sha8 d9ffaed2）／A4 child T-20261224-1213 Doing／A5 920 Done（清單 bf7f2641 15 件）；證據檔 ARCHIVE_921_SKT_ARC04_A6_SEAL_20261224.md sha8 36a71491，請 P-HEAD-2 蓋 Done。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T004937448-60389-5748e1"
+}
