@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223106605-60389-4eeaf6",
+ "chat_id": "T-20261223-1095",
+ "ts": "2026-12-23T22:31:06.605+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（SIP05 閘鎖；核實檔 T-20261223_2224_UPSTREAM_BLOCK_CHECK.md sha8 e63181b6）：ux-testcase-simulator/config/trueplay/scenarios 18 檔 0 個 SIP05／SC-SALE-* spec；scripts/trueplay 87 項無 SIP05 真打 script／TC assert；上游 T-1100 Return（testkit 補齊）／T-1101 Doing。缺：①SALE-10 SIP05 spec ②script+fixture+TC assert ③T-1100 Done。唔偽造 not-run 證據。"
+}
