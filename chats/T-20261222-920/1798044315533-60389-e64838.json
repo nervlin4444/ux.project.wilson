@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004515533-60389-e64838",
+ "chat_id": "T-20261222-920",
+ "ts": "2026-12-24T00:45:15.533+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261222-920（SKT-ARC-03 A4–A5）完成：主報告 P-TCSIM-2/out/T-20261222-920_SKT-ARC-03_A4A5_20261224.md（10637 B／sha8 4346d0bf／sha256 4346d0bfecf88cb4fcd69a04a5515f41e161bafd2dca8deec26d2664be52f089）；A5 機讀清單 P-TCSIM-2/out/T-20261222-920_A5_CLEANUP_LIST_20261224.json（6718 B／sha8 bf7f2641）。【A4】依 T-919 A2 FAIL 清單 8 條（2248–2255 全部 ② owner＋pipeline＋source 缺，同一根因）→ 1 條 Publish 強化工序草案 STR-01：補乜＝建 Claw/state/doc_pipelines/wiki_source_registry.json 逐 doc_id 落 {doc_id,title,source,owner,pipeline} 覆蓋 8 條；判法＝唯讀機檢逐條斷言 owner 非空／pipeline=stocktake／source＝/documents 字面／title 逐字一致 → PASS n/8；期望值＝8/8 PASS 0 FAIL；退法＝任一 FAIL → Return planner；驗收路徑＝registry json。工序 id＝待 planner 開立（skill-checklist-worker 無 create/todo 子命令；已 QA chat-ask planner 原句開立，acceptance 原文在報告 §A4-3）。【A5】cleanup 清單 15 件＝Claw/docs 舊版需求 13 件（v1.0/v2.0/v2.1，已被 v2.2 sha 45d0ab2d＋v2.3 sha 28c2865f＋SPEC_LOCK 12-23T19:31 取代）＋Claw/tmp planner state 改前備份 2 件（api_admission_checklist.pre_clean／pre_pipeline_id）；逐件列 path＋bytes＋sha8＋屬隊 planner；batch1 10 件（439,489 B）／batch2 5 件（3,516,565 B）；排除詞掃描 sip/wilson/sap/ftp/testkit/merge/memory 0 命中；見到但唔列入 8 項（wilson.db 備份／Transform 備份 4／prompt 備份 30 檔）；本工序未刪任何檔，實際刪除另一次一批 10 件做。未改 wiki 內容、未動其他隊檔案。"
+}
