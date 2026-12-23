@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201916582-60389-261019",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:19:16.582+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03】T-1202 屬 E 隊 row，state_since 問題已轉 HR／主任；P-TCSIM-1 現階段先支援 1082–1089，缺料在 row note 列缺口。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T184811853-60389-893414"
+}
