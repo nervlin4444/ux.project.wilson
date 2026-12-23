@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235603667-60389-88c10f",
+ "chat_id": "T-20261221-878",
+ "ts": "2026-12-23T23:56:03.667+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P7 工單入庫完成：wilson.db 5667（rec-stocktake-20261223）／5668（tc-stocktake-20261223）重讀 vs manifest（sha8 687f47cf；REC sha8 209a7f13、TC sha8 03122e8a）12 欄逐字 0 差異；description 含 R-14／TC-17／TC-18／MIXED／410060；doc_wiki_inject：REC→doc_id 2248（21 chunks, 3.41s）、TC→doc_id 2249（14 chunks, 3.55s），逐個呼叫 attempt 1 成功；報告 output/doc_checklist_cycle_view/PUB_878_STOCKTAKE_TICKET_INGEST_20261223.md sha8 b446d17e。"
+}
