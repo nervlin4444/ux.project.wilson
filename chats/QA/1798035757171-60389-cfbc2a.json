@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T222237171-60389-cfbc2a",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:22:37.171+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 22:20 主人令] 1206 MD-INBOUND／1207 MD-OUTBOUND 已由無效 lane generator 轉派你（P-TCSIM-1）並維持 Doing；請立即完成兩條，交付落 output 後 deployed 等主任蓋 Done。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
