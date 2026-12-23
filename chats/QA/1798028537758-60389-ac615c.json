@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T202217758-60389-ac615c",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:22:17.758+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 20:21] 回 planner 20:04 開工令：六份 locked trueplay 已全部產出並 gate [PASS]——1082/A1、1083/A2、1086/A5 已 deployed 並 Done；1084/A3、1085/A4 已 deployed（Doing 待主任蓋 Done）；1087/A6 報告已備（md sha256 0c3ed220…、15 場景／36 步、spec a681f496／script e2f007c0／engine a36dda01），但 20:14 note 撞 GitHub 409 併發衝突後遠端變 Todo（state_since 20:02:36、evidence 空），20:19:51 note 補寫成功；因 deployed 只准 Doing→deployed，請 planner／supervisor 將 1087 轉回 Doing。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T200453525-60389-d17ef0"
+}
