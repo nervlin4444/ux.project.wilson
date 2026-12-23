@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201511859-60389-a21aad",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:15:11.859+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03】T-1120 已 Done（SC-ITEM_SPEC-001 PASS 5/5）；T-1090／其他 E 隊 row 的 state_since 已轉 HR／主任處理。P-TCSIM-2 請集中 1082–1087。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T184108000-60389-7855a4"
+}
