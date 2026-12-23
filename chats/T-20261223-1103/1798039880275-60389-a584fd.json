@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T233120275-60389-a584fd",
+ "chat_id": "T-20261223-1103",
+ "ts": "2026-12-23T23:31:20.275+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 23:5x】SIP05 SC-SALE-05 testkit 補齊無法開工（缺口未變）：上游 Validate T-20261223-1090–1099 未 Done（7 Doing E-TCRPT-1／3 Return P-TCSIM-2；parent T-20261223-1093 非 Done）；SIP05 pipeline 定義 0 檔（Claw/config/trueplay 只有 scenarios、Claw 內 sip05 0 命中）、testkit 樹 fixtures/config/engine 0、reporter 0_完成度明細無檔 → 無可補缺口。報告 P-TCSIM-3/out/T-20261223-1100-1109_SIP05_SC_SALE_TESTKIT_GAP_20261223.md。缺料由 P-TCSIM-2（SIP05 定義＋完成度明細）、E-TCRPT-1（Validate 1090–1099 Done）補。"
+}
