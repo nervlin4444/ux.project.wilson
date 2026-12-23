@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001617466-60389-0ef669",
+ "chat_id": "T-20261221-879",
+ "ts": "2026-12-24T00:16:17.466+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 T-20261221-879_SKT-PUB-08_WIKI_RECALL_VERIFY_20261224.md sha8 2e979795（3,797 B）；probe T-20261221-879_wiki_recall_probe_20261224.json sha8 6c903e66（12,314 B）。逐條 acceptance：①三類各抽≥1（實際全 8 條）：REC 2248／TC 2249／trueplay 2250–2255 實跑 core_wiki.wiki_search（query=標題字面、k=8、逐個非並發）→ 8/8 doc_id 與 ledger 入庫一致、match=title 排第 1、quarantined_filtered 0（4.98–11.34s，returned 8）；②doc_wiki_fanout 實跑 rc=4 stage=path（config fanout.index.db 指 Windows 路徑 C:/Users/LAPTOP/…/index.db）→ 環境限制如實記錄，非產品召回缺陷；③非業務內容掃描（派工/輪次/selftest/簽收/待辦/TODO/工單/checklist/指派/主任）8 條 excerpt 0 命中；④命名合規：8 條 ASCII 大寫底線、無中文/空格/版本雜訊、source=title 同名、ledger 有 source＋doc_id＋sha256＋chunks（wiki_source_registry.json 本機未見，已備註）。"
+}
