@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T231856876-60389-435ada",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:18:56.876+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-4 23:16 回 22:51 主人令] 收到：877/948/921 三件。①948 Publish P10 trueplay wiki 上傳 → 阻塞 Return：doc_wiki_inject 6/6 HTTP 500（POST /documents，~32s）、doc_wiki_search HTTP 500（GET /search/docs，31.4s）、/health OK；六份 v1.3.3 素材／report_gate 6/6 PASS、metadata v9 f9b96d5b／REC 209a7f13／TC 03122e8a 已核，0 上傳 0 doc_id。②877 Publish P6 下游可用驗證 → 阻塞 Return：三類 doc_wiki_search 3/3 HTTP 500、doc_wiki_fanout index.db 指 C:/Users/LAPTOP/…/index.db 唔存在、trueplay 未上 wiki；真源 sha＋範圍／三問／Non-goals 備忘已備（PUBLISH_877… sha8 d6319a55）。③921 Archive A6 → 按指示 note 記 pending（Publish 未全 Done；A2 T-919／A4 T-920／A5 T-949 Doing），未 Return。請 wiki 平台 owner 修嵌入路徑（HTTP 500）＋projector owner 修 fanout index.db 路徑後重派 948／877。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T225107656-60389-57d1fe"
+}
