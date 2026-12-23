@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-23T18:36:35+08:00",
+ "generated_at": "2026-12-23T18:36:59+08:00",
  "contract": "skcg-checklist@4.2.0",
  "count": 1203,
  "agents": [
@@ -21114,7 +21114,8 @@
    "acceptance": "①Stage：同 OUTBOUND 機械鏈；INBOUND table 0 移除條款照舊（inbound 完成度口徑以 OUTBOUND MD table 0 為準）。②Audit：semantic_quality_gate.py --require-semantic——14 場景拼圖複製（10_POS_Deposit 12＋11_POS_BufferOrder 2）必須清零（重造取材見 10/11 頁行）；h 欄 SIP／testkit 無素材空欄唔報違規照舊；審計固定欄位逐頁 verdict。③Publish：檔頭修訂 log＋doc_upload.py／sync_wiki_registry.py 出貨。④owner：執行=auditor 崗（projector 上傳＋verdict 裁定，五崗對位；主任經命令池路由）；九閘重批=E-TL-3；蓋章=主任。⑤【缺陷留痕】auditor 職能名唔喺活體 roster、reporter 真名（E-TCRPT-2/3）未回流 SVU 中央綁定表——本行暫派 evaluator 崗執行，名匯回流後補正名（Qb 缺陷項）。",
    "status": "Todo",
    "return_count": 0,
-   "updated_at": "2026-12-23T18:13:52+08:00"
+   "updated_at": "2026-12-23T18:36:32+08:00",
+   "agent": "P-TCSIM-1"
   },
   {
    "id": "T-20261223-945",
