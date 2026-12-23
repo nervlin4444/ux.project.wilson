@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T221335681-60389-729150",
+ "chat_id": "T-20261223-1149",
+ "ts": "2026-12-23T22:13:35.681+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 22:2x】【TOP】5_SAP_ItemSpec SC-ITEM_SPEC-L3 testkit 補齊（partial 缺口）：缺口未變。缺：同名 Validate 上游僅 T-20261223-1120 Done，1121–1144 仍 Doing（P-TCSIM-2）；素材族 0 檔案（data/golden/Wilson_SAP_SIT_TestCase.xlsx、data/phase_testcase/Wilson_SAP_SIT_TestCase_v1.5_20261204.xlsx、alpha_reports/、SIT_test_case_excel_OUTBOUND.md；testkit_root=ux-testkit-projector 無 data 樹）、無 git repo 無法留修改痕。補：P-TCSIM-2 完成 1121–1144＋落素材族；主任重批 Doing。"
+}
