@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T005552962-60389-03f547",
+ "chat_id": "T-20261224-1213",
+ "ts": "2026-12-24T00:55:52.962+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT_1213_WIKI_SOURCE_REGISTRY_20261224.md + Claw/state/doc_pipelines/wiki_source_registry.json（1789 B, sha256 d6b7a310127b5659ea166088ae01295aa5b393510a2411f044479e4bbc9dec17, sha8 d6b7a310）。逐條 acceptance 證據：①建檔：/Users/kevinlinz/WorkBuddy/Claw/state/doc_pipelines/wiki_source_registry.json 存在，docs 8 條（2248-2255），每條恰 5 欄 doc_id/title/source/owner/pipeline；②owner 非空 8/8 PASS（owner=P-TCSIM 團隊）；③pipeline=stocktake 8/8 PASS；④source 同 GET /documents（project_code=Wilson, 1309 docs）字面一致 8/8 PASS；⑤title 逐字一致 8/8 PASS；⑥唯讀機檢腳本 output/doc_checklist_cycle_view/verify_wiki_source_registry_1213.py（sha256 ea188f3486b94cc7423ef5aa93431bde6779d64d06b49d722e2b5c946cdbf3cf, sha8 ea188f34）rc=0；機檢輸出 output/doc_checklist_cycle_view/T-20261224-1213_machine_check.txt（2959 B, sha256 5e98220662ccc8c3274a7f87a644b9cfa1a82c609d491a25be8737820ac4b62b, sha8 5e982206）：SUMMARY docs=8 docs_pass=8 docs_fail=0 assertions=32 passed=32 fail=0；VERDICT 8/8 PASS 0 FAIL；⑦報告 output/doc_checklist_cycle_view/SKT_1213_WIKI_SOURCE_REGISTRY_20261224.md（sha8 c2b7a3e2 見下一行由系統核）；無寫 wiki、無改 checklist、無 GitHub 上載。"
+}
