@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T205911341-60389-84850a",
+ "chat_id": "T-20261222-919",
+ "ts": "2026-12-23T20:59:11.341+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游 Publish 入庫批未成立：SKT-PUB T-20261221-872..880 全 Doing（Cycle T-273..281 未 Done）、SKT-PUB-10 T-20261223-948 Todo；AAP-PUB T-20261221-881..889 全 Doing（891 Doing／Stage 895–898 未 Done／Audit 899–902 Doing）；無本次 Publish 入庫批可界定／掃描。缺：Publish 兩線 Done 證據；補：先完成 Publish 批（上游各隊 Done 後），主任重批 Doing。"
+}
