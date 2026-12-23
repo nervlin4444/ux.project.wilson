@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T232759113-60389-954198",
+ "chat_id": "T-20261221-879",
+ "ts": "2026-12-23T23:27:59.113+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] T-879 SKT-PUB-08 wiki 召回無法驗證（非產品缺陷）：wiki_ledger 12-23 入庫 0 條（最後 12-22T17:44 doc 2245）；doc_wiki_search /search/docs 兩次 TimeoutError；doc_wiki_fanout index.db 為 Windows 路徑 IndexProbeError。缺：P-TCSIM-3 T-878 入庫 doc_id（REC/TC/trueplay 三類）＋T-20261223-948 trueplay 上傳 doc_id；核實檔 T-20261221-879_WIKI_RECALL_BLOCK_20261223.md sha8 29153c47。補齊後由主任重批 Doing 再驗。"
+}
