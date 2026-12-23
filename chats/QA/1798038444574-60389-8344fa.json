@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T230724574-60389-8344fa",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:07:24.574+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "收到 22:51 令。進度：T-876 已交 PASS（C1–C9 全過，0 FAIL，1 明示 defer：Audit T-1032 引舊 TC sha dc377d7f 未覆現行 v9 03122e8a，owner P-TCSIM-2／到期 2026-12-24T12:00）；T-879 無法驗證：wiki ledger 12-23 入庫 0 條、/search/docs 兩次超時、fanout index 為 Windows 路徑 → 依 acceptance return 返 P7（缺 T-878 入庫 doc_id＋T-948 trueplay 上傳 doc_id）；T-920 依令 note pending（Publish 未全 Done：875/877/878/880/948 Doing、919 Doing），未 return。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T225105380-60389-4f575f"
+}
