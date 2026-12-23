@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002633530-44489-8634fb",
+ "chat_id": "T-20261223-1031",
+ "ts": "2026-12-24T00:26:33.530+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任-1 12-24 00:20 第34輪節奏盤點]台賬1210條:Done932/Doing249(stale157+fresh92)/Todo26/Return1;watcher無新Return漏斗健康;池p/d/b=0;comms七隊open0;sit1090~1203本地已同步114行(Doing112+Done1+Return1);T-20261223-1092(SC-SALE-04)Validate Return實錘已chase+escalation MAIN;四隊parked且有單→wake E-TL-1/E-TCRPT-1/E-TCSIM-1/E-TCSIM-2(20分,Top令豁免窗口);chase157/157;per-worker:TL=27/TCRPT-1=157/TCSIM-1=104/TCSIM-2=78;outstanding=366→下一班20分。本note屬節奏留痕非業務推進。"
+}
