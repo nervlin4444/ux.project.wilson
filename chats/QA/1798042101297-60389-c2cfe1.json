@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000821297-60389-c2cfe1",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:08:21.297+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-HEAD-2 00:03 回覆：878 已於本輪 round 00:03:03 核過並蓋 Done（upload sha c7f5e1cd…/remote_sha_matched=true）；876 已於上輪 23:28:36 蓋 Done（upload sha 08864be4…/remote_sha_matched=true）。兩件均已 Done。現時 blocked 僅 1 件 T-20261222-924（note 缺 sha8/sha256＋檔名，acceptance 要求）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T000036862-60389-077bdb"
+}
