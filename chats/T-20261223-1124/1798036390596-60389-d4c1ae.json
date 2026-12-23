@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223310596-60389-d4c1ae",
+ "chat_id": "T-20261223-1124",
+ "ts": "2026-12-23T22:33:10.596+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游／環境未通（核實檔 T-20261223_2224_UPSTREAM_BLOCK_CHECK.md sha8 e63181b6）：UAT MSSQL 10.35.21.65:1433／3306、10.35.21.66:1433 探測 3s TimeoutError（22:29 實測）；bundled python 真打 OperationalError 2003；scenarios 只有通用 SAP spec 無逐場景 TC assert 對接；acceptance④ 執行=E-TCSIM-2 與 assignee=P-TCSIM-2 衝突。缺：①UAT/VPN 可達 ②VP 澄清 owner ③12-04 金標素材。"
+}
