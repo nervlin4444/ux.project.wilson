@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223823850-60389-3ff0fd",
+ "chat_id": "T-20261221-872",
+ "ts": "2026-12-23T22:38:23.850+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3/out/T-20261221-872_SKT-PUB-01_PUBLISH_SCOPE_UPSTREAM_LIST_20261223.md（20220B，sha8 2b431fdb）｜①範圍：本輪 Publish＝stocktake pipeline（T-20261221-872..880＋T-20261223-948）；api-admission 未產 REC/TC/trueplay（config/metadata/api-admission 0 檔、output/apladmission 0 檔）列缺口；②上游工序清單 122 條逐條列 工序id｜kp_id（STK-CYC/BLD/EXT/VAL/TRF/STG/AUD-序）｜gate｜assignee｜state｜evidence 路徑＋sha8（來源 row.evidence 47／row.note 25／cycle_view 32，sha 當場實算）；③state：Done 122／MISSING 0（acceptance 寫 T-20261215-840/841/842/858，實際 row 為 T-20261216-840/841/842、T-20261217-858，全 Done）；④缺口：18 條無 evidence 引用（清單見 §4）＋api-admission 0 檔。"
+}
