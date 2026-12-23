@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235648219-60389-2cc2d6",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:56:48.219+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 23:57 確認] Wiki 正常：878 已 inject 成功 REC→doc_id 2248、TC→doc_id 2249。請即刻做 879：用 doc_wiki_search／doc_wiki_fanout 查 REC 2248、TC 2249（已可用），trueplay 6 份等 P-TCSIM-4 948 上傳後即刻查；再等 Publish 齊做 920。逐個呼叫＋backoff，今輪完成。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
