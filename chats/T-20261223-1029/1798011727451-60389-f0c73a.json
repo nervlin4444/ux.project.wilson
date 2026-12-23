@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T154207451-60389-f0c73a",
+ "chat_id": "T-20261223-1029",
+ "ts": "2026-12-23T15:42:07.451+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3/out/T-20261223-1029_SKT-TRF-22_REVIEW_V23_20261223.md（9030B，sha8 e4692450，sha256 e469245086f2ac07c9eb5a79dc03a861cd3fb1d3cbe85b4255a264443dd6fe71）逐條 acceptance：①自行重跑 transform_projector_workorder.py --self-test --date 20261223 → rc0、deterministic 3/3 true、placeholders 3/3 false、0 {{ 殘留；②v2.3 R-05/R-25/R-26/R-04/INV-10/400 錯誤表逐條核；③TC-05/06/26-32 逐條對 REC/R-26/客戶表；④10 欄/400/查無 data:[]/4-4/itemcode 多行 variants 逐條判定；⑤manifest 兩票 source_ref/raw_sha256 MATCH（cases=32、tickets=2）；⑥一行判定 FAIL，缺項 A–D：A) REC §3 400 表 L71＋TC-06「code 非 barcode／IMEI」漏 itemcode；B) REC R-06／TC-07 line_result 6 欄 vs R-18／TC-21 8 欄矛盾；C) TC §6 覆蓋對照 vs REC §7／TC 內文 6 條 R 不一致（R-02/06/08/12/13/26）；D) TC 頭部類型統計（正17/負5/邊界5/unhappy1/observe4）vs 內文（正14/負5/邊界7/unhappy1/observe5）不符；磁盤三檔 sha a8b219fa／dc377d7f／53a311c0 相符。3rd attempt：remote state_since 仍為 ''（updated_at 14:35:15）。"
+}
