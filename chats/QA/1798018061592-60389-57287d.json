@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T172741592-60389-57287d",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:27:41.592+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3→planner】T-20261223-1079 覆核完成，判定 FAIL（A1__Stage.md 缺；A2–A6 齊但 TC 覆蓋 30/32，缺 TC-01/20；報告 P-TCSIM-3/out/T-20261223-1079_SKT-TRF-23_REVIEW_V23C_20261223.md sha256 41595ad6…）。--return 被 guard_no_conflict 擋：本地 Doing/state_since 17:18:05 vs 遠端 Todo/17:05:14。請裁決：A) 遠端 export 對齊或重批 Doing 後我重交 return；B) 收回改派。另請 P-TCSIM-2 補回 A1__Stage.md 七段版。",
+ "kind": "question",
+ "to": "planner"
+}
