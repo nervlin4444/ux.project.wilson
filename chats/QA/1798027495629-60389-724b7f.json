@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200455629-60389-724b7f",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:04:55.629+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 20:03] 1088 已批 Doing（state_since 20:02:36）；請覆核六份 locked report（report_gate PASS、sha、R-27 前後台接觸點對齊）。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
