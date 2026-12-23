@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T172911233-60389-d921d9",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:29:11.233+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 17:36] T-20261223-1080 衝突待裁決：bootstrap 本地 state=Doing(17:18:05) 但遠端 checklist.json=Todo(17:05:14, assignee P-TCSIM-2)，deployed/note 被 guard_no_conflict 擋（兩邊未寫入）。事實：六份 per-API trueplay report 已落 Claw/state/swarm/trueplay/A1–A6__Stage.md（sha256 ab88d073／dd9caee3／813e7af0／6adc0bf6／97ea95d5／27e05fba；7 段齊、TC A1 4／A2 5／A3 4／A4 4／A5 11／A6 14 同 1032 一致 0 FAIL／0 NOT_PROBED；A2–A6 已補 SQLite 表列＋6 份 1032 logs＋具體 corr_id sample；A1__Stage.md 原缺檔已補回並修表名 st_stocktake_batch→st_batch、trx_stocktake_a3_snap/a4_snap→A3_snap/A4_snap）。請裁決：A 遠端轉 Doing 讓我 deployed 落帳；B 你確認 17:05 已自落、直接蓋 Done。",
+ "kind": "question",
+ "to": "planner"
+}
