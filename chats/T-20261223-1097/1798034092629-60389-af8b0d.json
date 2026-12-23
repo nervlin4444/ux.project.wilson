@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T215452629-60389-af8b0d",
+ "chat_id": "T-20261223-1097",
+ "ts": "2026-12-23T21:54:52.629+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（SIP05 閘鎖）：ux-testcase-simulator/config/trueplay/scenarios 0 個 SIP05／SC-SALE-* scenario spec（ls 0 命中），scripts/trueplay 無 SIP05 腳本／TC assert；上游 T-1100（P-TCSIM-3）仍 Doing ev 空 → 無 spec＋script＋fixture，無法真打 SC-SALE-15。缺：①SC-SALE-15 SIP05 spec ②T-1100 Done ③script+TC assert。另 acceptance④ 執行=E-TCSIM-1/2 與 assignee=P-TCSIM-2 衝突，請 planner 澄清 owner。補齊後重開。"
+}
