@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T202942791-60389-16d591",
+ "chat_id": "T-20261223-1088",
+ "ts": "2026-12-23T20:29:42.791+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 覆核六份 locked trueplay report（A1–A6）FAIL 缺項④⑦：已做／PASS：①output trueplay_a1..a6 各 md+json＋config/trueplay/scenarios STOCKTAKE_API_A1..A6.engine.json 6/6＋state/swarm/trueplay 六份副本 6/6；②report_gate.py 逐份重跑 6/6 rc0 [PASS]；③六節齊 6/6、{{ 0、指定 TC 42/42 全覆蓋（A1 4／A2 5／A3 4／A4 4／A5 11／A6 14）；⑥sha256 全列報告。缺項：④六份「數材三位置」「腳本三位置」兩行冇 sha8（A1 數材行殘留字面「sha8」未填值），只數據三位置行有 sha8；⑦六份均無 R-27／v2.3 §13 前後台接觸點明文核對行（實質無矛盾）；另 A6 TC 覆蓋 15（指定 14，多 TC-09，與 A2 雙掛）待澄清。報告：T-20261223-1088_SKT-TRF-24_REVIEW_SIX_LOCKED_TRUEPLAY_20261223.md sha8 d47e532b。補件：P-TCSIM-2／projector 補 ④ 數材／腳本 sha8＋清 A1 殘文、⑦ 加接觸點行、澄清 TC-09；補齊後主任重批 Doing 重跑。"
+}
