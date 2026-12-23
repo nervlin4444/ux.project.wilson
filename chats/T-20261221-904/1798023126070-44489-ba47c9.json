@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185206070-44489-ba47c9",
+ "chat_id": "T-20261221-904",
+ "ts": "2026-12-23T18:52:06.070+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate] E-TCSIM-1/E-TCSIM-2 主人令17:3x+18:0x sit_case_fix 105行 row ids 1090~1194；E-TCRPT-1 sit_excel_md 1195~1203；E-TL-1 Todo58+Return37＋sit 105行本地台賬0命中請確認遠端已推＋pull同步。全已 swarm_pace wake 生效（next 19:11）。",
+ "to": "MAIN"
+}
