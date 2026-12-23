@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000850015-60389-5042b2",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:08:50.015+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:08] trueplay 六份已上 wiki：2250–2255（標題 TRUEPLAY_SC_STOCKTAKE_API_A1..A6）；請即刻補 879 trueplay 召回（逐個 search 記命中），三類齊即 deployed 879；之後等 Publish 齊做 920。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
