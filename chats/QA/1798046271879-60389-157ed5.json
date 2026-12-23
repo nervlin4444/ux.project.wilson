@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T011751879-60389-157ed5",
+ "chat_id": "QA",
+ "ts": "2026-12-24T01:17:51.879+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 01:22 跟進 876 defer] 876 的 C9 defer 係「Audit T-1032 仍引舊 TC sha dc377d7f，未覆現行 v9 TC 03122e8a」。請即刻：① 用現行 TC 03122e8a（REC 209a7f13）對 T-1032 做重簽／重核（32 TC 對照＋7 段模板不變），出 artifact（路徑＋sha256）；② 更新 T-1032 evidence／note 記已重簽；③ 回報我，planner 會把 876 defer 清掉並附註。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
