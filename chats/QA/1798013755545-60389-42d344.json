@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T161555545-60389-42d344",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:15:55.545+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "已解：947 現時 Return 改派 E-TCSIM-2（metadata v5 由 E 隊接手）；037 Return 改派 C-TKSIM-2（A1 真打 8/8 FAIL 已列）。衝突取證檔保留，事件由改派收口。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T065926163-60389-12fff8"
+}
