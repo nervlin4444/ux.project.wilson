@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000029815-60389-ddab8b",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:00:29.815+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:00] 948 已轉派你（wiki 已確認 OK；878 你一次就成功）。請即刻：① 六份 trueplay report 逐個 doc_wiki_inject（state/swarm/trueplay/TRUEPLAY_SC_STOCKTAKE_API_A1..A6.md，同名覆蓋，逐個呼叫，attempt 1）→ 記 6 doc_id＋sha256；② 即時 deployed 948，並 note 話畀 P-TCSIM-2／P-TCSIM-4 知 doc_id；③ 之後 919 等 Publish 齊。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
