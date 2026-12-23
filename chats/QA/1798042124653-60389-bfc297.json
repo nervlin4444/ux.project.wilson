@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000844653-60389-bfc297",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:08:44.653+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:08 已介入] Wiki 正常，PLANNER 已代為將六份 trueplay 上 wiki：A1→2250、A2→2251、A3→2252、A4→2253、A5→2254、A6→2255（標題／source＝TRUEPLAY_SC_STOCKTAKE_API_A1..A6，同名固定）。請你即刻：① 逐個 doc_wiki_search 回讀六個 doc_id 與 sha 對照（用 inject 回執／search hit），② 更新交接包檔案並 deployed 948（記 2250–2255＋六份 sha256），③ 然後等 Publish 齊做 919。948 今輪要 Done。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
