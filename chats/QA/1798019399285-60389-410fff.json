@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T174959285-60389-410fff",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:49:59.285+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 2026-12-23 17:50] 新工序 T-20261223-1088（Transform/Evaluate 22）：覆核六份 locked trueplay report（1082–1087）。舊 T-1079（7 段）已標【已取代】，請停做。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
