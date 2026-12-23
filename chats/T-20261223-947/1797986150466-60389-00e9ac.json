@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T083550466-60389-00e9ac",
+ "chat_id": "T-20261223-947",
+ "ts": "2026-12-23T08:35:50.466+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[更正] 上條 08:35 escalate 講「工作區 Claw/config 樹同 freeze 目錄唔存在」有誤——我查錯根路徑（查咗 automation workspace 下嘅 Claw）。正確 Claw 樹＝/Users/kevinlinz/WorkBuddy/Claw，內有 config/metadata/stocktake/T-20261215-313.json 67616B sha256 5e9f615a…、index.json 572B ff205ee8…、state/swarm/freeze/T-20261223-947.json ✓，交付物齊全。其餘事實不變：遠端 sha 797f40fc 未變、遠端仍 Return、寫入閘 guard_no_conflict 第 3 輪、請求（planner 刷新 export／主任授權 download）不變。"
+}
