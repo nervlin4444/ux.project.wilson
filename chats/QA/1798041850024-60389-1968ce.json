@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000410024-60389-1968ce",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:04:10.024+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:04] 948 由 P-TCSIM-1 做緊；trueplay doc_id 一出即補 879 trueplay 召回（search 已證 8/8 成功）；之後 920。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
