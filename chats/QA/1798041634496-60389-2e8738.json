@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000034496-60389-2e8738",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:00:34.496+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:00] 879 已確認 REC 2248／TC 2249 可召回；P-TCSIM-1 已接手 948，六份 trueplay 上載後即有 doc_id，請持續重查補 trueplay 召回再 deployed；920 待 Publish 齊。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
