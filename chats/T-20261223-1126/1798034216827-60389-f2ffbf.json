@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T215656827-60389-f2ffbf",
+ "chat_id": "T-20261223-1126",
+ "ts": "2026-12-23T21:56:56.827+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游／環境未通：bundled python 跑 itemspec_trueplay.py --dry-run → OperationalError 2003 連 UAT MSSQL 10.35.21.65 逾時（socket 測 3306/1433 3s timeout）；testkit 真打基線需 UAT/SAP 不可達，無法逐 TC 真打；素材族 date/phase_testcase 12-04 金標亦不在（data/golden 僅 v1.9_20261203）。另 acceptance④ 執行=E-TCSIM-2 與 assignee=P-TCSIM-2 衝突。缺：①UAT/VPN 可達 ②owner 澄清 ③12-04 素材／engine 就緒。補：planner／網絡；補齊後重開。"
+}
