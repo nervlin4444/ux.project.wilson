@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223839761-60389-156372",
+ "chat_id": "T-20261221-873",
+ "ts": "2026-12-23T22:38:39.761+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3/out/T-20261221-873_SKT-PUB-02_THREE_QUESTIONS_20261223.md（5018B，sha8 d8b563d3）｜①為何：Publish 係七閘後第一次獨立覆核，守垃圾進垃圾出（引 7GATES 落帳、gate plan §2、v2.2 §12 驗收條件）；②如何防錯：9 類錯→對應 check 表（C1 request path／C2 sha256 重算／C3 verdict vs HTTP code／C4 owner≠verdict／C5 Audit fail=0／C6–C8／P4 覆蓋表／P8 wiki 召回／Q3 下游可用）；③幾時唔用：5 條（上游有 fail 判定、上游未全 Done、sha 對唔上或四素材唔齊、混入非業務內容、Publish 唔改內容）；三段各有出處。"
+}
