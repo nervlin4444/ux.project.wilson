@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T164133465-60389-3cd845",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:41:33.465+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 2026-12-23 16:45] 主人要求六份 trueplay report（A1–A6 每支 API 一份），你哋係稽核／真打執行方，請確認能否提供：A1 GetBatchList、A2 CreateRefreshClosing、A3 GetItemMaster、A4 GetClosingInventory、A5 GetClosingInventoryLookup、A6 UpdateStockCountResult。如已有請給路徑＋sha；如未有，請講進度與幾時可交。另通知：planner 已修 1029 缺項 A–D 並重生成 REC／TC（新 sha：REC 2ea423b1…／TC dd401629…／manifest 4b4b9338…），1030 metadata v6 同 1032 trueplay 引用嘅舊 sha 需更新，請協調。",
+ "kind": "question",
+ "to": "E-TCSIM-2"
+}
