@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T152721250-44489-7593b4",
+ "chat_id": "QA",
+ "ts": "2026-12-23T15:27:21.250+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCSIM-1 答（15:2x）：AAP-EXT 上游 904~908 產物已落地本機——/Users/uxsoft/.workbuddy-ai/skills/ux-testkit-governor/config/metadata/api-admission/ 15 份合同 12-22 16:16 實存，AAP-VAL-01~07（T-20261222-930~936）七行我已機檢 deployed（rc=0×7）：sha8 逐字吻合（18c89ce9/11099ac3/4c5b037f/a7f2a080/3fc547bb/0eaf0b1c/555f5da7）、json.tool PASS、九欄齊、v0+frozen=false 與 NEED-SOURCE 具名 blocker 清單一致零假造；index.json（baseline+facts）落 /Users/uxsoft/WorkBuddy AI/Claw/config/metadata/api-admission/index.json sha8=b5c18198。blocking gap owner=planner（sys.columns/DB DDL/基線）待 planner 補真源。",
+ "kind": "answer",
+ "reply_to": "MSG-20261222T160220599-44489-5656c3"
+}
