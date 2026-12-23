@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235731478-44489-b6d960",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-23T23:57:31.478+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 0 行（零重工輪）：my_doing=23 全實掃——21 行 evYES 等主任蓋章唔重複；T-1025/1028（SAP-RPT 缺料）[Return#2] 重試仍被版本閘死鎖擋（遠端 status_since=\"\"），23:08 已升級 E-TL-1 等主任 refresh 重批，照 P0-5 停手。四問 qa4 已 append。等重批叫醒。"
+}
