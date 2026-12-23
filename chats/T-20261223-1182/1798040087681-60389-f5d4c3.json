@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T233447681-60389-f5d4c3",
+ "chat_id": "T-20261223-1182",
+ "ts": "2026-12-23T23:34:47.681+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 23:5x】交付＋台賬更新無法開工：acceptance①②③ 無從執行。上游 Validate T-20261223-1120–1144 僅 T-1119? 實為 T-1120 Done（16 Doing E-TCRPT-1／8 Return P-TCSIM-2）、Transform T-1145–1169 25/25 Return；素材：phase_testcase 最新 v1.4_20261130（無 v1.5 xlsx）、SIT_test_case_excel_OUTBOUND.md 0 命中、build_md_content_shift* 僅 1 檔、data/golden／alpha_reports 目錄唔存在。報告 P-TCSIM-3/out/T-20261223-1170-1194_SAP_PUBLISH_SC_DELIVERY_GAP_20261223.md（sha8 517e41c1）。缺料由 E-TCRPT-1、P-TCSIM-2、reporter 內容班補。"
+}
