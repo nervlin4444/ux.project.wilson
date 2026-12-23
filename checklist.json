@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-23T18:01:18+08:00",
+ "generated_at": "2026-12-23T18:01:39+08:00",
  "contract": "skcg-checklist@4.2.0",
  "count": 1119,
  "agents": [
@@ -19607,7 +19607,8 @@
    "acceptance": "①testkit 真打 SC-SALE-18 全通先准 Done；唔通即 Return 本行留 fail 實錘（錯誤訊息／DB 差異／截斷點）＋即刻開同案 Transform 行。②結果逐步落 record id／trx No.，唔准編造；負控以拒收留痕。③源：reporter 0_完成度明細 SC-SALE-18 行 tk=partial／alpha=false（未交付十案之一，主人令 2026-12-23 17:3x）。④owner：執行=E-TCSIM-2；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序，唔准聚合等齊先報。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:05+08:00"
+   "updated_at": "2026-12-23T18:01:14+08:00",
+   "agent": "P-TCSIM-2"
   },
   {
    "id": "T-20261223-1100",
@@ -19782,7 +19783,8 @@
    "acceptance": "①reporter 0_完成度明細 SC-SALE-02 行：已交付=1／未交付=0＋alpha §二=true（機驗重讀 xlsx）。②wiki 兩冄 9_POS_Sales 對應場景執行結果回填（record id／trx No. 齊）。③parent=T-20261223-1090（同案 Validate 行）。④owner：執行=E-TCSIM-1；九閘重批=E-TL-3；蓋章=主任。⑤做完一個就更新一個工序——交付數字即時反映，唔准聚合（主人令）。",
    "status": "Todo",
    "return_count": "0",
-   "updated_at": "2026-12-23T17:54:36+08:00"
+   "updated_at": "2026-12-23T18:01:24+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1111",
