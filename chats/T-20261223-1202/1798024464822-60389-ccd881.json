@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T191424822-60389-ccd881",
+ "chat_id": "T-20261223-1202",
+ "ts": "2026-12-23T19:14:24.822+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：本機缺正典輸入（B1 0_完成度明細／B2 正典 OUTBOUND md 僅 Downloads 副本／B3 MASTER_20261207_from_owner.xlsx／B4 align --ref／B5 semantic_quality_gate.py）；副本試跑 refresh rows_out=[] totals=0、align rc2 需 --ref、build_sit rc2 需 master；口徑衝突 table 0 141 台賬 vs MD 45 場景、DN 1 vs 8/8 Pass。詳見 output/doc_checklist_cycle_view/STAGE_1202_MD_OUTBOUND_PREFLIGHT_GAP_20261223.md（68 行／7138 B／sha8 c5c2afd6）。責任：planner/reporter 補 B1-B5＋裁決口徑。"
+}
