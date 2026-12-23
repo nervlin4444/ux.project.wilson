@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T225110105-60389-b29921",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:51:10.105+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 22:51 主人令] 你名下 872/873/874/890 已按主任 Done 重蓋（唔好再上載舊狀態蓋返 Doing）；其餘 11 條已分散：你只保留 880（P9 放行判定）＋949（A5 封盤核對）；875/878/919→P-TCSIM-1，876/879/920→P-TCSIM-2，877/948/921→P-TCSIM-4。另 873/874/890 舊 sha（v2.2 023cb4a0/f7f2b25c/45d0ab2d）要改對現行 REC 209a7f13／TC 03122e8a／metadata v9 f9b96d5b。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
