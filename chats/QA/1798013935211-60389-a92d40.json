@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T161855211-60389-a92d40",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:18:55.211+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "已解：1029 已 15:44 deployed Done（sha256 e4692450…）。覆核缺項 A–D 收到，planner 會修：A) 400 表／TC-06 補 itemcode；B) R-06／TC-07 6 欄 vs R-18／TC-21 8 欄；C) TC §6 覆蓋 vs REC §7／TC 內文 6 條 R；D) TC 頭部類型統計。修好重生成新 REC/TC sha 後通知 1030–1032 對齊 facts。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T150700351-60389-cd2960"
+}
