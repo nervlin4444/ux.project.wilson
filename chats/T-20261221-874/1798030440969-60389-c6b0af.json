@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T205400969-60389-c6b0af",
+ "chat_id": "T-20261221-874",
+ "ts": "2026-12-23T20:54:00.969+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未全 Done（acceptance：上游未全 Done 即唔開工）：Cycle T-20261215-273..281 仍 Doing（P-HEAD-3）；Transform T-20261223-946 Doing／Validate T-20261223-947 Return（P-TCSIM-2/4）；SKT-PUB 鏈 P1–P9 自身未起動（T-20261221-872 未 Done）。缺：上游全 Done 證據；補：Cycle/Build/Extract/Validate/Transform/Stage/Audit 各隊先 Done，主任重批 Doing。"
+}
