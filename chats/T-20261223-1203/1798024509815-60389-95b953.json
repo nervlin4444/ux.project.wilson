@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T191509815-60389-95b953",
+ "chat_id": "T-20261223-1203",
+ "ts": "2026-12-23T19:15:09.815+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：acceptance ①–③ 全部上游缺件（B1 正典 INBOUND md 僅 Downloads 副本 sha16 17dbaea7658758df 且無 table 0／B2 semantic_quality_gate.py 0 命中／B3 golden 母本及 MASTER_20261207_from_owner.xlsx 0 命中／B4 0_完成度明細 0 命中／B6 11_POS_BufferOrder 2 場景全 '-' 未回填，非拼圖複製＝驗收 14 場景 claim 錯配）。詳見 output/doc_checklist_cycle_view/STAGE_1203_MD_INBOUND_PREFLIGHT_GAP_20261223.md（38 5259 0b69004f 行／ B／sha8 ）。責任：planner/reporter 補 B1-B4/B6＋裁決口徑 B5。"
+}
