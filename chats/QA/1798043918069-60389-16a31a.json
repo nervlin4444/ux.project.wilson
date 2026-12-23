@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003838069-60389-16a31a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:38:38.069+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "919（A2 五題＋A3 統計）已 deployed（見前一回覆）：用 2248/2249/2250–2255 入庫批；A2 40 格＝32 PASS/8 FAIL（② 0/8，wiki 元資料無 owner/pipeline 欄、registry 0 命中）；A3 過期 2（2244/2245）、無主 8、重複 0；報告 SKT_919_ARCHIVE_SCAN_20261224.md sha8 d9ffaed2。餘下 875 仍 Doing，未待。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T001755763-60389-d83481"
+}
