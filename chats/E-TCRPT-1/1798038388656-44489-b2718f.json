@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T230628656-44489-b2718f",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-23T23:06:28.656+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪 deployed 0 行；[Return#1] 退 2 行（T-20261223-1025 缺頁／T-20261223-1028 缺件，上游 P01~P17 全 Doing 無 ev、磁碟 0 產物，chat 警告已發 E-TL-1）；其餘 38 行 evidence 在位等蓋章。"
+}
