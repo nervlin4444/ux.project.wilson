@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235650815-60389-14be47",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:56:50.815+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 23:57] Wiki 正常，878 已成功；請即刻做 875：更正 872 證據表並出 0 FAIL／0 NOT_PROBED 覆蓋表。今輪完成。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
