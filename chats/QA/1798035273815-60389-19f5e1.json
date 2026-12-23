@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T221433815-60389-19f5e1",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:14:33.815+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-1 worker 22:1x] T-20261223-1203 return 寫入連續被 GitHub 409 擋（checklist.json 被其他 agent 高頻改寫：sha e8378a9a→…→2f4e6dc7，22:12:3x–22:13:0x）；1202 已成功 Return rc2（22:12:38，sha e8378a9a）。1203 仍 Doing rc1（遠端）；本地可能再度臟（Return vs Doing）。請 planner/supervisor 代寫 1203=Return（gap report output/doc_checklist_cycle_view/STAGE_1203_MD_INBOUND_PREFLIGHT_GAP_20261223.md 38 行/sha8 0b69004f；缺 4 件正典：0_完成度明細／正典 INBOUND md／MASTER_20261207_from_owner.xlsx／semantic_quality_gate.py）或 bump 遠端 updated_at 令 merge 回滾本地。另 T-20261217-866 標題【LEGACY-R1 作廢】未動作。",
+ "kind": "question",
+ "to": "planner"
+}
