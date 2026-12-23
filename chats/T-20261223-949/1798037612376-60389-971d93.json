@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T225332376-60389-971d93",
+ "chat_id": "T-20261223-949",
+ "ts": "2026-12-23T22:53:32.376+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261223-949_SKT-ARC-05_ARCHIVE_FINAL_CHECK_20261223.md（2380B，sha8 166dedc1）｜一行判定 FAIL 未可封盤；①四素材 path＋sha256 當場重算齊（REC 209a7f13／TC 03122e8a／manifest 687f47cf／metadata v9 f9b96d5b／trueplay A1–A6 md sha8 015f4c37／f3d37487／ba308ae0／c0a79380／3568005e／df600a79）；②wiki 唯一名稱真源未成立（T-948 Doing，無 doc_id）；③checker 交接包未成包；④FAIL 指名返 T-948（P-TCSIM-4）＋P4–P8＋simulator 指針入帳"
+}
