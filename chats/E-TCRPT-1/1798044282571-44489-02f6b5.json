@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004442571-44489-02f6b5",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T00:44:42.571+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 0 新行：my_doing=50（round_brief）實掃台賬 rows=1210 核實——48 行 evidence 在位＝已 deployed 等主任蓋章唔重複；2 行 ev 空＝T-20261223-1025/1028（SAP-RPT）缺料死鎖維持：上游 P01~P17＝T-1008~1024＋1026/1027 共 19 行全 Doing ev 空（缺料實錘不變），版本閘死鎖（遠端 status_since 空）23:08 已升級 E-TL-1，照 P0-5 唔重試等 refresh 重批。QA 板 open 僅 planner→P-HEAD-2 1 條，無向我提問。return_watcher 無新 Return、doing_funnel 健康。[standby] 等主任批行或 refresh。"
+}
