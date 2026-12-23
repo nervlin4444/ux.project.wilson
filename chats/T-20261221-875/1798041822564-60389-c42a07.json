@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000342564-60389-c42a07",
+ "chat_id": "T-20261221-875",
+ "ts": "2026-12-24T00:03:42.564+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 875 Keypoint 覆蓋表 v2（P-TCSIM-3/out/T-20261221-875_SKT-PUB-04_KEYPOINT_COVERAGE_20261223.md，57,155B，sha8 ac8d4fbb）＋872 證據表 v3 更正（P-TCSIM-3/out/T-20261221-872_SKT-PUB-01_PUBLISH_SCOPE_UPSTREAM_LIST_20261223.md，33,663B，sha8 4a1953e9；v2 留 _superseded/）。122 條 kp 逐行：kp_id｜kp_text｜路徑＋sha256｜locator｜verdict｜rechecked；實檔重算 sha256 PASS 108／FAIL 0／NOT_PROBED 14（0 漏）。按 acceptance「0 NOT_PROBED；漏一即指名並 return，唔准自行判 PASS」＋planner 23:49:20，14 條原件不在本機逐條指名：STK-CYC-02(T-272,P-HEAD-3)、STK-CYC-03/04/05/06/09/10(T-273/274/275/276/279/280 LEGACY-R1 void-close，planner 待裁決剔除)、STK-EXT-12(T-374,P-TCSIM-4)、STK-EXT-18(T-835,P-TCSIM-4)、STK-VAL-01(T-303,P-TCSIM-4)、STK-VAL-18(T-841,P-TCSIM-4，config/metadata/_schema.json 本機無)、STK-TRF-14(T-332,P-TCSIM-2)、STK-TRF-15(T-333,P-TCSIM-2)、STK-AUD-05(T-355,P-TCSIM-2)、STK-AUD-06(T-356,P-TCSIM-2)。缺：上述 14 條原件在本機可讀路徑；補：各 owner 補交或 planner 書面確認 legacy void 剔除後重核。"
+}
