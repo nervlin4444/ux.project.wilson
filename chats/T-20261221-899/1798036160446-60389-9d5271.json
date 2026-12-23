@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T222920446-60389-9d5271",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-23T22:29:20.446+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交（AAP 鏈仍鎖；核實檔 T-20261223_2224_UPSTREAM_BLOCK_CHECK.md sha8 e63181b6）：api-admission 僅 README.md（0 契約 JSON）；Transform T-891 Doing／892 Return；Stage T-895 Doing／896 Return → 無凍結合同、無樣本集、無 drive log。缺：①api-admission AB-*.json ②Transform 樣本集 ③Stage drive log（逐 case sha8）。補齊後重開。"
+}
