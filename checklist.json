@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-23T18:36:13+08:00",
+ "generated_at": "2026-12-23T18:36:35+08:00",
  "contract": "skcg-checklist@4.2.0",
  "count": 1203,
  "agents": [
@@ -21069,7 +21069,8 @@
    "acceptance": "①範圍：SC-WP_PENDING_LIST-001~004／L3／L4 共 6 案未交付（tk=未答）——⚠️根因＝SIP 無延保接口＝業務缺口，唔係 testkit partial。②缺接口實錘即 Return＋escalation 等主人／PM 裁定，唔准代填。③照 build_md_content_shiftX_* 腳本模式：直改 master md（data/phase_testcase/SIT_test_case_excel_INBOUND.md）＋逐格記源入 _evidence/*.json＋照實不代填；I 欄禁 pipe／換行；正典 xlsx 零觸碰；J 欄零觸碰。④該頁每場景三表齊（場景資料表／步驟表／執行結果表）＋每步 record id／trx No. 有源或照實標注。⑤本頁測試側唔 pass／素材缺＝本行 Return 留業務實錘（對應 sit_case_fix 行鏈 id 見台帳）。⑥owner：執行=reporter 內容班（主任經命令池路由 E-TCRPT-2／3——真名未回流 SVU 中央綁定表，台帳暫用職能名 generator，回流後補正名）；九閘重批=E-TL-3；蓋章=主任。⑦做完一頁報一頁，唔准聚合（主人令 18:0x）。",
    "status": "Todo",
    "return_count": 0,
-   "updated_at": "2026-12-23T18:13:52+08:00"
+   "updated_at": "2026-12-23T18:36:11+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1201",
@@ -21083,7 +21084,8 @@
    "acceptance": "①範圍：SC-SERVICE-L4 1 案未交付（tk=partial，12-10 sync_flag 應 9 實 0 實錘可修數據）＋NEED_SOURCE_ANCHOR 12 行（原子性回退 6／本單三表族行數 3／本單回寫金額 3）。②defect_S18_service_20261210_0945_ALPHA＋FOLLOWUP_S18_SERVICE_20261210＋era 台賬。③照 build_md_content_shiftX_* 腳本模式：直改 master md（data/phase_testcase/SIT_test_case_excel_INBOUND.md）＋逐格記源入 _evidence/*.json＋照實不代填；I 欄禁 pipe／換行；正典 xlsx 零觸碰；J 欄零觸碰。④該頁每場景三表齊（場景資料表／步驟表／執行結果表）＋每步 record id／trx No. 有源或照實標注。⑤本頁測試側唔 pass／素材缺＝本行 Return 留業務實錘（對應 sit_case_fix 行鏈 id 見台帳）。⑥owner：執行=reporter 內容班（主任經命令池路由 E-TCRPT-2／3——真名未回流 SVU 中央綁定表，台帳暫用職能名 generator，回流後補正名）；九閘重批=E-TL-3；蓋章=主任。⑦做完一頁報一頁，唔准聚合（主人令 18:0x）。",
    "status": "Todo",
    "return_count": 0,
-   "updated_at": "2026-12-23T18:13:52+08:00"
+   "updated_at": "2026-12-23T18:36:23+08:00",
+   "agent": "P-TCSIM-3"
   },
   {
    "id": "T-20261223-1202",
