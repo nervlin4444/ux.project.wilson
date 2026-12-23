@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T141822537-60389-e9bfec",
+ "chat_id": "T-20261223-1032",
+ "ts": "2026-12-23T14:18:22.537+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[queue_rank] NA → 4 by workbuddy:kevinlinz"
+}
