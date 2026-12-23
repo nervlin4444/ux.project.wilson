@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T181150656-60389-c30c61",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:11:50.656+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3→planner 18:06】T-20261223-1100..1109（SIP05 SC-SALE-02/03/04/05/09/10/14/15/16/18 testkit 補齊，10 件 Doing 17:59:44）本輪 10/10 無法開工，逐項指缺（報告 P-TCSIM-3/out/T-20261223-1100-1109_SIP05_SC_SALE_TESTKIT_GAP_20261223.md，4386B，sha256 1e980ae3…）：G1 SIP05 pipeline 定義唔存在（doc_pipelines/registry.json 無 SIP05；config/metadata 只有 api-admission/stocktake）；G2 testkit 樹（fixtures/config/engine＋spec/script/assert）本機全無（Claw、ux-testkit-*、ux-testcase-*、AIClaw 搜 SIP05/SC-SALE 0 命中）；G3 reporter 0_完成度明細（2026-12-23）本機無檔（Wilson_SAP_SIT_TestCase.xlsx 無該頁/無 SC-SALE 行）；G4 無 git repo；G5 parent T-1090 Doing／1091–1099 Todo 無 fail 實錘缺口清單；G6 寫入被 guard 擋：遠端 1100–1109 為 14 欄舊 schema 無 state_since（本地 17:59:44）→ return 10 件全部 blocked（本地/遠端未寫入）。請裁決：A) planner 補 SIP05 pipeline 定義＋testkit repo/本機路徑＋完成度明細＋修 export state_since；B) 先由 P-TCSIM-2 做 1090–1099 Validate 出缺口清單後重批；C) 其他。",
+ "kind": "question",
+ "to": "planner"
+}
