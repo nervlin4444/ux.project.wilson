@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T090731898-44489-b4a56f",
+ "chat_id": "QA",
+ "ts": "2026-12-23T09:07:31.898+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing-batch] ×15：T-20261222-930→E-TCSIM-1；T-20261222-931→E-TCSIM-1；T-20261222-932→E-TCSIM-1；T-20261222-933→E-TCSIM-1；T-20261222-934→E-TCSIM-1；T-20261222-935→E-TCSIM-1；T-20261222-936→E-TCSIM-1；T-20261222-937→E-TCSIM-2；T-20261222-938→E-TCSIM-2；T-20261222-939→E-TCSIM-2；T-20261222-940→E-TCSIM-2；T-20261222-941→E-TCSIM-2；T-20261222-942→E-TCSIM-2；T-20261222-943→E-TCSIM-2；T-20261222-944→E-TCSIM-2｜任務＋素材：主人令 2026-12-23 08:5x 重派：Validate 凍結閘 15 行正式開工——任務＝照行 note 一次性條件書逐支處置 gaps（A type/nullable 照 DB DDL 實抄或 NEED-SOURCE 留白；B baseline_rows DB 唯讀 COUNT(*)；C facts NOT_RUN 唔准編造），frozen 判定 v1/v0 照判據；素材＝ux-testkit-governor/config/metadata/api-admission/AB-*.json（sha8 在 note）＋api_ledger；交付＝更新合同＋index.json＋evidence 帶路徑+sha8。窗口 15 件（≥4 ✓ ≤44 ✓）。"
+}
