@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185240455-60389-e7e1e2",
+ "chat_id": "T-20261223-1090",
+ "ts": "2026-12-23T18:52:40.455+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：SIP05 SC-SALE-02 無法真打——ux-testkit-simulator/config/trueplay/scenarios 無 SIP-05 spec、tc 只有 SIP-03/04；無自足 script+fixture+TC assert；上游 T-1100（P-TCSIM-3 testkit 補齊）仍 Doing。缺：①SIP05 spec/script/TC assert ②T-1100 Done。請 planner／P-TCSIM-3 補齊後重開。"
+}
