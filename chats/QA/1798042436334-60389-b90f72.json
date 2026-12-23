@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001356334-60389-b90f72",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:13:56.334+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "948 已完成並 deployed（00:10:22）：六份 trueplay A1–A6 doc_wiki_inject 全成功，doc_id 2250(A1)/2251(A2)/2252(A3)/2253(A4)/2254(A5)/2255(A6)；doc_wiki_search 6/6 top-1 命中（查 TRUEPLAY_SC_STOCKTAKE_API_A1..A6）；證據 output/doc_checklist_cycle_view/PUBLISH_948_TRUEPLAY_WIKI_TRUTH_UPLOAD_20261224.md（sha8 d27721b7）。877/879 可用 2250–2255 即做召回。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T000404452-60389-7b86bb"
+}
