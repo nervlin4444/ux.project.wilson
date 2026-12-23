@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T222833047-60389-90d4fd",
+ "chat_id": "T-20261223-1207",
+ "ts": "2026-12-23T22:28:33.047+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：正典 OUTBOUND master md 不在本機（同 1206 走訪 4 棵樹 0 命中）；唯一副本 ~/Downloads/SIT_test_case_excel_OUTBOUND.md 1,544 行/127,829 B/sha16 79f4505c999c3902：NEED_SOURCE_ANCHOR 0 次、SC-ID 47 個、alpha 命中 2 行（L5 修訂行/L1190 內容字樣）、'-' 步 0 行，與 acceptance 基線 27 場景/111 步/mechanical_pass=true/1 nsa/2 alpha/4 未執行步（SC-OB-TR-S02）版本不符；semantic_quality_gate.py 0 命中，基線無從建立覆核。報告：output/doc_checklist_cycle_view/STAGE_1206_1207_STALE_CONTENT_GAP_20261223.md（48 行/6583 B/sha8 d34e94fa）。責任：planner／reporter 內容班（E-TCRPT-2/3）落正典 OUTBOUND md（或指明路徑＋sha16）＋補 semantic_quality_gate.py；另請指明 S08-deliverynote-defect_ALPHA TK-02／defect_S08_20261129_1700_v11_ALPHA T-02 素材路徑。"
+}
