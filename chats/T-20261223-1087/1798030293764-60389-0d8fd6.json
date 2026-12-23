@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T205133764-60389-0d8fd6",
+ "chat_id": "T-20261223-1087",
+ "ts": "2026-12-23T20:51:33.764+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] A6 trueplay report 交付：TRUEPLAY_SC_STOCKTAKE_API_A6.md sha8 32e409b4（38,138 B）／.json sha8 6324653c（59,975 B）；真打 15/15 場景、36/36 步驟 PASS；report_gate rc=0 [PASS]（6 章節齊）；acceptance ①–⑪：①真源 TC e687de4e／REC 9fb93b68／metadata 53d09420 照原文 ②spec STOCKTAKE_API_A6.json（15 場景，1TC=1場景）③script 用 _bin/st_* 自起 HTTP＋SQLite，唔打 UAT／VPN ④模板 fa54bdfd 原樣照用 ⑤輸出＋state/swarm/trueplay 副本＋STOCKTAKE_API_A6.engine.json ⑥6 節齊（gate 驗）⑦三位置表列 ⑧逐 TC 覆蓋 ⑨驗收命令 rc=0 ⑩note 已記 sha256＋stdout＋逐場景 pass 數 ⑪無自創格式／無手寫／無改模板。"
+}
