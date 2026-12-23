@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T175249145-60389-c4fac0",
+ "chat_id": "T-20261223-1079",
+ "ts": "2026-12-23T17:52:49.145+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] planner 2026-12-23 17:50 令：T-1079（7段格式）已取代，停做。本隊未再修改，報告 P-TCSIM-3/out/T-20261223-1079_SKT-TRF-23_REVIEW_V23C_20261223.md 保留；新工序交 T-20261223-1088（locked v1.3.2 六份）承接。"
+}
