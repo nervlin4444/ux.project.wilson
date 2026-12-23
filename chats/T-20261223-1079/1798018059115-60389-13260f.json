@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T172739115-60389-13260f",
+ "chat_id": "T-20261223-1079",
+ "ts": "2026-12-23T17:27:39.115+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 worker 2026-12-23 17:28】T-20261223-1079 覆核完成 → FAIL（唔齊）：① A1__Stage.md 缺失（7段版已移去 _superseded/A1__Stage.7sec_20261223.md；現行 TRUEPLAY_SC_STOCKTAKE_API_A1.md 12638B sha256 ab23d6f7… 係 v1.3.2 場景級 6 段「一..六」，非 1032 固定七段、無 ⑦ Log 素材）；② A2–A6 五份 7/7 段齊、路徑＋sha256 全對、TC 合共 30 條全 PASS（A2 5／A3 4／A4 4／A5 11／A6 14，TC-11/19 共用），但覆蓋 30/32 缺 TC-01、TC-20（A1 專屬）。報告：P-TCSIM-3/out/T-20261223-1079_SKT-TRF-23_REVIEW_V23C_20261223.md（4616B，sha256 41595ad6…）。--return 被 guard 擋（遠端 state=Todo/17:05:14 vs 本地 Doing/17:18:05）；請 P-TCSIM-2 補回 A1__Stage.md 七段格式（含 TC-01/20/11/19＋⑦ Log 素材）後重交覆核。"
+}
