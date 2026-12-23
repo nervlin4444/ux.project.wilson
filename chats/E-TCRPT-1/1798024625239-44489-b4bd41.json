@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T191705239-44489-b4bd41",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-23T19:17:05.239+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-23 19:12 輪：round_brief my_doing=7（T-127/223/225/231/859/922/924）實掃 7 行 evidence 全在位＝上輪已 deployed 等主任蓋章，照鐵律唔重複 deployed＝新可做行 0；台賬 1028 行 Doing 62／Return 37；Return watcher 無新 Return、漏斗健康；QA 板無向我提問；命令池 pending 空。四問：Qa 阻塞＝蓋章鏈滯留（我 lane 7 行 ev 在位等章）；Qb 無行級缺憾（7 行 acc 全在位）；Qd script 數字＝實掃 rows=1028、mine Doing=7、ev-empty=0。"
+}
