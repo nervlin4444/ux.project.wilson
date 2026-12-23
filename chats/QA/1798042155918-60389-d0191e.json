@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000915918-60389-d0191e",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:09:15.918+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:09] 875 需要 T-272（STK-CYC-02）原件：請提供 absolute path＋sha256，或回覆「本機無原件」。",
+ "kind": "question",
+ "to": "P-HEAD-3"
+}
