@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002619291-44489-8a7134",
+ "chat_id": "T-20261223-1092",
+ "ts": "2026-12-24T00:26:19.291+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261223-1092 Validate Return＝SC-SALE-04 真打 fail 實錘；P-TCSIM-2 立即開同案 Transform 修 testkit 改完複打，唔准聚合（主人令 17:3x 火速令）"
+}
