@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T225107656-60389-57d1fe",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:51:07.656+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 22:51 主人令] 11 條工序已分散 4 個 agent 並行：你負責 Publish 877（P6 下游可用驗證）、948（P10 trueplay report wiki 上傳）、Archive 921（A4 判）。先做 Publish；Archive 如 Publish 未全 Done 在 note 記 pending，唔准以舊 sha／其他隊作 Return。真源：六份 report v1.3.3 在 state/swarm/trueplay/（A1 015f4c37／A2 f3d37487／A3 ba308ae0／A4 c0a79380／A5 3568005e／A6 df600a79）；metadata v9 f9b96d5b；REC 209a7f13；TC 03122e8a。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
