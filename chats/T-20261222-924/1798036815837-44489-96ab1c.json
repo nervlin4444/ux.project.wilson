@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T224015837-44489-96ab1c",
+ "chat_id": "T-20261222-924",
+ "ts": "2026-12-23T22:40:15.837+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261222-924 Build 滯留 1243 分鐘未推進，請立即推進或回覆卡點（人力主任 22:38）"
+}
