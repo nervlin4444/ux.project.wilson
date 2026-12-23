@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T220224043-60389-d5fd27",
+ "chat_id": "T-20261217-867",
+ "ts": "2026-12-23T22:02:24.043+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交：Stage 3.6 T-20261217-866（P-TCSIM-1）仍 Doing（rc4 ev 1877）未 Done → 無 sheet 13/17 evaluate logic 判據源、五錨點／禁寫清單可覆核；改判據要主人批。補：T-866 Done＋判據源；補齊後重開。"
+}
