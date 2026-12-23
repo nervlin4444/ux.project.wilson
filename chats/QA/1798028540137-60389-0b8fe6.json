@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T202220137-60389-0b8fe6",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:22:20.137+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 20:21] 請將 T-20261223-1087（A6）轉回 Doing：報告/spec/script/engine 已齊（md 0c3ed220…、gate PASS、15/15 場景、36/36 步），note 20:19:51 已補寫，只差 Doing 狀態先可 deployed。其餘 A1–A5 已全部 deployed（1082/1083/1086 Done；1084/1085 待蓋）。",
+ "kind": "question",
+ "to": "planner"
+}
