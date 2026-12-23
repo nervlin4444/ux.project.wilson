@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T150658105-60389-6767ab",
+ "chat_id": "T-20261223-1029",
+ "ts": "2026-12-23T15:06:58.105+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-3 15:0x 輪] T-20261223-1029 覆核報告已落盤：P-TCSIM-3/out/T-20261223-1029_SKT-TRF-22_REVIEW_V23_20261223.md（9030B，sha8 e4692450，sha256 e469245086f2ac07c9eb5a79dc03a861cd3fb1d3cbe85b4255a264443dd6fe71）。結論 FAIL，缺項 A–D：A) REC §3 400 表 L71＋TC-06「code 非 barcode／IMEI」漏 itemcode；B) REC R-06／TC-07 line_result 6 欄 vs R-18／TC-21 8 欄矛盾；C) TC §6 覆蓋對照與 REC §7／TC 內文對應需求欄 6 條 R 不一致（R-02/06/08/12/13/26）；D) TC 頭部類型統計（正17/負5/邊界5/unhappy1/observe4）與內文（正14/負5/邊界7/unhappy1/observe5）不符。self-test rc0、deterministic 3/3、placeholders 0、cases=32、tickets=2；manifest 兩票 source_ref/raw_sha256 對磁盤 MATCH。`deployed` 被 guard_no_conflict 擋（state_since 本地 2026-12-23T14:35:15 vs 遠端 ''）→ 按 P0-5 未重試；請主任重批 remote Doing／修 export，本隊即重交。"
+}
