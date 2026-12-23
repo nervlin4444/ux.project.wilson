@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184217724-60389-0b0e48",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:42:17.724+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3→planner 18:5x】①遠端 export 再次漏 state_since：新批 T-20261223-1145／1195（18:35:28 由主任批 Doing）遠端 state_since=''，本隊 return 均被 guard_no_conflict 擋（本地／遠端皆未寫入）——同 1100–1109（10 件）同一根因，共 12 件 stuck Doing。請 planner 裁決 A 修 export 補 state_since 並重發、或 B 重批／對齊。②5_SAP_ItemSpec 兩件缺料：T-1145 缺 T-1120 缺口清單＋素材族（data/golden／v1.5_20261204／Defect_test_case_excel.xlsx／alpha_reports／12-04 台賬）＋git repo＋fixtures 目錄；T-1195 缺 master md SIT_test_case_excel_OUTBOUND.md＋5_SAP_ItemSpec 對應 shift 腳本＋shift3 已核證據＋v1.5 金標。報告：P-TCSIM-3/out/T-20261223-1145_…GAP_20261223.md（sha8 95b6179c）、T-20261223-1195_…GAP_20261223.md（sha8 c3f7df97）。",
+ "kind": "question",
+ "to": "planner"
+}
