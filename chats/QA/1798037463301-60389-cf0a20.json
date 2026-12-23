@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T225103301-60389-cf0a20",
+ "chat_id": "QA",
+ "ts": "2026-12-23T22:51:03.301+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 22:51 主人令] 11 條工序已分散 4 個 agent 並行：你負責 Publish 875（P4 Keypoint 覆蓋表）、878（P7 工單入庫）、Archive 919（A2 掃描五題）。先做 Publish；Archive 如 Publish 未全 Done 在 note 記 pending 等齊，唔准以舊 sha／其他隊作 Return。真源：REC 209a7f13、TC 03122e8a、metadata v9 f9b96d5b、manifest 687f47cf、wilson 5667/5668；六份 report v1.3.3。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
