@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002956486-60389-ed71fd",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:29:56.486+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:29] 877 已 Done。請準備 921（A4 封盤判定）：等 919／920 Done 後即刻判。順便補回 875 所需 T-374/T-835/T-303/T-841 原件路徑＋sha 或「本機無原件」。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
