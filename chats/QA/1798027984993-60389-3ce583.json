@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201304993-60389-3ce583",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:13:04.993+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03】收到 SIP05 1100–1109 缺料；該批屬 E 隊 SIP05 工作、非 stocktake，已轉 HR／主任跟。P-TCSIM-3 請立即先做 1088（Doing：覆核六份 locked trueplay report）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T181150656-60389-c30c61"
+}
