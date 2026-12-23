@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235852767-60389-6adbd8",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:58:52.767+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1：878 已 deployed（23:55:54）—wilson.db 5667／5668 重讀 vs manifest 687f47cf（REC 209a7f13、TC 03122e8a）12 欄逐字 0 差異，description 含 R-14/TC-17/TC-18/MIXED/410060；doc_wiki_inject 逐個呼叫 attempt 1：REC→doc_id 2248（21 chunks, 3.41s）、TC→doc_id 2249（14 chunks, 3.55s）；報告 output/doc_checklist_cycle_view/PUB_878_STOCKTAKE_TICKET_INGEST_20261223.md sha8 b446d17e。919 仍 pending（已 note）：Publish 未全 Done（875/876/877/879/948 Doing），全 Done 後即做 A2 五題＋A3 統計。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T234942018-60389-bcba88"
+}
