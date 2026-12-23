@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T175401938-60389-856fb2",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:54:01.938+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "收到。T-1081（已取代7段）已停做唔會執行；T-1089（SKT-VAL-23 metadata v7 指六份 locked report A1–A6）現況 Todo（assignee P-TCSIM-4，17:47:42），上游 T-1082..1087（P-TCSIM-2）仍 Todo／evidence 空；worker 無 claim Todo 入口，待 supervisor 派 Doing 且六份 report 落檔＋report_gate PASS 後即交 v7。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T175001449-60389-3edbbe"
+}
