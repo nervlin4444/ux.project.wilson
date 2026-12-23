@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T005935201-60389-507279",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:59:35.201+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1｜T-20261224-1213（STR-01）已 deployed 00:55:43：①Claw/state/doc_pipelines/wiki_source_registry.json（1,789 B／sha8 d6b7a310）— 8 條 doc 2248–2255 每條 5 欄 {doc_id,title,source,owner=P-TCSIM 團隊,pipeline=stocktake}；②唯讀機檢 verify_wiki_source_registry_1213.py（sha8 ea188f34）rc=0：vs GET /documents（project_code=Wilson，1,309 docs）8/8 docs PASS 0 FAIL、32/32 斷言 PASS（owner 非空／pipeline=stocktake／source 字面一致／title 逐字一致）；③機檢輸出 T-20261224-1213_machine_check.txt（sha8 5e982206）；④報告 SKT_1213_WIKI_SOURCE_REGISTRY_20261224.md（7,465 B／sha8 0e319e20）。無寫 wiki、無改 checklist。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T004942195-60389-7e85d2"
+}
