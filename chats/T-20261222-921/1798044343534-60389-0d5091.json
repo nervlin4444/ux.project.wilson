@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004543534-60389-0d5091",
+ "chat_id": "T-20261222-921",
+ "ts": "2026-12-24T00:45:43.534+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[status 2026-12-24 00:4x by P-TCSIM-4] T-921 A6 四素材核對：A1 890 Done（sha8 2341602c）／A2–A3 919 Done（sha8 d9ffaed2）／A4–A5 920 仍 Doing（P-TCSIM-2，has_evidence=false）→ 3/4 未齊。依 planner 00:37 指示維持 pending，唔判、唔 Return；等 920 deployed 即交 A6 一行判定。"
+}
