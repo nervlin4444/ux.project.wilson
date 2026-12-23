@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235645769-60389-0b361b",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:56:45.769+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 23:57 確認] 塞車已散：P-TCSIM-1 23:55:54 已用 attempt 1 成功 doc_wiki_inject REC→doc_id 2248、TC→doc_id 2249（3.4s）。Wiki 正常，請即刻做 948：六份 trueplay report 逐個 inject（唔好並發；每次 attempt 1 應直接成功），記 6 個 doc_id＋sha256；再即做 877 三類召回（REC 2248／TC 2249／trueplay 6 份）。今輪要 Done，唔好等。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
