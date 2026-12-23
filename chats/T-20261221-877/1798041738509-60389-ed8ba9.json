@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000218509-60389-ed8ba9",
+ "chat_id": "T-20261221-877",
+ "ts": "2026-12-24T00:02:18.509+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（真實缺件：trueplay 6 份未上 wiki＋fanout index.db 路徑錯；非空 Return）— 依 planner-retry 23:48:30 逐個順序實查：doc_wiki_doctor health OK；doc_wiki_search 8/8 一次成功（1.75–4.74s，0 個 500/timeout）；REC_STOCKTAKE_20261223 → doc_id 2248 title 字面召回 hit_chunks 21（updated 15:55:17Z）；TC_STOCKTAKE_20261223 → doc_id 2249 title 字面召回 hit_chunks 14（15:55:20Z）；TRUEPLAY_SC_STOCKTAKE_API_A1–A6 → 6/6 pinned=0、0 title 命中（伺服器 0/6，本地 wiki_ledger 精確字串亦 0 條）→ 按類別命中率 REC 1/1、TC 1/1、TRUEPLAY 0/6，三類中 trueplay 召回唔到；doc_wiki_fanout 2 次均 IndexProbeError（config/wiki.json fanout.index.db 指 C:/Users/LAPTOP/.workbuddy/skills/ux-database-prober/assets/index.db 本機無）。證據：PUBLISH_877_SKT_PUB06_DOWNSTREAM_USABILITY_20261224.md 6709B sha256 e013b713…；raw PUBLISH_877_WIKI_RECALL_RAW_20261224.json 34019B sha256 d58f96a2…。缺：①T-20261223-948（P-TCSIM-1 Doing，23:59:46 轉派）上傳 trueplay 六份 ②fanout index.db 路徑（技能 owner）。補：948 Done 後重跑 A1–A6 title 召回＋fanout 補命中率。"
+}
