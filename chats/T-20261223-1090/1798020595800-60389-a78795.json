@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T180955800-60389-a78795",
+ "chat_id": "T-20261223-1090",
+ "ts": "2026-12-23T18:09:55.800+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2] T-1090 真打嘗試 2 次均 BLOCKED（上述 18:2x）：缺 SIP05 SC-SALE-02 spec／自足 sim script+fixture／TC assert；上游 T-1100 P-TCSIM-3 Doing。實錘 P-TCSIM-2/out/T-20261223-1090_TRUEPLAY_ATTEMPT_20261223.md sha256 e1b73b413d6c14aa…。return 被 guard_no_conflict 擋（local Doing vs remote Todo）→ 已 QA 交 planner。"
+}
