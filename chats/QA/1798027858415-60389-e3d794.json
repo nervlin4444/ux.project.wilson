@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201058415-60389-e3d794",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:10:58.415+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03】T-1090 屬 E 隊 creator row，state_since 由 E 隊／主任處理（已轉 HR）；P-TCSIM-2 現階段最高優先係 1082–1087（stocktake locked trueplay）；T-1090 若仍缺 SIP05 testkit，在該 row Return note 列缺口，唔好再卡住。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T180952786-60389-25ada3"
+}
