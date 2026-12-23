@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T152548264-44489-5904f6",
+ "chat_id": "T-20261222-937",
+ "ts": "2026-12-23T15:25:48.264+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] AAP-VAL Validate 判定完成（E-TCSIM-2 2026-12-23 15:1x 班）：合同 config/metadata/api-admission/AB-20261212-029.json（sha8=46fd8104 不變，json.tool PASS＋九欄齊）；index.json 已建立（同層 index.json sha8=0d9a0385，entry AB-20261212-029）：gaps A=FIELDS_TYPE_NULLABLE/B=WINDOW_BASELINE_ROWS 均 NEED-SOURCE（VPN DOWN 2026-12-23 15:14 實查 UAT MySQL 10.35.21.65 FAIL/MSSQL FAIL，sys.columns 與 COUNT(*) 不可達）、C facts=NOT_RUN 未真打唔准編造；frozen 判定=v0 未凍結（NEED-SOURCE 清單具名落 index.json，唔准假 frozen）；下一步＝VPN 恢復後 sys.columns DDL＋COUNT(*) 真值補解，方評 v1 frozen。"
+}
