@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184105155-60389-b02525",
+ "chat_id": "T-1120",
+ "ts": "2026-12-23T18:41:05.155+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 18:44][deployed-blocked] SC-ITEM_SPEC-001 真打完成 PASS（5/5）：L1 trx_product_sku #23927 / trx_item_spec #205403 → pull/import success → L2 outboundstoreitemspec #104445 flag=1 → L4 uxcustomdocproductspec sku #25309 ShopOrgId=20073 ItemSpecMeta 3 語系；負控 #104086 TST-NOSKU-9999 flag=8 Product Sku Not Exists。報表 P-TCSIM-2/out/T-20261223-1120_ITEMS_SPEC_001_TRUEPLAY_20261223.md sha8 abb5a7c8（verify log c52b1152／state 50fb97c8）。note/deployed 被 guard_no_conflict 擋（本地 state_since 18:35:28 vs 遠端 ''），已 QA 交 planner。周邊：S2 SAMSUNG #104446→sku #25310、S3 XIAOMI #104447→sku #25311 ItemSpecMeta 空（屬 002/003）。"
+}
