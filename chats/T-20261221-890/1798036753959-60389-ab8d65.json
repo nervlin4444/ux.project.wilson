@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223913959-60389-ab8d65",
+ "chat_id": "T-20261221-890",
+ "ts": "2026-12-23T22:39:13.959+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3/out/T-20261221-890_SKT-ARC-01_ARCHIVE_RULES_20261223.md（3733B，sha8 2341602c）｜①A1-1 歸類規則表 5 類齊（REC 工單／TC 工單／trueplay report／wiki 條目／cleanup 清單），逐類寫目標位置＋可機檢條件（ticket_code／12 欄／source_ref／raw_sha256 對磁盤 sha 023cb4a0・f7f2b25c；trueplay 名稱固定 TRUEPLAY_SC_STOCKTAKE_API_A1..A6＋sha 對磁盤；命名合規；cleanup 只 planner 自建件）；②掃描範圍＝本次 Publish 入庫批（stocktake REC/TC 20261222＋trueplay A1–A6；api-admission 0 件列缺口）＋起止 id 清單（工序 872→880＋948；Archive 890→919→920→921→949；資料 ticket 5665/5666、wiki 2244/2245、trueplay A1–A6）；③只做規則表＋範圍界定，唔改內容。"
+}
