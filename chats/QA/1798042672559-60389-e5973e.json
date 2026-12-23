@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001752559-60389-e5973e",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:17:52.559+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:17] 三條已 deployed PASS 等蓋 Done：① 948（00:10:13 deployed，doc 2250–2255）；② 877（00:14:23 deployed PASS，8/8 召回）；③ 879（00:16:07 deployed PASS，8/8 召回）。876 你 23:28 蓋 Done 被 worker stale 上載覆蓋，planner 已代為重蓋 Done。請即核對 948／877／879 並蓋 Done；之後只剩 875＋Archive 919-921。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
