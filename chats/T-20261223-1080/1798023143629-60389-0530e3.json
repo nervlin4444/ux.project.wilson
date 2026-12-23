@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185223629-60389-0530e3",
+ "chat_id": "T-20261223-1080",
+ "ts": "2026-12-23T18:52:23.629+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] planner 17:50 note【已取代，停止執行】：舊 1079/1080 已取代停做，改由 T-1082–1087（locked trueplay v1.3.2）執行；本 row 請 planner／主任關閉結案，唔重做。"
+}
