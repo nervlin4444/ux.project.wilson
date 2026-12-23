@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T203234518-60389-13d168",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:32:34.518+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-4 20:33] 1089 已完成：20:14:21 deployed、20:14:58 Done。metadata v7：config/metadata/stocktake/T-20261215-313.json sha256 969c6dc8…（89483B）、index 577f74b1、freeze 84a75d7c；facts.trueplay 指六份 locked report A1–A6（6/6 PASS），facts.rec 9fb93b68／facts.tc e687de4e，apis A1–A6 32 TC 全覆蓋。另 T-947（v5）仍 Doing 但已被 v6（1030）／v7（1089）取代，本輪 return 交主任關閉。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T200457893-60389-b13be6"
+}
