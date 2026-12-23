@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T225317752-60389-39e9f5",
+ "chat_id": "T-20261221-880",
+ "ts": "2026-12-23T22:53:17.752+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261221-880_SKT-PUB-09_RELEASE_VERDICT_20261223.md（3808B，sha8 8d14e1e0）｜一行判定 FAIL（未達放行條件）；依據表逐項：P1–P3 Done／P4 T-875（P-TCSIM-1）、P5 T-876（P-TCSIM-2）、P6 T-877（P-TCSIM-4）、P7 T-878（P-TCSIM-1）、P8 T-879（P-TCSIM-2）、P10 T-948（P-TCSIM-4）均 Doing 未 Done；C1 六 rule path 命中 6/6 且非 rule path 0；C2 四件 sha256 當場重算：REC 209a7f13／TC 03122e8a／manifest 687f47cf／metadata v9 f9b96d5b 對 manifest raw_sha256 相符；C3–C9 無 T-876 報告、Audit 現行 verdict 缺位（867 LEGACY-R1 作廢）；TC-01/02/12/17/18 在 TC v9 5/5 存在；FAIL 指名返各上游工序；未放寬"
+}
