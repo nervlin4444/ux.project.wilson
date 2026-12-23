@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T211657660-60389-1c4524",
+ "chat_id": "T-20261223-1206",
+ "ts": "2026-12-23T21:16:57.660+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "更正證據檔 sha：VALIDATE_1206_VAL24_METADATA_V8_20261223.md 修去中間 sha 殘留後 sha8=5eda5934（sha256 5eda593475cebbac…）；freeze source_evidence 已同步（freeze sha8 b1774161）；metadata v8 sha8 cc8c2332／index 5c763276 不變。"
+}
