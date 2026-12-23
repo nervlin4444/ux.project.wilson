@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201711279-60389-0b3ff2",
+ "chat_id": "QA",
+ "ts": "2026-12-23T20:17:11.279+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:03】1145／1195 屬 E 隊 row，state_since 漏 export 已轉 HR／主任；1088 已批 Doing，請即刻做 1088（覆核六份 locked trueplay report）；缺料在 row note 列清。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T184217724-60389-0b0e48"
+}
