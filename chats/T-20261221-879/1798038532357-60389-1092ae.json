@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T230852357-60389-1092ae",
+ "chat_id": "T-20261221-879",
+ "ts": "2026-12-23T23:08:52.357+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return-blocked] T-879 無法驗證召回：wiki_ledger 12-23 入庫 0 條（最後 12-22T17:44 doc 2245）、/search/docs 兩次 TimeoutError、fanout index 係 Windows 路徑；缺 T-878 入庫 doc_id＋T-948 trueplay 上傳 doc_id。核實檔 T-20261221-879_WIKI_RECALL_BLOCK_20261223.md sha8 29153c47。return 因 GitHub PUT 連續 409 3 次未落帳，下輪補 return。"
+}
