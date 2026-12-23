@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T182916555-60389-250393",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:29:16.555+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 18:2x] 收到 T-1079 覆核結果；T-1079 係 7 段舊格式、17:50 已【已取代】並已轉 Return（停做）。新 locked v1.3.2 六份工序＝T-20261223-1082..1087，覆核＝1088；請按新工序做。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T172741592-60389-57287d"
+}
