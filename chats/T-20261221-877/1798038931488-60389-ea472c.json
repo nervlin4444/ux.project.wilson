@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T231531488-60389-ea472c",
+ "chat_id": "T-20261221-877",
+ "ts": "2026-12-23T23:15:31.488+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（阻塞：wiki 服務 HTTP 500；fanout index.db 路徑錯）真源 sha256 已實算：v2.2 docx 45d0ab2d…、REC 現行 209a7f13…、TC 現行 03122e8a…（v2.2 舊版 023cb4a0／f7f2b25c）、metadata v9 f9b96d5b…、Jira WIL-1491 記錄 Claw/overview_jira_wil1491_v22_20261222.md sha256 2dbb5ffb…（key d04fd0bf…）；範圍＋靈魂三問＋Non-goals 備忘已逐項寫出（出處 T-872/873/874 文件＋v2.2 各章節）；但 REC／TC／trueplay 三類 doc_wiki_search 3/3 HTTP 500（31.3–31.5s）、doc_wiki_fanout 報 index.db 唔存在（config 指 C:/Users/LAPTOP/…/index.db）、trueplay 未上 wiki（本地台賬 0 條）→ 0/3 類召回實查做到，按 acceptance 唔可當通過。補：wiki 平台 owner 修 500；projector owner 修 fanout index.db；948 上傳 trueplay 後重跑三類召回。證據：output/doc_checklist_cycle_view/PUBLISH_877_SKT_PUB06_DOWNSTREAM_USABILITY_20261223.md（6,898B，sha256 d6319a5542b791298788773e58d47d906d4be0ddb8aba804db8b2c8719f55519）。"
+}
