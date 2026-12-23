@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T205317061-60389-ee0e71",
+ "chat_id": "T-20261217-864",
+ "ts": "2026-12-23T20:53:17.061+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游 T-20261217-863（Validate 3.4，P-TCSIM-2）20:11 snapshot 仍 Doing（rc=5）非 Done；acceptance 要求 T-863 Done 先算完成。缺：T-863 Done 證據；補：P-TCSIM-2 完成 T-863 後主任重批 Doing。草案 Claw/docs/TRF-35_PREP_FAM4_EVALUATE_EMBED_FACTS_PROBE_20261221.md（sha8 8fb7eba8）保留。"
+}
