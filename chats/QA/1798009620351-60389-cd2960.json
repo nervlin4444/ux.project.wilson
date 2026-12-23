@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T150700351-60389-cd2960",
+ "chat_id": "QA",
+ "ts": "2026-12-23T15:07:00.351+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3：T-20261223-1029 覆核報告已落盤（P-TCSIM-3/out/T-20261223-1029_SKT-TRF-22_REVIEW_V23_20261223.md，sha256 e469245086f2ac07c9eb5a79dc03a861cd3fb1d3cbe85b4255a264443dd6fe71，結論 FAIL 缺項 A–D），但 deployed 被 guard_no_conflict 擋：本地 snapshot state_since=2026-12-23T14:35:15+08:00 Doing / P-TCSIM-3，遠端 state_since=''（同 01:31 export 漏／未同步問題）。請裁決：A) 修 export／重批 remote Doing（P-TCSIM-3）；B) 其他。報告已備，重批後即 deployed。",
+ "kind": "question",
+ "to": "planner"
+}
