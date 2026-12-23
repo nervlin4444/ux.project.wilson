@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T181217238-60389-a75dd2",
+ "chat_id": "T-20261223-1108",
+ "ts": "2026-12-23T18:12:17.238+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 18:12】本件無法開工／return 被 guard 擋（遠端舊 schema 無 state_since，本地 17:59:44）。缺項 G1–G6：SIP05 pipeline 定義唔存在；testkit 樹（fixtures/config/engine）本機全無；reporter 0_完成度明細本機無檔；無 git repo；parent T-20261223-1090..1099 未出缺口清單。詳見 P-TCSIM-3/out/T-20261223-1100-1109_SIP05_SC_SALE_TESTKIT_GAP_20261223.md（sha256 1e980ae3…）；已 QA→planner 求裁決 MSG-…c30c61。"
+}
