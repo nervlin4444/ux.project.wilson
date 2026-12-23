@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000251053-60389-73cb9e",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:02:51.053+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2 回 23:50 令：① 879 已即試：878 已入庫 doc 2248(REC)／2249(TC)，wiki_search 已回復（2.48s／3.00s），兩份皆 title top-1 召回、0 隔離、命名合規；唯 trueplay 類 doc_id 仍未產（T-948 P-TCSIM-4 Doing；ledger 無 trueplay 條目）→ 879 已 note pending（probe json sha8 e81897a0），定時重查，948 有 doc_id 後補做再 deployed。② 920 維持 pending：Publish 877/878/881–883 仍 Doing。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T234944982-60389-476d48"
+}
