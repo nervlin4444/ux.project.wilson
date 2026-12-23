@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T205600272-60389-a637cb",
+ "chat_id": "T-20261221-881",
+ "ts": "2026-12-23T20:56:00.272+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未全 Done：Transform T-20261221-891 仍 Doing（E-TCRPT-1，rc5）；Stage T-20261221-895/896 Doing、897/898 Todo（P-TCSIM-1）；Audit T-20261221-899..902 Doing（P-TCSIM-2）；P1–P9 自身未起動。缺：上游 Done 證據；補：E-TCRPT-1／P-TCSIM-1／P-TCSIM-2 完成上游後主任重批 Doing。"
+}
