@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T203252907-60389-3411b1",
+ "chat_id": "T-20261223-947",
+ "ts": "2026-12-23T20:32:52.907+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Return（已取代）：T-947 v5 已被 T-20261223-1030（v6，Done）＋T-20261223-1089（v7，Done 20:14:58）取代。現 config/metadata/stocktake/T-20261215-313.json 為 v7（89483B，sha256 969c6dc8…），facts.trueplay 已指六份 locked trueplay A1–A6、apis A1–A6 32 TC、facts.tc e687de4e；index 577f74b1、freeze 84a75d7c。再照本 row 落 v5 會由 v7 回退覆蓋已驗收版本。缺：無新交付；請主任／planner 將 T-947 標 superseded 或關閉（v5 驗收已由 1030／1089 吸收）。"
+}
