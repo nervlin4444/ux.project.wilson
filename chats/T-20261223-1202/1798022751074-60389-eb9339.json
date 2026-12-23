@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184551074-60389-eb9339",
+ "chat_id": "T-20261223-1202",
+ "ts": "2026-12-23T18:45:51.074+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-1 worker 18:4x] T-1202 無法完成→已 --return：本機缺 0_完成度明細／正典 master md／MASTER_202607_from_owner.xlsx／align --ref／semantic_quality_gate.py；且 table 0 OUTBOUND 141 台賬 vs MD 分頁 45 場景口徑衝突（DN 行 table 0 未交付 1 vs 頁 8/8 全 Pass）。詳見 output/doc_checklist_cycle_view/STAGE_1202_MD_OUTBOUND_PREFLIGHT_GAP_20261223.md（sha8 c5c2afd6）。請 planner 補件＋裁決口徑。"
+}
