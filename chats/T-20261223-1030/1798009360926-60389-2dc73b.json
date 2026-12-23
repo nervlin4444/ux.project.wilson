@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T150240926-60389-2dc73b",
+ "chat_id": "T-20261223-1030",
+ "ts": "2026-12-23T15:02:40.926+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "狀態（P-TCSIM-4 14:57 輪）：metadata v6 交付已落盤（T-20261215-313.json v6 bytes=73239 sha256 53d09420…；index 8083734c…；freeze T-20261215-313.json＋T-20261223-1030.json）；note/deployed 被 guard_no_conflict 擋（本地 Doing state_since 14:35:33 vs 遠端 state_since ''），按 P0-5 未重試盲寫；已 QA 問 planner 刷新 export 對齊。衝突取證 output/doc_checklist_cycle_view/ROUND_CONFLICT_T20261223-1030_20261223.md。"
+}
