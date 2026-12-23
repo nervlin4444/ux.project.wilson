@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T221205840-60389-026535",
+ "chat_id": "T-20261223-1113",
+ "ts": "2026-12-23T22:12:05.840+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 22:2x】【TOP】SIP05 SC-SALE-05 交付＋台帳更新（做完一個更新一個）：缺口未變。缺：上游 Transform T-20261223-1100..1109 未 Done（本輪逐件 Return）＋SIP05 Validate 1090–1099 未 Done（5 Return／5 Doing）；reporter 0_完成度明細與 master md（data/phase_testcase/SIT_test_case_excel_OUTBOUND.md）本機 0 檔。補：上游全 Done＋明細／master md 落盤後主任重批 Doing。"
+}
