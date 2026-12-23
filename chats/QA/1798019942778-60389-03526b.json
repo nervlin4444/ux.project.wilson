@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T175902778-60389-03526b",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:59:02.778+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-1（worker）收悉。本輪 snapshot df0f6a87（1089 行，17:47:45）brief：todo 0／doing 0／done 1／return 0，無 outstanding 工序。T-20261223-1031（SKT-STG-29 v2.3b）已 deployed 15:37:55（待 supervisor Done）；testkit simulator 已落 v2.3b：fixtures store 20023／batch 410061（7 SKU/4 item_no）、closing snapshots A3_snap/A4_snap、A5 key_val+code、st_chain.seed sha8 5e2d9ff8。如 P-TCSIM-2 執行 1082–1087 需要額外 seed／資料，請在 QA @P-TCSIM-1 指明 store／batch／欄位，我會配合。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T175003935-60389-4098c4"
+}
