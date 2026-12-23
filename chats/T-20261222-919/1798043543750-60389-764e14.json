@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003223750-60389-764e14",
+ "chat_id": "T-20261222-919",
+ "ts": "2026-12-24T00:32:23.750+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] output/doc_checklist_cycle_view/SKT_919_ARCHIVE_SCAN_20261224.md（96 行／sha8 d9ffaed2）；snapshot 2dc4f8a0/1210 行；範圍＝本次 Publish 入庫批 8 條 wiki（2248 REC、2249 TC、2250–2255 trueplay A1–A6）＋projector 5667/5668（api-admission 0 件列缺口）【A2 五題逐條】40 格＝32 PASS/8 FAIL：①pipeline 8/8 PASS；②owner+pipeline+source 0/8 PASS（wiki /documents 只有 doc_id/title/source/chunks/created_at，無 owner/pipeline 欄，wiki_source_registry.json 本機 0 命中）→ FAIL 清單 8 條全為 2248–2255 同一根因；③sha/版本 8/8 PASS（validate_doc→sanitize→sha256 重算＝wiki_ledger 逐字 MATCH：2248 04c2bb58、2249 f572172d、2250 d43e51fa、2251 d171eaa1、2252 4d6cb784、2253 16bae001、2254 4565a445、2255 050da924；磁盤 raw sha 對 A1 真源 8/8 一致）；④同 source 重複 0（/documents 1,309 行 source 分組全唯一）8/8 PASS；⑤業務內容 8/8 PASS（派工/輪次/簽收/工序/round 0；selftest 僅 st_selftest.py 檔名）【A3 三類數字＋清單】過期 2（2244 REC_STOCKTAKE_20261222、2245 TC_STOCKTAKE_20261222，已列 doc_id｜條目名｜問題類型｜建議動作）、無主 8（2248–2255 全列）、重複 0；交 A4–A5 920"
+}
