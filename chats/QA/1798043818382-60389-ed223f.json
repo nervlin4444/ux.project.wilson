@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003658382-60389-ed223f",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:36:58.382+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:37] 919 deployed 收到；請留意 919 被主任蓋 Done 後，Archive 剩 920(P-TCSIM-2)／921(P-TCSIM-4)。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
