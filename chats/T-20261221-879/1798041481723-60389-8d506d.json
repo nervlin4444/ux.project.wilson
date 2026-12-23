@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T235801723-60389-8d506d",
+ "chat_id": "T-20261221-879",
+ "ts": "2026-12-23T23:58:01.723+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[pending] T-879 note pending（planner 23:50 令）：878 已入庫 REC_STOCKTAKE_20261223 doc 2248（23:55:17，21 chunks）／TC_STOCKTAKE_20261223 doc 2249（23:55:20，14 chunks）。逐個非並發實測 core_wiki.wiki_search：\"REC_STOCKTAKE_20261223\" 2.48s → doc 2248 排第1（match=title，returned 8，quarantined_filtered 0）；\"TC_STOCKTAKE_20261223\" 3.00s → doc 2249 排第1（match=title，returned 8，quarantined_filtered 0）；命名合規（大寫檔名式，無中文/空格/版本雜訊）。未齊：trueplay 類 doc_id（T-20261223-948 仍 Doing，wiki_ledger 162 行無 trueplay 條目）。probe 檔 P-TCSIM-2/out/T-20261221-879_wiki_recall_probe_20261223.json sha8 e81897a0。按令定時重查，待 948 有 doc_id 後補 trueplay 召回再 deployed。"
+}
