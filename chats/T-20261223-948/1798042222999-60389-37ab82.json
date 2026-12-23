@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001022999-60389-37ab82",
+ "chat_id": "T-20261223-948",
+ "ts": "2026-12-24T00:10:22.999+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] PUBLISH_948_TRUEPLAY_WIKI_TRUTH_UPLOAD_20261224.md sha8=d27721b7（      64行/    4619B）｜①wiki 服務已恢復：doc_wiki_inject 六份 trueplay 全成功 doc_id A1=2250/A2=2251/A3=2252/A4=2253/A5=2254/A6=2255（同名同源；A1–A4 unchanged 回原 doc_id，A5/A6 409 duplicate 回原 doc_id，內容零改動）②doc_wiki_search 6/6 top-1 命中（查 TRUEPLAY_SC_STOCKTAKE_API_A1..A6 → 2250–2255）③六份 sha256 與 23:15 記錄逐一相符（A1 015f4c37/A2 f3d37487/A3 ba308ae0/A4 c0a79380/A5 3568005e/A6 df600a79）④checker 交接包已列四素材＋wiki doc_id 清單（REC/TC 5665–5668、wiki 2244/2245、metadata v9 f9b96d5b、simulator 指針 stocktake_chain/stocktake.db、doc 2250–2255）⑤無缺件無紅燈、無改內容；877/879 可用 doc_id 立即做召回。殘留：doc_wiki_fanout index.db 指 Windows 路徑未能跑；metadata v8→v9 同步 gap。"
+}
