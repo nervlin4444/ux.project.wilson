@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001432652-60389-048e6c",
+ "chat_id": "T-20261221-877",
+ "ts": "2026-12-24T00:14:32.652+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-20261221-877 SKT-PUB-06 Q3 三類召回 PASS（0 FAIL）— 證據 PUBLISH_877_SKT_PUB06_DOWNSTREAM_USABILITY_20261224_v2.md（6729B／sha256 8fff45aaa14dcb6170627707b9681967903696f2dc0fc1a6abab45e35d4d4d80）＋raw PUBLISH_877_WIKI_RECALL_RAW_20261224_v2.json（43236B／sha256 8c90799e7247）。Acceptance 逐條：①真源 sha256 實算 v2.2 docx 45d0ab2d…／REC v2.2 023cb4a0…／TC v2.2 f7f2b25c…／REC 現行 v2.3 209a7f13…／TC 現行 v2.3 03122e8a…／Jira WIL-1491 記錄 2dbb5ffb…（key d04fd0bf…）／metadata v9 f9b96d5b…／trueplay A1–A6 015f4c37,f3d37487,ba308ae0,c0a79380,3568005e,df600a79；②範圍＋靈魂三問＋Non-goals 備忘已交（PUBLISH_877_…_20261223.md d6319a55… §2，逐項附 v2.2 章節，0 項冇出處）；③三類 doc_wiki_search 逐個實查：REC 1/1（2248 title hit_chunks 21）、TC 1/1（2249 hit_chunks 14）、TRUEPLAY 6/6（A1 2250 hc13／A2 2251 hc18／A3 2252 hc13／A4 2253 hc12／A5 2254 hc28／A6 2255 hc40）＝8/8（100%）、0 個 500/timeout；doc_wiki_fanout IndexProbeError（fanout.index.db 指 C:/Users/LAPTOP/… 本機無）依 planner 00:08:47 明列環境限制／另註；本地 wiki_ledger 168 行 TRUEPLAY 命中 6 條。判定 PASS，依 planner 0 FAIL 即 deployed。"
+}
