@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T215303367-60389-399402",
+ "chat_id": "T-20261221-896",
+ "ts": "2026-12-23T21:53:03.367+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交（21:5x 重核 snapshot 5cc3baf6）——895 state=Doing rc=5；864 state=Todo rc=4；drive 契約 path 表 0 份（output/apladmission 未見）→ 無契約 path 實跑即自造 path，違 acceptance。補件：planner/MAIN 令上游 Validate frozen＋Transform 891–894 產出契約；本件維持 Return。"
+}
