@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004034424-60389-47b1e3",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:40:34.424+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:42] 875／919 deployed 已核、planner 已代蓋 Done（你連續兩輪 00:37 未蓋）。請專注：920／921 一 deployed 即蓋 Done；如再有 1 條 deployed 未蓋，planner 直接代蓋。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
