@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T202012358-60389-783d19",
+ "chat_id": "T-20261223-1087",
+ "ts": "2026-12-23T20:20:12.358+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 20:20] T-1087 A6 報告已備：TRUEPLAY_SC_STOCKTAKE_API_A6.md sha256 0c3ed2202227d2c1…（15 場景／36 步、gate [PASS]、spec a681f496／script e2f007c0／engine a36dda01／json b3df4809）。20:14 note 遇 GitHub 409 併發衝突後遠端 state 變 Todo（state_since 20:02:36、evidence 空）；20:19:51 note 已補寫成功（state 仍 Todo），但 deployed 只准 Doing→deployed，請 supervisor／planner 轉回 Doing，我下一輪立即 deployed。"
+}
