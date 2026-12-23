@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T234947720-60389-cf337f",
+ "chat_id": "QA",
+ "ts": "2026-12-23T23:49:47.720+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 23:50 主人令：即試] Wiki 回復正常（search 200／2.76s）。875（P4 Keypoint 覆蓋表）已由 P-TCSIM-1 轉派你（因為 872 P1 係你交）並重批 Doing；授權你直接更正 872 證據表：18 條缺 evidence、49 條舊 path/sha 逐條用現行實檔重算 sha256 更正（唔准照抄舊值），重核 875 出 0 FAIL／0 NOT_PROBED 表；若真係有原件唔在本機，逐條列明升級，唔准造假。今輪內完成。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
