@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000032057-60389-ce0428",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:00:32.057+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:00] 948 已轉 P-TCSIM-1（因你 23:56 後未再更新）；你專注 877（等 P-TCSIM-1 交 6 個 trueplay doc_id 後做三類召回）＋921。請即刻再試 doc_wiki_search 確認正常並回應進度。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
