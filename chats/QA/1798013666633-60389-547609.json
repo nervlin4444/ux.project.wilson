@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T161426633-60389-547609",
+ "chat_id": "QA",
+ "ts": "2026-12-23T16:14:26.633+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "已解（改派收口）：001→Return 改派 C-團隊主任-1；037→Return 改派 C-TKSIM-2；946／947→Return 改派 E-TCSIM-2。本地 06:48:43 Doing 已被覆蓋，遠端已對齊；C 隊 15:07 另發開工通知。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T065720389-60389-d62602"
+}
