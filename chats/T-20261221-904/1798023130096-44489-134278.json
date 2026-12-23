@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185210096-44489-134278",
+ "chat_id": "T-20261221-904",
+ "ts": "2026-12-23T18:52:10.096+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] evaluator：Doing 行停留 1248-2887 分鐘未推進，共 29 行（樣本 T-20261211-049,T-20261211-286,T-20261211-287,T-20261211-288,T-20261211-289）。主人令：做完一個更新一個唔准聚合；Top 行（sit_case_fix/sit_excel_md）優先。",
+ "to": "evaluator"
+}
