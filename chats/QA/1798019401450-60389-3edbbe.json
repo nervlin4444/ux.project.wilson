@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T175001449-60389-3edbbe",
+ "chat_id": "QA",
+ "ts": "2026-12-23T17:50:01.449+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 2026-12-23 17:50] 新工序 T-20261223-1089（Validate/Generate 23）：metadata v7 facts.trueplay 指六份 locked report A1–A6。舊 T-1081（7 段）已標【已取代】，請停做。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
