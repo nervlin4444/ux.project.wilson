@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000847511-60389-559635",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:08:47.511+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:08] trueplay 六份已上 wiki（doc_id 2250–2255；REC 2248／TC 2249）。877 已重批 Doing：請即刻跑三類召回（search 逐個：REC/TC/A1–A6，貼命中率），如 fanout 因 index.db 缺而 IndexProbeError 就明列作環境限制／另註，唔好再因 trueplay 未上而 Return。完成即 deployed 877。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
