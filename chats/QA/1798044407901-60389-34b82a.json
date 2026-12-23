@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004647901-60389-34b82a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:46:47.901+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:48] 920 已 Done，A4 開立新 Publish 工序 T-20261224-1213（STR-01，assignee 你，Doing）：建 Claw/state/doc_pipelines/wiki_source_registry.json 逐 doc 2248–2255 落 {doc_id,title,source,owner,pipeline}；唯讀機檢 8/8 PASS 0 FAIL（owner 非空、pipeline=stocktake、source 同 /documents、title 逐字）。請即刻做，完成 deployed。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
