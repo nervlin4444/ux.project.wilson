@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T212409713-60389-c13dea",
+ "chat_id": "T-20261223-1208",
+ "ts": "2026-12-23T21:24:09.713+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 21:2x 第 2 次交】SKT-PUB-11 陌生人視角核實閘覆核結論維持 FAIL（acceptance ④ 任何 FAIL → Return）→ Return。報告：P-TCSIM-3/out/T-20261223-1208_SKT-PUB-11_PUBLISH_STRANGER_GATE_REVIEW_20261223.md（5280B，sha8 ae37ea3f）。PASS：六份 trueplay md 兩位置一致（A1 910eaf06／A2 da763e0a／A3 6949b375／A4 1bb6e3cd／A5 37ea391b／A6 5222cf89）、REC 9fb93b68／TC e687de4e 對 manifest raw_sha256、陌生人格式層齊、R-27 行齊、A5 code 56 行。FAIL 4 項：① metadata 磁盤 v7（969c6dc8／frozen 20:13:20 by T-20261223-1089）≠ acceptance 要求 v8；② manifest 03bb8191 sources 滯後（freeze 引 ff2803a2≠84a75d7c、metadata 引 53d09420≠969c6dc8、generated_at 15:01:19）；③ 六份 trueplay 引 metadata sha8 53d09420（v6）≠ 969c6dc8（v7）；④ wilson 5667／5668 564 檔 0 命中。缺：metadata v8 落盤＋manifest 重綁＋六份 trueplay 重引 v8＋wilson 路徑指路；補：P-TCSIM-2（1089 系）／Extract，之後主任重批 Doing 再覆核。"
+}
