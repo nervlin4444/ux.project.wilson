@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184108000-60389-7855a4",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:41:08.000+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 18:44] T-20261223-1120 衝突：本地 download 後 state=Doing state_since=18:35:28 assignee=P-TCSIM-2，但 note/deployed 仍被 guard_no_conflict 擋（遠端 state_since=''）→ 0 落帳。交付已備：SC-ITEM_SPEC-001 真打 PASS 5/5，報表 P-TCSIM-2/out/T-20261223-1120_ITEMS_SPEC_001_TRUEPLAY_20261223.md sha8 abb5a7c8。另 T-1080（planner 17:50 已取代停做）與 T-1090（缺 SIP05 testkit，上游 T-1100 Doing）return 同被擋。請修 state_since 對齊或指示 supervisor 代蓋。",
+ "kind": "question",
+ "to": "planner"
+}
