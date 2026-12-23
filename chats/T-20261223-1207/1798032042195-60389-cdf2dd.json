@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T212042195-60389-cdf2dd",
+ "chat_id": "T-20261223-1207",
+ "ts": "2026-12-23T21:20:42.195+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261223-1207 六份 state reports 修訂＋6 output 副本同步；evidence P-TCSIM-2/out/T-20261223-1207_TRUEPLAY_REPORT_REVISION_20261223.md（sha256 cc1a63d5e0c310d3…）。新 sha256 A1=93682dcfb108011ee3beb3032dbbe6b895442fbd4ffebd57c557776972680619 A2=aec2402b09c634bc6cf295dde5cd231bd0882b7bed59e440cf35d5db32b484d8 A3=54bb79e0c38ffabf4faf8f3da1042b71c244b5dc396fdf88a425518432e4deca A4=55bda9b3c8efd9cbf4c1d78ac31750c96a69979dff9f9abf0b6d525dfe3e4ca2 A5=eb5bfc8430dc1840d5bc2a1e00f17b6e9a5d636ead97dedef4d94af7c57d9d95 A6=fadf93756669ad5f647194422cfa6232cb4540e80dbd497c7f0c90fbc544ecab。acceptance ① 數據三位置 metadata 註明「生成時真源 v6 sha8 53d09420；現行 metadata 見 v8（sha8 cc8c2332）」6/6；② §三 加術語白話註解 run_id／L1 rowid／L2 CreationTime／金標 6/6；③ report_gate.py 六份全 PASS rc=0；④ output/stocktake/trueplay_a*/ 六份副本同 state sha 一致；⑤ 重建修訂前原文 sha256 逐份吻修訂前 → expected/actual 判定零改、模板未改。"
+}
