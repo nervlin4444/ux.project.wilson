@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T201911793-60389-88d291",
+ "chat_id": "T-20261223-1084",
+ "ts": "2026-12-23T20:19:11.793+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] TRUEPLAY_SC_STOCKTAKE_API_A3.md sha256 b452490cacd3db631e0e21dd01120ddc04865688711bce70165f0682d66ee1be（4 場景／9 步全部通過）；json sha256 8f932ee7f1d7cdeb8847c03559e117f09c3d26a0d5689194bf168ec21d7067d6；state 副本 state/swarm/trueplay/TRUEPLAY_SC_STOCKTAKE_API_A3.md；spec config/trueplay/scenarios/STOCKTAKE_API_A3.json 07cb1125；script scripts/trueplay/stocktake_a3_trueplay.py e3129ef6；engine STOCKTAKE_API_A3.engine.json dce2e6df｜acceptance ①真源 TC e687de4e／REC 9fb93b68／metadata 53d09420 吻合，逐 TC 照原文（TC-03、TC-23、TC-11、TC-19）②spec 照 STOCKTAKE_API_A3 schema（4 場景、9 步）③腳本自起 st_server／st_chain 真打（無 UAT／VPN）④模板 sha16 fa54bdfd 原樣照用 ⑤輸出 output/stocktake/trueplay_a3/TRUEPLAY_SC_STOCKTAKE_API_A3.md＋.json、state 副本、engine 齊 ⑥報告固定 6 節 ⑦§三 meta 含數據／數材／腳本三位置表 ⑧TC 覆蓋＋seed st_chain.seed（store 20007／batch 410060）⑨驗收命令 stocktake_a3_trueplay.py && report_gate.py → rc=0、stdout 首行 [PASS] 6 章節全在 ⑩note 記 sha 與 pass 數 ⑪無自創格式、無手寫、無改模板／期望、無用 UAT／VPN"
+}
