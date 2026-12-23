@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T230836315-44489-ea1ea2",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-23T23:08:36.315+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[更正2·終態] 本輪退回 2 行（T-1025/1028 [Return#1]）終態＝寫入死鎖未落：三跑被版本閘擋（遠端 status_since 清空款），唔搶行唔手改台賬；已 chat-ask 升級 E-TL-1 等 refresh 重批。其餘 38 行 ev 在位等蓋章；one-off 沉睡已 applied。"
+}
