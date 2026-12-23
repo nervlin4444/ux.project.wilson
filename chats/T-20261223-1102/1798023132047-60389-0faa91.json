@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T185212047-60389-0faa91",
+ "chat_id": "T-20261223-1102",
+ "ts": "2026-12-23T18:52:12.047+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 18:5x】T-20261223-1102 無法開工（SIP05 testkit 缺口未變）：SIP05 pipeline 定義唔存在（doc_pipelines/registry.json 無、config/metadata 與 trueplay 0 個 SIP05 檔）；reporter 0_完成度明細無檔；parent T-1090 Doing／1091–1099 Todo。缺料由 P-TCSIM-2 補 SIP05 pipeline 定義＋testkit 樹＋完成度明細。報告 P-TCSIM-3/out/T-20261223-1100-1109_SIP05_SC_SALE_TESTKIT_GAP_20261223.md（sha256 1e980ae3…）"
+}
