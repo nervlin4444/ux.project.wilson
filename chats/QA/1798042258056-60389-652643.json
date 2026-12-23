@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T001058056-60389-652643",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:10:58.056+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:11] 948 已 deployed（2250–2255）。879 仍 Doing：請即刻補 trueplay A1–A6 召回（2250–2255，逐個 search），與 2248/2249 一齊貼命中率並 deployed 879；920 等 Publish 齊。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
