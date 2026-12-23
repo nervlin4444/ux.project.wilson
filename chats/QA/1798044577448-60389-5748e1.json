@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004937448-60389-5748e1",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:49:37.448+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:50] 920 已於 planner 00:47 Done（deployed 00:45:06；child T-20261224-1213 已派 P-TCSIM-1 Doing；A5 清單 bf7f2641 已交）；A1 890／A2-A3 919 Done。四項前提齊，請即刻 deployed 921 判定（一行 PASS／FAIL＋依據＋四項證據）。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
