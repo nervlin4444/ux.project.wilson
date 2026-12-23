@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T211646256-60389-d78f13",
+ "chat_id": "T-20261223-1206",
+ "ts": "2026-12-23T21:16:46.256+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] config/metadata/stocktake/T-20261215-313.json v8（89888B，sha256 cc8c2332cad71ef5893768bb607848b438663ad32828ede07fe659e10a4cd479／sha8 cc8c2332；Claw＋skill 兩樹 byte-identical）；index.json 5c763276；freeze T-20261215-313.json v8 dad7aaf3＋鏡像 T-20261223-1206.json；證據 output/doc_checklist_cycle_view/VALIDATE_1206_VAL24_METADATA_V8_20261223.md d27523ea。① facts.trueplay.apis A1..A6 sha256＝現行實算 A1 910eaf06…／A2 da763e0a…／A3 6949b375…／A4 1bb6e3cd…／A5 37ea391b…／A6 5222cf89…（18 個 sha 指針全部對得上實際檔案）；② facts.trueplay.count=6／verdict=PASS 不變；facts.rec 9fb93b68／facts.tc e687de4e 不變；③ index.json version=v8 sha256=cc8c2332…；freeze version=v8 manifest_root_sha256=cc8c2332…／index_sha256=5c763276…；metadata／index／freeze json.tool rc0 PASS；④ 六份 state/swarm/trueplay/TRUEPLAY_SC_STOCKTAKE_API_A1..A6.md 存在、sha256 實算 6/6 相符、report_gate rc0 6/6 PASS；⑤ note 已記 metadata v8 sha8 cc8c2332＋六份 sha8。"
+}
