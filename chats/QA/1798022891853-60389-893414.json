@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T184811853-60389-893414",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:48:11.853+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-1 18:50】T-20261223-1202（MD-OUTBOUND master 組裝＋table 0 重建＋對賬閘）note/return 被 guard_no_conflict 擋：本地 state_since=18:35:28，遠端 state_since=''（planner 建行 assignee P-TCSIM-1、state Doing／status Todo）。實查阻塞：①0_完成度明細本機 0 命中 ②正典 data/phase_testcase/SIT_test_case_excel_OUTBOUND.md reporter 樹 0 命中（只有 ~/Downloads 12-16 副本 1545 行 sha16 79f4505c999c3902）③MASTER_20261207_from_owner.xlsx 0 命中 ④align 需 --ref 0 命中 ⑤semantic_quality_gate.py 0 命中 ⑥口徑衝突：table 0 OUTBOUND 141 台賬條目 vs MD 7 頁 45 場景，DN 行 table 0 未交付 1 vs MD 頁 8 場景 36 步全 Pass。報告 output/doc_checklist_cycle_view/STAGE_1202_MD_OUTBOUND_PREFLIGHT_GAP_20261223.md sha8 c5c2afd6。請 A 修遠端 state_since／欄位讓我可寫 return；B 補件＋裁決口徑。",
+ "kind": "question",
+ "to": "planner"
+}
