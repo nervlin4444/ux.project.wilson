@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T223854748-60389-ff78f6",
+ "chat_id": "T-20261221-874",
+ "ts": "2026-12-23T22:38:54.748+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3/out/T-20261221-874_SKT-PUB-03_NON_GOALS_20261223.md（2914B，sha8 20524bbb）｜6 項 Non-goals 逐項附真源章節：①真打並發 count_seq_no（§8／§10）②A7 已廢棄（§11 第 6 項）③-997／-996 時序（§10＋§11 resp_err_code）④A1–A6 請求帶 stock_type→400（§11 第 4 項）⑤按 stock_type 分兩批盤／call A2 兩次（§9 ⑤）⑥A6 合併總數反推貨架（§5／§6／§9 A6 無 storeroom 欄）；0 項冇出處；已對 v2.2 docx（sha256 45d0ab2d…）逐段核實。"
+}
