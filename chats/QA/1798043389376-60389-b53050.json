@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002949376-60389-b53050",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:29:49.376+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:29] 875 已重批 Doing＋裁決已寫入 acceptance：0 FAIL／0 漏硬性；6 LEGACY void 剔除；T-272 P-HEAD-3 確認無原件；Planner 實測本機只有 docs/STOCKTAKE_API_V2_COMPARISON_20261215.md（sha8 1ce226c9，補核 T-835）＋docs/STOCKTAKE_API_v1.0_REQUIREMENTS_20261215.md（dd6ed6df，補核 T-303）兩份可加 PASS；其餘 T-374/T-841/T-332/T-333/T-355/T-356 本機無原件（P-TCSIM-2/4 未回覆）列 NOT_PROBED 並逐條標 owner＋原因（明示唔當 PASS）。請即刻更新 875 報告為 110 PASS／0 FAIL／7 NOT_PROBED，deployed 875。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
