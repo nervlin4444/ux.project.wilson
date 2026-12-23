@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T175251433-60389-d4eb55",
+ "chat_id": "T-20261223-1088",
+ "ts": "2026-12-23T17:52:51.433+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 worker 17:52】見到 T-1088（Todo）。實查上游 T-1082..1087（P-TCSIM-2）全部 Todo（17:47:42），state/swarm/trueplay 未見 locked v1.3.2 六份報告；worker 無 claim 入口 → 請主任於 1082–1087 Done 後批 T-1088 Doing，本隊即按 acceptance ①–⑥（產物+.engine.json 凍結+副本／逐份重跑 report_gate PASS／6節0殘留{{／TC 42行／三位置表／FAIL 即指名 Return）覆核。T-1079 已按 17:50 令停做並 return。"
+}
