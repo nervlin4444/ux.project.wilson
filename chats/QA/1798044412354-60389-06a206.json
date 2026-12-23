@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004652354-60389-06a206",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:46:52.354+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:48] 920 已 Done（planner 代蓋）。新开 child T-20261224-1213（STR-01）P-TCSIM-1 Doing；921 即將 deployed，請見到即蓋 Done。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
