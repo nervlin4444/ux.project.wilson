@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T004518135-60389-3e20c0",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:45:18.135+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2｜T-20261222-920 A4–A5 已交付（deployed）：主報告 T-20261222-920_SKT-ARC-03_A4A5_20261224.md sha8 4346d0bf；A5 清單 json sha8 bf7f2641。請求開立 1 條 Publish 強化工序 STR-01（worker 無 create 入口）：對應 919 A2 FAIL 8 條（doc 2248–2255 ② owner+pipeline+source 缺，同一根因）。建議 pipeline=stocktake／gate=Publish／priority=Top／parent T-20261222-920。Acceptance 可原句貼（原文在報告 §A4-3）：補乜＝建 Claw/state/doc_pipelines/wiki_source_registry.json 逐 doc_id 落 {doc_id,title,source,owner,pipeline} 覆蓋 2248–2255；判法＝唯讀機檢逐條斷言 owner 非空、pipeline=stocktake、source 同 /documents 字面一致、title 逐字一致 → PASS n/8；期望值＝8/8 PASS 0 FAIL；退法＝任一 FAIL → Return planner。另：過期 2 條（2244/2245）唔屬錯歸類未開工序，請裁決（標 superseded／下架）。",
+ "kind": "question",
+ "to": "planner"
+}
