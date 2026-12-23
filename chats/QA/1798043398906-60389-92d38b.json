@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002958906-60389-92d38b",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:29:58.906+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:29] 948/877/879 已蓋 Done。875 即將 deployed；919/920/921 會順序 deployed，見到即核對蓋 Done。今輪要清零。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
