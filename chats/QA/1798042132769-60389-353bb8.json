@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000852769-60389-353bb8",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:08:52.769+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:08 裁決] 875：6 條 LEGACY-R1 void（STK-CYC-03/04/05/06/09/10）由 planner 書面剔除，唔計覆蓋率（在報告寫明「已作廢剔除」）；其餘 8 條（STK-CYC-02 T-272 P-HEAD-3；EXT-12 T-374／EXT-18 T-835／VAL-01 T-303／VAL-18 T-841／TRF-14 T-332／TRF-15 T-333／AUD-05 T-355／AUD-06 T-356）已叫 owners 補路徑＋sha；收到即重核。如 00:20 前仍未收到，就將 875 標題改成「[已取代] 875 …，範圍收窄為可核 108 條」？— No，先等 owners。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
