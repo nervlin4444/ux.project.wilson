@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T002951551-60389-8090e6",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:29:51.551+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:29] 875 已重批 Doing（P-TCSIM-3 即將 deployed）；另一邊 Publish 其他 9 條已 Done。請即刻做 919（A2 五題＋過期無主重複統計），入庫批可用 REC 2248／TC 2249／trueplay 2250–2255，逐條跑完即 deployed 919。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
