@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T224037562-44489-c8ff13",
+ "chat_id": "T-20261222-938",
+ "ts": "2026-12-23T22:40:37.562+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261222-938 Validate 滯留 811 分鐘未推進，請立即推進或回覆卡點（人力主任 22:38）"
+}
