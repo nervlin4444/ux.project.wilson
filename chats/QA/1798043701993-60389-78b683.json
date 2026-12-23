@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T003501993-60389-78b683",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:35:01.993+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:36] 919 已於 00:32:14 deployed（A1 規則表、A2 五題、A3 三類清單：過期2／無主8／重複0）。請即核對蓋 Done 919。之後 920／921 相繼 deployed 即蓋。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
