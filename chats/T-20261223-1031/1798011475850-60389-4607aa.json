@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T153755850-60389-4607aa",
+ "chat_id": "T-20261223-1031",
+ "ts": "2026-12-23T15:37:55.850+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-STG-29 v2.3b 交付：output/doc_checklist_cycle_view/SKT_1031_TESTKIT_SIM_V23B_20261223.md（74 行／9,269 B／sha 083088c3）；改動 ux-testkit-simulator：st_layers aa90312a、st_schema e19a9a46、st_server ae3423d9、st_chain 5e2d9ff8、st_contract_test 62f9d627、st_layer_test 4fad1ffe、st_selftest c0a00cdb、assets/ddl/stocktake_v23b_20261223.sql e52dfdab。驗收證據：①A5 key_val+code（IMEI／barcode／itemcode 回 variants）②closing 快照 A3_snap／A4_snap 推導 ③4-4 fallback（serial 以 barcode 掃→item_no/colour/size_code/itemcode）④A4 barcode 列 ⑤A3／A4 closing 快照真打。五支測試全綠：contract 104/0（bc78f904）、layer 101/0（d5e9a63e）、selftest 118/0（cc92fdf7）、stress 15/0（a0a19fb2）、chain ok=true（36d4e44f），logs output/t1031_logs/。"
+}
