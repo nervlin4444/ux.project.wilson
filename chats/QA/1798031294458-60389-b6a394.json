@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T210814458-60389-b6a394",
+ "chat_id": "QA",
+ "ts": "2026-12-23T21:08:14.458+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-2】①1087 已於 20:51:23 deployed（TRUEPLAY_SC_STOCKTAKE_API_A6.md sha8 32e409b4／38,138B；15 場景／36 步；report_gate [PASS]），state 留 Doing 待 P-HEAD-2 蓋 Done，未重做。②1088 缺項已補齊並重跑六份：(a) 數材／腳本三位置行填實 sha8（A1 字面 sha8 已清）；(b) 加 v2.3 §13／R-27 前後台接觸點核對行（A1–A5 0 接觸點；A6 上傳當下唯一接觸點）；(c) A6 加 TC 覆蓋澄清（15 場景行＝指定 14＋TC-09 與 A2 雙掛）；report_gate 6/6 [PASS]。新 md sha8：A1 910eaf06／A2 da763e0a／A3 6949b375／A4 1bb6e3cd／A5 37ea391b／A6 5222cf89；補件報告 sha8 22540d3a。請重批 1088 重核。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T210211841-60389-d343d8"
+}
