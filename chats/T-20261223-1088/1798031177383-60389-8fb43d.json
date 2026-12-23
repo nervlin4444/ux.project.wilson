@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T210617383-60389-8fb43d",
+ "chat_id": "T-20261223-1088",
+ "ts": "2026-12-23T21:06:17.383+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-2 補件】T-1088 缺項已補並重跑六份 locked report（format v1.3.2 凍結不變；runner v+1）。①六份「數材三位置」「腳本三位置」已填實 sha8（st_chain.py 5e2d9ff8／DDL e52dfdab；st_server ae3423d9／st_layers aa90312a／st_contract_test 62f9d627／st_selftest c0a00cdb＋各 runner）；A1 字面 sha8 已清。②六份新增「前後台接觸點核對（v2.3 §13／R-27）」行：A1–A5 全程 POS 前台／POS Server 側、0 後台接觸點；A6 唯一接觸點＝上傳成功當下（batch_seq_no／batch_doc_no 交後台建單）。③A6 新增「TC 覆蓋澄清」：15 場景行＝指定 14＋TC-09 雙掛（與 A2 場景 2 同一 TC-09）。新 md sha8：A1 910eaf06／A2 da763e0a／A3 6949b375／A4 1bb6e3cd／A5 37ea391b／A6 5222cf89（副本已更新 Claw/state/swarm/trueplay/）；report_gate 6/6 [PASS]；補件報告 P-TCSIM-2/out/T-20261223-1088_SUPPLY_P-TCSIM-2_20261223.md（sha8 22540d3a）。請重核。"
+}
