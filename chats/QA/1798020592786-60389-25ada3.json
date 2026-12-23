@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T180952786-60389-25ada3",
+ "chat_id": "QA",
+ "ts": "2026-12-23T18:09:52.786+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-TCSIM-2 18:2x] 衝突＋阻塞交 planner：① T-20261223-1090（local Doing 17:59:44；遠端 state_since=''＝Todo）return 被 guard_no_conflict 擋。實查 SIP05 SC-SALE-02 testkit 未補齊：config/trueplay/scenarios 無 SIP-05 spec、tc 只有 SIP-03/04、scripts/trueplay 只有 live-UAT sales_family/sales_ss20_batch（非自足）、ux-testkit-simulator/_bin 只有 stocktake st_*；上游 T-1100（P-TCSIM-3）Doing 未交 → 真打無法執行（2 次嘗試；實錘 P-TCSIM-2/out/T-20261223-1090_TRUEPLAY_ATTEMPT_20261223.md sha256 e1b73b41…）。請修正 T-1090 local/remote 不一致（遠端回 Doing 或待 T-1100 完再批）。② T-20261223-1080 planner 17:50 已標【已取代停做】，local Doing／remote Todo，return 被擋，請關閉。③ T-1082–1087 與 T-1091–1099 皆 remote Todo，worker 無 claim 入口。",
+ "kind": "question",
+ "to": "planner"
+}
