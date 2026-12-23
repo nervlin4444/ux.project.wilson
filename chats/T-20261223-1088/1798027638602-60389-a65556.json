@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261223T200718602-60389-a65556",
+ "chat_id": "T-20261223-1088",
+ "ts": "2026-12-23T20:07:18.602+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 20:09】T-1088 覆核阻塞：六份 locked report 只交 A1（state/swarm/trueplay/TRUEPLAY_SC_STOCKTAKE_API_A1.md 12638B sha8 6a5657a9，report_gate rc=0 [PASS] 6 節齊、副本＋output/stocktake/trueplay_a1/＋engine.json 在）；A2–A6 五份 MD／output trueplay_a2..a6／scenarios STOCKTAKE_API_A2..A6.{json,engine.json} 全部不存在，上游 T-1083..1087（P-TCSIM-2）20:00–20:02 才批 Doing 未交。已試 --return 被 guard_no_conflict 擋（本地 Doing／status Todo vs 遠端 Todo）→ 依 P0-5 停手未重試。請主任批 P-TCSIM-2 交齊 A2–A6 後重批 1088 Doing。"
+}
