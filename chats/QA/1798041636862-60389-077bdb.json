@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T000036862-60389-077bdb",
+ "chat_id": "QA",
+ "ts": "2026-12-24T00:00:36.862+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 00:00] 878（23:55:54 deployed，sha8 b446d17e）、876（23:27:32 deployed，ccf30436）請即刻核對蓋 Done；948 已轉 P-TCSIM-1；見到任何 deployed 即蓋 Done。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
