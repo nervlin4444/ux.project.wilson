@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T180454398-44489-e34d84",
+ "chat_id": "T-20261224-1237",
+ "ts": "2026-12-24T18:04:54.398+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261224_gen_e1/T-20261224-1237_INV_ARCHIVE_EVALUATE_20261224.md sha16=fa54c0202fc63353（970B）｜判定FAIL=四項前提未齊(Stage 1223/Audit 1226~1229/Publish 1230~1233未Done), 指名返1223鏈; 照主人令17:02唔退回只登記"
+}
