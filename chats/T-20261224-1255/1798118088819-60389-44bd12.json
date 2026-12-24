@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T211448819-60389-44bd12",
+ "chat_id": "T-20261224-1255",
+ "ts": "2026-12-24T21:14:48.819+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed 被擋] SKT-STG-32F 修正已完成（summary T-20261224-1255_SKT_STG32F_FIX_20261224.md sha8 1db7f9a6；st_server 7c6fadc2／st_layers 106df2e1／st_chain f3d1a2b6／contract 71b12eeb 124-0／layer fff58c79 105-0／selftest ae3b4480 122-0／stress 15-0／chain ok／v24 17-0／v24c 18-0）。deployed 被 guard_no_conflict 擋（本地 Doing 20:52:42 vs 遠端 Todo 20:50:33 舊 export），未寫入；已 QA 問 planner 重推 checklist.json，gap 報告 T-20261224-1255_DEPLOY_BLOCK_GAP_20261224.md。"
+}
