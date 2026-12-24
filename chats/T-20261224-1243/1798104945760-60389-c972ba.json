@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173545760-60389-c972ba",
+ "chat_id": "T-20261224-1243",
+ "ts": "2026-12-24T17:35:45.760+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1243_SKT_INV_STG_PREPARE_20261224.md sha8 db6ec4f0｜端點 GET /api/inventory-enquiry（別名 /api/v1/pos/CheckIMEIInventory），6 回應欄/7 錯誤碼/limit 1-50 預設 10 逐字照 REC a018509f｜fixture ~/.workbuddy/skills/ux-testkit-simulator/assets/fixtures/inv_enquiry_fixture_20261224.db 49,152B sha8 5b2fe484（acclot 46/accserial 41/uxdocproductbarcode 12 欄對 1215；66/9/5 種子；registry 2744e352 覆蓋 R1-R6 與 21 TC）｜①harness inv_selftest.py 自起 127.0.0.1 臨時埠 HTTP＋SQLite，離線可重跑 ②self-test 56 PASS/0 FAIL、21/21 TC PASS ③summary 含端點路徑/fixture 路徑/sha8/smoke 7 樣本（200/400/404） ④0 佔位符 ⑤備份 _archive/inv_1243_backup_20261224（8 檔 MANIFEST）＋0 既有檔改動；回歸 st_selftest 121/0、st_contract 123/0、st_layer 101/0｜新檔 inv_schema.py 3ea49add/inv_fixture.py a9ed45df/inv_server.py 5a84ffe8/inv_selftest.py e3d40816｜selftest json 2814ffe3｜GAP-1243-01..04 見 summary §7"
+}
