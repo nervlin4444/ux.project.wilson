@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T194221943-60389-1bcc5f",
+ "chat_id": "T-20261224-1245",
+ "ts": "2026-12-24T19:42:21.943+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1245_SKT_STG32_V23_A5_20261224.md sha8 60f8ec9f ｜ ①A5 改 closing_id 全量 lookup：check_key_lookup 只擋舊 key_type/key_scan→400、key_val/code 多帶忽略；st_server.a5 按 closing_id 回 scope 內外全部 10 欄 lookup 多行（serial 行 kt=1/2 ks=1、barcode 4/4 fallback、item_no 行 ks=3；無 serial barcode kt=3 ks=2；scope 外行 kt=4/ks=4）；②A1/A2 v2.3 修訂（9 模板、10 位 epoch seq、03:00 重置、預覽號共用/選中+1、沉底、揀錯重揀）回歸覆蓋；③六支全綠：layer 102/0、contract 120/0、selftest 121/0、stress 15/0、trueplay_v24 17/0、trueplay_v24c 18/0；④sha8: st_server 28386e3d、st_layers 46a01861、st_selftest 236fa6be、st_contract 461372bd、st_layer_test 578e337f、st_chain 3fe190ce、trueplay_v24 3fd77b4d、trueplay_v24c d174b580、stress 2f67bd6f"
+}
