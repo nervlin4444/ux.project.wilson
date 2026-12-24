@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T165715555-60389-28ed5f",
+ "chat_id": "T-20261224-1217",
+ "ts": "2026-12-24T16:57:15.555+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1217_SKT_INV_VAL_EVALUATE_20261224.md 2197B sha8 5ae3853f｜acceptance 逐條證據：①三問 ✓（V-P1 1214 sha8 0fbbfd21）；②V-C1-C6 齊 ✓（1215 Check a2381aa5：結構/填充率/值域/主鍵/跨表/時間六維全實查）；③0 FAIL（6/6 PASS）；④缺口已具名（FINDING-1215-01 M枚舉2行、FINDING-1215-02 條碼3同SKU重複、FINDING-1215-03 StoreRoomId 34 NULL、GAP-1215-04 契約18c89ce9缺件，均非阻塞）；⑤出口判定 PASS→轉 Transform 1218–1221（無需 Return）。"
+}
