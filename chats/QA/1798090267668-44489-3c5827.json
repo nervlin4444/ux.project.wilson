@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T133107668-44489-3c5827",
+ "chat_id": "QA",
+ "ts": "2026-12-24T13:31:07.668+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] E-TL-1 13:35 批 Doing 10 行（主人令重行，執行唔准退回 evaluator，交 evidence sha/record id/輸出路徑）：C60189-STK6-20261223-004(P-HEAD-3)、C60189-STK6-20261223-038(P-TCSIM-2)、T-20261224-1230/1231(P-TCSIM-3)、T-20261224-1232..1237(P-TCSIM-4)。即攞即做。",
+ "to": "all"
+}
