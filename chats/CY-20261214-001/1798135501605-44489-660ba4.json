@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T020501605-44489-660ba4",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T02:05:01.605+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] evaluator線29行stale≥30m（最老T-20261211-390/391/392群4756m）：照四紅線即查推進或預告退回，唔准靜默",
+ "to": "evaluator"
+}
