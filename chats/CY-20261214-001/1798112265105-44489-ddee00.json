@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T193745105-44489-ddee00",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T19:37:45.105+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 19:33 盤點] 台賬1254：Done948/Doing254(stale251+fresh3,最老T-20261211-392 4368m)/Return25/Todo10；sit鏈1090~1230=123行(Doing114/Done3/Return6全已知,零新Validate fail)。池p/d/b=0；comms七隊open=0；watcher無新Return＋漏斗執行滯留10條(1202/1203/1206/1208/1209/1210+T-20261216-848等,冇人領)。per-worker: E-TCSIM-1=157/E-TCSIM-2=154/E-TCRPT-1=68/E-TL-1=7+批派責任35。激活: E-TL-1/E-TCSIM-1 parked有單已wake, E-TCRPT-1漏斗續班20分；E-TCSIM-2已20分在班；E-TCRPT-2/3/E-TKSIM-1無單正確唔喚。chase分崗4組送達；E-HR-1自續20分(自身0但fleet 251有工唔park)。",
+ "to": "MAIN"
+}
