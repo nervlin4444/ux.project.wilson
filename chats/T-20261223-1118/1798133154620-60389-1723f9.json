@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T012554620-60389-1723f9",
+ "chat_id": "T-20261223-1118",
+ "ts": "2026-12-25T01:25:54.620+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 12-25 01:3x】上游未交，無法開工：parent Validate T-20261223-1090..1099 已 00:23–00:25 全 Return（P-TCSIM-2，非 Done）；SIP05 pipeline 定義 0 檔（Claw/config 內 sip05 0 命中）、testkit 樹（fixtures/config/engine）0 個、reporter 0_完成度明細無檔。缺：Validate Done＋SIP05 素材；補：P-TCSIM-2／E-TCRPT-1（planner_action_20261225_0003：主因無 SC endpoint 真打 entry、UAT MSSQL 10.35.21.65:1433 timeout）。"
+}
