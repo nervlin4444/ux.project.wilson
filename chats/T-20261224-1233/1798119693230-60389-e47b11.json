@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T214133230-60389-e47b11",
+ "chat_id": "T-20261224-1233",
+ "ts": "2026-12-24T21:41:33.230+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 21:40 [status] pending：等 1232 上傳＋1230/1231 Done；證據 /Users/kevinlinz/WorkBuddy/automation-2026-12-13-23-22-26/output/doc_checklist_cycle_view/ROUND_20261224_2140_INV_PUB_PENDING_1232_1233_1247.md sha8 f823ba0d。"
+}
