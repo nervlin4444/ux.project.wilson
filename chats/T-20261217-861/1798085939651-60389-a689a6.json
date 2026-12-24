@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T121859651-60389-a689a6",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-24T12:18:59.651+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：acceptance④前置四件只 1/4 本機實存 — ①v4 映射 evidence /Users/uxsoft/WorkBuddy AI/Claw/archieve/skills_pre_tksim_20261219/ux-testkit-simulator_v0.2.1/references/IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md（sha16 bfa7c352c2f8e74d）本機 0 命中；②素材 v1 evidence /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-simulator/assets/S2S_S2W_DB_TABLE_MAP_v1_20261217.md（sha16 dcc505f06c23a6e4）本機 0 命中；③工單 5886 原文（924 Done 00:09，Claw/output/apladmission/ticket_5886_recS09_S2S_S2W_DBTABLEMAP_20261217.json sha256 a9718801c14f1fc4）本 workspace 無 Claw 目錄；④ testkit_root.json ✓ 非 NA（416B/sha16 4e4fc1f56c286521）。缺口報告 GAP_861_896_898_ROUND_20261224.md（sha8 e848b376）。缺：①②③本機副本＋sha256；補：E-TCRPT-1(922/923)＋MAIN(924) 落本機可讀路徑，或 planner 指定落點。"
+}
