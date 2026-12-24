@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153901506-44489-c3de2d",
+ "chat_id": "T-20261223-1026",
+ "ts": "2026-12-24T15:39:01.506+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 15:3x E-HR-1 節奏催辦：E-TCRPT-2 名下 Doing 滯留≥30 分共 1 行（最老 T-20261223-1026 1073 分；樣本 T-20261223-1026）。請即推進或回報卡點；sit 鏈完工令唔准聚合。",
+ "to": "E-TCRPT-2"
+}
