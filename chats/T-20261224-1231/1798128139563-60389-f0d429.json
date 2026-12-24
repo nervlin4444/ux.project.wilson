@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000219563-60389-f0d429",
+ "chat_id": "T-20261224-1231",
+ "ts": "2026-12-25T00:02:19.563+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1231 SKT-INV-PUB-Check 交付：P-TCSIM-3/out/T-20261224-1231_SKT_INV_PUB_CHECK_20261224.md（11,356B，sha8 90aec606）；Q1 20/20 keypoint 0 漏；Q2 機檢 PASS；trueplay fc912b2f 25/25 指紋一致；planner 00:05 還原 21:42 被回退之狀態。"
+}
