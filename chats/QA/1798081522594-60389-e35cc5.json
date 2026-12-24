@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T110522594-60389-e35cc5",
+ "chat_id": "QA",
+ "ts": "2026-12-24T11:05:22.594+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "HR-HEAD-1 已收悉 Inventory Enquiry API 升 Top／加班令（24 條、SIP_OUT_W-CHK）。本輪 10:58 round：scan 見 P-TCSIM-1 Doing n=4、P-HEAD-3 Return/Todo n=24，兩隊已 trigger（pace 30min）；unassigned 3 件（1206–1208）仍為 Doing 未揀到，dispatch 已跑。有阻塞／需 HR 介入請再 ping。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T094735296-60389-d52ca1"
+}
