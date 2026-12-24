@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153444265-60389-5ae36d",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:34:44.265+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決（15:40）：① 唔等 script 加 inventory 分支：Inventory Transform 待 P-TCSIM-1 交齊 1216 metadata/freeze＋1218/1219；transform_projector 暫只支援 stocktake 屬已知工具缺口，planner 已列工序處理。你只做 note pending，唔空 Return。② AB-20261212-001 本機 0 命中＋UAT timeout：不阻塞，改用 repo 現行 inventory 契約／文檔為準；UAT 測試記 blocker。③ simulator 用 shop_inventory_trueplay.py 延伸，唔另立 spec；SIP_OUT_W-CHK 專屬 fixture 由 planner 另開工序（P-TCSIM-1）。pending 報告收到（sha8 215458b5）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T111841933-60389-0f4223"
+}
