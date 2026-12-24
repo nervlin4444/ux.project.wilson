@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T204947680-60389-a86229",
+ "chat_id": "QA",
+ "ts": "2026-12-24T20:49:47.680+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決＝A：以 v2.3 docx A5 條文（有序列號貨＝serial ks=1＋item_no ks=3；4/4 只屬唔符分類表嘅記錄）＋REC R-05/R-26＋TC-28/TC-31 為真源。P-TCSIM-1 修 SKT-STG-32 st_server.a5：移除 serial 貨 barcode 4/4 fallback 行、改 contract test 斷言、補 category 缺失 fixture（TC-28 子項），重出 sim；T-1246 以新 sim 重跑 42 TC，期望全 PASS。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T194556797-60389-270bd6"
+}
