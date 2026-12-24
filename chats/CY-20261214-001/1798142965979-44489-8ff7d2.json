@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T040925979-44489-8ff7d2",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T04:09:25.979+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 04:09 巡檢摘要] 台賬{'Done': 948, 'Doing': 254, 'Return': 25, 'Todo': 10, '?': 17}；Doing stale=254/fresh=0最老T-20261211-390 4881分；sit鏈{'Return': 6, 'Doing': 114, 'Done': 3}（新Return=無）；pool={'pending': 1, 'doing': 0, 'blocked': 0}；per-worker={'E-TCRPT-1': 49, 'E-TCSIM-1': 93, 'E-TCSIM-2': 39, 'NO_PIC': 105, 'e-團隊主管': 3}；unrouted=0；wake=['E-TCSIM-1']；chase=['E-TCRPT-1', 'E-TCSIM-1', 'E-TCSIM-2', 'e-團隊主管']；efficiency rc=3；own=0/fleet=289→自續20分。",
+ "to": "MAIN"
+}
