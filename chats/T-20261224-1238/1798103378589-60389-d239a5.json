@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170938589-60389-d239a5",
+ "chat_id": "T-20261224-1238",
+ "ts": "2026-12-24T17:09:38.589+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 覆核 FAIL（Return）：D1 manifest sources metadata aa0e85f4／freeze 50c13acf 綁 v10 ≠ 現行 v11（metadata 81f495f8／freeze 5ff1b68c，16:24:31 由 T-20261224-1239 凍結）；D2 現行 v11 重跑 --date 20261224 rc0 → REC c819e027／TC 47407a6c，diff 只係檔頭 v10→v11＋TC 內嵌 REC sha，內文 R-35..R-38／TC-39..TC-42 一致；D3 manifest 無 wilson 5669／5670 raw_sha256（0 命中），acceptance 稱已同步無從核實；D4 requirements 無 §9、supplement §9 只 3 條缺 R-38 且尾段仍寫『尚未寫入 REC/TC』陳舊。PASS 部分：① self-test rc0、決定性 3/3、0 佔位符、cases=42；②③ R-35..R-38 入 REC、TC-39..TC-42 齊（00001→00002→00003＋沉底、02:30/03:05、st_batch 審計）。報告 P-TCSIM-3/out/T-20261224-1238_SKT-TRF-25C_REVIEW_V24C_20261224.md。修：P-TCSIM-2 projector 用 v11 freeze 重跑出 v2.4c 新版；planner 重釘 sha；補 wilson 出處；P-TCSIM-4 更新 supplement §9。"
+}
