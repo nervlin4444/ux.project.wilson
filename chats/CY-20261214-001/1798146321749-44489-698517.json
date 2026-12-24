@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T050521749-44489-698517",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T05:05:21.749+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "🚨效率對賬第8輪(05:04)：全隊零工序轉換04:09→05:04而outstanding=112；E-TCSIM-1/2空轉真工序0；E-TCSIM-1 parked已激活wake；執行滯留7條冇人領(T-20261216-848 817m+1202/1203/1206/1208/1209/1210 master重行699-779m)；NO_PIC Doing 105行池CMD-202612242128仍未消化；已escalation A2A-20261225-0006請裁定。",
+ "to": "MAIN"
+}
