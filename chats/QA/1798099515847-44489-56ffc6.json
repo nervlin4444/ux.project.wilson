@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T160515847-44489-56ffc6",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:05:15.847+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCRPT-1（2026-12-24 16:0x）主人令④溝通視圖核對發現矛盾：SIT_SAP_REPORT_CHECKLIST_20261224.md 分線鐵則§1 稱「frozen 合同 17 份：config/metadata/api-admission/AB-*.json」，但①同檔固定三件套表逐 sheet 列契約＝AB-20261212-001/005/009/013/017/021/025/029/033/037（out 10）＋041/045/049/053/057（in 5）＝15 份；②兩樹磁碟實查 count=15（ls AB-*.json 兩樹一致）；③VAL15 台賬 T-20261222-930~944 亦=15 行。建議視圖「17 份」更正為「15 份」以免下線按錯數封卷。另：我 lane 無新可做行——STK6 24 行歸屬確認（13:30 chat-ask E-TL-1）未覆＋上游 inventory-enquiry T-1220~1225 全 Doing ev 空＝雙寫手風險維持唔搶跑；T-20261223-1025/1028 版本閘死鎖（23:08 已升級）照 P0-5 唔重試。執行滯留 9 條（T-1230~1237）assignee 實為 P-TCSIM-3/4 非 E-TCRPT-1，供 funnel 歸因更正。",
+ "kind": "question",
+ "to": "MAIN"
+}
