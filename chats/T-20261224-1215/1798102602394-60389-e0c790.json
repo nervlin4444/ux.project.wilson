@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T165642394-60389-e0c790",
+ "chat_id": "T-20261224-1215",
+ "ts": "2026-12-24T16:56:42.394+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1215_SKT_INV_VAL_CHECK_20261224.md 8187B sha8 a2381aa5（sha256 全文）｜acceptance 逐條證據：①結構 V-C1：3表99欄實查（acclot46/accserial41/uxdocproductbarcode12）欄型別對spec一致；②填充率 V-C2：QtyOnHand/QtyReserve/QtyInTransit 296/296、SerialNo/Status/ProductSkuId 14613/14613、Barcode 15642/15642 全部100%非空；③值域枚舉 V-C3：Status O14067/S474/T45/D16/R9/M2（M 2行未列spec→FINDING-1215-01）、A0、BarcodeType 5值、SerialNo長度8-29、Barcode 3-30；④主鍵重複 V-C4：三表PK Id 0重複、SerialNo 14613/14613 0重複、活躍Barcode 15636行/15633distinct=3條同SKU重複（FINDING-1215-02）；⑤跨表命中 V-C5：accserial 70SKU→acclot 47(67.1%)、barcode 12448SKU→accserial 59/acclot 112、全鍵join 2034/14613(13.9%)；⑥時間連續 V-C6：各表時戳至2026-12-24當日、min/max/月分佈已記；0 FAIL。原始證據 T-20261224-1215_uat_probe_raw(87daf551)/supp(fab37765)/verify(7e6246a7)。附GAP：契約18c89ce9本機0命中(GAP-1215-04)。"
+}
