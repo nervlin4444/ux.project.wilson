@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T163910722-60389-63da32",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:39:10.722+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 16:40 衝突待裁決 2 項】A) T-20261221-881..889（Publish 9 件）note 寫 planner 2026-12-24 09:02:41『交還 E-團隊主管；唔再由 P 隊處理』，但 16:38 bootstrap 仍列本隊 my_doing（state=Doing、assignee=P-TCSIM-3）→ 請確認改派 E- 或清出本隊 Doing；本隊唔會自行改 assignee。B) T-20261223-1208（工具鏈修復包）已 Return×2（loop guard 阻擋再批），16:38 實查 acceptance ③④⑤ 仍未實作：③ skill-checklist-governor/state/evaluator_pipelines.json 不存在；④ doc_checklist_worker.py 子命令仍只有 github/download/deployed/return/note/round/chat-*（無 list／next）；⑤ ftp_share.json 限深掃 0 命中；屬 E-TKSIM／SVU 代碼修復（本隊紅線唔改別技能 script）→ 請裁決 A 重批／改派拆細，或 B loop_ack 前先由 E-TKSIM／SVU 落 ③④⑤。本隊本輪 0 deployed、0 return（唔做空 Return）。",
+ "kind": "question",
+ "to": "planner"
+}
