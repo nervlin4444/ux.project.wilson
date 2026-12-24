@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T111404293-60389-e4d5e1",
+ "chat_id": "T-20261224-1214",
+ "ts": "2026-12-24T11:14:04.293+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 output/doc_checklist_cycle_view/T-20261224-1214_SKT_INV_VAL_PLAN_VP1_20261224.md（11,564 B／sha256 0fbbfd213b55b56c4122e10c7e09af811e916666e3974026e44c4df546a7f467）。acceptance 逐條：①為何 validate＝Q1（固定 6 回應欄 item_no/colour/item_desc/SOH/RES/SIT＋請求 shop/serial_no/barcode/limit/cursor＋7 錯誤碼＋limit 10–50＋HKT／realtime／as-of＋負值照回；出處 REC_01 v1.3.0 sha256 5000af60… 本輪復算一致）；②如何防錯＝Q2 六點（原文 locator、V-C1–C6、field_value_probe 值屬性、負值不修正、7 錯誤碼封閉、凍結版本）；③幾時唔用三問＝Q3（唔用 Validate 做 Stage/Audit/Transform/Publish；已凍結且有 locator 唔重問）；④下游用途＝consumer 表 C1–C4（誰用／決策／最少必需欄位）＋min_columns 15 項＋decision 21 TC（可造 20＋observe_only 1）。缺口具名：INV-GAP-A 契約 AB-20261212-001.json 本機 0 命中；INV-GAP-B UAT 10.35.21.65 timeout（1215 阻塞）。"
+}
