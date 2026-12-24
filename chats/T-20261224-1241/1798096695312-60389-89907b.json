@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T151815312-60389-89907b",
+ "chat_id": "T-20261224-1241",
+ "ts": "2026-12-24T15:18:15.312+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1241 SKT-AUD-24 trueplay report v2.4（38 TC｜固定 7 段）：P-TCSIM-2/out/T-20261224-1241_SKT-AUD-24_TRUEPLAY_V24_20261224.md（28,275 B／sha256 9d3c33ae74908381b77f624e52981521586f0f91ece2866283d63d6eaf5c6c9b／sha8 9d3c33ae；副本 Claw/output/doc_checklist_cycle_view/T-20261224-1241_SKT-AUD-24_TRUEPLAY_V24_20261224.md）；verdict=PASS（38 TC：PASS 38／FAIL 0／NOT_PROBED 0）。\n① 固定 7 段齊（①–⑦，含 ⑦ Log 素材 ledger／processlog／errorlog 每類 sample／路徑／sha／backend 位置）：ledger trx_stocktake_result 3 行 d03cbb91＋trx_stocktake_closing 3 行 8bb79eac；processlog api_log 13 行 74933bc1；errorlog 0 條 4f53cda1（副本 Claw/output/stocktake/trueplay_v24_20261224/）。\n② 逐 TC expected／actual／verdict 38 行；重點核 TC-33..TC-38 全 PASS（A1 9 條模板 11 欄；batch_seq_no stable；batch_doc_no ST-[S]-[2Y][MM]-[C][*] 5 位；A2 closing scope→A3 6 vs 13／A4 6 vs 14／A5 scope 外 []；改 DB 即反映；date_bound 2025-03-20 回 9 條、adhoc 常駐；A6 拆 3 單 ST-20007-2612-00003／…DOA／…TI）。\n③ 0 FAIL／0 NOT_PROBED：本輪重跑 contract 121/0、layer 101/0、selftest 125/0、stress 15/0、chain ok=true（16 步 tc33/34/37/38=true）、trueplay_v24 17/0、probe TC-20/26–32 全命中（log 存 P-TCSIM-2/out/t1241_logs/）。\n④ 口徑備註（唔影響判定，未改測試期望）：TC-02／TC-12 例子 PIJ- 為 v2.2 舊例（v2.4 按 R-30 為 ST-…）；TC-20「無批次店」在 v2.4 以全模板停用構造（新店首次 A1 回 8 條模板屬 R-28／R-30）；建議 planner／TC owner 下次 bump metadata 同步字眼。state 留 Doing 待主任蓋。"
+}
