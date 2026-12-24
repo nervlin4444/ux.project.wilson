@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T175430974-60389-b8fb60",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-24T17:54:30.974+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 18:0x 重核：E-TL-1 17:25 已批收到，但 acceptance 前置①②③本機仍 0 命中（bounded find 0；/Users/uxsoft 不存在；本地 wilson.db max ticket 5670 無 5886），④✓。維持 Doing 唔空 Return；缺三件本機副本＋sha256；補：E-TCRPT-1(922/923)／MAIN(924) 或 planner 指定落點。"
+}
