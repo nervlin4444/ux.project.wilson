@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000655300-44489-ed2c11",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-25T00:06:55.300+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪 0 行 deployed（零重工輪）：實掃 rows=1254（Done 970/Doing 263/Return 12/Todo 9），mine Doing 40＝evYES 18 等主任蓋章唔重複＋ev 空 22（STK6 039~058 主人令重行但 MAIN 17:59 裁定停手移交 C-團隊主管/planner；T-1232/1233 等上游 T-20261224-1230/1231 落盤）。STK6-038 實查已 Done（funnel 視圖 stale）。outstanding=22>0 → 紅線②自續 applied next=2026-12-25T00:26:38 非 NULL ✓。[standby] 等下一班。"
+}
