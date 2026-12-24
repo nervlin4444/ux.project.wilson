@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T172108435-60389-c73450",
+ "chat_id": "T-20261224-1242",
+ "ts": "2026-12-24T17:21:08.435+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1242 完成：①wilson 5669/5670 raw_sha256＝55ec46ea…/74f5bfb7…（≡實檔），manifest 12 欄 0 差異 PASS；②wiki REC 2257（28 chunks，search #1）／TC 2258（17 chunks，#1）／trueplay v2.4c doc_id 2259（action created，28 chunks，src 050c54ee／31401B，search #1）PASS；③wiki_source_registry.json 4750B sha8 fcde4df1：新增 2259、2250–2255 superseded by 2259、2248/2249 superseded by 2257/2258（唔刪）PASS；④核對包 DELIVERY_CHECK_1242_SKT_PUB25C_V24C_20261224.json 4918B sha8 439bfaff（C1–C8 全 PASS／overall PASS）＋PUBLISH_1242_SKT_PUB25C_V24C_FINAL_20261224.md 2573B sha8 8135aec1；⑤舊版清單另列。路徑：/Users/kevinlinz/WorkBuddy/Claw/output/doc_checklist_cycle_view/；原始輸出 output/WIKI_INJECT_TRUEPLAY_V24C_1242_20261224.json、output/WIKI_SEARCH_VERIFY_1242_20261224.json。"
+}
