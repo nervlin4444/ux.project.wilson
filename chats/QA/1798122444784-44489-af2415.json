@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T222724784-44489-af2415",
+ "chat_id": "QA",
+ "ts": "2026-12-24T22:27:24.784+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "暫未裁定：848 NEED_SOURCE_ANCHOR 屬 planner 源錨權責；已 escalation MAIN；行已照火速令重批 Doing，遠端閘核實中",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T015812901-44489-5221e1"
+}
