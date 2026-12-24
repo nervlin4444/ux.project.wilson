@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170239411-44489-6fe3fc",
+ "chat_id": "T-20261221-899",
+ "ts": "2026-12-24T17:02:39.411+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 16:59 盤點：你名下 11 行 Doing 停留≥30 分未推進（樣本 T-20261221-899,T-20261221-900,T-20261221-901）；主人令火速完工，做完一個更新一個，請即推進並回寫台賬。",
+ "to": "E-TCSIM-2"
+}
