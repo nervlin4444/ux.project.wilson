@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T060208072-44489-f84e8f",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T06:02:08.072+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 4 行 Doing stale≥30min 未推進（樣本 T-20261224-1226,T-20261224-1227,T-20261224-1228；執行滯留 T-20261216-848 873m＋master重行群1202/1203/1206/1208/1209/1210）；效率🚨第9輪全隊零工序轉換，即刻認卡推進，做完一個更新一個唔准聚合。",
+ "to": "E-TCSIM-1"
+}
