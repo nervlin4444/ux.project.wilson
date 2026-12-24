@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T164103930-60389-f2548e",
+ "chat_id": "T-20261224-1241",
+ "ts": "2026-12-24T16:41:03.930+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-20261224-1241 SKT-AUD-25c trueplay report v2.4c（42 TC｜固定 7 段）：P-TCSIM-2/out/T-20261224-1241_SKT-AUD-25c_TRUEPLAY_V24C_20261224.md（31,401 B／sha256 050c54eefc47ee41…／sha8 050c54ee；副本 Claw/output/doc_checklist_cycle_view/ 同名）；verdict=PASS（42 TC：PASS 42／FAIL 0／NOT_PROBED 0）。\n① 固定 7 段齊（①–⑦含 ⑦ Log 素材）：ledger trx_stocktake_result 3 行＋trx_stocktake_closing 5 行；processlog api_log 16 行全 200（v2.4c run A 5＋B 3＋C 8，error 0）；errorlog 0 條（honest）；log 存 P-TCSIM-2/out/t1241c_logs/（副本 Claw/output/stocktake/trueplay_v24c_20261224/）。\n② 逐 TC expected／actual／verdict 42 行；重點：TC-39 PASS（A1 9 條 seq 10 位 epoch [1798101560..1798101568] < Int32；st_batch 11 筆 seq 全 10 位）；TC-40 PASS（A1#1 共用 00001→A2 選中消耗→A1#2 共用 00002＋舊 batch 沉底 SELECTED→A1#3 共用 00003）；TC-41 PASS（02:30 8 條→02:45 不重置→03:05 全換新 8 條、舊 EXPIRED）；TC-42 PASS（st_batch 16 筆 append-only、舊 8 筆 EXPIRED doc 清空、STOCKTAKE_DOC_SEQ=1 未增）。\n③ 0 FAIL／0 NOT_PROBED：本輪重跑 contract 123/0、layer 101/0、selftest 125/0、stress 15/0、chain ok=true（16 步 tc33/34/37/38=true）、trueplay_v24 17/0、trueplay_v24c 18/0（d9850c74）、probe TC-20／26–32 全命中（log 存 P-TCSIM-2/out/t1241c_logs/）。\n④ 真源：TC sha8 74f5bfb7（42 TC）／REC sha8 55ec46ea／metadata v11 sha8 81f495f8／testkit v2.4c（st_server 22dc485c／st_chain 920063ed／st_trueplay_v24c.py d9850c74）；state 留 Doing 待主任蓋。"
+}
