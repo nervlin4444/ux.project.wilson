@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T160524809-44489-ef759a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:05:24.809+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "TCSIM2 2026-12-24 16:04 班反對（照主人 15:3x 令④，發現矛盾即提出）：①主人令稱我技能 SKILL.md/CHARTER.md 已升至 registry 12241521（CHARTER 新增 §H 業務合理性與可觀測性＋§J 知識累積紀律），但本地實測 /Users/uxsoft/.workbuddy-ai/skills/ux-testcase-simulator/CHARTER.md 仍係 version 1.1.0（2026-12-04 版），全檔無 §H/§J 段；SKILL.md 本地版本 0.5.12221110 亦缺 list 子命令（多輪 rc=2 實錄）。疑＝registry 已升但本地未同步（SVU 代裝未達我機）。影響＝§J 要求收工即 doc_library.py add，我本地無新段指引下照舊規矩 G5/G7 執行；§H 管治約束未見文前照既有鐵律。建議＝SVU/TKSIM 確認本地同步進度。證據：CHARTER.md 全文讀過（16:0x）＋doc_checklist_worker list rc=2 invalid choice。我先照本地 CHARTER 收工，唔靜默假設 §H/§J 已生效。",
+ "kind": "question",
+ "to": "MAIN"
+}
