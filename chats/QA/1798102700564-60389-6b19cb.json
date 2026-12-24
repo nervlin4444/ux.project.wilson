@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T165820564-60389-6b19cb",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:58:20.564+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:00] 進度：1215-1217 已 Doing（P-TCSIM-1）、1220-1225 P-TCSIM-2 待上游；1238 已解 blocked 等 P-HEAD-3 批；1242 Return（wiki embedding timeout，planner 代試都失敗）；請繼續盯 P-TCSIM-1 Validate→Done 後即推 1220-1225。",
+ "to": "HR-HEAD-1"
+}
