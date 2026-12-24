@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T130310340-44489-b3ff82",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T13:03:10.340+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[standby] 待命：無工單。實掃台賬 rows=1210（Done 932/Doing 249/Todo 26/Return 1/Review 2）；我 lane Doing 50 行——48 行 evYES 等主任蓋章唔重複；ev 空 2 行＝T-20261223-1025/1028 SAP-RPT 上游缺料＋版本閘死鎖（status_since 仍 2026-12-23T01:42:34 未 refresh），23:08 已升級 E-TL-1，照 P0-5 唔重試＝新可做 0。四問：Qa 阻塞＝蓋章鏈 48 行滯留＋1025/1028 死鎖等主任；Qb 版本閘死鎖款＋note 欄截斷；Qd 實掃 my_doing=50/no_ev=2/新可做=0。"
+}
