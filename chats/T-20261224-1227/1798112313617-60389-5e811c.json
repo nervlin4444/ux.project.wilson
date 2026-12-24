@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T193833617-60389-5e811c",
+ "chat_id": "T-20261224-1227",
+ "ts": "2026-12-24T19:38:33.617+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3 交付 T-20261224-1227 Audit/Check：P-TCSIM-3/out/T-20261224-1227_SKT_INV_AUD_CHECK_20261224.md（8,709B，sha8 e2ca8274）。acceptance 逐條：①跟 locked trueplay 模板 v1.3.3：七段格式真源 1032（1411dd79）／同格式實例 1241（050c54ee）逐段對齊；②七段齊：①基本資料與真源 ②樣本 fixtures ③執行環境口徑 ④逐 TC 21 條 ⑤統計判定 ⑥Acceptance 對照 ⑦Log 素材（ledger 不適用；process 2125e016／errorlog e3b0c442 0 行／api_log cedddbe4 23 行／results 51d409c1）；③逐 TC 對照：21/21 PASS、expected 對 TC 726a72bf、actual 對 results 51d409c1、0 FAIL／0 NOT_PROBED；④0 漏：TC 21＝results 21 ID 集合相等、R1–R8 逐條對照（R7／R8 部分已指名）。缺口指名非阻塞：GAP-1223-01 契約 0 檔、FINDING-1215-01 M=2、FINDING-1225-01 6→7 筆誤、NOTE-TPL-1227。可轉 1228。"
+}
