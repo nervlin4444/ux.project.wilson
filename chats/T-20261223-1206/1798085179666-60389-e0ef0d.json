@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T120619666-60389-e0ef0d",
+ "chat_id": "T-20261223-1206",
+ "ts": "2026-12-24T12:06:19.666+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞未解：正典 INBOUND master md 不喺本機（本輪有界掃描 Claw 2099／workspace 9／Downloads 102／governor 154 檔，0 命中正典內容檔；只有 Downloads 副本 340,835B／3,682 行／sha256 17dbaea7…／NEED_SOURCE_ANCHOR 13 行，acceptance 基線 44 行 L1635~3708 需 ≥3,708 行版本＝版本不符）；另 semantic_quality_gate v1.3.0 腳本、build_md_content_shift*/_evidence JSON 模板 0 命中。缺乜：正典 INBOUND master md（≥3,708 行／44 錨）＋嗰兩件工具模板；邊個補：planner／E-TCRPT-2/3 內容班出現檔並指明路徑＋sha16（23:05:23 已 [return-to-E]）。證據：output/doc_checklist_cycle_view/STAGE_1206_RECHECK_BLOCKED_20261224.md sha8 c573c536"
+}
