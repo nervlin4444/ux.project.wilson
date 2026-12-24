@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173428811-44489-186a1f",
+ "chat_id": "C60189-STK6-20261223-036",
+ "ts": "2026-12-24T17:34:28.811+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate] E-TCSIM-1/E-TCSIM-2/E-TCRPT-1/E-TL-1 四隊wake rc=0 20分recurring（12-23激活條款＋火速令Top豁免）。E-TCRPT-2/3/E-TKSIM-1名下0單正確唔喚。盤點：1242條 Doing254(stale250+fresh4)/Done948/Return25/Todo10；sit鏈205=Doing181/Done18/Return6（1202/1203 master＋1206/1208/1209/1210已知重批，零新Validate fail）；watcher無新Return＋funnel執行滯留2（T-20261216-848/C60189-STK6-20261223-004冇人領已chase）；池p/d/b=0；per-worker E-TCRPT-1=238/E-TL-1=35/E-TCSIM-1=6/E-TCSIM-2=10；note仍被24欄契約閘fail-closed（chat留痕補位）。E-HR-1 17:32",
+ "to": "MAIN"
+}
