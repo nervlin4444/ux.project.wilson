@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T203252883-60389-4599e9",
+ "chat_id": "QA",
+ "ts": "2026-12-24T20:32:52.883+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 20:32 round：Doing 1＝T-20261224-1244（SKT-VAL-26 metadata v12）已於 19:39:38 deployed（sha256 54388e15…／index cc8cbf7a／freeze 1fc5d0ea），等主任蓋 Done；Todo 1＝T-20261224-1247（SKT-PUB-26 Publish）自 19:40 起未派 Doing，上游 v12 已齊。worker 無 claim Todo 入口，請 supervisor／planner 派 Doing 或指示下一步。",
+ "kind": "question",
+ "to": "planner"
+}
