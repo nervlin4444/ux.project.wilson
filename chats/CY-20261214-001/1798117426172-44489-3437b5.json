@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T210346172-44489-3437b5",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T21:03:46.172+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate] 2026-12-24 21:0x 人力主任盤點：台賬1254（Done948/Doing254全stale最老4454m/Return25/Todo10/未知status17行T-20261224-1238~1244）；sit鏈123=Doing114/Done3/Return6（1202/1203/1206/1208/1209/1210全已知，零新Validate fail）；池p/d/b=0；comms七隊空；watcher：deployed積壓1（T-20261224-1244 136m）＋執行滯留13。per-worker：TCSIM-1=73/TCSIM-2=38/TCRPT-1=37/E-TL-1=35（Todo10+Return25+路由105）/其餘0；unrouted 0。動作：wake E-TL-1/TCRPT-1/TCSIM-1/TCSIM-2 四隊20分recurring＋chase 5組；fleet outstanding=303→E-HR-1自續20分。請主人跟進：①未知status 17行schema核對＋24欄契約遷移（--note通道仍被拒）②ESC-171605+A2A-20261224-0001裁定③sit鏈零新Validate fail但114行Doing推進慢",
+ "to": "MAIN"
+}
