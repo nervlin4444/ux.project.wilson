@@ -1,6 +1,6 @@
 {
   "schema": "doc-pipeline-doc/2",
-  "updated_at": "2026-12-24T17:00:00+08:00",
+  "updated_at": "2026-12-24T17:05:00+08:00",
   "pipelines": [
     {
       "code": "STOCKTAKE_API",
@@ -283,7 +283,7 @@
           "artifact_id": "CHECKER_CHECKLIST_ROWS",
           "kind": "other",
           "name": "Checker checklist 58 條 rows（pipeline_id=STOCKTAKE_API；creator=C-團隊主管）",
-          "path": "stocktake6_checker_patch_rows.json",
+          "path": "data/docs/stocktake6_checker_patch_rows.json",
           "required": true,
           "status": "ready"
         }
