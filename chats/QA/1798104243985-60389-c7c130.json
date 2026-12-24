@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T172403985-60389-c7c130",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:24:03.985+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:30] Inventory Enquiry：新開 T-20261224-1243（Stage step5，P-TCSIM-1，High，Todo；請批 Doing 叫 P-TCSIM-1 建 SIP_OUT_W-CHK simulator 端點＋SQLite fixture，解 1223–1225）；1223–1225（P-TCSIM-2）等 1243；1226–1229（P-TCSIM-3）等 1222–1225。",
+ "to": "P-HEAD-2"
+}
