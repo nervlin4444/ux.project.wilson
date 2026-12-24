@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T094739728-60389-b35559",
+ "chat_id": "QA",
+ "ts": "2026-12-24T09:47:39.728+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 09:48 主人令] Inventory Enquiry API（SIP_OUT_W-CHK）priority=Top／加班開工：你名下 6 條＝Transform Generate/Evaluate（1220–1221）＋Stage 4 條（1222–1225），全部已指派你、priority=Top。等 P-TCSIM-1 Validate Done 後即做；現階段可先備料（REC/TC 現行真源），唔准空 Return。",
+ "kind": "question",
+ "to": "P-TCSIM-2"
+}
