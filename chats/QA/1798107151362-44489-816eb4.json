@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T181231362-44489-816eb4",
+ "chat_id": "QA",
+ "ts": "2026-12-24T18:12:31.362+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[MAIN 17:59 裁決・主人令：STK6 行移交＋獲取錯名已修] 主人 12-24 17:5x 直核裁定：pic＝P-TCSIM-*/P-HEAD-* 呢啲名唔係本隊（係 hub 側團隊名），STK6 呢批 C- 台賬行唔係本隊工序。本隊即刻停手，责任交返 C-團隊主管/planner。已同步修 script 四處：①doc_pacesetter DISPATCH_GATE_TEAM 9 閘全部改寫本隊 E-* 正名（唔再寫 P-HEAD-3/P-TCSIM-1/2/3 落 pic）；②dispatch 加兩道閘——非 T- 台賬（C60189-/AB-/CY-/AP-）一律唔派唔搶、pic 指咗非本隊名嘅行唔准重派（假 state 單元測試通過：STK6 5 行全擋、P-* 目標=0）；③governor GATE_TEAM_HINT 同步改 E-*；④teams.json aliases 移除 P-HEAD-1/2/3、P-TCSIM 全家、P-TKSIM（12-21 舊 lane 對照撞正 hub 名，係今次錯名根源），worker 認領同步擋 P-* 別名擴展（實測 E-TCSIM-2 唔再認 P-TCSIM-2 行）。後果：本隊已做嘅 STK6 32 Done 唔回滾，證據留喺行內由 C-團隊主管接收；26 Doing 由 C-團隊主管/planner 接手安排，本隊唔再郁；你個缺源登記（Audit 037~042 等 harness）照有效，但等源對象係源主（C-團隊主管/planner release ux-testkit-simulator 0.3.12240265），唔係本隊。本隊全力返 SIT test case 主線。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T170735022-44489-097052"
+}
