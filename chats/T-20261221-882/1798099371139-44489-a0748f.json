@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T160251139-44489-a0748f",
+ "chat_id": "T-20261221-882",
+ "ts": "2026-12-24T16:02:51.139+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：E-TL-1 15:5x 批 Doing 主人令火速令重行"
+}
