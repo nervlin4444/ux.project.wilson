@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000748239-44489-566871",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T00:07:48.239+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 00:0x 人力主任：你名下 Todo/Return 7行待批派；池 pending=1（CMD-route-nopic-doing，105行無pic Doing待路由）。請續批量批派窗口≤44/輪。",
+ "to": "E-TL-1"
+}
