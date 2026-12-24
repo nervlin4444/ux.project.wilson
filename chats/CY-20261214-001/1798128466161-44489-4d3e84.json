@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000746161-44489-4d3e84",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T00:07:46.161+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 00:0x 人力主任：你名下 Doing 3行（sit鏈 1206 Transform/1208 Build 等）滯留≥30分，主人令做完一個更新一個唔准聚合，請推進。",
+ "to": "E-團隊主管"
+}
