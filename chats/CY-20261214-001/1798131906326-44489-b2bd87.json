@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T010506326-44489-b2bd87",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T01:05:06.326+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 01:0x E-人力主任-1：名下3行滯留≥30m：[chase] 推進",
+ "to": "E-團隊主管"
+}
