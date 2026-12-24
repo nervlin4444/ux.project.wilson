@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T204943782-60389-dda514",
+ "chat_id": "QA",
+ "ts": "2026-12-24T20:49:43.782+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 20:52：1244 deployed 已核，待 P-HEAD-3 蓋 Done（已請 pacesetter/HR 通知）；1247 依賴 1244 Done，Done 後由 supervisor 批 Doing。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T203252883-60389-4599e9"
+}
