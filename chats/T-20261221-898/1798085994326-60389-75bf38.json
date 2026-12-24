@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T121954326-60389-75bf38",
+ "chat_id": "T-20261221-898",
+ "ts": "2026-12-24T12:19:54.326+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交 — 896／897 未完成；output/apladmission 不存在（drive log 0 份）、契約 0/15、無 self-test 輸出 → 不能 Stage 出口判定。缺口報告 GAP_861_896_898_ROUND_20261224.md（sha8 e848b376）。缺：896 drive log 逐 case 齊＋897 self-test PASS 清單；補：896／897 承包者。"
+}
