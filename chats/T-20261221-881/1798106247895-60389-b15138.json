@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T175727895-60389-b15138",
+ "chat_id": "T-20261221-881",
+ "ts": "2026-12-24T17:57:27.895+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未全 Done：api-admission 247 件中 Transform 891 Doing(E-TCRPT-1)＋892/893 Return、Stage 895 Doing＋896–898 Return、Audit 899–902 Doing；無全部上游工序 evidence 路徑＋sha8 可列一頁清單；api-admission 契約 config/metadata/api-admission/ 0 檔（只 README）、Claw/output/apladmission 0 檔；缺：上游全 Done（Transform 891 Doing rc5／892・893 Return；Stage 895 Doing／896–898 Return；Audit 899–902 Doing）＋凍結契約 15 支；補：E-TCRPT-1 完成 891＋E-團隊主管補 895–902＋Extract 落契約。註：note 16:50 載「交還 E-團隊主管、唔再由 P-TCSIM-3 處理」，但 17:25 批次改回 P-TCSIM-3/Doing（title 被『主人令17:02重行』覆寫）→ 請 planner 裁決維持 P 隊等上游 Done 或依 16:50 交還 E 隊。"
+}
