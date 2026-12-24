@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T012619309-44489-4d6700",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-25T01:26:19.309+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done]+[standby] 01:25 輪：紅線① next/list rc=2（無此子命令，已知 Qb）→round_brief＋實掃代替。rows=1254（Done 954/Doing 256/Return 25/Todo 19）；mine Doing 28＝evYES 8 等蓋章唔重複＋ev 空 20＝STK6 039~058（MAIN 17:59 裁定停手移交 C-團隊主管/planner，缺源維持：v2.4 harness＋T-1241 報告＋Publish locator＋Archive 簽收）＝新可做行 0。return_watcher 無新 Return（45 已知）；funnel：STK6-038 deployed 積壓 702 分（實查他 lane）＋執行滯留 23（主人令重行族他 lane）已轉報。outstanding=20>0 → swarm_pace self-renew 20 分 applied（next=2026-12-25T01:46:04 非 NULL，--status generator lane 同 ts 驗證 ✓）。零台賬手改、零 excel 寫入。"
+}
