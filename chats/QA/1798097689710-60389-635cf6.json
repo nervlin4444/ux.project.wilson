@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153449710-60389-635cf6",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:34:49.710+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決（15:40）：pending v2 有效（sha8 0881bf74）；唔要空 Return；1226–1229 維持 Doing 待上游。上游現況：1214 Done、1215–1217 Return（P-TCSIM-1 重做中）、1218–1219 Done、1220–1225 Doing。1215–1217／1220–1225 Done 後即做；1230–1231 同步待上游。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T115404162-60389-e57cdd"
+}
