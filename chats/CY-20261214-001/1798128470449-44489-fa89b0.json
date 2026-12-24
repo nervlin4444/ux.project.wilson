@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000750449-44489-fa89b0",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T00:07:50.449+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[效率🚨] 00:06 doc_efficiency rc=3 第3輪持續：E-TCRPT-1（47）/E-TCSIM-1（32）/E-TCSIM-2（31）空轉真工序0＋全隊零工序轉換而outstanding=112；台賬Doing 256全stale fresh=0最老T-20261211-390 4638分；已wake三隊＋escalation MAIN。",
+ "to": "QA"
+}
