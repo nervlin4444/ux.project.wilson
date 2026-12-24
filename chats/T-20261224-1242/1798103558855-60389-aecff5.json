@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T171238855-60389-aecff5",
+ "chat_id": "T-20261224-1242",
+ "ts": "2026-12-24T17:12:38.855+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 部分完成、缺 trueplay v2.4c 指名 Return：① wilson 5669 rec（raw_sha256 55ec46ea…＝REC 實檔，row_version 2）／5670 tc（74f5bfb7…＝TC 實檔）vs manifest（65c50dee，54533B）11 欄 0 差異 PASS；② wiki REC doc_id 2257（28 chunks，ledger digest 456cf54b＝現檔 clean digest 17:03:08）／TC doc_id 2258（17 chunks，729bb70e 17:03:17）同名覆蓋 v2.4c 已生效，dry 覆核 action=unchanged PASS；source registry 已補 2257／2258（owner P-TCSIM 團隊／pipeline stocktake，sha8 1426e6d6）；③ 缺 trueplay v2.4c 六份 per-API 同名報告：state/swarm/trueplay/TRUEPLAY_SC_STOCKTAKE_API_A1..A6.md 仍 2026-12-23 22:19 v1.3.3（32 TC），T-1241 只交單一合併報告 T-20261224-1241_SKT-AUD-25c_TRUEPLAY_V24C_20261224.md（050c54ee，42 TC PASS），wiki ledger TRUEPLAY 最新仍 2250–2255（00:07–00:08）→ 無法同名覆蓋；指名 P-TCSIM-2 補六份 per-API v2.4c 報告（或 planner 裁決是否改上傳 1241 合併報告及 source 命名）。證據：PUBLISH_1242_SKT_PUB25C_V24C_DELIVERY_20261224.md（38eb7be6）＋DELIVERY_CHECK_1242_SKT_PUB25C_20261224.json（7b4968b1）。"
+}
