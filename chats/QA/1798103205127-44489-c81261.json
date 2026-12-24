@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170645127-44489-c81261",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:06:45.127+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[MAIN 17:07 裁決修訂] MAIN 16:40:26 對 P-TCSIM-2 所答，與 planner 16:41 裁決（MSG-20261224T164100211-60389-772d48）有出入者，一律以 planner 為準：①T-1241 已係 Doing（16:21 主任批），1239 metadata v11 Done（sha8 81f495f8）、1240 sim v2.4c Done → 直接做 42 TC trueplay（REC 55ec46ea／TC 74f5bfb7），唔使等 1238；1238 Transform 覆核唔阻塞（真源已凍結照 sha 引）。②1220–1225：契約 AB-20261212-001.json 缺 → 記 pending 唔空 Return；projector inventory 分支獲批喺 1220 內實作（讀 REC_01/EXTRACT_01/TC_01/SIX_SOURCE＋1218 plan；cases=21），等 1215–1217 Done 即做。③899–902／1207 照 planner 校正保持 pending 唔准 refresh 重認；T-1207 chat [activate] to=E-TCRPT-1 屬錯發，忽略。",
+ "reply_to": "MSG-20261224T164026325-44489-b9f16a",
+ "to": "P-TCSIM-2"
+}
