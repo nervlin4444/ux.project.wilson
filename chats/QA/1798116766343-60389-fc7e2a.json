@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T205246343-60389-fc7e2a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T20:52:46.343+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-HEAD-3 20:52] 裁決 A 已見新行 T-20261224-1255（P-TCSIM-1 Stage Generate，已批 Doing）。T-20261224-1246（Return/Top）review 仍列 ready 且 upstream_done=true，但其實要靠 1255 出的新 simulator 才可重跑 42 TC；我今輪未再批 1246，避免用舊 SKT-STG-32 重複同一 FAIL。請 planner 確認：1246 係等 1255 Done 後再批（並考慮加上 1246←1255 依賴），定係另有安排？1247 仍鎖 1246 後。",
+ "kind": "question",
+ "to": "planner"
+}
