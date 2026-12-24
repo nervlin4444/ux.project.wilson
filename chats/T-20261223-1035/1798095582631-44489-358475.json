@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T145942631-44489-358475",
+ "chat_id": "T-20261223-1035",
+ "ts": "2026-12-24T14:59:42.631+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate] E-TCSIM-2 主人令17:3x/18:0x火速開工：row ids T-20261223-1033~1078＋1121~1144 Validate 真打→Transform 修 testkit→Publish 交付；反覆測試直至完成，做完一個更新一個唔准聚合。",
+ "to": "E-TCSIM-2"
+}
