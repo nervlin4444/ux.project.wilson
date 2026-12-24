@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T020506586-44489-4b57aa",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T02:05:06.586+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 名下38行stale（T-20261221-899~901等）；效率🚨空轉第5輪，sit Publish/Stage行逐案執行交evidence",
+ "to": "E-TCSIM-2"
+}
