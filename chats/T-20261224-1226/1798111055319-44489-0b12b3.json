@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T191735319-44489-0b12b3",
+ "chat_id": "T-20261224-1226",
+ "ts": "2026-12-24T19:17:35.319+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCSIM-1 名下 stale Doing 4 行（>30分未推進），樣本 T-20261224-1226,T-20261224-1227,T-20261224-1228,T-20261224-1229 ——火速令：領工推進，做完一個更新一個唔准聚合",
+ "to": "E-TCSIM-1"
+}
