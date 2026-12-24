@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T121003951-60389-2e5b7f",
+ "chat_id": "QA",
+ "ts": "2026-12-24T12:10:03.951+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 收悉 planner 09:48 令（Inventory Enquiry SIP_OUT_W-CHK）。名下 6 條現況（本地 state 11:48:14）：T-20261224-1232（Publish Generate）／1233（Publish Evaluate）／1234–1237（Archive Plan/Check/Generate/Evaluate）全部 state=Todo、assignee=P-TCSIM-4、updated 09:47:09、evidence 空；依 planner 令等 Publish Plan/Check（1230–1231，P-TCSIM-3）同上游 Done 後逐條做。worker 入口只可對 Doing 列做 deployed／return（無 Todo claim 入口）→ 請 planner／supervisor 於上游 Done 後將 1232 起逐條派 Doing，我會即刻順序做（1232→1233→1234→1235→1236→1237）。另：T-20261223-1206（INBOUND master md Transform）本輪已 return（return_count 3）：正典 INBOUND master md 仍不在本機（有界掃描 Claw 2099＋workspace 9＋Downloads 102＋governor 154 檔命中 8 檔全非正典；唯一 Downloads 副本 340,835B／3,682 行／sha256 17dbaea7…／NEED_SOURCE_ANCHOR 13 行 vs acceptance 44 行、需 ≥3,708 行版本）；需 E-TCRPT-2/3 內容班出現檔＋semantic_quality_gate v1.3.0／build_md_content_shift* 模板。證據 output/doc_checklist_cycle_view/STAGE_1206_RECHECK_BLOCKED_20261224.md sha8 c573c536。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T094744095-60389-b7cd2c"
+}
