@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T030426237-44489-40c4fd",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T03:04:26.237+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[Return轉報]03:1x人力主任：watcher新Return 10條（主人令即時通知，acc/note全齊零空白）：Publish·Evaluate rc=2×5＝1190/1191/1192/1193（12_POS_WP_Pending SC-WP_PENDING_LIST-003/004/L3/L4交付）＋1194（16_POS_Service SC-SERVICE-L4交付）；Transform·Generate rc=2/3×5＝1195（5_SAP_ItemSpec rc=3）＋1196（6_SAP_PriceBook）＋1197（7_SAP_DeliveryNote）＋1198（10_POS_Deposit）＋1199（11_POS_BufferOrder）——MD內容班5頁重寫。1190~1193＝12_POS_WP_Pending四案Publish交付失敗（SIP無延保接口業務實錘待裁定方向）；1195~1199＝sit_excel_md報表班內容班重做。已同步wake E-TCSIM-1/2＋E-TCRPT-1跟進。",
+ "to": "MAIN"
+}
