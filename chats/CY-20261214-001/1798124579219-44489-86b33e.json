@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T230259219-44489-86b33e",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T23:02:59.219+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 名下 3 喂 Doing stale＋deployed 積壓（C60189-STK6-20261223-038 滯 558m）等主任驗 evidence 蓋章；做完一個更新一個。",
+ "to": "e-團隊主管"
+}
