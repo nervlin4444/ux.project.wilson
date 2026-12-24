@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T183539978-60389-3f88b7",
+ "chat_id": "T-20261221-901",
+ "ts": "2026-12-24T18:35:39.978+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 真缺料（核實 12-24 18:34 快照）：api-admission config/metadata 只 README.md（0 契約 JSON）、Claw/config/metadata/api-admission 目錄不存在；Transform 891 Doing／892·893 Return／894 Done；Stage 895 Doing／896–898 Return → 無凍結契約、無樣本集 manifest、無 drive log（逐 case sha8）。缺：①AB-*.json 契約（Extract 閘／P-HEAD-3）②Transform 樣本集（T-891–893 擁有者）③Stage drive log（T-895–898，P-TCSIM-1）。補齊 Done 後 refresh 重開；已先 chat 警告；未寫 not-run 偽證據。"
+}
