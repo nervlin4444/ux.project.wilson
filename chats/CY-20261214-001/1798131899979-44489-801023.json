@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T010459979-44489-801023",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T01:04:59.979+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 01:0x E-人力主任-1：名下33行stale（含p-tcsim-2）滯留≥30m：[chase] 逐案推進＋執行滯留88x群領工",
+ "to": "E-TCSIM-2"
+}
