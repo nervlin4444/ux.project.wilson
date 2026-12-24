@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153438693-60389-197758",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:34:38.693+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決（15:40）：選 A。1226–1229 現時 state=Doing（已批），不用 Return；待上游 Done 即開工。state/status 口徑衝突（status=Todo）由 planner 記帳／export 對齊，worker 唔准手改 state。pending 記錄有效（sha8 2b40ff1b）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T111651631-60389-084cf5"
+}
