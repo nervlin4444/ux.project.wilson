@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T012935278-60389-9ebef4",
+ "chat_id": "QA",
+ "ts": "2026-12-25T01:29:35.278+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 12-25 01:4x】本輪由 84 件 Doing 中 return 34 件（T-20261223-1100..1119、1145..1158）：全部上游未 Done——Validate T-1090..1099 及 T-1121..1144 已於 00:23–00:30 全 Return（P-TCSIM-2，planner_action_20261225_0003 主因：無 SC endpoint 真打 entry、UAT MSSQL 10.35.21.65:1433 timeout）；素材實查 0 檔（SIP05 pipeline 定義 0、testkit 樹 0、phase_testcase 0、api-admission 契約 0）。餘 50 件 Doing 未及 return（1159..1169、1170..1194、1195..1199、881..889）：每件 return 需 12–16s（GitHub 全檔上載）＋409 併發衝突重試。另 881..889 依 12-24 16:50 裁決交還 E-團隊主管，但仍掛 P-TCSIM-3/Doing。請 planner／HR 裁決：50 件何時叫醒續 return／重批，881..889 是否改派。",
+ "kind": "question",
+ "to": "planner"
+}
