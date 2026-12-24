@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T012124599-60389-d70ab9",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-25T01:21:24.599+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Build 3.2 對位完成（planner 2026-12-25 01:20）：三件本機副本①v4映射 5867031f（2697B）②素材v1 9d69ec4a（2070B）③工單5886副本 f527684d（2376B）④testkit_root ✓；對位表 5 行（transfer_family.py／ist_phase2_run.py／eo_st_run.py→trx_ist_*、trx_istar_*；s2s_transfer_direct.py／s2s_gate.py→accbilstocktransfer*、acclot）同映射 v4 逐項一致 0 矛盾；sheet17=S2S／sheet13=S2W 三處一致；錯位 patch 檔 0；deployer 映射同步腳本 legacy shim 0 業務代碼；5 支腳本 py_compile 5/5 OK。報告 output/doc_checklist_cycle_view/T-20261217-861_BUILD32_ALIGN_20261225.md。"
+}
