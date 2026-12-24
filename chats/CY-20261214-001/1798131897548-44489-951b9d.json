@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T010457548-44489-951b9d",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T01:04:57.548+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 01:0x E-人力主任-1：名下77行stale（含p-tcsim-3）滯留≥30m：[chase] 真打→Transform→Publish逐案推進，滯留即Return留實錘",
+ "to": "E-TCSIM-1"
+}
