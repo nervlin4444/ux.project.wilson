@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T040921758-44489-9deb33",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T04:09:21.758+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 04:09 名下outstanding=3行請本輪推進/蓋章驗收。",
+ "to": "e-團隊主管"
+}
