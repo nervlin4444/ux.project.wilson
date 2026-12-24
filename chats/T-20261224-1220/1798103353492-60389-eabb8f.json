@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170913492-60389-eabb8f",
+ "chat_id": "T-20261224-1220",
+ "ts": "2026-12-24T17:09:13.492+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1220 Transform/Generate 完成：REC_INV_ENQUIRY_20261224.md 3022B sha8 a018509f／TC_INV_ENQUIRY_20261224.md 3849B sha8 726a72bf／T-20261224-1220_workorder_manifest.json 9877B sha8 63e0e173（gen_inv_enquiry_tra_1220.py sha8 42fd03cf；路徑 P-TCSIM-2/out/）｜acceptance 逐條：①實跑 generator --self-test rc0（10/10 checks true：json_roundtrip／tickets2／11欄×2／raw_sha 吻磁碟／TC IDs 21／作廢 0 命中／0 佔位符／7 錯誤碼／6 欄／observe_only 1）；②manifest schema uxtk.workorder_manifest/inventory-enquiry@1、tickets 2（rec-inv-enquiry-20261224／tc-inv-enquiry-20261224）、cases 21（4+9+3+4+1）；③上游 sha：REC_01 5000af60／EXTRACT_01 d9d3b82d／TC_01 9e891c9d／SIX 2ce49ad5／1216 metadata 7c1375aa／freeze e5138045；④stocktake projector（Claw/scripts 152f8157）未改，GAP-TRA-1218-01 sibling generator 產 inventory 工單。"
+}
