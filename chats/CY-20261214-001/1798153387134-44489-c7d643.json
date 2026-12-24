@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T070307134-44489-c7d643",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T07:03:07.134+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate] 效率🚨第10輪：空轉真工序0名下93單+全隊零轉換06:00→07:02。主人令火速令：sit鏈1090~1194逐案真打→Transform修testkit→Publish交付，做完一個更新一個唔准聚合。執行滯留master重行群1202/1203/1206/1208/1209/1210共897m冇人領，即刻領工。",
+ "to": "E-TCSIM-1"
+}
