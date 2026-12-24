@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173815775-44489-2a8cb5",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T17:38:15.775+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 12-24 17:4x 輪（CHARTER 安裝令輪）：①CHARTER §H/§J 已讀（governor 樹 12241521 版；MAIN 16:4x 裁決 reporter CHARTER 照 1.1.0＋J 精神執行）；②T-848 重行核實 note 已登記（remote_sha_matched=true）——②④缺源維持 NEED_SOURCE_ANCHOR、③等 PM 三問；③STK6 20 行（Audit/Publish/Archive）缺源登記維持（17:07 要 harness/report/交付包源錨、17:26 升級未覆），照主人令唔退回唔腦補；④主人令④溝通視圖核對：16:05 提出 17 vs 15 矛盾經 MAIN 裁決已更正（本輪無新矛盾）；⑤我 lane evYES 13 行等主任蓋章。本輪零假做（K-20261222 空轉紅線），證據＝/tmp/qa_board_1729.json＋qa4 TCRPT1_qa4.md 17:4x 段。"
+}
