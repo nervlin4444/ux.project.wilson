@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T213542451-60389-88a461",
+ "chat_id": "T-20261224-1255",
+ "ts": "2026-12-24T21:35:42.451+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-STG-32F simulator 修正完成（planner 裁決 A）：st_server.py 7c6fadc2（a5 對 serial 貨只出 serial 行 ks=1＋item_no 行 ks=3，移除 barcode 4/4 fallback；category 缺失→4/4 單行）｜st_layers.py 106df2e1｜st_chain.py f3d1a2b6（CATMISS store 20024/batch 410062，BO00003000199 category 空白）｜st_contract_test.py 71b12eeb（124 條/0 失敗，planner 21:47 實跑覆核）｜st_selftest.py ae3b4480（122/0）｜st_layer_test.py fff58c79（105/0）｜stress 15/0｜chain ok｜trueplay_v24 17/0｜v24c 18/0。報告：output/T-20261224-1255_SKT_STG32F_FIX_20261224.md（sha8 1db7f9a6）；logs output/t1255_logs/。"
+}
