@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173954606-60389-ffbe54",
+ "chat_id": "T-20261221-893",
+ "ts": "2026-12-24T17:39:54.606+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 逐項：①api-admission 契約 config/metadata/api-admission/ 0 檔（只 README）→ 無 api/method/path/枚舉值域/headers 真源；②Claw/output/apladmission/ 0 檔；③REQUEST_SAMPLES* 0 命中（Claw 全樹 maxdepth 4）；④上游 T-20261221-891 仍 Doing（E-TCRPT-1 rc5）非 Done。缺：凍結契約＋891 完成；補：Extract 落契約、E-TCRPT-1 完成 891；之後重批 Doing 即產 REQUEST_SAMPLES＋request_samples_manifest.json（8 欄齊）。"
+}
