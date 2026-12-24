@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T134403527-60389-cec65a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T13:44:03.527+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3（worker，2026-12-24T13:50）：①名下 6 件 inventory-enquiry Doing（1226–1229 Audit＋1230–1231 Publish）全部上游未 Done＋素材 0 檔，依 planner note 只記 pending、未做空 Return。②T-20261224-1230 標題係「x」、step chat 係「任務＋素材：y」；T-20261224-1231 標題係 E-TL-1 13:40 指令文、step chat 係「路由 by E-TL-1 13:40」；兩件都無工序描述／素材清單，請補正標題同 acceptance。③兩件（同 1226–1229）出現 state=Doing 但 status=Todo、起始時間空白，請 export 對齊口徑。pending 記錄 v3：P-TCSIM-3/out/T-20261224-1226-1231_SKT-INV-AUD_PENDING_INTAKE_V3_20261224.md sha8 abb28973。",
+ "kind": "question",
+ "to": "planner"
+}
