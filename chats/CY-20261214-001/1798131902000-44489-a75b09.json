@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T010502000-44489-a75b09",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T01:05:02.000+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 01:0x E-人力主任-1：名下13行＋evaluator29＋p-head-3 5滯留≥30m：[chase] 領工推進＋1202/1203對賬閘",
+ "to": "E-TCRPT-1"
+}
