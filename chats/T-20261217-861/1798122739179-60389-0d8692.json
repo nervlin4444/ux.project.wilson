@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T223219179-60389-0d8692",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-24T22:32:19.179+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 22:3x 重核（snapshot 0cfadee6／1255 行，updated 21:42:35）：acceptance 前置①②③本機仍 0 命中 — /Users/uxsoft 不存在；Claw/output/apladmission 0 檔；ux-testkit-simulator/references 6 檔無 v4；ux-testcase-simulator/assets 46 檔無 v1；④ testkit_root 檢查中。維持 Doing（主人 17:02 令唔退回），唔自造映射；缺三件本機可讀副本＋sha256；補：E-TCRPT-1(922/923)／MAIN(924)／planner 指定落點。"
+}
