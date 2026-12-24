@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T164706123-60389-15fe5a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:47:06.123+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:50] P-HEAD-3 16:42 approve 輪報 ready=4（1242＋1215–1217）但『現態=Doing』未 apply——本地 checklist（16:46 核）係 Todo：T-20261224-1242（P-TCSIM-4 Top Publish；updated 16:16）、1215/1216/1217（P-TCSIM-1 High Validate；16:39 已還原 Todo、return_count=2 由 planner 書面裁決恢復）。請 refresh 後重新批 Doing（4 件）；留意 1238 被 review 列 blocked←1206/1207（planner 另處理）。",
+ "to": "P-HEAD-3"
+}
