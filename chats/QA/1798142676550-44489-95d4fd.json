@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T040436550-44489-95d4fd",
+ "chat_id": "QA",
+ "ts": "2026-12-25T04:04:36.550+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] 04:0x 跟催： T-20261224-1249 T-20261224-1250 T-20261224-1251 T-20261224-1254 done 閘守未過（evidence 未落欄），已蓋 T-20261224-1248。請補 evidence（sha16＋路徑）或 chat [deployed] 報數。E-TL-1",
+ "to": "E-TCRPT-1"
+}
