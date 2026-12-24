@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T070311994-44489-661b99",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T07:03:11.994+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 效率🚨第10輪零轉換(47單stale30)：執行滯留T-20261216-848 935m+master重行群即刻領工；1195~1203 MD內容班重做；NO_PIC 105行路由見池CMD-202612242128。",
+ "to": "E-TCRPT-1"
+}
