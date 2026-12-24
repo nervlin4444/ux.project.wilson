@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173901556-60389-05f84f",
+ "chat_id": "T-20261224-1223",
+ "ts": "2026-12-24T17:39:01.556+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1223_SKT_INV_STA_CHECK_20261224.md（5286B/sha8 152bb96e，副本 Claw/output/doc_checklist_cycle_view/ 同名）：依 planner 17:30 note ①REC_INV_ENQUIRY_20261224.md a018509f（60 行/3022B）＋TC_INV_ENQUIRY_20261224.md 726a72bf（59 行/3849B，21 TC＝正向4＋負向9＋多倉3＋分頁4＋觀測1）均實存；版本 REC_01 v1.3.0 5000af60／TC_01 v1.3.0 9e891c9d／metadata 1216 7c1375aa；REC 6 欄＋7 錯誤碼＋limit 1–50 預設 10 與 TC 逐條對上 0 矛盾；②api-admission 契約 JSON 0 檔（只 README.md 814B）＝GAP-1223-01 依 planner note 唔阻塞；③simulator 由 T-20261224-1243 Done（17:37:35，deployed 17:35:35）已落盤：inv_server.py 5a84ffe8（GET /api/inventory-enquiry＋/api/v1/pos/CheckIMEIInventory）、fixture 5b2fe484（49,152B；acclot 66／accserial 9／barcode 5 行）、registry 2744e352、self-test 56 pass/0 fail／21 TC 全 PASS（17:33:42）；④其餘前置：1216 交付報告實存 ece3116c，governor metadata/freeze 慣例路徑 0 命中（註記唔阻塞，以 REC/TC 為真源）；pending：1224 真打 21 TC／1225 出口判定（仍 Todo，worker 無 claim）。⑤acceptance 逐條：核 REC／TC／fixture 存在＝PASS（三項實存列 sha）；simulator 可離線自足＝PASS（1243 self-test 56/0＋HTTP＋SQLite）；0 缺件＝除 GAP-1223-01（指定唔阻塞）外 0 缺。"
+}
