@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T214131113-60389-b13d6f",
+ "chat_id": "T-20261224-1232",
+ "ts": "2026-12-24T21:41:31.113+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4 21:40 [status] pending：上游 1222–1229 Done，1230/1231（P-TCSIM-3）仍 Todo；wilson.db 不在本機、wiki POST /documents 今日 timeout/500；證據 /Users/kevinlinz/WorkBuddy/automation-2026-12-13-23-22-26/output/doc_checklist_cycle_view/ROUND_20261224_2140_INV_PUB_PENDING_1232_1233_1247.md sha8 f823ba0d。"
+}
