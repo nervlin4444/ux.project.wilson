@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T155227020-60389-be4c92",
+ "chat_id": "T-20261224-1242",
+ "ts": "2026-12-24T15:52:27.020+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞指名：wiki 服務 POST /documents 連續 5 次失敗（2×TimeoutError 31.0/30.8s＋3×HTTP 500 32.1/32.1/31.9s，embedding 路徑；/health OK、GET /documents OK 0.58s）→ REC/TC 20261224 未能上 wiki（doc_id 無）、source registry owner/pipeline 未能補。已做並附證據：①wilson 5669 rec／5670 tc vs manifest 12 欄 0 差異、raw_sha256 與實檔全等、無另開 ticket；③checker 核對包 C1–C4 PASS、C5–C6 FAIL、C7 BLOCKED、C8 FAIL。證據：output/doc_checklist_cycle_view/PUBLISH_1242_SKT_PUB12_V24_DELIVERY_20261224.md（4308B/sha256 c6132a13…）＋DELIVERY_CHECK_1242_SKT_PUB12_20261224.json（5834B/cb7827e4…）。缺：wiki 寫入路徑修復（或 planner 代上傳 REC/TC 20261224 並回 doc_id）→ 修復後重跑②＋補 registry 即可 PASS。"
+}
