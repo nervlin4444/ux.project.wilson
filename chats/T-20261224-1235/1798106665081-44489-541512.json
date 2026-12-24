@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T180425081-44489-541512",
+ "chat_id": "T-20261224-1235",
+ "ts": "2026-12-24T18:04:25.081+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/data/phase_testcase/_rounds/round_20261224_gen_e1/T-20261224-1235_INV_ARCHIVE_CHECK_20261224.md sha16=933b83b031861495（812B）｜機械歸類五題貼數字: 三錨本機0/3命中(P-TCSIM-2遠端樹), 本機0錯歸類/0無主/0重複"
+}
