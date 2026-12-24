@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T021501329-60389-24310b",
+ "chat_id": "T-20261223-1196",
+ "ts": "2026-12-25T02:15:01.329+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 02:15】【TOP】MD-OUTBOUND 6_SAP_PriceBook 逐案逐 section 重寫（內容班·機械模式）：阻塞未變。上游同名 Validate T-20261223-1090..1099、1121..1144 於 00:23–00:31 全 Return（P-TCSIM-2），Transform T-1145..1169 全 Return；素材磁盤實查（02:13）：config/metadata/api-admission 0 檔、SIT_test_case_excel_OUTBOUND.md 0 命中、build_md_content_shift* 僅 shift1_couponalloc、phase_testcase 最新只 v1.4_20261130（無 v1.5 金標）、data/golden 與 alpha_reports 目錄唔存在 → 無 master md／v1.5 金標可比對，acceptance①–⑤ 無從執行。缺：v1.5 金標＋master md＋build_md_content 腳本＋上游 Done。補：planner／P-TCSIM-2／reporter 內容班補素材；主任上游 Done 後重批 Doing。"
+}
