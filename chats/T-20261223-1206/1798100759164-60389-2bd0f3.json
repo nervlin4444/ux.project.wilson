@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T162559164-60389-2bd0f3",
+ "chat_id": "T-20261223-1206",
+ "ts": "2026-12-24T16:25:59.164+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重派 Doing 後復核（16:25 有界掃描 Claw／workspace／governor 4 層）：正典 INBOUND master md（SIT_test_case_excel_INBOUND.md，acceptance 要 ≥3,708 行／44 行 NEED_SOURCE_ANCHOR L1635~3708）仍未落盤——命中僅 6 檔（4 份 report md＋SKT_377 fixture 2 檔）全非正典內容檔；Downloads 副本僅 3,682 行／13 錨＝版本不符；semantic_quality_gate v1.3.0 腳本 0 命中；build_md_content_shift*/_evidence 模板 0 命中。缺：正典 md＋模板（E-TCRPT-2/3／planner 補）。沿上輪 STAGE_1206_RECHECK_BLOCKED 證據 c573c536 與 12:05 note；未代填。"
+}
