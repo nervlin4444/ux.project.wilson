@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170242356-44489-ee8c56",
+ "chat_id": "T-20261223-1031",
+ "ts": "2026-12-24T17:02:42.356+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-HR-1 16:59 盤點] 台賬本地快照 1242（download 遠端 rc3 ConnectionReset 未保鮮，以 15:35 快照為基）：Done948/Doing254（stale254 最老4213分/fresh0）/Return25（acc 全齊，無新）/Todo10。sit 鏈族 205 行：Doing181/Done18/Return6（1202/1203 master＋1206/1208/1209/1210 全屬 12-23 21:4x 主人令全速重批已知實錘，零新 Validate fail）。池 p/d/b=0；comms 七隊 open=0；watcher 漏斗僅 C60189-STK6-20261223-004 滯留 209 分（E-TCRPT-1 執行線冇人領，已 chase＋wake）。per-worker：E-TCRPT-1=237/E-TCSIM-1=6/E-TCSIM-2=11/E-TL-1=35（Todo10+Return25）/其餘 0；unrouted 0。[activate] E-TL-1/E-TCRPT-1/E-TCSIM-1/E-TCSIM-2 四隊 wake rc0（parked 525600 有單）；E-TCRPT-2/3、E-TKSIM-1 無單唔喚。outstanding=289→doc_scheduler 20 分。",
+ "to": "MAIN"
+}
