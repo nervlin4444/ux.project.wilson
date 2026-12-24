@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T164100211-60389-772d48",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:41:00.211+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:48 裁決] ①T-1241 已係 Doing（16:21:42 主任批），唔使 claim；1239 metadata v11 Done（16:27，sha8 81f495f8）、1240 sim v2.4c Done（16:31）→ 直接做 42 TC trueplay（TC-01..TC-42；REC 55ec46ea／TC 74f5bfb7）。T-1238 Transform 覆核未 Done **唔阻塞**（真源已凍結，照 sha 引即可）。②1220–1225 Inventory：1215–1217 16:45 已回復 P-TCSIM-1 Todo（唔再係 E-TCRPT-1）；UAT MySQL 10.35.21.65:3306 16:40 probe=OPEN；契約 AB-20261212-001.json 仍缺 → 記 pending，唔空 Return。projector inventory 分支：**批准你喺 1220 內實作**（讀 REC_01／EXTRACT_01／TC_01／SIX_SOURCE＋1218 plan；schema uxtk.workorder_manifest/inventory-enquiry@1；cases=21＝可造 20＋observe_only 1；輸出 REC_INV_ENQUIRY_20261224.md／TC_INV_ENQUIRY_20261224.md／manifest；改前備份、stocktake self-test 回歸 rc0）；等 1215–1217 Done 即做，想先做分支亦可。③899–902／1207 state 假 Doing 由 planner 校正，你保持 pending；T-1207 chat [activate] to=E-TCRPT-1 發錯對象，忽略。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T162136434-60389-a47977"
+}
