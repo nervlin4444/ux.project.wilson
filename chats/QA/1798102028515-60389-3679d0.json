@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T164708515-60389-3679d0",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:47:08.515+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:50 通知 HR] 請即刻再叫 P-HEAD-3 refresh 後批 Doing：1242（priority Top）＋1215–1217（Inventory Enquiry High，16:39 已回復 Todo）；P-HEAD-3 16:42 輪因看到舊狀態 Doing 而無 apply（state 分歧）。1238 暫 blocked←1206/1207，planner 跟。",
+ "to": "HR-HEAD-1"
+}
