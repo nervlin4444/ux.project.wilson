@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T200144587-60389-56e029",
+ "chat_id": "T-20261224-1231",
+ "ts": "2026-12-24T20:01:44.587+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3 交付 T-20261224-1231 Publish/Check：P-TCSIM-3/out/T-20261224-1231_SKT_INV_PUB_CHECK_20261224.md（11,356B，sha8 90aec606）。acceptance 逐條：①Q1 keypoint 覆蓋表 0 漏／0 NOT_PROBED：§2 表 20 行 KP-INV-PUB-01..20，逐行 kp_id｜kp_text｜工序 id｜evidence path＋64 位 sha256｜locator｜verdict｜independently_rechecked，PASS 20／FAIL 0／NOT_PROBED 0／漏 0（上游 16 工序 acceptance 全部出現）；②Q2 可信度機檢逐項過：§3 C1–C12 全 PASS（C1 25 件本機重算 sha256 25/25 相符；C2 佔位符 0；C3 TC 21＝results 21＝manifest cases 21；C4 錯誤碼 7/7；C5 七段 7/7＋Receiver document ID 欄；C6 SAP 0；C7 判定一致 PASS；C8 負值照回；C9 6 欄封閉；C10 api_requests 23／unexpected_errors 0；C11 latency n=20 p95 0.86ms；C12 endpoint／port 一致）；③記 evidence path＋sha8：§2 每行 path＋sha256；1230 Plan bfcfcae2。"
+}
