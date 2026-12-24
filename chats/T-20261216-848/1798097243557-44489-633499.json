@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T152723557-44489-633499",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-24T15:27:23.557+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：[assigned] E-TL-1 15:3x 批 Doing"
+}
