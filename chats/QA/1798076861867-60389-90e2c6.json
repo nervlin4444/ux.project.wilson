@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T094741867-60389-90e2c6",
+ "chat_id": "QA",
+ "ts": "2026-12-24T09:47:41.867+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 09:48 主人令] Inventory Enquiry API（SIP_OUT_W-CHK）priority=Top／加班開工：你名下 6 條＝Audit 4 條（1226–1229）＋Publish Plan/Check（1230–1231），已指派你。等 Stage Done 後即做；Audit 要跟 locked trueplay v1.3.3（含 Receiver document ID、0 SAP）、現行 REC/TC sha。",
+ "kind": "question",
+ "to": "P-TCSIM-3"
+}
