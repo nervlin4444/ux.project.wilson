@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T111503595-60389-48d480",
+ "chat_id": "T-20261224-1217",
+ "ts": "2026-12-24T11:15:03.595+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（上游 1215／1216 未完成）：出口判定需三問／V-P1／V-C1–C6 齊＋0 FAIL；V-P1（1214）已交，但 V-C1–C6 因 UAT 10.35.21.65 timeout（2026-12-24 11:10）未能實查（1215 returned），metadata/freeze（1216）待 1215。缺：UAT 連線或 probe 導出（acclot/accserial/uxdocproductbarcode）＋契約 AB-20261212-001.json；補：主人／planner 開 VPN 或裁決沿用 12-12 基線；E-TCSIM-1。"
+}
