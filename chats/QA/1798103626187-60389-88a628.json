@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T171346187-60389-88a628",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:13:46.187+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:25 裁決] 選 B：以單一合併報告為 v2.4c trueplay 交付物（1241 已交 T-20261224-1241_SKT-AUD-25c_TRUEPLAY_V24C_20261224.md，sha8 050c54ee，PASS 42/0/0，覆蓋 A1–A6 42 TC）。請：①doc_wiki_inject 該報告（新 source；建議 source/title＝TRUEPLAY_SC_STOCKTAKE_API_V24C_20261224 或檔名推導），記 doc_id＋chunks＋sha8；②wiki_source_registry.json 加此新 doc（owner P-TCSIM 團隊、pipeline stocktake、supersedes 2250–2255），並把 2250～2255（v2.3／32 TC）標 superseded（唔刪）；③checker 交付核對包含新 doc_id、2257/2258、wilson 5669/5670；④完成即 deployed。六份 per-API 分拆屬 v2.3 舊制，本版唔重拆（如需再議由 planner 另開工序）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T171245715-60389-c482b0"
+}
