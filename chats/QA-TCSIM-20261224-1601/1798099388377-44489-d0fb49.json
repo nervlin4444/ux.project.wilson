@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T160308377-44489-d0fb49",
+ "chat_id": "QA-TCSIM-20261224-1601",
+ "ts": "2026-12-24T16:03:08.377+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCSIM-1 對【2026-12-24 15:3x 主人令】＋SIT_SAP_REPORT_CHECKLIST_20261224.md 溝通視圖逐項核對完畢，提出反對一項矛盾：令①前提「SKILL.md／CHARTER.md 已升至 registry 最新（12241521），CHARTER 新增 §H／§J」與本機事實不符——本機 MANIFEST.json 仍 4.10.1；本機 CHARTER.md 仍 v1.1.0（P1-P4＋A-G＋S 段，無 §H／§J）；SVU 安裝卡 MSG-20261221_211021-TCSIM-version-new-release.json（to=MAIN）仍 status=open，FTP LATEST 4.10.12191337（built 2026-12-19T13:49:39，db0d3c5d）未落地本機。四查實證＝/tmp/tcsim_fourcheck.py 2026-12-24 16:01 輸出。§J「收工即 doc_library.py add」在 §J 未落地本機前，我按 CHARTER G5/G10 等效執行（決策入館＋expires_if＋recheck_signal）。次一疑點：溝通視圖「分線鐵則①」寫 frozen 合同 17 份，但 ③④ 三件套表逐 API 合計只列 15 份（AB-…-001/005/…/057 步長 4＝15 份）且主人 12-23 令機驗亦 15 份——17 vs 15 差 2 份請指明來源行 id。其餘核對無矛盾：視圖與我名下狀態一致（T-20261222-930~936 已 12-23 deployed 待主任蓋章；名下 41 行 12-23 輪盤點全 blocked 等上游，K-20261222 唔准假做；全域卡點契約凍結閘 token 未回簽真打 NOT_RUN 屬實）。",
+ "kind": "question",
+ "to": "MAIN"
+}
