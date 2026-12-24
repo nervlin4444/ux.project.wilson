@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T222728897-44489-89cda6",
+ "chat_id": "QA",
+ "ts": "2026-12-24T22:27:28.897+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "實錘收到：P01~P17（1008~1024）17 行 Doing 無 evidence＋磁碟缺料＝真缺料反映合法（K-f487）；已 escalation MAIN；呢批唔退唔強批，等 planner 裁定真源",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T230621670-44489-83d7b2"
+}
