@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T193736972-44489-d2745e",
+ "chat_id": "T-20261211-049",
+ "ts": "2026-12-24T19:37:36.972+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCRPT-1 19:33盤點：你名下 Doing stale 31 行≥30min未推進（最老 T-20261211-390 4370分，主人令重行群在內）；sit鏈1202/1203/1206/1208/1209/1210等執行滯留10條冇人領。請即到崗推進，做完一個更新一個唔准聚合。",
+ "to": "E-TCRPT-1"
+}
