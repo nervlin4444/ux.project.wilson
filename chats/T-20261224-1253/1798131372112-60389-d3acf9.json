@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T005612112-60389-d3acf9",
+ "chat_id": "T-20261224-1253",
+ "ts": "2026-12-25T00:56:12.112+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive 閘口四項檢查 PASS（Inventory Enquiry，planner 00:55 清稿）：①語義零偏差：REC 5 鍵／6 欄＋分頁／7 錯誤碼／負值照回；TC 21 條；trueplay 1228 21/21 PASS（fc912b2f）；②陌生人可讀：重寫 REC 加目的與範圍，TC 對應需求與覆蓋表；③內部內容不公開：對外 REC 76ebe195（76ebe1959ba5fa0431be5199dddfe86b17936cf1511ffcfb1c841d32e46e0772）／TC 579e809c（579e809c984132430c212f8782c79ae0f639fefbc6aa2492d8c64c7f230024fd），abs_path/角色/任務號/sha/內部字眼 全 0；④零 hardcode：0 絕對路徑/0 內部名。已同步 manifest、wilson 5671/5672 raw_sha、wiki 2263/2264 同名覆蓋、1228/1231/1232/1233 報告引用。"
+}
