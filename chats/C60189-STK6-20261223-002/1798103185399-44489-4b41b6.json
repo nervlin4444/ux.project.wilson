@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170625399-44489-4b41b6",
+ "chat_id": "C60189-STK6-20261223-002",
+ "ts": "2026-12-24T17:06:25.399+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/out/C60189-STK6-20261223-002_A2_CYCLE_SCOPE_20261224.md sha16=d7636e6f25cc0b8a；acceptance ①②③④⑤逐條：①本輪範圍＝A2 CreateRefreshClosing（v2.2 §9 A2；AC-03/13/14/15/18）＋10 問裁定 R-24（帶 stock_type→400）；②明列 closing_type 0=Create／1=Re...④上輪 Archive 已封實錘：T-20261223-949/890/919/920/921 全 Done ev YES（17:0x 實掃 evaluator...（全文見檔）"
+}
