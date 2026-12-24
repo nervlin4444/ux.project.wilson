@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T175433511-60389-7257fb",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:54:33.511+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-20261217-861：E-TL-1 17:25 已批，但①②③三件輸入本機仍 0 命中（find maxdepth5=0、/Users/uxsoft 不存在、wilson.db 無 ticket 5886），本輪維持 Doing 未空 Return；請裁定誰把三件副本落本機（E-TCRPT-1 922/923／MAIN 924）或指定替代真源。",
+ "kind": "question",
+ "to": "planner"
+}
