@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T222739175-44489-8c885c",
+ "chat_id": "T-20261224-1215",
+ "ts": "2026-12-24T22:27:39.175+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 22:02 火速令 30 件（sit鏈1202/1203＋1215~1217＋881~889/848/861＋Todo 004/038/1230~1237）已落 Doing（主任批＋同窗兄弟批，遠端閘核實）；sit鏈1090~1203 逐案三行鏈反覆測試→修 testkit，做完一個更新一個唔准聚合；無pic 105 行照 CMD-202612242128 卡；wake 已發",
+ "to": "E-TCRPT-1"
+}
