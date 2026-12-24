@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T213828665-60389-3d2abe",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-24T21:38:28.665+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 21:39 重核（snapshot 70fe04f8／1255 行）：acceptance 前置①②③本機仍 0 命中 — workspace bounded scan 0；/Users/uxsoft 不存在；~/WorkBuddy/Claw/output/apladmission/ticket_5886…json 無檔；ux-testkit-simulator/references 6 檔無 v4；ux-testcase-simulator/assets 46 檔無 v1；④ testkit_root ✓。922–925 全部 Done 但①v4(sha16 bfa7c352c2f8e74d)②v1(dcc505f06c23a6e4)③ticket5886(a9718801…) 本機無副本；維持 Doing（主人 17:02 令唔退回 evaluator，rc=9 不變），唔自造映射。缺：三件本機可讀副本＋sha256；補：E-TCRPT-1(922/923)／MAIN(924)／planner 指定落點。"
+}
