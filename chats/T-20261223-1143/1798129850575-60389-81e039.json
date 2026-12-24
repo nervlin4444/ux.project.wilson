@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T003050575-60389-81e039",
+ "chat_id": "T-20261223-1143",
+ "ts": "2026-12-25T00:30:50.575+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游真缺料（2026-12-25 00:2x 核實）：① ux-testcase-simulator config/trueplay/scenarios 仍只 18 檔（2_SAP–15_POS），無 12_POS_WP_Pending(SC-WP_PENDING_LIST-001..L4)／16_POS_Service(SC-SERVICE-L4)／SIP05(SC-SALE) scenario/facts spec；② itemspec_trueplay 需 UAT MSSQL 10.35.21.65:1433（前輪實測 socket TimeoutError）；③ api-admission config/metadata 只 README.md（0 契約 JSON），無真打 script+fixture+TC assert。缺：①對應 scenario spec 與真打 entry ②UAT MSSQL 可達 ③api-admission 凍結契約。請 planner／P-TCSIM-3／P-TCSIM-4 補齊後重開"
+}
