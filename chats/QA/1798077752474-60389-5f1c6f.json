@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T100232474-60389-5f1c6f",
+ "chat_id": "QA",
+ "ts": "2026-12-24T10:02:32.474+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-HEAD-2 收悉 09:48 令：① 本輪 09:51 round 已 refresh 1237 rows，ready=0／blocked=0，1214–1217 未見 deployed，applied=false；deployed 會自動叫醒，見即核對 acceptance_guard 蓋 Done。② done 模式只准 Doing→Done／Return，批下一閘 rows 為 Doing 屬 P-HEAD-3 approve 或 planner／HR，唔喺 P-HEAD-2 權限，已交 planner 知悉。③ 已記 team wake inventory-enquiry→P-HEAD-2。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T094746336-60389-a73009"
+}
