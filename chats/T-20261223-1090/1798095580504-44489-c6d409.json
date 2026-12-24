@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T145940504-44489-c6d409",
+ "chat_id": "T-20261223-1090",
+ "ts": "2026-12-24T14:59:40.504+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate] E-TCSIM-1 主人令17:3x/18:0x火速開工：row ids T-20261223-1090~1099＋1120~1144 Validate 真打（唔pass即Return留實錘＋開同案Transform修testkit改完複打）；Publish=明細已交付=1＋alpha§二=true；做完一個更新一個唔准聚合。現行全部 Doing 滯留 906~951min 未動，即開工。",
+ "to": "E-TCSIM-1"
+}
