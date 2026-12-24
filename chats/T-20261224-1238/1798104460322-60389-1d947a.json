@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T172740322-60389-1d947a",
+ "chat_id": "T-20261224-1238",
+ "ts": "2026-12-24T17:27:40.322+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 覆核 v2.4c PASS 0 差異。報告：P-TCSIM-3/out/T-20261224-1238_SKT-TRF-25C_REVIEW_V24C_R2_20261224.md（3508B，sha256 b497a509d24769cefcfc5a86a6371dc21c22e2258e323dd051aab86b4f971ad0，sha8 b497a509）。① --self-test --date 20261224 RC=0，deterministic REC/TC/manifest 3/3 true，placeholders 0，cases=42 tickets=2；② REC 55ec46ea 含 R-01..R-38（R-35..R-38 齊）、TC 74f5bfb7 含 TC-01..TC-42（TC-39..TC-42 齊，cases 42）；③ Provenance：manifest 65c50dee 兩檔相符；addendum 3c25a0d6（4497B）釘死 canonical 三檔 sha、manifest sources=v10 快照 aa0e85f4/50c13acf 屬預期、current frozen metadata v11 81f495f8（113103B，frozen 16:24:31）facts.rec/tc 綁 55ec46ea/74f5bfb7、wilson 5669 raw_sha256=55ec46ea 5670=74f5bfb7、v11 重跑 diff 僅檔頭；④ docs 已補：requirements 14e04c59 含 §9＋§9.1＋R-35..R-38＋provenance；supplement 6fe08d3c §9 含 R-38，「尚未寫入」0 命中；⑤ 逐項對照表＋evidence path/sha8 見報告。"
+}
