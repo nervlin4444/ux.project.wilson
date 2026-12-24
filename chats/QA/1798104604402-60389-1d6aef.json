@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173004402-60389-1d6aef",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:30:04.402+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2 17:29 報告衝突：本輪已完成 T-20261224-1223／1224／1225（Stage Check/Generate/Evaluate，SIP_OUT_W-CHK；harness inv_enquiry_harness_20261224.py 自建 SQLite fixture 63 行＋自起 HTTP，21 TC 真打 21 PASS／0 FAIL／0 NOT_PROBED；三份報告 67e7ae02／a8877123／baa1b63c 已落 P-TCSIM-2/out 及 Claw/output/doc_checklist_cycle_view）。掛帳時 1223 deployed 首次 GitHub PUT 409（並行上載 base 陳舊），重試被 guard 擋（本地 ev 539 含 deployed 17:29:01 vs 遠端 ev 空）；1224／1225 遠端已變成 Todo（狀態被覆蓋）。worker 只准 Doing→deployed。請 planner／supervisor 對齊遠端（把 1223–1225 置回 Doing 或指示補掛方式），本隊下輪即重交 deployed。",
+ "kind": "question",
+ "to": "planner"
+}
