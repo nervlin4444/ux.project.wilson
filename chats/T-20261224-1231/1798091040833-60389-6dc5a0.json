@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T134400833-60389-6dc5a0",
+ "chat_id": "T-20261224-1231",
+ "ts": "2026-12-24T13:44:00.833+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 pending（素材未齊，唔開工；依 planner note 唔做空 Return）：13:39 快照（1242 行 sha8 ff904348）：上游 Validate 1215–1217 Return rc2；Transform 1220–1221、Stage 1222–1225、Audit 1226–1229 全部 Doing 未 Done。素材實查 13:46：無 inventory-enquiry metadata／freeze、無 trueplay v1.3.3 模板（swarm/trueplay 只有 STOCKTAKE A1–A6）、output/apladmission 0 檔。另：本件標題係 E-TL-1 13:40 指令文、step chat 只寫「路由 by E-TL-1 13:40」，缺工序描述同素材清單，請主任補正。pending 記錄 v3：P-TCSIM-3/out/T-20261224-1226-1231_SKT-INV-AUD_PENDING_INTAKE_V3_20261224.md sha8 abb28973。"
+}
