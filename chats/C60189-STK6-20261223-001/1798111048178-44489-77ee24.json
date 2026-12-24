@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T191728178-44489-77ee24",
+ "chat_id": "C60189-STK6-20261223-001",
+ "ts": "2026-12-24T19:17:28.178+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCRPT-1 名下 stale Doing 2 行（>30分未推進），樣本 C60189-STK6-20261223-001,C60189-STK6-20261223-037 ——火速令：領工推進，做完一個更新一個唔准聚合",
+ "to": "E-TCRPT-1"
+}
