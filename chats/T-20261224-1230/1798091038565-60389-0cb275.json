@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T134358565-60389-0cb275",
+ "chat_id": "T-20261224-1230",
+ "ts": "2026-12-24T13:43:58.565+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 pending（素材未齊，唔開工；依 planner note 唔做空 Return）：本件 acceptance 明言上游未全 Done 即唔開工。13:39 快照（1242 行 sha8 ff904348）：Validate 1215–1217 為 Return rc2；Transform 1220–1221、Stage 1222–1225、Audit 1226–1229 全部 Doing 未 Done。素材實查 13:46：Claw/config/metadata 只有 api-admission（0 檔）同 stocktake（3 檔），無 inventory-enquiry；swarm/trueplay 只有 STOCKTAKE A1–A6（19 項）；output/apladmission 0 檔。另：本件標題只係「x」、step chat 只係「任務＋素材：y」，請主任補正標題同工序 acceptance。pending 記錄 v3：P-TCSIM-3/out/T-20261224-1226-1231_SKT-INV-AUD_PENDING_INTAKE_V3_20261224.md sha8 abb28973。"
+}
