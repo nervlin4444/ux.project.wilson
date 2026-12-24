@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T194554709-60389-c1c80a",
+ "chat_id": "T-20261224-1246",
+ "ts": "2026-12-24T19:45:54.709+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] T-1246 SKT-AUD-26 trueplay（v2.3 新 A5）：已用 SKT-STG-32（st_server 28386e3d）＋metadata v12（54388e15）重跑；7 套件全綠（contract 120/0、layer 102/0、stress 15/0、selftest 125/0、chain ok、trueplay_v24 17/0、v24c 18/0）＋probe（A5 19 行×10 欄）；42 TC＝40 PASS／2 FAIL（TC-28、TC-31）→ 依主任方向⑤照實列 FAIL 並 return，未 deployed。報告：P-TCSIM-2/out/T-20261224-1246_SKT_AUD-26_TRUEPLAY_V23_20261224.md sha8 b18d7c55（副本 Claw/output/doc_checklist_cycle_view/ 同 sha）；log P-TCSIM-2/out/t1246_logs/ 8 檔。FAIL 詳情：serial+barcode 貨 BO00003000126 被 simulator 多出 barcode 行 kt=4/ks=4（BLACK BO00003000126001、SILVER BO00003000126002）：TC-28 明文「唔會為 barcode 出 4/4 行」、TC-31 期望兩 variant 共 4 行（實測 6 行）→ FAIL；REC R-05/R-26 只列有序列號→serial 行＋item_no 行；但 P-TCSIM-1 T-1245 之 contract test 明言「有 Serial 貨 barcode 行→4/4 fallback」（刻意實作）。缺／邊個補：planner 裁 A/B —— A：以 TC/REC 為準→P-TCSIM-1 修 st_server.a5 移除 serial 貨 barcode 4/4 行＋改 contract 斷言、重出 sim；B：以 sim 行為為準→P-TCSIM-4 修 TC-28/TC-31 文字＋REC 補註。另 TC-28「category 缺失→4/4」子項：v2.3b fixture 無此列、contract 無測 → 需 P-TCSIM-1 補 fixture 或 contract 補測。重跑條件：任一路修正後重開 T-1246。"
+}
