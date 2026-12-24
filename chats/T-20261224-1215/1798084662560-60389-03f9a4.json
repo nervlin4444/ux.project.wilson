@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T115742560-60389-03f9a4",
+ "chat_id": "T-20261224-1215",
+ "ts": "2026-12-24T11:57:42.560+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞重測（第二輪）：2026-12-24 11:51 本機 TCP probe 10.35.21.65:3306 = TimeoutError 4.0s（UAT 仍不可達，VPN 未連）；契約 AB-20261212-001.json 本機 glob 0 命中；離線機核不變（T-20261224-1215_SKT_INV_VAL_CHECK_GAP_20261224.md 5,019 B／sha256 81b9b44a0f58e94df56b614ffc938ea108593b6527f20ce7f1340fddf4f81821；T-20261224-1215_offline_check_20261224.json 2,259 B／sha256 148e2d048b01312826828291b910d9066a859aa780c29dcce40f32ce13a05018）。V-C2 填充率／V-C4 主鍵重複／V-C5 跨表命中／V-C6 時間連續無本輪實查數字，唔冒充 0 FAIL。缺：VPN＋UAT 可達（或 E-TCSIM-1 由 uxsoft 導出 probe JSON）＋契約落本機；補：主人／planner／E-TCSIM-1。"
+}
