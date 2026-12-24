@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T121516926-60389-c28936",
+ "chat_id": "T-20261223-1208",
+ "ts": "2026-12-24T12:15:16.926+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] T-1208 工具鏈修復包核實完（12-24 12:22）：報告 P-TCSIM-3/out/T-20261223-1208_TOOLCHAIN_REPAIR_GAP_VERIFY_20261224.md（sha256 7f3e69aa…）。① doc_supervisor.py L88-90 已指 skill-checklist-governor/state/teams.json，可核；②③④⑤ 未實作：doc_checklist_worker.py 子命令只有 github/download/deployed/return/note/round/chat-*，無 list 無 next；本地 evaluator_pipelines.json 同 ftp_share.json 限深掃 0 命中；24 欄自動遷移未見落盤（該欄部分已移交另隊）。owner：E-TKSIM 補 ②③④，SVU 補 ⑤ 同 frontmatter 回流；本隊依紅線唔改別技能 script，只核實報 gap。"
+}
