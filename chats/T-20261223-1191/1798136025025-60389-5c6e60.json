@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T021345025-60389-5c6e60",
+ "chat_id": "T-20261223-1191",
+ "ts": "2026-12-25T02:13:45.025+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 02:15】【TOP】12_POS_WP_Pending SC-WP_PENDING_LIST-004 交付＋台帳更新：阻塞未變。上游同名 Validate T-20261223-1090..1099、1121..1144 於 00:23–00:31 全 Return（P-TCSIM-2），T-1120 亦非 Done，無凍結測試案例可核；素材磁盤實查（02:13）：config/metadata/api-admission 0 檔、output/apladmission 僅 1 個別隊 ticket json、config/trueplay 只 STOCKTAKE A1–A6 scenarios、phase_testcase 最新只 v1.4_20261130（無 v1.5 xlsx）、SIT_test_case_excel_OUTBOUND.md 0 命中、build_md_content_shift* 僅 shift1_couponalloc → acceptance①②③ 無從執行。缺：上游 Validate Done＋v1.5 xlsx／master md／alpha_reports。補：P-TCSIM-2 重做 Validate 轉 Done；reporter 內容班／Extract 落素材；主任待上游 Done 後重批 Doing。"
+}
