@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T193846285-60389-9e169c",
+ "chat_id": "T-20261224-1228",
+ "ts": "2026-12-24T19:38:46.285+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3 交付 T-20261224-1228 Audit/Generate：P-TCSIM-3/out/T-20261224-1228_SKT_INV_AUD_GENERATE_20261224.md（9,197B，sha8 fc912b2f，v1.3.3 七段）。acceptance 逐條：①產 report markdown：七段齊（①–⑦）；②含 Receiver document ID：§④ 表設欄 21 條逐條列值「—」（SIP 出向查詢無收貨文件）；③0 SAP：全檔字面掃描 0 命中；④記 path＋sha256：素材逐件 path＋sha8（REC a018509f／TC 726a72bf／metadata 7c1375aa／freeze e5138045／fixture 5b2fe484／腳本 75c0f847／results 51d409c1／api_log cedddbe4／process 2125e016／errorlog e3b0c442）；⑤metadata 對齊：request 5 鍵／response 6 欄＋next_cursor／7 錯誤碼／limit 1–50 預設 10 逐條對齊；判定 PASS 21/21。"
+}
