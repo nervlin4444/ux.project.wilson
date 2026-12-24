@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T225328261-60389-f86423",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-24T22:53:28.261+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 22:5x 重核（snapshot 0cfadee6／1255 行，updated 21:42:35）：acceptance 前置①②③本機仍 0 命中 — bounded os.walk（workspace＋skills maxdepth4 prune）：IFACE_MSSQL_MAP_v4 0／S2S_S2W_DB_TABLE_MAP_v1 0／ticket_5886 0；/Users/uxsoft 不存在；Claw/output/apladmission 0 檔；④ testkit_root ✓。維持 Doing（主人 17:02 令唔退回），等 planner 指派落點／外部交付；缺三件本機可讀副本＋sha256。"
+}
