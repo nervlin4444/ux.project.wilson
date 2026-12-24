@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T152705981-44489-1e26c6",
+ "chat_id": "E-TL-1-chase-20261224-1530",
+ "ts": "2026-12-24T15:27:05.981+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned+chase] E-TL-1 15:3x：T-20261216-848 已批 Doing(assignee=E-TCRPT-1) 照 return reason 重行。催執行 28 行 Doing 滯留（132~1206min，無 deployed evidence）：C60189-STK6-20261223-001/002/003/005/006/037/039..058（26 行）＋T-20261221-891/895，照 13:26 班既有 assignee 即攞即做；Todo=0 已清；已叫醒 E-TCRPT-1/P-HEAD-3/P-TCSIM-2/3/4 五隊",
+ "to": "MAIN"
+}
