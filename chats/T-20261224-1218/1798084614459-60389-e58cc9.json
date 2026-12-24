@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T115654458-60389-e58cc9",
+ "chat_id": "T-20261224-1218",
+ "ts": "2026-12-24T11:56:54.458+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1218 Transform/Plan 完成：output/doc_checklist_cycle_view/T-20261224-1218_SKT_INV_TRA_PLAN_20261224.md（10,050 B／sha256 f7312a5f89d8d5f4f41a3d921fbe22b8d2202f2db56e34e02720efb517e29465／sha8 f7312a5f）＋ T-20261224-1218_workorder_manifest_draft.json（2,248 B／sha256 c72145f2224aaabc7fcdfc45131fcb7c380961bbf8484f8561e051016e6164fe／sha8 c72145f2）。驗收證據：①工單類型 2 張：rec-inv-enquiry-<yyyymmdd>／tc-inv-enquiry-<yyyymmdd>（ticket_type rec/tc、pipeline inventory-enquiry、schema uxtk.workorder_manifest/inventory-enquiry@1）§1；②欄位映射：manifest 11 欄 §2.1＋REC 內容（請求 5 鍵 shop/serial_no/barcode/limit/cursor、回應 6 欄 item_no/colour/item_desc/SOH/RES/SIT、7 錯誤碼、Status 6 值、5 條口徑、源欄落點）§2.2＋TC 21 條逐組 §2.3；③cases 數＝21（可造 20＋observe_only 1；TC-01-001–023 去作廢 009/010）§3；④交 1219 核 sha 清單 §4；上游 sha 5/5 復算一致；缺口 4 條 §5（GAP-TRA-1218-01 projector 硬編 stocktake 待 P-TCSIM-2 1220；-02 metadata/freeze 1216 未產出；-03 契約缺本機；-04 基線未能重測）。"
+}
