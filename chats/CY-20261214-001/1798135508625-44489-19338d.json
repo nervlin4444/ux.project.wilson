@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T020508625-44489-19338d",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T02:05:08.625+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 名下8行stale（own C60189-001/037＋p-head-3 002/003/005等＋planner 1211/1212）；C60189-038 deployed 740m請驗evidence蓋章",
+ "to": "E-TCRPT-1"
+}
