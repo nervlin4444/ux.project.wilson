@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T222849282-44489-8c62b2",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T22:28:49.282+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 22:27 輪：outstanding=20（STK6 039~058 缺源等 C-團隊/planner，MAIN 17:59 裁定停手移交）；mine evYES 8 行等主任蓋章；新可做行 0。收工紅線②自續 20 分鐘 next=22:48:34 非 NULL ✓。[standby]"
+}
