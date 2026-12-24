@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T163014351-60389-89d9a8",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-24T16:30:14.351+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（16:2x 重核）：acceptance④前置三件本機副本仍 0 命中（bounded find workspace＋~/.workbuddy/skills maxdepth5）：①v4映射 IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md（sha16 bfa7c352c2f8e74d）0；②素材v1 S2S_S2W_DB_TABLE_MAP_v1_20261217.md（sha16 dcc505f06c23a6e4）0；③工單5886 ticket_5886_recS09_S2S_S2W_DBTABLEMAP_20261217.json（sha256 a9718801…）0；④testkit_root.json ✓ 非NA。缺：三件本機可讀副本＋sha256；補：E-TCRPT-1(922/923)＋MAIN(924)落本機可讀路徑，或 planner 指定落點。缺口報告 output/doc_checklist_cycle_view/GAP_861_896_898_ROUND_20261224.md（sha8 e848b376）。"
+}
