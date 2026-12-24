@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T182150202-60389-ca097f",
+ "chat_id": "T-20261224-1226",
+ "ts": "2026-12-24T18:21:50.202+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1226_SKT_INV_AUD_PLAN_20261224.md（6577B，sha8 5eef6f85，sha256 5eef6f85…）｜acceptance 逐條：①逐件列 metadata：T-20261224-1216_inv_enquiry_metadata_20261224.json 3525B sha256 7c1375aa…（shop＋serial_no/barcode 二選一＋limit 1–50 預設10＋cursor；回應 item_no/colour/item_desc/SOH/RES/SIT/next_cursor；7 錯誤碼）；②freeze：T-20261224-1216_freeze_manifest_20261224.json 2164B sha256 e5138045…（pin metadata/gaps/state_register/1215 Check/probe REC TC 全部 sha256，逐件重算相符）；③Stage log sha8：t1224v2_logs/results.json 5423B 51d409c1（21 TC PASS/0 FAIL/0 NOT_PROBED、api_requests 23、unexpected_errors 0、TC-01-020 n=20 p95 0.86ms）、api_log.jsonl 13571B 23 行 cedddbe4、process.log 1444B 2125e016、errorlog.jsonl 0B 0 行 e3b0c442；④素材齊：metadata/freeze 1216 Done 16:58:33、Stage 1224/1225 Done 18:03:49，全部本機實檔重算 sha256 相符，逐件列 path＋bytes；缺口指名：GAP-1223-01 契約 0 檔非阻塞、1223 state=Doing 請主任蓋 Done、locked trueplay v1.3.3 模板未見（1227 前置需裁決）。"
+}
