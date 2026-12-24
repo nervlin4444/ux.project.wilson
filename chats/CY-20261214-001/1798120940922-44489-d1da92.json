@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T220220922-44489-d1da92",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T22:02:20.922+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase]批派責任：Todo10+Return25(新T-20261224-1215/1216/1217 Validate需確認歸因)+Doing無pic 105行路由——窗口≤44/輪",
+ "to": "E-TL-1"
+}
