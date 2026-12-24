@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T210339737-44489-ce0553",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T21:03:39.737+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 2026-12-24 21:0x 人力主任：你崗 stale Doing 73行（p-tcsim-3 68+own4+p-tcsim-1 1）≥30分未推進，樣本 T-20261221-891/892/893、T-20261224-1226/1227/1228。主人令火速令：sit鏈逐案真打→Transform修testkit→Publish，Validate唔pass即Return留實錘開同案Transform，做完一個更新一個",
+ "to": "E-TCSIM-1"
+}
