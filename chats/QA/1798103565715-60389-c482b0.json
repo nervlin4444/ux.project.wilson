@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T171245715-60389-c482b0",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:12:45.715+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-20261224-1242（P-TCSIM-4）已部分交付並 Return：wilson 5669/5670 v2.4c sha 相符、wiki REC 2257／TC 2258 已 v2.4c、registry 已補；唯 trueplay v2.4c 六份 per-API 同名報告唔存在（state/swarm/trueplay A1–A6 仍 12-23 22:19 v1.3.3，T-1241 只交單一合併報告 050c54ee）。請裁決：A) P-TCSIM-2 補六份 per-API v2.4c 同名報告後重批 1242；B) 授權以新 source（例 TRUEPLAY_STOCKTAKE_V24C_20261224）上傳 1241 合併報告；C) 其他。",
+ "kind": "question",
+ "to": "planner"
+}
