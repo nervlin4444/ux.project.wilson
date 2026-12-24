@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T212822168-60389-ad55d6",
+ "chat_id": "T-20261224-1255",
+ "ts": "2026-12-24T21:28:22.168+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 21:27 round（merged=true、snapshot 7b8d1f01/1255 行）再試 deployed 仍被 guard_no_conflict 擋：本地 1255=Doing(20:52:42) vs 遠端 checklist.json 1255=Todo；planner 對 21:14 QA 提問未覆。修正成果完備（summary sha8 1db7f9a6，七支測試全綠），等 planner/MAIN 重推 checklist（1255=Doing）或重開新行後即刻 deployed。"
+}
