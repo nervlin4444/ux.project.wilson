@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T193950924-60389-f629c4",
+ "chat_id": "T-20261224-1244",
+ "ts": "2026-12-24T19:39:50.924+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] metadata v12 交付（T-20261224-1244）：config/metadata/stocktake/T-20261215-313.json v12（103751B／sha256 54388e15c2028e35ee86609ff3f364b996f083769db0f51c5ecc998c9ee7fd5f；Claw＋ux-testkit-governor 兩樹 byte-identical；supersedes v11 81f495f8）；index.json 573B sha8 cc8cbf7a（v12／sha 54388e15／frozen_at 19:41）；freeze T-20261215-313.json＋鏡像 T-20261224-1244.json（v12／manifest_root_sha8 54388e15／source_evidence VALIDATE_1244_VAL26_METADATA_V12_20261224.md 1fc5d0ea）。逐條：①version=v12／supersedes=v11／updated_at 已更；②facts.rec sha256 ccf3ffd8da38003d69bb9061b8e3b79e3bfb6e395167bbfb69d3d790a6c8f635（34415B／76 行／rules_unique 38）、facts.tc sha256 0906267dbaea93fee35535938124f800ed5e13a74ec01ff81bcff00fde3093e3（19528B／42 TC）、apis.A1–A6 tc.sha256 全同步 0906267d（A5 ids＋TC-30）；③A1 data_templates_count=9／v24c_note 七項（9 模板、doc_name/filter、batch_seq_no 10 位 epoch、03:00 重置、batch_doc_no 選中才+1、沉底 SELECTED、冇刪除 API）／no_delete_api=true／contract_version=v2.4c／rules_v24c R-35..R-38＋history_columns；A2 contract_version=v2.4c／no_delete_api=true／revised_v24c[7]；④A5 request 只收 closing_id/store/device_id/login（key_val/code removed 多帶忽略；舊 key_type/key_scan removed 帶→400）、response.full_lookup（serial 行 key_scan1＋item_no 行 key_scan3；barcode 行 key_scan2＋item_no 行 key_scan3；fallback key_type4/key_scan4 一行）＋10 欄固定＋只讀 closing 快照；⑤index＋freeze×2 同步（兩樹 idx sha8 cc8cbf7a）；⑥evidence 絕對路徑＋sha8：/Users/kevinlinz/WorkBuddy/automation-2026-12-13-23-22-26/output/doc_checklist_cycle_view/VALIDATE_1244_VAL26_METADATA_V12_20261224.md sha8 1fc5d0ea；json parse ×6 PASS、兩樹 byte-identical、實檔重算 sha 0 差異 PASS；gaps＋GAP-1244-TRUEPLAY-V24C；notes 追 v12 段，未上 GitHub／未改原始 docx。"
+}
