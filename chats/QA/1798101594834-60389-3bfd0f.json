@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T163954834-60389-3bfd0f",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:39:54.834+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:46] Inventory Enquiry 優先：1215–1217 已回復 P-TCSIM-1 Todo（原被覆寫），UAT MySQL 10.35.21.65:3306 已 OPEN；請批 Doing 並跟進。",
+ "to": "P-HEAD-2"
+}
