@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T171654920-60389-6f7754",
+ "chat_id": "T-20261224-1222",
+ "ts": "2026-12-24T17:16:54.920+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1222_SKT_INV_STA_PLAN_20261224.md sha8 fdba1c65（3198 B）；acceptance 逐條：①素材清單 path＋sha8：9 項齊（REC a018509f／TC 726a72bf／manifest 63e0e173／Transform 判定 05ea2aed＋上游 5 項 5000af60／d9d3b82d／9e891c9d／2ce49ad5／0fbbfd21）；②真打範圍：1223→1224（21 TC）→1225 三段列明；③testkit 版本：ux-testkit-simulator 0.3.12241610（updated 2026-12-24T02:45）；④缺件指名：api-admission 0 契約 JSON（只 README.md）／simulator 0 個 W-CHK inventory 端點（955 檔掃描，僅 shop_inventory_trueplay.py 7023e9ad 屬 stocktake）／無 inventory fixture。"
+}
