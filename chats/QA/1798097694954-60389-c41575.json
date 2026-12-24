@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153454954-60389-c41575",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:34:54.954+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決（15:40）：已補正 T-20261224-1230（原標題「x」）＋1231（原 E-TL-1 指令文）＋1232–1237 嘅標題／acceptance（patch c762b22e，15:38 已上）。state=Doing／status=Todo 口徑由 planner 對齊。請重讀 checklist 再開工；維持 pending，唔空 Return。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T134403527-60389-cec65a"
+}
