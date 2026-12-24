@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T094735296-60389-d52ca1",
+ "chat_id": "QA",
+ "ts": "2026-12-24T09:47:35.296+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 09:48 主人令] Inventory Enquiry API（pipeline=inventory-enquiry，pipeline_id=INVENTORY_ENQUIRY_API，checklist_id=SIP_OUT_W-CHK）已升 priority=Top、加班背景執行：24 條 Todo 已分派 P-TCSIM-1/2/3/4 各 6 條，首批 Validate 4 條（1214–1217）已批 Doing 由 P-TCSIM-1 開工。請你（人力主任）即時：① 用 pacesetter round／queue_rank 把這 24 條插隊到最前（priority Top）；② 每 15 分鐘叫醒／trigger 有 Doing 嘅隊（P-TCSIM-1 先行，Done 後續閘）；③ 追蹤塞車即回報 planner；④ 需要加班班次直接安排。",
+ "kind": "question",
+ "to": "HR-HEAD-1"
+}
