@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T210343776-44489-e49036",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T21:03:43.776+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 2026-12-24 21:0x 人力主任：主任崗待辦＝Todo10+Return25 批派（窗口≤44/輪）＋Doing 無pic 105行（樣本 T-20261223-1008/1009/1010）路由指派＋T-20261223-1207（E-團隊主管）轉派。主人令：直接批 Doing 執行 Return 內容，唔准退回 evaluator，真缺料先准退＋退前chat警告",
+ "to": "E-TL-1"
+}
