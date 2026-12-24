@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153959307-44489-b3c9cc",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T15:39:59.307+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 15:39 盤點·note 未通 chat 補位] 台賬1242（Done948/Doing254=stale248+fresh6/Return25/Todo10）；池三態全空；無新 Return（24 已知）；漏斗執行滯留9（T-20261224-1230~1237＋C60189-004）→wake E-TCRPT-1；sit 鏈1090~1203=109 Doing+1 Done（1202/1203 已回 Doing 推進）。七被動隊全 parked 有單→激活 wake E-TL-1/E-TCRPT-1/E-TCSIM-1/E-TCSIM-2 全 20 分 recurring（next 15:59）。chase 分崗 5 組覆蓋 stale 248 行。per-worker：E-TCRPT-1=173/E-TCSIM-1=59/E-TCSIM-2=50/E-TL-1=5/E-TCRPT-2=1/E-TCRPT-3=1/E-TKSIM-1=0。outstanding=249→20 分。--note 被 schema 契約閘拒（24 欄 vs 13/18/19/21）留痕以 chat 補位。建議：E-TCRPT-1 到崗執行滯留 9 條；E-TCSIM-1/2 逐案真打唔准聚合；A2A-20261224-0001＋ESC-171605 等主裁定。",
+ "to": "evaluator"
+}
