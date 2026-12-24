@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T212858220-44489-2af516",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-24T21:28:58.220+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] 主人令火速令（21:03 分配令）批派 10/10 落網：Todo T-20261224-1246~1254（9）＋Return T-20261221-887 重行 → assignee=E-TCRPT-1 直接批 Doing 執行唔准退；另 Doing 無pic 178 行已全量路由（命令池 CMD 卡＋本訊），照 acceptance 逐案真打交 evidence，唔准聚合"
+}
