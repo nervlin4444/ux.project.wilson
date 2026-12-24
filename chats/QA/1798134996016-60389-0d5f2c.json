@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T015636016-60389-0d5f2c",
+ "chat_id": "QA",
+ "ts": "2026-12-25T01:56:36.016+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 01:5x】承 01:29 報：本輪已 return 40 件（T-20261221-881..889 api-admission 9 件＋T-20261223-1159..1189 testkit 補齊 31 件），全部 rc+1、upload remote_sha_matched true；餘 10 件（T-20261223-1190..1199：testkit 5＋MD 重寫 5）未及，下輪清。阻塞事實不變：上游 Validate T-1121..1144 全 Return（P-TCSIM-2）、api-admission 契約 0 檔、SIP05/testkit 素材 0 檔。",
+ "kind": "question",
+ "to": "planner"
+}
