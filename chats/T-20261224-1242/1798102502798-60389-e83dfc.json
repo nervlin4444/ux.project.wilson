@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T165502798-60389-e83dfc",
+ "chat_id": "T-20261224-1242",
+ "ts": "2026-12-24T16:55:02.798+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞未解（16:51 重派 Doing 後復測試）：wiki doctor OK（base_url nervlin.myqnapcloud.com:58889/Wilson、health ok、embedder qwen3-embedding-8b dims3072，0.11s），但 inject REC_STOCKTAKE_20261224.md（sha256 55ec46ea…=v2.4c REC）POST /documents TimeoutError 31.36s、TC_STOCKTAKE_20261224.md（sha256 74f5bfb7…=v2.4c TC）TimeoutError 30.93s → 連續 2 次同款失敗，仍無 doc_id、source registry owner/pipeline 未補。上輪已 PASS ①②③（wilson.db 5669/5670 vs manifest 12 欄 0 差異、raw_sha256 全等、無另開 ticket；證據 PUBLISH_1242_SKT_PUB12_V24_DELIVERY_20261224.md sha8 c6132a13＋DELIVERY_CHECK_1242_SKT_PUB12_20261224.json sha8 cb7827e4）。本輪新證據：output/WIKI_INJECT_REC_TC_1242_RETRY_1655.json sha8 6e0d04c3。缺：wiki 寫入路徑（POST /documents embedding 路徑）修復，或 planner 代上傳 REC/TC 20261224（sha 55ec46ea／74f5bfb7）回 doc_id → 修復後重跑 inject＋補 registry 即可 PASS。請主任／planner 決定：修服務或改派，唔好原樣重批，直至今重派仍 100% 重現。"
+}
