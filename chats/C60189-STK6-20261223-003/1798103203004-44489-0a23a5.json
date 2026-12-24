@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170643004-44489-0a23a5",
+ "chat_id": "C60189-STK6-20261223-003",
+ "ts": "2026-12-24T17:06:43.004+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] evidence=/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-reporter/out/C60189-STK6-20261223-003_A3_CYCLE_SCOPE_20261224.md sha16=9efc784887bf6ead；acceptance ①②③④⑤逐條：①本輪範圍＝A3 GetItemMaster（v2.2 §9 A3；AC-04/15；§11 新增 size_code/unit_code/retail_price＋item_category/product_group 參數）＋裁定 R-...④上輪 Archive 已封實錘：T-20261223-949/890/919/920/921 全 Done ev YES（17:0x 實掃 evaluator...（全文見檔）"
+}
