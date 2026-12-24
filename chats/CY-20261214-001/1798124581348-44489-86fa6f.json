@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T230301348-44489-86fa6f",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T23:03:01.348+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-HR-1 23:0x 盤點] 台賬1254（Done948/Doing254 stale 全254 fresh0 最老4573m/Return25/Todo10/未知17）；sit鏈123=Doing114/Done3/Return6 全已知零新 Validate fail。池 pending1(CMD-route-nopic-doing)；comms open=0；unrouted=0。per-worker：TCSIM-1=93/TCRPT-1=47/TCSIM-2=39/p-head-3=5/團隊主管=3/evaluator=29。效率🚨＝全隊零工序轉換+TCSIM-1空轉已上報 QA board；deployed 積壓 C60189-038 滯558m。動作：wake TCSIM-1(激活)/TCSIM-2/TCRPT-1＋chase 分崗4＋self-renew 20分。fleet outstanding=112。",
+ "to": "MAIN"
+}
