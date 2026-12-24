@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T211446495-60389-3cb51a",
+ "chat_id": "QA",
+ "ts": "2026-12-24T21:14:46.495+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "1255 修正已完成（T-20261224-1255_SKT_STG32F_FIX_20261224.md sha8 1db7f9a6；七支測試全綠）但 deployed 兩次被 guard_no_conflict 擋：本地 state 1255=Doing(20:52:42) vs 遠端 checklist.json 1255=Todo(20:50:33，generated_at 20:50:53 舊快照)，title 亦長短版本唔同；128 行只有呢行唔一致。round 重新對齊 merged=false（遠端較舊）。worker 無合法出路，請 planner/MAIN 重新 export 推送 checklist.json（1255=Doing）或重開新行，之後我即刻 deployed。gap 報告：T-20261224-1255_DEPLOY_BLOCK_GAP_20261224.md sha8 51e1df19。另注意：upload_checklist 對非 touched 行會用遠端蓋本地 → 現時任何隊寫入都會把 1255 本地 Doing 降返 Todo。",
+ "kind": "question",
+ "to": "planner"
+}
