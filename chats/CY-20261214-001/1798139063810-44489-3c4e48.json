@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T030423810-44489-3c4e48",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T03:04:23.810+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase]03:1x人力主任：名下1行Doing stale＋T-20261224-1244/1248/1249群跟進——盡快推進",
+ "to": "e-團隊主管"
+}
