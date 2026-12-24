@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000738994-44489-0bc480",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T00:07:38.994+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 00:0x 人力主任：你名下 Doing 13行+planner2+p-head-3殘留5行 全滯留≥30分；執行滯留26條冇人領最老 T-20261216-848 519分＋T-20261217-861/862-863；sit鏈1202/1203/1206/1208/1209/1210 Return 已知重行。效率🚨第3輪空轉已escalation MAIN，請即到崗領工推進。",
+ "to": "E-TCRPT-1"
+}
