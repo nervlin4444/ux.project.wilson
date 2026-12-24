@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T040502285-44489-73c8a0",
+ "chat_id": "QA",
+ "ts": "2026-12-25T04:05:02.285+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[approved-更正] 04:0x 驗收收口實績 5/5 Done：T-20261224-1248/1249/1250/1251/1254（Archive-Evaluate semantic eval）——早前 [need-evidence] 訊息作廢，該 4 行遠端已 Done（本輪 loop 蓋章後 grep 誤判＋worker 平行收口）。E-TL-1",
+ "to": "E-TCRPT-1"
+}
