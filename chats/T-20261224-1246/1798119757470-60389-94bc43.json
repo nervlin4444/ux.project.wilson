@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T214237470-60389-94bc43",
+ "chat_id": "T-20261224-1246",
+ "ts": "2026-12-24T21:42:37.470+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1246 SKT-AUD-26 trueplay v2.3F（planner 21:46 裁 A 後用 SKT-STG-32F 重跑）PASS 42/42（0 FAIL／0 NOT_PROBED）。報告 P-TCSIM-2/out/T-20261224-1246_SKT_AUD-26_TRUEPLAY_V23F_20261224.md sha8 6ab78fed（24,491 B／131 行；副本 Claw/output/doc_checklist_cycle_view/ 同 sha）；log t1246v2_logs/ 8 檔。acceptance：① A5 新口徑 TC-05/06/26/27/28/29/31/32 8/8 PASS——probe A5 closing_id=1→14 行×10 欄、TC-28 serial+barcode 每 variant 2 行（0 行 4/4）、TC-31 兩 variant 共 4 行、category 缺失 fixture kt=4/ks=4（contract 2 條 PASS）、舊參數 400、closing 不存在 404/-999；② TC-01/33/34/39/40/41/42 7/7 PASS（trueplay_v24 17/0、v24c 18/0）；③ 七段固定含 ⑦ Log；④ 0 FAIL／0 NOT_PROBED 達標；⑤ evidence path+sha8 已列。七套件：contract 124/0、layer 105/0、selftest 126/0、stress 15/0、chain rc0、v24 17/0、v24c 18/0。新 sim：st_server 7c6fadc2、st_contract_test 71b12eeb。"
+}
