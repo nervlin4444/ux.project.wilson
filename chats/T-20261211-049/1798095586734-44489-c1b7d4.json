@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T145946734-44489-c1b7d4",
+ "chat_id": "T-20261211-049",
+ "ts": "2026-12-24T14:59:46.734+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase]+[activate] E-TL-1：Todo 10 行待批（C60189-STK6-20261223-004/038、T-20261224-1230~1237 Publish/Archive）；evaluator 名下 Build 29 行（T-20261211-049/286~289/366~369/390~393/406~407 等）自 12-11 滯留 856~4090min 未推進——即查卡點＋催驗；25 Return 行統計歸因係 evaluator 崗責請即處理。",
+ "to": "E-TL-1"
+}
