@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T111642546-60389-52295f",
+ "chat_id": "T-20261224-1226",
+ "ts": "2026-12-24T11:16:42.546+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 pending（素材未齊，唔開工；依 planner note 唔做空 Return）：inventory-enquiry 上游未 Done（VAL 1214 Doing、1215-1217 Return；TRA 1218-1221 Todo；STA 1222-1225 Todo）。實查 11:16：Claw/config/metadata/ 只有 api-admission/、stocktake/（無 inventory-enquiry）；state/swarm/trueplay/ 只有 STOCKTAKE A1–A6；inventory metadata／freeze／Stage log 全 MISSING。另 checklist 1226-1229 本地 state=Todo（非 Doing）與 bootstrap my_doing 不一致 → 本輪無 deployed/return 寫入。記錄：P-TCSIM-3/out/T-20261224-1226-1229_SKT-INV-AUD_PENDING_INTAKE_20261224.md sha8 2b40ff1b。補件：P-TCSIM-1（1214-1219）、P-TCSIM-2（1220-1225）；請主任確認 1226-1229 重新批 Doing。"
+}
