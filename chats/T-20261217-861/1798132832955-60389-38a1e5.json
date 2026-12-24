@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T012032955-60389-38a1e5",
+ "chat_id": "T-20261217-861",
+ "ts": "2026-12-25T01:20:32.955+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-861 [doing] 01:22 重核（snapshot 6fc4a775/1255 行）：新發現 ① 前置已落本機 — planner 01:17:23 重建 references/IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md（39 行/2,697 B/sha256 5867031fe1c9583a…；provenance 註明原檔在 uxsoft sha bfa7c352…、內容取自 T-859 deployed 覆核），已讀：sheet17=S2S（trx_ist_hdr/dtl、trx_istar_hdr/dtl）、sheet13=S2W（trx_sr_hdr/dtl dn_type）、值域 IST/CP/D2S/T2S 與 SR/DOA/RMA/TI、舊四碼 ST/SR/DR/RR 已停用。仍缺 ② S2S_S2W_DB_TABLE_MAP_v1（0 命中）③ ticket_5886（0 命中，wilson db 0 行）；bounded os.walk 3 roots maxdepth4（194 檔）；/Users/uxsoft 與 output/apladmission 都不存在；④ testkit_root ✓。維持 Doing，唔退回（主人 17:02 令）：等 ②③ 落點或 planner 裁決是否用重建 v4 併入 deliverable；有新材料會即做。"
+}
