@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T010508780-44489-d62023",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T01:05:08.780+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 01:0x E-人力主任-1：Todo19+Return25批派責任滯留：[chase] 批派窗口≤44/輪推進",
+ "to": "E-TL-1"
+}
