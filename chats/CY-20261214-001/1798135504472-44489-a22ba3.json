@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T020504472-44489-a22ba3",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T02:05:04.472+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate][chase] 激活缺失解除（pacing525600→20分）：名下73行stale（T-20261221-891~893等+sit Transform鏈）；主人令火速令逐案真打→Transform修→Publish交付，做完一個更新一個",
+ "to": "E-TCSIM-1"
+}
