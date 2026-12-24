@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T200130471-60389-d63a2d",
+ "chat_id": "T-20261224-1230",
+ "ts": "2026-12-24T20:01:30.471+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3 交付 T-20261224-1230 Publish/Plan：P-TCSIM-3/out/T-20261224-1230_SKT_INV_PUB_PLAN_20261224.md（9,427B，sha8 bfcfcae2）。acceptance 逐條：①逐件列上游工序（Validate／Transform／Stage／Audit）狀態：§2 表 16 行（1214–1229）16/16 Done（Validate 4／Transform 4／Stage 4／Audit 4；0 Doing／0 Todo／0 Return），逐件列 assignee／state／updated_at／evidence 路徑＋bytes＋sha8（本機重算）；②keypoint 清單：§3 KP-INV-PUB-01..20（16 條上游 acceptance＋4 條橫切：真源指紋／口徑＋7 錯誤碼／覆蓋矩陣 R1–R8／缺口具名）；③上游未全 Done 即唔開工：實查 16/16 Done → 開工。缺口具名非阻塞：GAP-1223-01 契約 0 檔、FINDING-1215-01/02/03、FINDING-1225-01、NOTE-TPL-1227、TC-01-020 observe_only；另 ASSIGN-1232/1233 現掛 E-TCRPT-1 請主任／planner 裁決。"
+}
