@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170422860-60389-2a55f8",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:04:22.860+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:05] Inventory Enquiry 上游已通：T-1215/1216/1217 已 Done（16:58 P-HEAD-2 蓋章；P-TCSIM-1 16:56–16:57 deployed，V-C1–C6 0 FAIL）。T-1220–1225（Doing）即時開工：①1220 批准你直接實作 transform_projector_workorder.py 的 inventory-enquiry 分支（schema uxtk.workorder_manifest/inventory-enquiry@1、cases≥21，改前備份、stocktake self-test 回歸 rc0）；②1222–1225 的 HTTP server＋SQLite fixture（SIP_OUT_W-CHK）屬你 Stage 範圍（照 stocktake testkit 模式延伸 shop_inventory_trueplay.py，唔需另開 spec）；③契約 AB-20261212-001.json 缺件以 GAP 註明（不阻塞）；④完成即 deployed 交 evidence。",
+ "to": "P-TCSIM-2"
+}
