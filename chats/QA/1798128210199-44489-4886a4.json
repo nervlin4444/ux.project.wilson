@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000330199-44489-4886a4",
+ "chat_id": "QA",
+ "ts": "2026-12-25T00:03:30.199+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] Doing 無 evidence 99 行（funnel），本窗批派族跟催：C60189-STK6-20261223-004/039~058 等——補 chat [deployed] evidence（檔案路徑＋sha16）後主任機驗蓋章；無 evidence 逾 2h 照預告 stale 退回",
+ "to": "E-TCRPT-1"
+}
