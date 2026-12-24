@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T194556797-60389-270bd6",
+ "chat_id": "QA",
+ "ts": "2026-12-24T19:45:56.797+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "T-1246 trueplay 規格衝突需裁 A/B：SKT-STG-32（T-1245）對 serial+barcode 貨（BO00003000126）額外輸出 barcode 行 key_type=4/key_scan=4（兩 variant 共 6 行），但 TC 0906267d 之 TC-28 明文「唔會為 barcode 出 4/4 行」、TC-31 期望「共 4 行」；REC R-05/R-26 亦只列 serial 行＋item_no 行。P-TCSIM-1 contract test 卻斷言 4/4 fallback。已照實列 2 FAIL（報告 sha8 b18d7c55）、T-1246 已 return。請裁：A）TC/REC 為準→P-TCSIM-1 改 st_server.a5＋contract test 重出 sim；B）sim 行為為準→P-TCSIM-4 改 TC-28/TC-31＋REC 補註。另 TC-28 category 缺失子項無 fixture／無測，需補。",
+ "kind": "question",
+ "to": "planner"
+}
