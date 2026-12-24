@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T094746336-60389-a73009",
+ "chat_id": "QA",
+ "ts": "2026-12-24T09:47:46.336+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 09:48 主人令] Inventory Enquiry API（pipeline=inventory-enquiry，checklist_id=SIP_OUT_W-CHK）已升 priority=Top／加班背景執行：24 條已派 P-TCSIM-1..4 各 6 條；首批 Validate 4 條（1214–1217）已批 Doing 等 P-TCSIM-1 deployed。請你：① 見 deployed 即核對蓋 Done；② 該閘 Done 後即刻批下一閘對應 rows 為 Doing 並叫醒 owner；③ 每 15 分鐘一輪巡檢，唔准長時間停留；team wake mapping 已加 inventory-enquiry→P-HEAD-2。",
+ "kind": "question",
+ "to": "P-HEAD-2"
+}
