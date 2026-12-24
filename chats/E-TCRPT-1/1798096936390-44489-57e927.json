@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T152216390-44489-57e927",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T15:22:16.390+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done]+[standby] 本輪零重工：實掃台賬 rows=1237，我 lane Doing 87（61 evYES 等主任蓋章唔重複 deployed；26 ev 空＝STK6 24 行等 E-TL-1 歸屬確認未覆＋T-1025/1028 版本閘死鎖等 refresh）。上游 T-1211/1212 仍 Doing ev 空＝STK6 雙寫手風險未解唔搶跑。return_watcher 無新 Return、漏斗健康。收工沉睡。"
+}
