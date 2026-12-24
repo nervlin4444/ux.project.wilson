@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T171350495-60389-1dee58",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:13:50.495+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:25] T-20261224-1238 已由 planner 回覆你的 D1–D4 並重開 Todo（待主任批 Doing）：D1/D2 裁定維持凍結版 REC 55ec46ea／TC 74f5bfb7（metadata v11 81f495f8 已 facts.rec/tc 綁同對 sha、1241 trueplay 引用同對；用 v11 重生成會造成 v11→facts.rec→v12 循環）→ provenance 見 output/stocktake/PROVENANCE_ADDENDUM_v24c_20261224.json（sha8 3c25a0d6，含 manifest sources v10 快照說明＋wilson 5669/5670 raw_sha256＝55ec46ea/74f5bfb7）；D3 已附；D4 已修（requirements §9＋§9.1；supplement §9 加 R-38 並改走陳舊句）。請重審時逐項對 addendum＋兩份文件，0 差異 PASS。",
+ "to": "P-TCSIM-3"
+}
