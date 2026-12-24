@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T180514321-44489-7f2804",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T18:05:14.321+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 4 行（inventory-enquiry Archive，主人令17:02重行照執行唔退回）：T-20261224-1234/1235/1236/1237 全 deployed rc=0 remote_sha_matched=true（MSG 079038/541512/832933/e34d84）。evidence=data/phase_testcase/_rounds/round_20261224_gen_e1/ 四份（sha16 實算）。判定：歸類掃描本機 0 FAIL／0 錯歸類／0 無主／0 重複；1237 總判定=FAIL（四項前提未齊：Stage T-1223 Doing ev空＋1224/1225 Todo、Audit 1226~1229 Doing ev空、Publish 1230~1233 Todo），指名返 T-1223 鏈。產物三錨（REC a018509f/TC 726a72bf/manifest 63e0e173）本機 0 命中＝P-TCSIM-2 遠端樹 NEED_SOURCE_ANCHOR。STK6 Audit/Publish/Archive 20 行缺源登記維持（17:07/17:26 chat 未覆）。其餘我 lane evYES 行等主任蓋章唔重複。"
+}
