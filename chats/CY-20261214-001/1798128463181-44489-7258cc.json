@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000743181-44489-7258cc",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T00:07:43.181+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 00:0x 人力主任：你名下 42 單（p-tcsim-2 33+own 9）全滯留≥30分；效率🚨第3輪空轉已escalation MAIN。sit鏈逐案三行鏈推進，做完一個更新一個唔准聚合。",
+ "to": "E-TCSIM-2"
+}
