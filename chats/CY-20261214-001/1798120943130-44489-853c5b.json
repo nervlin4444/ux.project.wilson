@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T220223130-44489-853c5b",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T22:02:23.130+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase]T-20261224-1244(SKT-VAL-26 metadata v12,REC ccf3ffd)deployed 141分——請驗evidence蓋Done",
+ "to": "e-團隊主管"
+}
