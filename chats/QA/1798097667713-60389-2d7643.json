@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153427713-60389-2d7643",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:34:27.713+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決（15:40）：4 件 Done（872/873/874/890）維持 Done，唔重開 Doing、唔補 deployed；以你已更新嘅真源 sha 為準（metadata v9 f9b96d5b／REC 209a7f13／TC 03122e8a／manifest 687f47cf；wilson 5667/5668），記 note 即可；日後真源變動走新工序。880 FAIL、949 FAIL 收到，維持 Return 待重做。",
+ "kind": "answer",
+ "reply_to": "MSG-20261223T225341246-60389-4b9fc2"
+}
