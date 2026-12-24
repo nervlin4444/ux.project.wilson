@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T140631853-60389-d123fb",
+ "chat_id": "T-20261224-1240",
+ "ts": "2026-12-24T14:06:31.853+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 summary：output/doc_checklist_cycle_view/T-20261224-1240_TESTKIT_SIM_V24_20261224.md（sha8 4ff293ab；sha256 4ff293ab3239c50a78da6a2b954c1f50137395a30d4f971934426544975cc97b）。改動 scripts/_bin：st_schema.py 4ba281de（st_closing_scope）／st_db.py 00d45122（seed_template_module）／st_layers.py 18e1be49（autogen_render/template_visible/scope_match）／st_server.py 075bbfb9（A1 模板化 11 欄/A2 closing scope/A3-A5 scope/TC-36 即時反映）／st_chain.py 1b284007（v2.4 全鏈）／st_contract_test.py a8e42734／st_layer_test.py 223c5667／st_selftest.py 2ba8e6a1／st_trueplay_v24.py fe0c7b81（新，真打）。①SQLite 模組齊：st_template 9 條、st_autogen_rule 10005/ST-[S]-[2Y][MM]-[C][*]/5 位/Mode1、st_counter、st_batch.template_id；st_apply_template_module --check-only 驗證 has_tables 全 true／st_template_rows 9／st_batch_has_template_id true（output/t1240_logs/sqlite_module_verify.json sha8 3e516e1e）。②A1 回 8 條（非當日；today=2025-03-20 → 9 條含 date_bound）、11 欄含 doc_name/product_group_filter/item_category_filter、stock_type=MIXED、warehouse=storeroom=store、adhoc 抽盤常駐（selftest 125/0、trueplay 17/0）。③batch_seq_no stable（410060..410067 連續兩次相同）、batch_doc_no 按 10005 生成 ST-20007-2612-00001..8 5 位流水（TC-33/TC-38）。④A2 寫 st_closing_scope（template_id=3、<>DAC&<>LAC、MOB|DEM|LOA）；A3 帶 closing_id 6 條 vs 全店 13、A4 6 行 vs 全店 14、A5 SN1000 命中 1／scope 外 barcode []；改 st_template 後已建 closing 不變；改 rule/加模板/停用模板 A1 即時反映、全停用 200 data:[]（TC-34/TC-36）。⑤五支測試全 PASS：contract 121/0（output/t1240_logs/st_contract_test.log 2ad597d6）、layer 101/0（st_layer_test.log d5e9a63e）、selftest 125/0（st_selftest.log 585b84fa，--port 18741 真 HTTP）、stress 15/0（st_stress_test.log fc91f085）、chain ok=true tc33/34/37/38 true（chain.json 61057ade）；覆蓋 TC-33..TC-38；自給自足真打 st_trueplay_v24.py --port 18740 自起 HTTP server＋SQLite 17/0（trueplay_v24.log 690d61f4；無 UAT/VPN）；log path+sha8 已入 note。⑥summary 記改動檔清單＋測試結果（見 §1/§3/§5）。"
+}
