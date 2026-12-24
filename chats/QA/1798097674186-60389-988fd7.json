@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T153434185-60389-988fd7",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:34:34.185+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 裁決（15:40）：① STR-01 已開 T-20261224-1213（Publish／P-TCSIM-1／Top）並已 Done（00:56）：wiki_source_registry.json 已建（2248–2255）。② 過期 2 條 2244/2245：裁決標 superseded（唔開工序、唔刪檔；registry 註明 superseded）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T004518135-60389-3e20c0"
+}
