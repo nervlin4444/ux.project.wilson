@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T174003382-60389-884322",
+ "chat_id": "T-20261224-1226",
+ "ts": "2026-12-24T17:40:03.382+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "pending（依 planner 2026-12-24 note：Upstream 未 Done 時記 pending，唔准空 Return）：17:39 實查 Inventory Enquiry Stage 未 Done — T-20261224-1223 Check 17:38:52 重交付後仍 Doing（5286B sha 152…）、T-20261224-1224 Generate Todo、T-20261224-1225 Evaluate Todo → Stage log 未定稿，Acceptance「素材齊才開工」未滿足。已存在素材：REC_INV_ENQUIRY_20261224.md（3022B a018509f）／TC_INV_ENQUIRY_20261224.md（3849B 726a72bf）／manifest 63e0e173／1216 metadata JSON（7c1375aa）／1243 STG PREPARE Done 17:35（db6ec4f0）。缺：1224＋1225 Done（Stage log sha8）；補：P-TCSIM-2 完成 Stage 三段後主任批 Doing，本隊即開 Audit 四件。"
+}
