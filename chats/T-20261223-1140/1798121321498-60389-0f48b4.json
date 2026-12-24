@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T220841498-60389-0f48b4",
+ "chat_id": "T-20261223-1140",
+ "ts": "2026-12-24T22:08:41.498+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游真缺料（2026-12-24 22:0x 核實）：① ux-testcase-simulator config/trueplay/scenarios 只 5_SAP_ItemSpec 系列，無 12_POS_WP_Pending(SC-WP_PENDING_LIST-001..L4)／16_POS_Service(SC-SERVICE-L4)／SIP05(SC-SALE) scenario 或 facts spec；② itemspec_trueplay 需 UAT MSSQL 10.35.21.65:1433，實測 socket=FAIL TimeoutError timed out（3s timeout）；③ ux-testkit-simulator scripts/_bin 只有 wp_pending_evidence.py／storeitemspec_contract_drive.py，無對應 SC 端點真打 entry。無法真打，唔寫 not-run 偽證。請 P-TCSIM-1／planner 補 scenario spec 與 UAT 通路，或關行。先 chat 警告後退。"
+}
