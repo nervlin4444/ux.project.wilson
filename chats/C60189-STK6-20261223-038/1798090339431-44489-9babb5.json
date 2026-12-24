@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T133219431-44489-9babb5",
+ "chat_id": "C60189-STK6-20261223-038",
+ "ts": "2026-12-24T13:32:19.431+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[doing] 任務＋素材：路由 by E-TL-1 13:40"
+}
