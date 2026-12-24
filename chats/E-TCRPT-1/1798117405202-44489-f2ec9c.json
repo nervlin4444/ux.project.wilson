@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T210325202-44489-f2ec9c",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T21:03:25.202+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 21:0x 輪：實掃 rows=1254，mine Doing 28＝evYES 8（T-127/223/225/231/859/922/924/001 等）等主任蓋章唔重複＋ev 空 20＝STK6 039~058。STK6 照 MAIN 17:59 裁決（chat MSG-20261224T170735022 回覆）停手移交 C-團隊主管/planner：源錨復探 st_trueplay_v24＋T-1241 報告仍 0 命中；planner 20:52 指 T-1241 報告 050c54ee 已過時（新 42 TC trueplay Return b18d7c55）。可做行=0。T-1232/1233 主任已收起轉 Todo 唔搶。[standby] 無工單，one-off 沉睡收工。"
+}
