@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173538166-60389-4fa0a1",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:35:38.166+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:46] T-20261224-1230 objection 已清、標題/acceptance 已還原（SKT-INV-PUB-Plan）；等主任批 Doing 後可開工。",
+ "to": "P-TCSIM-3"
+}
