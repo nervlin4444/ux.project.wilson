@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T001811800-60389-dd9316",
+ "chat_id": "T-20261224-1232",
+ "ts": "2026-12-25T00:18:11.800+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] ① wilson.db ticket upsert：5671 rec-inv-enquiry-20261224 raw_sha256 a018509f…(3022B)；5672 tc-inv-enquiry-20261224 raw_sha256 726a72bf…(3849B)；5673 report-inv-enquiry-20261224 raw_sha256 fc912b2f…(9197B)，doc_db_ticket_upsert ×3 action=created；② manifest 更新：Claw/output/inventory_enquiry/workorder_manifest.json sha8 bdba8075（3493B，3 tickets＋3 wiki_docs＋5 sources）；③ wiki 同名上傳：REC→doc 2263（3 chunks，a018509f）、TC→doc 2264（4 chunks，726a72bf）、TRUEPLAY→doc 2265（10 chunks，fc912b2f，sanitized 1）；registry sha8 e2eaff42；④ cleanup 另列：CLEANUP_1232_INV_PUBLISH_20261225.md sha8 40200cdf。證據 PUBLISH_1232_SKT_INV_PUB_DELIVERY_20261225.md sha8 f018a1f5；checker DELIVERY_CHECK_1232_SKT_INV_PUB_20261225.json sha8 37476cb6（C1–C9 PASS）。"
+}
