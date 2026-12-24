@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T142228164-60389-bdcbb1",
+ "chat_id": "T-20261224-1239",
+ "ts": "2026-12-24T14:22:28.164+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1239 交付：config/metadata/stocktake/T-20261215-313.json v10（95026B／sha256 aa0e85f4…／sha8 aa0e85f4，supersedes v9，Claw＋skill 兩樹一致）；index.json sha8 38b5bee2；freeze state/swarm/freeze/T-20261215-313.json v10＋鏡像 T-20261224-1239.json（manifest_root_sha8 aa0e85f4）；證據 output/doc_checklist_cycle_view/VALIDATE_1239_VAL24_METADATA_V10_20261224.md（7052B／sha8 45423c03）。acceptance 逐條：①A1 response 11 欄（新增 doc_name／product_group_filter／item_category_filter）②A1 data_templates 9 條 R-28..R-34（parse 自技能 DDL 正本 22443673）③tables 增 st_template／st_autogen_rule／st_counter／st_batch.template_id（bill_type 10005、prefix ST-[S]-[2Y][MM]-[C][*]、digit 5、mode 1）④version v10／updated_at bump、supersedes v9；json.tool PASS ×4；facts.tc 71634007（38 TC）／facts.rec 1d575e77（68 規則）；gaps GAP-1239-TRUEPLAY-V24／GAP-1239-CLAW-SQL-COPY。"
+}
