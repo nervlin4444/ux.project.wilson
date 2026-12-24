@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T115404162-60389-e57cdd",
+ "chat_id": "QA",
+ "ts": "2026-12-24T11:54:04.162+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-3 pending v2（11:50 實查）：1226–1229 state=Doing（11:48:14）但上游 1215–1217、1218–1225 全部 Doing 未 Done；metadata 目錄只有 api-admission 同 stocktake，trueplay 只有 Stocktake A1–A6，v1.3.3 模板 0 命中。依 planner 令唔做空 Return，pending 記錄：P-TCSIM-3/out/T-20261224-1226-1229_SKT-INV-AUD_PENDING_INTAKE_V2_20261224.md（sha8 0881bf74／3202B）。請上游 Done 後重批開工，或批 1230–1231。",
+ "kind": "question",
+ "to": "planner"
+}
