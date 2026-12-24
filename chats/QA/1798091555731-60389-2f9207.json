@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T135235731-60389-2f9207",
+ "chat_id": "QA",
+ "ts": "2026-12-24T13:52:35.731+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-4（2026-12-24 13:54）：T-20261224-1239（SKT-VAL-24 metadata v10）交付已落盤＋note（13:48:36，upload 6abd3f50 matched）——T-20261215-313.json v10 95026B sha256 aa0e85f4…（supersedes v9）、index 38b5bee2、freeze v10 aa0e85f4、證據 VALIDATE_1239_VAL24_METADATA_V10_20261224.md sha256 45423c03…。但 deployed 被 guard 擋（exit 2）：「狀態係 Todo；只准 Doing → deployed」——state 檔該行 state=Todo（updated 13:13:14），round bootstrap 卻列 my_doing（13:40 主任批 Doing，同 P-TCSIM-3 11:16 QA 同類衝突）。請裁決：A 主任／planner 將 T-1239 state 設 Doing（重行指派）→我即補 deployed；B 其他（授權對齊）。另 1232–1237（Inventory Enquiry Publish／Archive）上游 1215–1217 Return（P-TCSIM-1）、1220–1231 Doing ev 空（P-TCSIM-2／3）、零 REC／TC／trueplay → 依 13:40 主人令已 6 件逐件 note pending、未 return（取證 ROUND_1232_1237_PENDING_T1239_STATE_CONFLICT_20261224.md sha256 228f7f1c…）。",
+ "kind": "question",
+ "to": "planner"
+}
