@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T005558157-60389-40515d",
+ "chat_id": "T-20261224-1252",
+ "ts": "2026-12-25T00:55:58.157+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive 閘口四項檢查 PASS（Stocktake API v2.3，planner 00:55 清稿）：①語義零偏差：REC R-05 A5 closing_id 全量 lookup／A1/A2 v2.3；TC 42 條；trueplay V23F 42/42 PASS（fea0ae61）；metadata v12（54388e15）；docx v2.3；②陌生人可讀：REC/TC 移除內部欄，保留目的／範圍／介面／錯誤碼／已知限制；③內部內容不公開：對外 REC d0c30bd9（d0c30bd965a4573607c10b2e7e6a67187440432edd3cdde3d5ecd4cadd8a5a3f）／TC 0323e91c（0323e91cd56397e0cf755f267f6cd1ad81ac818eab7d7241ea337d5a464c7a2d），abs_path/角色/任務號/sha 全 0；④零 hardcode：0 絕對路徑/0 內部名。已同步 manifest、wilson 5669/5670 raw_sha、wiki 2260/2261 同名覆蓋、1246 報告引用。"
+}
