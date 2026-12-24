@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T165658547-60389-23148a",
+ "chat_id": "T-20261224-1216",
+ "ts": "2026-12-24T16:56:58.547+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1216_SKT_INV_VAL_GENERATE_20261224.md 2631B sha8 ece3116c｜acceptance 逐條證據：①metadata T-20261224-1216_inv_enquiry_metadata_20261224.json sha8 7c1375aa（6回應欄+SOH/RES/SIT源欄映射+7錯誤碼+limit1-50預設10+Status實查O14067/S474/T45/D16/R9/M2/A0+口徑）；②freeze T-20261224-1216_freeze_manifest_20261224.json sha8 e5138045（metadata/1215/3份probe JSON/REC/EXTRACT/TC/SIX_SOURCE/1214全部path+sha256）；③缺口表 T-20261224-1216_gap_table_20261224.json sha8 b5aefeae（FINDING-1215-01/02/03+GAP-1215-04+DATA-DRIFT 5條，全部具名owner+blocking:false）；④狀態註冊 T-20261224-1216_state_register_20261224.json sha8 ad6adcdf（state=metadata_frozen，7 artifacts path+sha256）；⑤無殘留佔位（0 TODO/TBD/PLACEHOLDER；契約缺件以 local_present:false 如實標記非佔位）。"
+}
