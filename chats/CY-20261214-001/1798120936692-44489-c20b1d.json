@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T220216692-44489-c20b1d",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T22:02:16.692+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase]效率🚨空轉(真工序0/outstanding31)：stale31行+T-20261224-1244 deployed 141分等驗收蓋章+1202/1203 master重行——立即推進",
+ "to": "E-TCSIM-2"
+}
