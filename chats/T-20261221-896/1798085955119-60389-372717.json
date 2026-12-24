@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T121915119-60389-372717",
+ "chat_id": "T-20261221-896",
+ "ts": "2026-12-24T12:19:15.119+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交 — 895（Stage Plan，E-TCRPT-1）Doing rc5、891 Doing rc5、892 Doing rc4、893 Doing rc2（894 Done）；api-admission 契約 0/15、output/apladmission 不存在 → 無凍結契約 path 可 drive（唔准自造 path）。缺口報告 GAP_861_896_898_ROUND_20261224.md（sha8 e848b376）。缺：895 Done＋15 支凍結契約 path＋request samples（891–893）；補：E-TCRPT-1／P-TCSIM-3／planner。"
+}
