@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T183542143-60389-e80e3f",
+ "chat_id": "T-20261221-902",
+ "ts": "2026-12-24T18:35:42.143+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "真缺料警告（主人令重行：先 chat 警告先退）：上游仍鎖 — ①api-admission 契約 JSON 0 檔（只 README.md；Claw/config/metadata/api-admission 目錄不存在）②Transform：T-891 Doing（E-TCRPT-1）／892·893 Return／894 Done ③Stage：T-895 Doing（E-TCRPT-1）／896–898 Return。無樣本集、無 drive log、無契約 → 無法真打／逐 TC 對；本輪即回 return，請上游補齊並 Done 後重開。"
+}
