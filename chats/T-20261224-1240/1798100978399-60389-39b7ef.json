@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T162938399-60389-39b7ef",
+ "chat_id": "T-20261224-1240",
+ "ts": "2026-12-24T16:29:38.399+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 summary：output/doc_checklist_cycle_view/SKT_1240_TESTKIT_SIM_V24C_20261224.md（sha8 26c219e8；sha256 26c219e8ee17bb2455b7b5f0b5cc938632e7a5e799232e36c8588205ba50b9a1；7482B）。改 scripts/_bin：st_server.py 22dc485c（v2.4c：10位epoch seq／03:00重置EXPIRED／doc no選中才+1／沉底SELECTED）、st_chain.py 920063ed（seed 動態 BATCH_MIXED/BATCH_DOC_NO）、st_contract_test.py 0b3f15c8、st_selftest.py c054ad3e、st_trueplay_v24.py 6a6453be、st_trueplay_v24c.py d9850c74（新）。①stage summary更新＋新SHA：summary §1 六檔sha256＋§3 七支log sha256（trueplay_v24c.log 10de67d6／contract d0e39436／layer d5e9a63e／selftest 56822956／stress fc91f085／chain c431e68b／trueplay_v24 3f545160）。②真打HTTP 127.0.0.1:18750-18752（log output/t1240_logs_v24c/st_trueplay_v24c.log sha8 10de67d6；v2.4c真打 PASS 18/FAIL 0）：TC-39 9條 seq 1798100888..896 全10位<Int32互異；TC-40 9條共用00001→A2選中→A1全部00002＋沉底SELECTED(00001,closing_id=1)排最後→再選→全部00003＋沉底2條SELECTED(00001/00002)；TC-41 02:30建8條1798137000..707→02:45未重置(同seq、st_batch 8筆)→03:05全換新1798139100..107(舊seq零重疊)；TC-42 st_batch 16筆全留(append-only 0刪)、舊8筆EXPIRED清空batch_doc_no+0 closing、新8筆template_id 1..8共用00001、A1只列現行8條。③回歸：st_chain全PASS(行數守恆1+2=3、拆單ST-20007-2612-00001＋DOA/TI、UX posted)、contract 123/0、layer 101/0、selftest 125/0、stress 15/0、trueplay_v24 17/0、v24c回歸A1→A6全PASS(scope A3 6條/A4 6行/A5 SN1000 1行、A6 3行拆3單accepted=3、A6後A1現行00002＋每日點機舊batch沉底SELECTED(closing_id對上、保留00001)、Refresh revise_no=2)。④evidence path：output/t1240_logs_v24c/ 7支log（sha256見summary §3）＋summary md；T-1239 metadata v11 非前置，0阻塞。"
+}
