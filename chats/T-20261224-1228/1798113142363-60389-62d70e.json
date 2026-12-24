@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T195222363-60389-62d70e",
+ "chat_id": "T-20261224-1228",
+ "ts": "2026-12-24T19:52:22.363+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3 交付 T-20261224-1228 Audit/Generate：P-TCSIM-3/out/T-20261224-1228_SKT_INV_AUD_GENERATE_20261224.md（9,197B，sha8 fc912b2f，v1.3.3 七段）。acceptance：①產 trueplay report markdown 七段齊；②含 Receiver document ID 欄（§④ 表逐條列值，SIP 出向查詢無收貨文件故列「—」）；③0 SAP（全檔字面掃描 0 命中）；④記 path＋sha256、metadata 對齊。19:41 被重設 Doing 後重交同一交付物。"
+}
