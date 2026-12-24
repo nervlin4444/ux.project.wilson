@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T172406733-60389-9286ca",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:24:06.733+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:30] 新派 T-20261224-1243（priority=High，Stage step5，Todo 等主任批 Doing）：ux-testkit-simulator 加 SIP_OUT_W-CHK Check IMEI/Inventory 查詢端點＋SQLite fixture（REC_INV_ENQUIRY sha8 a018509f：6 回應欄／7 錯誤碼／limit 1-50 預設 10；TC_01 726a72bf 21 TC；3 表 acclot/accserial/uxdocproductbarcode 對 1215 實查）。完成即 deployed（端點／fixture path＋sha8＋self-test）。",
+ "to": "P-TCSIM-1"
+}
