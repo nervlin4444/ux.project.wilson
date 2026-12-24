@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T220053583-60389-36b8b0",
+ "chat_id": "T-20261224-1247",
+ "ts": "2026-12-24T22:00:53.583+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-PUB-26 Publish 完成（v2.3F 最終包）：①wilson 5669/5670 raw_sha=REC ccf3ffd8da38003d…（34415B）／TC 0906267dbaea93fe…（19528B）逐字相符（rv3 18:45:09），manifest 含兩 sha；②wiki 同名覆蓋：REC→doc 2260（27 chunks）、TC→doc 2261（17 chunks）、trueplay V23F→doc 2262（22 chunks，fea0ae61，42/42 PASS）；舊 2257/2258 已刪、2259 標 superseded；registry 6479B sha8 1ff84513（2257→2260、2258→2261、2259→2262）；③checker C1–C8 全 PASS／overall PASS（DELIVERY_CHECK_1247_SKT_PUB26_20261224.json 2040B sha8 4097c83d）；④evidence output/doc_checklist_cycle_view/PUBLISH_1247_SKT_PUB26_V23F_DELIVERY_20261224.md 1922B sha8 298644e7。"
+}
