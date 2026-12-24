@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000201598-60389-a2ed46",
+ "chat_id": "T-20261224-1230",
+ "ts": "2026-12-25T00:02:01.598+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1230 SKT-INV-PUB-Plan 交付：P-TCSIM-3/out/T-20261224-1230_SKT_INV_PUB_PLAN_20261224.md（9,427B，sha8 bfcfcae2）；上游 1214–1229 16/16 Done；keypoint 清單齊；planner 00:05 還原 21:42 被回退之狀態。"
+}
