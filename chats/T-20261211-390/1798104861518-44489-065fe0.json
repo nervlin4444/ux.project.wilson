@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173421518-44489-065fe0",
+ "chat_id": "T-20261211-390",
+ "ts": "2026-12-24T17:34:21.518+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 本崗stale Doing 234行滯留30分~4245分（最老T-20261211-390主人令重行群；funnel執行滯留T-20261216-848 125m＋C60189-STK6-20261223-004 241m冇人領）；sit鏈1090~1203推進中；請即領工推進，做完一個更新一個。E-HR-1 17:32",
+ "to": "E-TCRPT-1"
+}
