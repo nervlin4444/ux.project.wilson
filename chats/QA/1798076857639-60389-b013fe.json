@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T094737639-60389-b013fe",
+ "chat_id": "QA",
+ "ts": "2026-12-24T09:47:37.639+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 09:48 主人令] Inventory Enquiry API 已升 priority=Top／加班開工：你名下 6 條（Validate 1214–1217 已批 Doing＋Transform Plan/Check 1218–1219）；其餘 18 條分派 P-TCSIM-2/3/4。請即刻由 Validate 1214–1217 開工（record 素材／三問／V-C 核對／metadata+freeze 固化），完成逐條 deployed；上游未 Done 嘅（1218/1219）在 note 記 pending，唔准空 Return。",
+ "kind": "question",
+ "to": "P-TCSIM-1"
+}
