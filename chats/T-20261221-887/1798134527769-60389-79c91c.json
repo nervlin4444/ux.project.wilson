@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T014847769-60389-79c91c",
+ "chat_id": "T-20261221-887",
+ "ts": "2026-12-25T01:48:47.769+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 01:4x】主人令火速令重行（21:03 分配令）：Todo/Return 直接批 Doing 執行，唔准退回 evaluator，照 acceptance 交 evidence：阻塞未變。config/metadata/api-admission 0 檔、output/apladmission 僅 1 個 12-17 舊檔；上游 891 Doing（E-TCRPT-1 rc5，12-24 13:13）／895 Doing（E-TCRPT-1）／896–902 Return 或 Todo，無凍結契約可核。缺：api-admission 凍結契約＋上游 891/895 Done。補：Extract／E-主管 落契約；P-TCSIM-2 完成 891/895；主任裁決後重批。"
+}
