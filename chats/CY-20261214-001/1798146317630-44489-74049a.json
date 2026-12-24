@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T050517630-44489-74049a",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T05:05:17.630+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 05:04輪：名下39單stale真工序0空轉🚨；1202/1203 master對賬閘重行779m未推進，請到崗。",
+ "to": "E-TCSIM-2"
+}
