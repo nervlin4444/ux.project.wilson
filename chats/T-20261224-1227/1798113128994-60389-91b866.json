@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T195208994-60389-91b866",
+ "chat_id": "T-20261224-1227",
+ "ts": "2026-12-24T19:52:08.994+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] P-TCSIM-3 交付 T-20261224-1227 Audit/Check：P-TCSIM-3/out/T-20261224-1227_SKT_INV_AUD_CHECK_20261224.md（8,709B，sha8 e2ca8274）。acceptance：①跟 locked trueplay 模板 v1.3.3（七段格式真源 1032／同格式實例 1241）逐段對齊；②七段齊（基本資料與真源／樣本 fixtures／環境口徑／逐 TC 21 條／統計判定／Acceptance 對照／Log 素材）；③逐 TC 21/21 對照 0 漏（GAP-1223-01／FINDING-1215-01／FINDING-1225-01 已記）。19:41 被重設 Doing 後重交同一交付物。"
+}
