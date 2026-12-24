@@ -1,6 +1,6 @@
 # Doc Pipeline — 生產線總覽
 
-- schema：`doc-pipeline-doc/2`｜registry updated_at：2026-12-24T17:00:00+08:00｜產生時間：2026-12-24T16:51:53+08:00
+- schema：`doc-pipeline-doc/2`｜registry updated_at：2026-12-24T17:05:00+08:00｜產生時間：2026-12-24T16:53:38+08:00
 - 收錄 pipeline 數：**2**（code=STOCKTAKE_API）
 - 每隊只上傳自己嘅 pipeline；同一條生產線用**同一個永久 `code`** 綁在一起；`name` 永久、唔帶日期／參數。
 - 內容一律用 **Input → Process → Output** 描述整條生產線。
@@ -83,7 +83,7 @@
 | EO_COLUMN_MATRIX | spec | EO 欄位級變化矩陣（6 API 逐欄：每個欄位變化 → HTTP／resp_code／resp_err_code／data 欄／log 欄） | data/docs/C60189_Stocktake6API_EO_欄位級變化矩陣_20261223.md |  | yes | ready |
 | CHECKER_QC_RECORD | report | Checker 質量覆核紀錄（30 Done QC＋QF-1..QF-7＋P-* 改派事實） | data/docs/C60189_Stocktake6API_Checker_質量覆核紀錄_20261223.md |  | no | ready |
 | NINE_STEP_LAYOUT | report | 九段工序佈置（6 API × 9 段 54 條＋4 條必然簽收） | data/docs/C60189_Stocktake6API_九閘工序佈置_20261223.md |  | no | ready |
-| CHECKER_CHECKLIST_ROWS | other | Checker checklist 58 條 rows（pipeline_id=STOCKTAKE_API；creator=C-團隊主管） | stocktake6_checker_patch_rows.json |  | yes | ready |
+| CHECKER_CHECKLIST_ROWS | other | Checker checklist 58 條 rows（pipeline_id=STOCKTAKE_API；creator=C-團隊主管） | data/docs/stocktake6_checker_patch_rows.json |  | yes | ready |
 
 #### Loop｜max_iterations=3｜失敗返回 step 1｜退出條件：四素材指紋對；trueplay report 42 TC 全 PASS（0 FAIL／0 NOT_PROBED）；55 場景逐條可機檢 PASS；四個必然交付簽收齊；checker 交接包已移交 generator。
 
