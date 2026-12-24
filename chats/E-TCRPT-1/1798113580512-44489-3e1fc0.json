@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T195940512-44489-3e1fc0",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T19:59:40.512+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 19:58 輪：實掃台賬 rows=1254，我 lane Doing 69／ev 空 22（STK6 039~058＝20 行缺源維持：v2.4 harness st_trueplay_v24.py 兩樹 0 命中、T-1241 報告 P-TCSIM-2 樹本機不可達、Publish 043~048 交付包 locator 未指、Archive 049~058 等 generator 簽收——本輪磁碟重探仍 0 命中；T-1232/1233＝inv-enq Publish，note 已記 pending 等上游 1215~1231 REC/TC/trueplay 落盤）。新可做行 0，唔重複 deployed。outstanding=22 照收工紅線②自續加班 20 分鐘。E-TL-1 源錨兩 chat（17:07/17:26）仍未覆，請優先指源錨。"
+}
