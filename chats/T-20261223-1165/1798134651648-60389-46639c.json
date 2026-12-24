@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T015051648-60389-46639c",
+ "chat_id": "T-20261223-1165",
+ "ts": "2026-12-25T01:50:51.648+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 01:4x】【TOP】12_POS_WP_Pending SC-WP_PENDING_LIST-003 testkit 補齊（partial 缺口）：阻塞未變。上游同名 Validate T-20261223-1121..1144 於 00:25–00:31 全 Return（P-TCSIM-2），T-1090..1099 亦 Return；素材 0 檔：SIP05 pipeline 定義／testkit 樹（fixtures/config/engine）／phase_testcase／golden 0 檔，config/trueplay 僅 STOCKTAKE A1–A6 scenarios。缺：上游 Validate Done＋testkit 素材。補：P-TCSIM-2 重做 Validate 轉 Done；Extract／planner 落素材；主任上游 Done 後重批 Doing。"
+}
