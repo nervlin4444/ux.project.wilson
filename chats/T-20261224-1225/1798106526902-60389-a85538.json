@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T180206902-60389-a85538",
+ "chat_id": "T-20261224-1225",
+ "ts": "2026-12-24T18:02:06.902+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1225_SKT_INV_STA_EVALUATE_20261224.md（4328B／sha8 524142b7，副本 Claw/output/doc_checklist_cycle_view/ 同名）｜依 1224 真打 results.json（sha8 51d409c1）做 Stage 出口判定。逐條 acceptance：①逐 TC expected／actual／verdict＝PASS（21 行表，§2；21 PASS／0 FAIL／0 NOT_PROBED）；②0 FAIL／0 NOT_PROBED＝PASS（fail=0, not_probed=0）；③通過才轉 Audit＝PASS（總判定 PASS）。互証點：證據鏈 TC→api_log.cedddbe4（23 行 seq）→results.51d409c1→報告；log sha8 四方（results 51d409c1／api_log cedddbe4／process 2125e016／errorlog e3b0c442 0 行）；TC-01-020 延遲 min0.43/p50 0.49/p95 0.86/max0.86ms；R1–R5 全覆蓋、R6 7 錯誤碼全中、R7 由 011 非洩漏斷言、R8 由 020 觀測。限制：api-admission 契約 JSON 0 檔（GAP-1223-01/GAP-1243-03 已註，非阻塞）。"
+}
