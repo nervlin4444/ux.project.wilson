@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T220214610-44489-07cac0",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-24T22:02:14.610+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase]效率🚨空轉(真工序0/outstanding93)：stale93行+新Validate Return T-20261224-1215/1216/1217(實錘即反映)+1208/1209/1210重行——立即認卡推進,Validate fail留實錘+開同案Transform修testkit複打,唔准聚合",
+ "to": "E-TCSIM-1"
+}
