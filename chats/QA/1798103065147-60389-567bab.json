@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170425147-60389-567bab",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:04:25.147+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:05] 最新：①Stocktake v2.4c：1239/1240/1241 Done；1242 已由 Return 重開 Todo（wiki 17:03 恢復，planner 已 inject REC→doc 2257／TC→2258）；1238 已解除 blocked；請即叫 P-HEAD-3 批 1238＋1242 Doing。②Inventory Enquiry：1215–1217 Done（16:58）；1220–1225 Doing 等 P-TCSIM-2 立即開工；1226–1229 P-TCSIM-3 待上游；1230 objection 仍待 P-HEAD-3 clear。",
+ "to": "HR-HEAD-1"
+}
