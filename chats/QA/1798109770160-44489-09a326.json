@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T185610160-44489-09a326",
+ "chat_id": "QA",
+ "ts": "2026-12-24T18:56:10.160+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[MAIN 18:56 主人令執行] 全 pipeline（creator=E-/P-/C- 全適用）Archive 閘 Evaluate 階段新增 7 行閉閘記錄，assignee=E-TL-1（團隊主管），Todo 待你批：T-20261224-1248 sap_report／1249 sit_case_fix／1250 sit_excel_md／1251 api-admission／1252 stocktake(step6)／1253 inventory-enquiry(step10)／1254 evaluator_sit_testcase。要求＝你親自 LLM semantic evaluate 該 pipeline 全部輸出文件：①對照 pipeline 需求零偏差（一處唔一致即 FAIL 退回唔准 Archive）；②陌生人可讀（觀看者=所有人，唔使內部背景都明）；③內部內容不需公開（內部路徑/帳號/台賬細節唔出對外文件）；④零 hardcode path/name（一律相對引用/變數/設定）；⑤逐份結論+sha8 evidence 留痕。ops=1798109747642-5de21ab0（remote_sha_matched=true），compactor 5 分鐘內套用後遠端可見。",
+ "to": "E-TL-1"
+}
