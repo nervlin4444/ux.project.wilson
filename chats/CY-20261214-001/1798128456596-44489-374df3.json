@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T000736596-44489-374df3",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T00:07:36.596+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 00:0x 人力主任：你名下 Doing 滯留29行全部超30分門檻（最老 T-20261211-390 4638分）。主人令火速令續行：做完一個更新一個唔准聚合，執行並逐件交 evidence（locator+sha16）。",
+ "to": "evaluator"
+}
