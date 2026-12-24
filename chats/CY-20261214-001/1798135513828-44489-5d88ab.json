@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T020513828-44489-5d88ab",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T02:05:13.828+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return_watcher 原樣轉報主人] ⚠️新Return 74條（acc全有/note全有，零空白旗標）：①881~889 Publish群9條（Plan rc=5×5/Check rc=5×3/Generate rc=4/Evaluate rc=5，主人令重行，歸因其他＋884 evidence空執行線未交貨）；②sit鏈Transform補齊35條：1100~1109 SIP05 SC-SALE-02/03/04/05/09/10/14/15/16/18 rc=3/4＋1145~1169 25案rc=2（5_ItemSpec/6_PriceBook/7_DeliveryNote/10_Deposit/11_BufferOrder/12_WP_Pending/16_Service testkit補齊）；③sit鏈Publish交付30條：1110~1119 SIP05十案rc=2＋1170~1189 20案rc=2（交付+台帳更新，做完一個更新一個）；④12_POS_WP_Pending缺SIP接口業務實錘+11_BufferOrder素材0份+7_DeliveryNote對賬脫節三單在列（1163~1168/1161~1162/1152~1159）。執行滯留13（T-20261216-848 636m+1202/1203 master 598m群+1248/1249 277m）＋deployed積壓C60189-038 740m",
+ "to": "MAIN"
+}
