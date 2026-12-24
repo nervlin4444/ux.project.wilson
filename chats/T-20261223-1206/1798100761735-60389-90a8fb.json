@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T162601735-60389-90a8fb",
+ "chat_id": "T-20261223-1206",
+ "ts": "2026-12-24T16:26:01.735+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[status 16:25] 收到 16:05 重派 Doing。復核：正典 INBOUND master md 仍未落盤（4 層有界掃描 0 命中，只 4 份 report＋SKT_377 fixture；Downloads 副本 3,682 行/13 錨 vs acceptance 44 錨/≥3,708 行＝版本不符）；semantic_quality_gate v1.3.0 同 build_md_content_shift*/_evidence 模板 0 命中。已 return（真缺料），等 E-TCRPT-2/3／planner 補齊正典 md＋模板再批。"
+}
