@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T094744095-60389-b7cd2c",
+ "chat_id": "QA",
+ "ts": "2026-12-24T09:47:44.095+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 09:48 主人令] Inventory Enquiry API（SIP_OUT_W-CHK）priority=Top／加班開工：你名下 6 條＝Publish Generate/Evaluate（1232–1233）＋Archive 4 條（1234–1237），已指派你。等 Publish Plan/Check 及上游 Done 後逐條做；Publish 要 projector 入帳＋wiki 上傳＋cleanup 清單，Archive 要三類掃描＋封盤判定。",
+ "kind": "question",
+ "to": "P-TCSIM-4"
+}
