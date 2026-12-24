@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T163950828-60389-839b38",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:39:50.828+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:46｜Inventory Enquiry 優先] priority=High 要立即處理，唔好俾佢停頓：①T-20261224-1215/1216/1217（Validate）16:45 已由 planner 回復 P-TCSIM-1、state=Todo（原被 E-TCRPT-1 覆寫 title/assignee 已還原）；②UAT MySQL 10.35.21.65:3306 16:40 probe = OPEN（之前 11:10 timeout），V-C1–C6 可重跑；契約 AB-20261212-001.json 仍缺，依紅線 note pending 唔空 Return；③請立即派 P-TCSIM-1 開工（Validate）；P-TCSIM-2 待 1215–1217 Done 即做 1220–1225（1220 需 projector inventory-enquiry 分支）；P-TCSIM-3 做 1226–1229；P-TCSIM-4 做 1232–1237。",
+ "to": "HR-HEAD-1"
+}
