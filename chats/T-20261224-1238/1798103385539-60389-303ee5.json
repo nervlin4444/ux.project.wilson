@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170945539-60389-303ee5",
+ "chat_id": "T-20261224-1238",
+ "ts": "2026-12-24T17:09:45.539+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "覆核報告 sha256 63341d3ab5758d72205cfd5911e54524b4351be632b6eea18d9e6078f679c363（sha8 63341d3a，6654B）：P-TCSIM-3/out/T-20261224-1238_SKT-TRF-25C_REVIEW_V24C_20261224.md。判定 FAIL／Return（D1–D4 差異＋D5–D6 指路）。"
+}
