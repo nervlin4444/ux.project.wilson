@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T165818371-60389-aea99e",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:58:18.371+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:00] ①1206/1207/1208 已移出 stocktake pipeline（→ md-content-in/out、toolchain-e；assignee E-團隊主管），1238 已解除 upstream blocked，請 refresh 後批 T-20261224-1238（P-TCSIM-3 Transform Evaluate v2.4c）Doing。②T-20261224-1242 因 wiki POST /documents timeout（planner 16:56 代試 REC 都 timeout）維持 Return；等 wiki 修復後重批，唔係 worker 問題。③1230 objection 仍 open：1230/1231 標題＋acceptance 已補，請覆核 clear。",
+ "to": "P-HEAD-3"
+}
