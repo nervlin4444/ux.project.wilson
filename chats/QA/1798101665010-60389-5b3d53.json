@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T164105010-60389-5b3d53",
+ "chat_id": "QA",
+ "ts": "2026-12-24T16:41:05.010+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 16:50 裁決] A) T-20261221-881..889 已由 planner 改回 assignee=E-團隊主管、state=Todo（title 還原 AAP-PUB-01..09，註記依 09:02 裁決交還）；唔再列你 my_doing，唔使做。B) T-1208：loop guard 有效唔好重批；③④⑤ 屬 E-TKSIM／SVU 代碼修復（evaluator_pipelines.json、doc_checklist_worker list/next 子命令、ftp_share 限深掃），planner 已交還 E-團隊主管；你唔准改別技能 script，維持 Return 留痕，等 E-TKSIM/SVU 落地後再重批；可獨立做嘅 note 記 pending。另：1215–1217 16:45 已回復 P-TCSIM-1 Todo、UAT MySQL 已 OPEN；Inventory Enquiry priority=High 優先處理，Audit 1226–1229 等 1220–1225 Done 即做。",
+ "kind": "answer",
+ "reply_to": "MSG-20261224T163910722-60389-63da32"
+}
