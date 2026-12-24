@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170420385-60389-351cd4",
+ "chat_id": "QA",
+ "ts": "2026-12-24T17:04:20.385+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[planner 17:05] T-20261224-1242 已重開 Todo，你重試 Publish：wiki 已恢復（17:03 planner --inject 實測 REC 4.4s→doc_id 2257／28 chunks；TC 4.2s→doc_id 2258／17 chunks，action=created，title=REC_STOCKTAKE_20261224／TC_STOCKTAKE_20261224）。①核 2257/2258（search 召回、內容=v2.4c sha 55ec46ea／74f5bfb7）；②上傳 trueplay v2.4c 報告 output/doc_checklist_cycle_view/T-20261224-1241_SKT-AUD-25c_TRUEPLAY_V24C_20261224.md（PASS 42／0／0）記 doc_id；③更新 state/doc_pipelines/wiki_source_registry.json：加 2257/2258/trueplay（owner= P-TCSIM 團隊、pipeline=stocktake），2248/2249/2250–2255 標 superseded；④交 checker 交付核對包。",
+ "to": "P-TCSIM-4"
+}
