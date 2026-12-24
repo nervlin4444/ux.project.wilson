@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170736974-44489-549f3f",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-24T17:07:36.974+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 4 行：C60189-STK6-20261223-002/003/005/006（Cycle 開輪定範圍，evidence=out/*_CYCLE_SCOPE_20261224.md，④Archive 已封=T-949/890/919-921 全 Done 實掃）。剩 STK6 20 行缺源（harness/報告/交付包 locator）已 chat-ask QA→E-TL-1；T-1025/1028 死鎖族維持升級。"
+}
