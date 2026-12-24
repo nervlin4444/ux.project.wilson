@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T135238251-60389-537264",
+ "chat_id": "T-20261224-1239",
+ "ts": "2026-12-24T13:52:38.251+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[status 13:54] T-20261224-1239 metadata v10 交付已落盤：config/metadata/stocktake/T-20261215-313.json v10（95026B，sha256 aa0e85f4…，supersedes v9）；index 38b5bee2；freeze v10（aa0e85f4）；證據 VALIDATE_1239_VAL24_METADATA_V10_20261224.md（45423c03…）。note 13:48:36 已寫（violations []）。deployed 被 guard 擋：state=Todo（13:40 主任批 Doing 但 state 檔未翻 Doing）；已 QA 問 planner 裁決（A 設回 Doing 即補 deployed）。"
+}
