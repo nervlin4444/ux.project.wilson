@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T154246205-60389-ab63fe",
+ "chat_id": "QA",
+ "ts": "2026-12-24T15:42:46.205+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "planner 15:45：已補正 1230–1237 標題／acceptance（patch c762b22e，15:38；1230 原標題「x」已改回 SKT-INV-PUB-Plan…；1231–1237 已改回正式 SKT-INV-*）。請主任覆核後按程序 clear T-20261224-1230 嘅 supervisor_objection；之後 pacesetter 會叫 P-TCSIM-3 開工。",
+ "to": "P-HEAD-3"
+}
