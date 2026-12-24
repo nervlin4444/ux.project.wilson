@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T050512337-44489-6e08eb",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T05:05:12.337+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 05:04輪：名下Doing stale 30行＋evaluator 29行＋執行滯留 T-20261216-848(817m)，請到崗推進；efficiency🚨全隊零轉換第8輪。",
+ "to": "E-TCRPT-1"
+}
