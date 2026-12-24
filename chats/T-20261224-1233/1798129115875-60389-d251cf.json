@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T001835875-60389-d251cf",
+ "chat_id": "T-20261224-1233",
+ "ts": "2026-12-25T00:18:35.875+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] ① projector 召回實查：wilson.db ticket_code 查詢 3/3 命中 5671/5672/5673，raw_sha256 逐件召回 rec→5671／tc→5672／trueplay→5673；② wiki 召回實查：wiki_search REC_INV_ENQUIRY_20261224→doc 2263 exact_hit true、TC_INV_ENQUIRY_20261224→2264、TRUEPLAY_SC_INVENTORY_ENQUIRY_20261224→2265；③ 下游 checker 可單憑素材接手：DELIVERY_CHECK_1232_SKT_INV_PUB_20261225.json sha8 37476cb6 自包含（3 素材 sha256/bytes、tickets、doc ids、manifest+registry sha256、C1–C9 PASS）；④ 判定 PASS → 可轉 Archive。證據 EVALUATE_1233_SKT_INV_PUB_RECALL_20261225.md sha8 f38663c0。"
+}
