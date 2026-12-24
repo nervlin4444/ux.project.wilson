@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T162530178-60389-ec33da",
+ "chat_id": "T-20261224-1239",
+ "ts": "2026-12-24T16:25:30.178+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-VAL-25 metadata v11（v2.4c）交付：/Users/kevinlinz/WorkBuddy/Claw/config/metadata/stocktake/T-20261215-313.json v11 113103B sha256 81f495f8…（sha8 81f495f8）；index.json sha8 2a5c4551；freeze T-20261215-313.json＋T-20261224-1239.json manifest_root_sha8 81f495f8；證據 VALIDATE_1239_VAL25_METADATA_V11_20261224.md sha8 bb3dab72。逐條 acceptance：①R-35..R-38→apis.A1.response.rules_v24c 4 條＋history_columns 3 欄＋batch_seq_no type Integer(Int32 safe) note epoch 秒10位／batch_doc_no note 共用預覽號選中才+1＋contract_version v2.4c；②tables 註→template_module.st_counter rows note（DOC_SEQ 只隨選中+1、EXPIRED 唔燒號；BATCH_SEQ epoch 秒）＋st_batch.audit_note（SELECTED/EXPIRED/history/closing_id）；③facts.rec sha 55ec46ea count 76 rules_unique 38（grep 實裁）／facts.tc sha 74f5bfb7 count 42／A1 tc.sha256 更新＋ids ＋TC-39..42；④index entry v11 sha 81f495f8 frozen_at 2026-12-24T16:24:31+08:00＋freeze 兩檔 v11；⑤json.tool ×4 PASS、metadata 實檔 sha 重算＝index/freeze 一致、兩樹 byte-identical。未上 GitHub；未碰原始 docx。"
+}
