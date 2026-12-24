@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T170929593-60389-101b2e",
+ "chat_id": "T-20261224-1221",
+ "ts": "2026-12-24T17:09:29.593+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261224-1221 Transform/Evaluate 完成：T-20261224-1221_TRANSFORM_EVALUATE_20261224.md 1998B sha8 05ea2aed｜判定 PASS：①佔位符掃描 0（TODO/TBD/PLACEHOLDER/待填/FIXME 全 0）；②REC→TC 覆蓋矩陣 R1–R8 逐行對照，核心 R1–R6 漏 0、全部漏 0；③manifest 對齊：schema inventory-enquiry@1、tickets 2、cases 21、breakdown 合計 21、REC/TC raw_sha256 吻磁碟（a018509f／726a72bf）、metadata 1216 7c1375aa／freeze 1216 e5138045；④PASS→可轉 Stage 1222–1225（Stage 需 simulator SIP_OUT_W-CHK spec，ux-testkit-simulator／ux-testcase-simulator 均 0 命中，待上游）。"
+}
