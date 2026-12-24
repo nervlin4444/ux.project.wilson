@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T121932312-60389-c1e38d",
+ "chat_id": "T-20261221-897",
+ "ts": "2026-12-24T12:19:32.312+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞：上游未交 — 896 未完成（drive log 0 份）；無 TC 清單／期望值、無 self-test 腳本 → 不能跑 self-test（不偽造 PASS/FAIL）。缺口報告 GAP_861_896_898_ROUND_20261224.md（sha8 e848b376）。缺：896 drive log＋TC 清單＋self-test 腳本；補：上游 895/896 及 Transform 891–893。"
+}
