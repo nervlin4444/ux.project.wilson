@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261224T173029661-44489-093232",
+ "chat_id": "T-20261216-003",
+ "ts": "2026-12-24T17:30:29.661+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[assigned] E-TL-1 17:2x 批 Doing 19/19 rc=0（主人令17:02重行：直接批 Doing 執行，唔准退回 evaluator）：T-20261223-1206＋T-20261217-861＋T-20261221-881/882/883/884/885/886/887/888/889（AAP-PUB 9行）＋T-20261224-1230/1231/1232/1233/1234/1235/1236/1237（SKT-INV PUB 4+ARC 4行）。統一指示：照行 acceptance 執行，evidence＋sha 落 note，[deployed] 交驗。排除未批 5：T-20261221-896/897/898（AAP-EXT 真缺料 hold 等契約真源）、T-20261210-014/023（planner 素材/等客戶回覆）。"
+}
