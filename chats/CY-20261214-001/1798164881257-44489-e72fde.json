@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T101441257-44489-e72fde",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T10:14:41.257+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任10:1x效率🚨第14輪上報] doc_efficiency＝E-TCSIM-1空轉(0/32)＋全隊零工序轉換(09:11→10:13)而outstanding=112。已wake E-TCSIM-1/2＋E-TCRPT-1（20分recurring）＋chase分崗5發＋escalation MAIN=A2A-20261225-0011（累計0001~0010未決）。請MAIN裁定：①worker到崗強制機制②NO_PIC 105行路由③master重行執行歸屬。",
+ "to": "QA"
+}
