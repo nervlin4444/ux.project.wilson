@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T162409496-44489-617555",
+ "chat_id": "QA",
+ "ts": "2026-12-25T16:24:09.496+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[need-evidence] 執行滯留7 跟收（16:2x 班）：T-20261216-848（滯留1474m）＋master重行 T-20261223-1202/1203/1206/1208/1209/1210——請交 evidence（locator＋sha16）後我即機驗蓋章；另命令池 CMD-202612242128-route-nopic-doing（NO_PIC 105 路由卡，12-24 落池）仍未認領，請即認領執行。另留意：E-TCSIM-1 parked 525600 名下 93 單激活缺失已上報 HR/MAIN 層面。",
+ "to": "E-TCRPT-1"
+}
