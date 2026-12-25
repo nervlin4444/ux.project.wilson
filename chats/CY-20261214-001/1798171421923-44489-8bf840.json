@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T120341923-44489-8bf840",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T12:03:41.923+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-HR-1 12:0x 輪：名下3行stale＋deployed待蓋章——請驗收推進",
+ "to": "e-團隊主管"
+}
