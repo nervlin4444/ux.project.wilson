@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T091246099-44489-41ad66",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T09:12:46.099+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 09:09盤點：名下39單全stale，效率🚨第13輪空轉(真工序0/31)。sit鏈Publish/Stage/Audit行+1092同案Transform即刻推進，做完一個更新一個。",
+ "to": "E-TCSIM-2"
+}
