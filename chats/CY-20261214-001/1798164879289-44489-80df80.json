@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T101439289-44489-80df80",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T10:14:39.289+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][人力主任10:1x] NO_PIC Doing 105行待路由（池CMD-202612242128 pending=1）。請跟進路由落pic，唔准空窗。",
+ "to": "E-TL-1"
+}
