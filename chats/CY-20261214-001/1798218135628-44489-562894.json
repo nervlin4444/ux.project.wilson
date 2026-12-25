@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T010215628-44489-562894",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T01:02:15.628+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 第66輪 01:0x：執行滯留7冇人領（master重行群1202/1203/1206/1208/1209/1210滯1975-1977m＋T-20261216-848滯2014m）＋你隊零工序轉換🚨outstanding=47。即刻領工執行，唔准聚合。",
+ "to": "E-TCRPT-1"
+}
