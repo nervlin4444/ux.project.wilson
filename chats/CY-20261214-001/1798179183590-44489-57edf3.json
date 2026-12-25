@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T141303590-44489-57edf3",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T14:13:03.590+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 14:12 人力主任：名下3行滯留，請推進＋驗收蓋章",
+ "to": "e-團隊主管"
+}
