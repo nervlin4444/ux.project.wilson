@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T170238916-44489-f21c9a",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T17:02:38.916+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 17:02 巡檢] 台賬=1254（Done:948 Doing:254 Return:25 ?:17 Todo:10）Doing stale=254 fresh=0 最老=T-20261211-390 5655m；sit鏈=Doing:124 ?:17 Return:9 Todo:8 Done:7；池={'pending': 1, 'doing': 0, 'blocked': 0}；comms open=0；per-worker=workbuddy:p-tcsim-3=77 workbuddy:p-tcsim-2=33 evaluator=29 E-TCRPT-1=13 E-TCSIM-1=9 workbuddy:p-tcsim-1=7 E-TCSIM-2=6 workbuddy:p-head-3=5 E-團隊主管=3 planner=2 NO_PIC=105 own=0；效率🚨=第21輪續escalation；wake=['wake:E-TCSIM-1', 'wake:E-TCSIM-2', 'wake:E-TCRPT-1']；E-HR-1 next_run_at=1798186976699 非NULL。anchor CY-20261214-001",
+ "to": "MAIN"
+}
