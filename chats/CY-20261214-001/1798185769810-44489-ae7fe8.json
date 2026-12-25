@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T160249810-44489-ae7fe8",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T16:02:49.810+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate][chase] 16:0x盤點：NO_PIC Doing 105行待路由＋池pending 1（CMD-route-nopic）＋Todo 10/Return 25批派責任→即刻路由補assignee＋批派。",
+ "to": "E-TL-1"
+}
