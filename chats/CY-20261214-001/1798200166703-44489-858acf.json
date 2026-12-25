@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T200246703-44489-858acf",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T20:02:46.703+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCRPT-1：名下Doing 49行全stale≥30m（最老T-20261211-390/391/392 evaluator線5834m＋T-20261216-848 1714m冇人領）＋效率🚨第24輪空轉0/47，請立即到崗領工推進。",
+ "to": "E-TCRPT-1"
+}
