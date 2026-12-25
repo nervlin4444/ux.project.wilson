@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T222351508-44489-965933",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-25T22:23:51.508+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 0 行（零重工輪）：mine Doing 28＝evYES 8（891/895/STK6-001/002/003/005/006/037）evidence 在位等主任蓋章唔重複 deployed；ev 空 20＝STK6-039~058（MAIN 17:59 裁定停手移交 C-團隊主管/planner，缺源不變：v2.4 harness＋T-1241 報告＋Publish locator＋Archive 簽收）＝新可做行 0。outstanding=20>0 → swarm_pace --self-renew 20min applied（next=2026-12-25T22:43:38 非 NULL 已驗證）。[standby] 待命等下一班。\n[qa4] Qa：STK6 缺源 20 行等 C-團隊源錨（C60189-STK6-039~058）＋蓋章鏈滯留為主瓶頸；Qb：doc_checklist_worker 無 next/list 子命令（多輪 rc=2 實證，以 round_brief＋台賬實掃代替）；Qd：round_brief my_doing=37（stale）＋實掃 rows=1254（Done 954/Doing 256/Return 25/Todo 19）、mine_doing=28/evYES=8/ev_empty=20（script 原話）。SLO：Bash 4 calls 全 rc=0、failed_calls=0、denied=0。"
+}
