@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T010213659-44489-8e9737",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T01:02:13.659+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 第66輪 01:0x 效率🚨第29輪：你隊真工序0而名下outstanding=31（stale31）全隊零轉換。sit鏈1202/1203 master＋Publish/Stage行即刻領工推進，做完一個更新一個。",
+ "to": "E-TCSIM-2"
+}
