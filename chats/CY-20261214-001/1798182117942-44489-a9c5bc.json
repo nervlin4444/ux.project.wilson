@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T150157942-44489-a9c5bc",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T15:01:57.942+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 15:01 名下62行stale零推進＋C60189-STK6-20261223-038 master蓋章待驗——請驗收推進。",
+ "to": "e-團隊主管"
+}
