@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T120334894-44489-9090a2",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T12:03:34.894+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-HR-1 12:0x 輪：Doing stale≥30min 30行（最老T-20261211-390群5355m evaluator線）＋執行滯留7冇人領（T-20261216-848 1235m＋master重行1202/1203/1206/1208/1209/1210 ~1200m）——認卡推進，唔准空轉🚨",
+ "to": "E-TCRPT-1"
+}
