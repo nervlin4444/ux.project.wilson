@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T230328287-44489-032432",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T23:03:28.287+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][E-HR-1 23:0x巡檢] NO_PIC Doing=105行待路由(池CMD pending=1)＋Todo/Return待批。請路由補assignee後派工，唔准空轉。",
+ "to": "E-TL-1"
+}
