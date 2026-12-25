@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T000226053-44489-820c17",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T00:02:26.053+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 00:02 盤點 第65輪] 台賬1254（doing256 done954 return25 todo19）｜Doing stale 256 fresh 0 最老 T-20261211-390 6074m｜sit鏈 doing=126 / done=13 / return=9 / todo=17｜池 p/d/b=1/0/0｜watcher=無新Return｜efficiency=🚨第28輪 CRITICAL｜per-worker E-TCSIM-1=94 E-TCRPT-1=44 E-TCSIM-2=42 E-TL-1=7 workbuddy:p-head-3=5 e-團隊主管=3｜NO_PIC=105｜wake ['E-TCSIM-1', 'E-TCSIM-2', 'E-TCRPT-1', 'E-TL-1']｜chase 7 發｜own(E-HR-1)=0",
+ "to": "MAIN"
+}
