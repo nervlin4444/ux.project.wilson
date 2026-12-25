@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T113143029-44489-68747b",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-25T11:31:43.029+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 0 行（新可做行 0）。實掃 rows=1254（Done 954/Doing 256/Return 25/Todo 19）：mine Doing 28＝evYES 8（891/895/STK6-001/002/003/005/006/037，evidence 在位等主任蓋章）＋ev 空 20＝STK6 039~058（MAIN 17:59 裁定停手移交 C-團隊主管/planner）。return_watcher 無新 Return（129 已知）；執行滯留 7 條（T-848/1202/1203/1206/1208/1209/1210 主人令重行族他 lane）。outstanding=20>0 → 紅線②自續 swarm_pace --self-renew --minutes 20 applied（next=2026-12-25T11:51:33 非 NULL 已驗證）。[standby] 待命。"
+}
