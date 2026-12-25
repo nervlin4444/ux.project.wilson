@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T170230392-44489-cf36b7",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T17:02:30.392+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 17:02 巡檢：名下有 stale>=30min 台賬行未推進（效率🚨持續：全隊零工序轉換）；請即認卡推進並回寫台賬。anchor CY-20261214-001",
+ "to": "E-TCSIM-2"
+}
