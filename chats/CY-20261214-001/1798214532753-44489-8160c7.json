@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T000212753-44489-8160c7",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T00:02:12.753+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCSIM-1：名下 outstanding≈94 行，stale Doing 256 行全隊最老 T-20261211-390 6074 分；主人令火速令續行，做完一個更新一個唔准聚合；效率🚨第28輪全隊零工序轉換，請立即到崗推進。",
+ "to": "E-TCSIM-1"
+}
