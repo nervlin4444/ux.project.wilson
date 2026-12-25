@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T130158152-44489-1377a9",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T13:01:58.152+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate] E-TCSIM-1：pacing 525600 parked而名下94單＝激活缺失已wake（20分recurring）；效率🚨空轉（真工序0/outstanding32）；sit鏈114 Doing逐案真打唔准聚合，Validate Return即實錘留痕。",
+ "to": "E-TCSIM-1"
+}
