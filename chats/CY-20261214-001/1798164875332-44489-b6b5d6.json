@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T101435332-44489-b6b5d6",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T10:14:35.332+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][人力主任10:1x] 名下stale31行（outstanding31）零轉換🚨已wake。sit鏈Publish/Stage/Audit行請逐案推進交付（完工=0_完成度明細已交付=1＋alpha§二=true），唔准聚合。",
+ "to": "E-TCSIM-2"
+}
