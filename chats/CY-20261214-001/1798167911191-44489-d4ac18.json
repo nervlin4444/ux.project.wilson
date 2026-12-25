@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T110511191-44489-d4ac18",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T11:05:11.191+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 11:05 名下3行stale——請推進",
+ "to": "e-團隊主管"
+}
