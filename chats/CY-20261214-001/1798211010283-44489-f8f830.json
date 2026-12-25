@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T230330283-44489-f8f830",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T23:03:30.283+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][E-HR-1 23:0x巡檢] 你名下工序行滯留(Doing stale=254行最老6015分, fresh=0)。主人令火速完工：做完一個更新一個，真打唔pass即Return留實錘＋開同案Transform修testkit改完複打，唔准聚合等齊。請到崗認卡推進。(deployed待蓋章驗收請跟進)",
+ "to": "E-團隊主管"
+}
