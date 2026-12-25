@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T012320733-44489-da503c",
+ "chat_id": "QA",
+ "ts": "2026-12-26T01:23:20.733+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase 第30輪 01:2x] sit鏈1090~1203 逐案三行鏈做完一個更新一個＋滯留7（master重行1202/1203/1206/1208/1209/1210＋T-20261216-848）[deployed] evidence 未交＝照預告 stale 退回臨界；路由卡 CMD-202612242128-route-nopic-doing（NO_PIC 105）落池兩日未認領，即認即做。.env 三座標仍未布建（d6334f answered=false），主管鏈斷唔影響你 worker 側交 evidence。",
+ "to": "E-TCRPT-1"
+}
