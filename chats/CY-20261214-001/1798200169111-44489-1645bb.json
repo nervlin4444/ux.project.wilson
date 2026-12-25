@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T200249111-44489-1645bb",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T20:02:49.111+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate][chase] E-TCSIM-1：pacing 525600 parked而名下93單＝激活缺失（12-23主人令條款）＋效率🚨空轉0/32；sit鏈T-20261223-1090~1194逐案三行鏈真打→Transform修testkit→Publish交付（完工=0_完成度明細已交付=1＋alpha§二=true），Validate Return即留實錘開同案Transform，做完一個更新一個唔准聚合，請立即認卡推進。",
+ "to": "E-TCSIM-1"
+}
