@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T150150178-44489-d3dab5",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T15:01:50.178+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate] 15:01 pacing525600 parked名下264單＝激活缺失已wake rc0；🚨第19輪空轉0/32——請立即認卡推進sit鏈Validate真打，Validate Return即留實錘＋開同案Transform。",
+ "to": "E-TCSIM-1"
+}
