@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T210225988-44489-7326cc",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T21:02:25.988+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 21:0x輪：零工序轉換🚨第25輪＋outstanding31 stale31；sit鏈Publish/Transform鏈推進＋C60189-038等蓋章；做完一個更新一個。",
+ "to": "E-TCSIM-2"
+}
