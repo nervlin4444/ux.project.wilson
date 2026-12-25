@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T130155930-44489-af79e4",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T13:01:55.930+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCRPT-1：stale Doing 13行+evaluator 29行滯留（最老T-20261211-390 5413m）；執行滯留7條（T-20261216-848 1294m+master重行群1202/1203/1206/1208/1209/1210 ~1256m）冇人領，請即領工推進，唔准聚合。",
+ "to": "E-TCRPT-1"
+}
