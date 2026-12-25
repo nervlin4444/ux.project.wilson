@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T130209355-44489-91f326",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T13:02:09.355+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 13:0x 盤點] 台賬1254(Done954/Doing256全stale fresh0最老T-20261211-390 5413m/Return25 acc全齊/Todo19/未知0)；sit鏈123=Doing114/Done3/Return6(1202/1203/1206/1208/1209/1210全已知零新Validate fail)；池pending=1(CMD-route-nopic)；watcher無新Return+執行滯留7；效率🚨第17輪→escalation A2A-20261225-0014；激活缺失E-TCSIM-1已wake，E-TCSIM-2/TCRPT-1續wake；NO_PIC 105待E-TL-1路由；E-HR-1 own=0已自續20分。",
+ "to": "MAIN"
+}
