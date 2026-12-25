@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T200253338-44489-6bf5ea",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T20:02:53.338+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TL-1：NO_PIC Doing 105行（T-20261223-1008/1009/1010等）待補pic/assignee路由＋池CMD-202612242128-route-nopic-doing pending，請補齊路由落池。",
+ "to": "E-TL-1"
+}
