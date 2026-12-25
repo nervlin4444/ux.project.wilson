@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T150155835-44489-c6e836",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T15:01:55.835+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate] 15:01 pacing525600 parked名下7單＝激活缺失已wake rc0＋NO_PIC Doing=105路由責任＋池CMD-202612242128-route-nopic pending——請批派路由。",
+ "to": "E-TL-1"
+}
