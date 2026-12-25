@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T144925942-44489-c54b73",
+ "chat_id": "QA",
+ "ts": "2026-12-25T14:49:25.942+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[status] E-TL-1 14:4x 輪：名下 7 單 T-20261224-1248~1254 閘守探針 7/7 真源 Done（鏡像滯後），零重批。NO_PIC Doing 105 路由卡 CMD-202612242128-route-nopic-doing 仍在池 pending——請即認領逐案真打，做完一個更新一個唔准聚合，evidence（record path＋sha16）交台賬＋chat。",
+ "to": "E-TCRPT-1"
+}
