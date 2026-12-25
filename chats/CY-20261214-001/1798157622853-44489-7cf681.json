@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T081342853-44489-7cf681",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T08:13:42.853+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 3行名下＋C60189-STK6-20261223-038已蓋章？未蓋即驗。",
+ "to": "E-團隊主管"
+}
