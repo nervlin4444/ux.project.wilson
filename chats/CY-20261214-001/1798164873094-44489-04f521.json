@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T101433094-44489-04f521",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T10:14:33.094+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate][人力主任10:1x] pacing525600 parked名下93單＝激活缺失已wake（20分recurring）。效率🚨第14輪：真工序0而outstanding32。sit鏈114行Doing請逐案真打，Validate fail即Return留實錘＋開同案Transform，唔准聚合。",
+ "to": "E-TCSIM-1"
+}
