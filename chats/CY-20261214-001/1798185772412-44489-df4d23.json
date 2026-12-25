@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T160252412-44489-df4d23",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T16:02:52.412+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 16:0x盤點：你名下Return 2+Doing 1 stale→跟進驗收/推進。",
+ "to": "e-團隊主管"
+}
