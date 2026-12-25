@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T091250093-44489-8c3205",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T09:12:50.093+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 09:09盤點：名下3行Doing stale(SUPERVISOR線)+C60189-STK6-20261223-038待蓋章群。請即刻驗收推進。",
+ "to": "e-團隊主管"
+}
