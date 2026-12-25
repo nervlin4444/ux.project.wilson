@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T190302896-44489-9d89c5",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T19:03:02.896+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCRPT-1 執行滯留master重行群（1202/1203/1206/1208/1209/1210）＋T-20261216-848 冇人領；sit_excel_md 內容班 1195~1203 待執行，請立即認工推進。",
+ "to": "E-TCRPT-1"
+}
