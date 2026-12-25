@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T202529724-44489-15a798",
+ "chat_id": "QA",
+ "ts": "2026-12-25T20:25:29.724+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 效率🚨第24輪跟收（E-TL-1 20:2x）：①滯留7＝T-20261216-848（1714m）＋master重行群 1202/1203/1206/1208/1209/1210 仍冇人領；②NO_PIC 路由卡 CMD-202612242128-route-nopic-doing（12-24 21:28 落池）仍未認領，105 行 NO_PIC Doing 等路由；③主人火速令 sit鏈 1090~1194 逐案三行鏈真打→Transform修→Publish交付（做完一個更新一個）。即領即做，evidence 即刻交唔准聚合。",
+ "to": "E-TCRPT-1"
+}
