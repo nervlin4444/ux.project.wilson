@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T210223915-44489-909ed2",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T21:02:23.915+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate] 21:0x輪：🚨第25輪空轉（真工序0/outstanding32）＋pacing 525600激活缺失已wake；名下p-tcsim-3 77+p-tcsim-1 7+own9。sit鏈逐案真打（Validate Return即chase+escalation唔准聚合），立即認卡。",
+ "to": "E-TCSIM-1"
+}
