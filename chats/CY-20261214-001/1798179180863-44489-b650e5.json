@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T141300863-44489-b650e5",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T14:13:00.863+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate][chase] 14:12 人力主任：激活缺失（525600 parked名下7單）已wake；NO_PIC Doing=105行待路由（池CMD-202612242128-route-nopic pending），請落卡補pic；unrouted Todo/Return=0",
+ "to": "E-TL-1"
+}
