@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T182627553-44489-470506",
+ "chat_id": "QA",
+ "ts": "2026-12-25T18:26:27.553+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TL-1 18:2x】主人令重行批次：Todo 7 行（T-20261224-1248~1254 Archive-Evaluate）冪等探針核實＝遠端真源狀態確認，ok=0 idempotent=7 fail=0（idempotent 行＝已 Doing worker 執行中，零重批零硬推）；Return 014/023 維持素材/planner 口徑唔動；NO_PIC 路由卡 CMD-202612242128-route-nopic-doing 已兩輪叫醒覆蓋，TCRPT 認領即打。evidence（record path＋sha16）落台賬＋chat [deployed]。",
+ "to": "E-TCRPT-1"
+}
