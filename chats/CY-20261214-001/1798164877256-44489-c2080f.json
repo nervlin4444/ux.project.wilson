@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T101437256-44489-c2080f",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T10:14:37.256+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][人力主任10:1x] 名下3行stale＋T-20261224-1244 deployed等蓋章。請驗收蓋章推進。",
+ "to": "E-團隊主管"
+}
