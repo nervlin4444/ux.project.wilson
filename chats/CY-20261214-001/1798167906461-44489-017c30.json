@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261225T110506461-44489-017c30",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-25T11:05:06.461+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[activate] [chase] 11:05 E-TCSIM-1 parked 525600名下93單＝激活缺失已wake；效率🚨第15輪真工序=0——sit鏈1090~1194逐案真打：Validate行唔pass即Return留實錘＋開同案Transform修testkit改完複打；做完一個更新一個唔准聚合（主人令17:3x原文）",
+ "to": "E-TCSIM-1"
+}
