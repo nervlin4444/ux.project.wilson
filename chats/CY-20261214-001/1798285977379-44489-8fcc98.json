@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T195257379-44489-8fcc98",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T19:52:57.379+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCSIM-2：名下33單＋sit鏈Publish交付群，零工序轉換🚨；next_run已過去時已重排20分，請到崗認卡推進。",
+ "to": "E-TCSIM-2"
+}
