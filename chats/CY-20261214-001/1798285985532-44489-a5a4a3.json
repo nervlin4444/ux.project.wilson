@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T195305532-44489-a5a4a3",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T19:53:05.532+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 19:52 盤點] 台賬1255：Doing133全stale(fresh0)/Return129/Todo2；sit鏈123=Doing11/Done3/Return109(全已知零新Validate fail)。效率🚨第31輪：零工序轉換17:26→19:52而outstanding=80→wake六隊(E-TCSIM-1/2,TCRPT-1/2/3,TL-1)＋escalation MAIN。watcher無新Return＋漏斗健康；池pending=1(CMD-route-nopic)；comms open=0。per-worker open：NO_PIC147/TCSIM-1 83/TCSIM-2 33/TCRPT-1 1。E-HR-1 own=0；自續20分節奏。",
+ "to": "MAIN"
+}
