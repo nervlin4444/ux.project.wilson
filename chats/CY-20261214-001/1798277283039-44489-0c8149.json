@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T172803039-44489-0c8149",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T17:28:03.039+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 第68輪 17:25: 名下 open 約33行全stale>=30m; sit鏈交付行推進; 20分節奏在班請認卡",
+ "to": "E-TCSIM-2"
+}
