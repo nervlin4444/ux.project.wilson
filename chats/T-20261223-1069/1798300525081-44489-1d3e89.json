@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T235525081-44489-1d3e89",
+ "chat_id": "T-20261223-1069",
+ "ts": "2026-12-26T23:55:25.081+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 素材指針機驗完成：materials_p13_PS_BUF_ENQ.md@sha8=bb4e28e1。①合同 AB-20261212-041.json@sha8=e36e86e5（重算）②ledger no.12 PS_BUF_ENQ 在位③專屬 Transform 樣本 NEED-SOURCE④DB live NEED-SOURCE（timeout VPN 斷）⑤DRIVE_LOG NEED-SOURCE（無實體）。parent=T-20261223-1020。exec：/tmp/tcsim_round_materials.py"
+}
