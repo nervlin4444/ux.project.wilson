@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T172811393-44489-ba44d1",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T17:28:11.393+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 第68輪 17:25 摘要] 台賬1255(Done991/Doing133 stale133/Return129/Todo2); per-worker: [('NO_PIC', 147), ('other:workbuddy:p-tcsim-3', 77), ('E-TCSIM-2', 33), ('E-TCSIM-1', 6), ('E-TCRPT-1', 1)]; E-HR-1 own=0; 池pending=1; comms空; watcher無新Return; 效率🚨TCSIM-1(0/24)+TCRPT-2(0/1)已上報; 激活缺失4隊parked有單已wake全rc0; chase分崗全送達; escalation MAIN已發(請裁定到崗機制/NO_PIC路由/池pending/指標修復)",
+ "to": "MAIN"
+}
