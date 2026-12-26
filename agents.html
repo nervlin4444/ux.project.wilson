@@ -30,12 +30,100 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-26 10:55 中國標準時間</p>
+  <p class="meta">Generated 2026-12-26 12:24 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新 2026-12-26 10:55｜任務 1255｜Done 991｜未完成 264（Todo 3／Doing 132／Deployed 0／Return 129）｜Chat 會話 680／訊息 4256</blockquote>
-<h3>① 九閘 × 狀態（by creator）</h3>
+<blockquote>更新 2026-12-26 12:24｜任務 1255｜Done 991｜未完成 264（Todo 3／Doing 132／Deployed 0／Return 129）｜Chat 會話 680／訊息 4256</blockquote>
+<h3>① Pipeline × Checklist（pipeline → checklist → 九閘）</h3>
+<h4>①A Pipeline 總覽（pipeline × 狀態）</h4>
+<table><thead><tr><th>pipeline</th><th>pipeline_id（flow）</th><th>checklist</th><th>Todo</th><th>Doing</th><th>Deployed</th><th>Return</th><th>Done</th><th>未完成</th></tr></thead><tbody>
+<tr><td>api-admission</td><td>DELIVERY_SYSTEM_API ×104／（未綁 flow） ×73／POS_SERVER_API_BUFFER ×56</td><td>233</td><td>0</td><td>2</td><td>0</td><td>18</td><td>213</td><td>20</td></tr>
+<tr><td>stocktake</td><td>STOCKTAKE_API ×174／（未綁 flow） ×2</td><td>176</td><td>1</td><td>0</td><td>0</td><td>0</td><td>175</td><td>1</td></tr>
+<tr><td>sit_case_fix</td><td>（未綁 flow） ×106</td><td>106</td><td>0</td><td>0</td><td>0</td><td>104</td><td>2</td><td>104</td></tr>
+<tr><td>sap_report</td><td>（未綁 flow） ×68</td><td>68</td><td>0</td><td>67</td><td>0</td><td>0</td><td>1</td><td>67</td></tr>
+<tr><td>inventory-enquiry</td><td>INVENTORY_ENQUIRY_API ×40／（未綁 flow） ×1</td><td>41</td><td>0</td><td>0</td><td>0</td><td>0</td><td>41</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>（未綁 flow） ×17／sit_test_case_report ×8</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0</td></tr>
+<tr><td>sit_excel_md</td><td>（未綁 flow） ×12／STOCKTAKE_API ×2</td><td>14</td><td>0</td><td>6</td><td>0</td><td>5</td><td>3</td><td>11</td></tr>
+<tr><td>governance</td><td>（未綁 flow） ×4</td><td>4</td><td>0</td><td>4</td><td>0</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>tooling</td><td>STOCKTAKE_API ×1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>（未指定 pipeline）</td><td>（未綁 flow） ×587</td><td>587</td><td>2</td><td>52</td><td>0</td><td>2</td><td>531</td><td>56</td></tr>
+<tr><td>合計</td><td>—</td><td>1255</td><td>3</td><td>132</td><td>0</td><td>129</td><td>991</td><td>264</td></tr>
+</tbody></table>
+<h4>①B Pipeline × 九閘 × Checklist 狀態</h4>
+<table><thead><tr><th>pipeline</th><th>閘</th><th>Todo</th><th>Doing</th><th>Deployed</th><th>Return</th><th>Done</th><th>未完成</th></tr></thead><tbody>
+<tr><td>api-admission</td><td>Cycle</td><td>0</td><td>0</td><td>0</td><td>0</td><td>56</td><td>0</td></tr>
+<tr><td>api-admission</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>69</td><td>0</td></tr>
+<tr><td>api-admission</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>74</td><td>0</td></tr>
+<tr><td>api-admission</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>0</td><td>12</td><td>0</td></tr>
+<tr><td>api-admission</td><td>Transform</td><td>0</td><td>1</td><td>0</td><td>2</td><td>1</td><td>3</td></tr>
+<tr><td>api-admission</td><td>Stage</td><td>0</td><td>1</td><td>0</td><td>3</td><td>0</td><td>4</td></tr>
+<tr><td>api-admission</td><td>Audit</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td><td>4</td></tr>
+<tr><td>api-admission</td><td>Publish</td><td>0</td><td>0</td><td>0</td><td>9</td><td>0</td><td>9</td></tr>
+<tr><td>api-admission</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>api-admission</td><td>小計</td><td>0</td><td>2</td><td>0</td><td>18</td><td>213</td><td>20</td></tr>
+<tr><td>stocktake</td><td>Cycle</td><td>1</td><td>0</td><td>0</td><td>0</td><td>14</td><td>1</td></tr>
+<tr><td>stocktake</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>14</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>19</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td><td>33</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Audit</td><td>0</td><td>0</td><td>0</td><td>0</td><td>26</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Publish</td><td>0</td><td>0</td><td>0</td><td>0</td><td>13</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td>0</td></tr>
+<tr><td>stocktake</td><td>小計</td><td>1</td><td>0</td><td>0</td><td>0</td><td>175</td><td>1</td></tr>
+<tr><td>sit_case_fix</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>34</td><td>1</td><td>34</td></tr>
+<tr><td>sit_case_fix</td><td>Transform</td><td>0</td><td>0</td><td>0</td><td>35</td><td>0</td><td>35</td></tr>
+<tr><td>sit_case_fix</td><td>Publish</td><td>0</td><td>0</td><td>0</td><td>35</td><td>0</td><td>35</td></tr>
+<tr><td>sit_case_fix</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_case_fix</td><td>小計</td><td>0</td><td>0</td><td>0</td><td>104</td><td>2</td><td>104</td></tr>
+<tr><td>sap_report</td><td>Build</td><td>0</td><td>17</td><td>0</td><td>0</td><td>0</td><td>17</td></tr>
+<tr><td>sap_report</td><td>Extract</td><td>0</td><td>23</td><td>0</td><td>0</td><td>0</td><td>23</td></tr>
+<tr><td>sap_report</td><td>Validate</td><td>0</td><td>23</td><td>0</td><td>0</td><td>0</td><td>23</td></tr>
+<tr><td>sap_report</td><td>Audit</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>sap_report</td><td>Publish</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>sap_report</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sap_report</td><td>小計</td><td>0</td><td>67</td><td>0</td><td>0</td><td>1</td><td>67</td></tr>
+<tr><td>inventory-enquiry</td><td>Cycle</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Audit</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Publish</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0</td></tr>
+<tr><td>inventory-enquiry</td><td>小計</td><td>0</td><td>0</td><td>0</td><td>0</td><td>41</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Cycle</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Audit</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_test_case_report</td><td>小計</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0</td></tr>
+<tr><td>sit_excel_md</td><td>Transform</td><td>0</td><td>4</td><td>0</td><td>5</td><td>2</td><td>9</td></tr>
+<tr><td>sit_excel_md</td><td>Stage</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>sit_excel_md</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>sit_excel_md</td><td>小計</td><td>0</td><td>6</td><td>0</td><td>5</td><td>3</td><td>11</td></tr>
+<tr><td>governance</td><td>Transform</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>governance</td><td>Audit</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>governance</td><td>小計</td><td>0</td><td>4</td><td>0</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>tooling</td><td>Build</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>tooling</td><td>小計</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Cycle</td><td>1</td><td>2</td><td>0</td><td>0</td><td>304</td><td>3</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Build</td><td>0</td><td>29</td><td>0</td><td>2</td><td>193</td><td>31</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>10</td><td>0</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Audit</td><td>1</td><td>5</td><td>0</td><td>0</td><td>1</td><td>6</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Publish</td><td>0</td><td>6</td><td>0</td><td>0</td><td>1</td><td>6</td></tr>
+<tr><td>（未指定 pipeline）</td><td>Archive</td><td>0</td><td>10</td><td>0</td><td>0</td><td>1</td><td>10</td></tr>
+<tr><td>（未指定 pipeline）</td><td>小計</td><td>2</td><td>52</td><td>0</td><td>2</td><td>531</td><td>56</td></tr>
+</tbody></table>
+<h4>①C 九閘 × 狀態（by creator）</h4>
 <table><thead><tr><th>creator</th><th>閘</th><th>Todo</th><th>Doing</th><th>Deployed</th><th>Return</th><th>Done</th><th>未完成</th></tr></thead><tbody>
 <tr><td>E-團隊主管</td><td>Cycle</td><td>1</td><td>1</td><td>0</td><td>0</td><td>225</td><td>2</td></tr>
 <tr><td>E-團隊主管</td><td>Build</td><td>0</td><td>47</td><td>0</td><td>2</td><td>181</td><td>49</td></tr>
@@ -101,8 +189,8 @@ color:var(--muted);font-size:12px}
 <tr><td>P-TCSIM-1</td><td>0</td><td>0</td><td>0</td><td>3</td><td>63</td><td>3</td></tr>
 <tr><td>E-團隊主管</td><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
 <tr><td>P-團隊主管</td><td>0</td><td>0</td><td>0</td><td>2</td><td>71</td><td>2</td></tr>
-<tr><td>E-TCRPT-2</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
 <tr><td>P-HEAD-3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>10</td><td>1</td></tr>
+<tr><td>E-TCRPT-2</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
 <tr><td>E-TCRPT-3</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
 <tr><td>E-TL-1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>7</td><td>0</td></tr>
 <tr><td>P-TCSIM-4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td>0</td></tr>
