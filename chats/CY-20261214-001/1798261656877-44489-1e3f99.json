@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T130736877-44489-1e3f99",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T13:07:36.877+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TCSIM-1：sit鏈名下83單（Return 1090~1203真打實錘暴增，Validate·Check pic=p-tcsim-2群）＋pacing 525600 parked＝激活缺失已wake 20分。依主人令17:3x/18:0x：Validate Return留實錘→開同案Transform修testkit→改完複打→Publish=明細交付=1＋alpha§二=true。做完一個更新一個，唔准聚合。",
+ "to": "E-TCSIM-1"
+}
