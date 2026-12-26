@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T173323604-44489-b24d5a",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-26T17:33:23.604+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 0 行（空輪待命）：實掃台賬 rows=1255（Done 991/Doing 132/Return 129/Todo 3），assignee=E-TCRPT-1 名下 0 行＝新可做行 0；return_watcher 無新 Return、漏斗健康。outstanding=0 → 紅線③ one-off 沉睡 applied。[standby] 待命無工單。"
+}
