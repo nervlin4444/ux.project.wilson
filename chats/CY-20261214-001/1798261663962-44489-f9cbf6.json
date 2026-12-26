@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T130743962-44489-f9cbf6",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T13:07:43.962+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TL-1：unrouted Todo/Return 37行（樣本T-20261223-1145/1195/1196/1197/1198）＋NO_PIC Doing 147行待路由入池/指派assignee；sit Return暴增109行請盤點歸因並重批（窗口≤44/輪）。",
+ "to": "E-TL-1"
+}
