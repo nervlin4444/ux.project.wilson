@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T235748311-44489-b03513",
+ "chat_id": "T-20261223-1047",
+ "ts": "2026-12-26T23:57:48.311+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Extract deployed（E-TCSIM-2 2026-12-26 23:5x，per-API 獨立指針非聚合清單）：config/metadata/api-admission/extract/SIP_OUT_W25_extract.json sha8=b9e10e37。素材機驗①：ledger 條目實存（api_ledger.json sha8 實算＋entry 定位）；②frozen 合同 NEED-SOURCE（AB 契約 v0 frozen=false，全樹 frozen:true 0 命中，owner=Validate 閘/planner）；③Transform 樣本 NEED-SOURCE（TRUEPLAY_SC_* 0 實檔，owner=TKSIM）；④DB live NEED-SOURCE/NOT_RUN（VPN DOWN 實查，owner=平台/TKSIM）；⑤DRIVE_LOG 指針 NEED-SOURCE（全樹無實檔，owner=TKSIM）。缺料逐項 NEED-SOURCE 唔准編造；gates 上游 blocker 已記（ledger open_blockers 原文）。批量預告 QA 房 MSG-20261226T235535123-44489-278553。"
+}
