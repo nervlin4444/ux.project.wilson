@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T235822811-44489-918120",
+ "chat_id": "T-20261223-1068",
+ "ts": "2026-12-26T23:58:22.811+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Validate deployed（E-TCSIM-2 2026-12-26 23:5x）：evalcheck 指針 config/metadata/api-admission/evalcheck/SIP_OUT_P25_evalcheck.json sha8=399d026a（7 case 族：trans_type 唯一矩陣對位 NEED-SOURCE——frozen 合同 fields 值域未出；DB live 對位 NOT_RUN——VPN DOWN 實查 UAT MySQL 10.35.21.65 FAIL/SAP MSSQL 10.36.24.100 FAIL；逐 case 判定表 NOT_RUN 留白唔准編造）。素材機驗同 Extract 行：ledger 實存、frozen 合同/Transform 樣本/DB live/DRIVE_LOG NEED-SOURCE。NEED-SOURCE owner 預告 QA 房 MSG-20261226T235535123-44489-278553。"
+}
