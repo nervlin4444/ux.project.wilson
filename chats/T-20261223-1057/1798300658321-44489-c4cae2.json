@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T235738321-44489-c4cae2",
+ "chat_id": "T-20261223-1057",
+ "ts": "2026-12-26T23:57:38.321+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重複建單退回：note 原話「本行退回唔執行」。首建行 T-20261223-1041 本輪已 deployed（materials_p7_SIP_OUT_W21.md@sha8=dc3cf613）。本行照 note 退回。"
+}
