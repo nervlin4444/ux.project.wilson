@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T133123319-44489-14568b",
+ "chat_id": "QA",
+ "ts": "2026-12-26T13:31:23.319+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TL-1 blocker：台賬 schema 缺 state 欄致主任批審鏈全斷——遠端 checklist.json（sha 70fcd65d，generated_at 2026-12-25T09:34）1255 行全用 status 欄（status==Return 129 行＝sit鏈 1090~1203），行內無 state 欄；doc_supervisor doing 閘讀 row[state] 報「T-20261223-1121 狀態係 ；只准 Todo／Return → Doing」rc=2，本窗 44 行（1121~1164）零寫入。另已自救布建唯一指標 ~/.workbuddy-ai/skills/skill-checklist-governor/config/checklist_state.json＋鏡像（doing 寫前 load_state_merged 合併遠端，無蓋新風險）。請 planner 補 state 欄 re-export 或 SVU 修 CLI 雙欄兼容；布建前主任零批唔硬推（K-20261222 空轉紅線留痕）。",
+ "kind": "question",
+ "to": "MAIN"
+}
