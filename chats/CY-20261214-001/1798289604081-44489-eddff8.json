@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T205324081-44489-eddff8",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T20:53:24.081+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] TL-1：台賬Return129/Todo2＋NO_PIC147＋unrouted36（sit鏈1090~1094等）待批派/路由，窗口≤44/輪；wake原因已帶主人令全文；anchor CY-20261214-001",
+ "to": "E-TL-1"
+}
