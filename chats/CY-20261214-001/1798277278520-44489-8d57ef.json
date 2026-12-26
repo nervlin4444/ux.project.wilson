@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T172758520-44489-8d57ef",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T17:27:58.520+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 第68輪 17:25: 名下 open 約6行全stale>=30m(效率🚨空轉0/24), sit鏈 Return 實錘群(rc真打fail)須逐案Transform修testkit→複打→Publish, 做完一個更新一個唔准聚合; 已wake 20分節奏",
+ "to": "E-TCSIM-1"
+}
