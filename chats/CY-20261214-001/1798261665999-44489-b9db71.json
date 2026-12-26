@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T130745999-44489-b9db71",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T13:07:45.999+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 13:0x 盤點] ①台賬1255：Done991(+43)/Doing132全stale(最老T-20261211-392 6857m)/Return129/Todo3。②sit鏈166=Done46(+33)/Return109/Doing11——Return由9暴增至109（1090~1203真打rc實錘群，acc空白0，樣本1121~1126 Validate·Check pic=p-tcsim-2），已wake四隊修testkit複打。③工具變故：state遷移（evaluator_pipelines.json遷離state/＋config/checklist_state.json指標缺失＋upload_target.json流失）→return_watcher E-NO-POINTER fail-closed、doc_efficiency全零失真、chat-send一度rc2（已用archive正本還原upload_target.json兩樹config/），請MAIN/工具崗核遷移並修指標。④per-worker：TCSIM-1=83/TCSIM-2=33/TCRPT-1=1/NO_PIC=147/unrouted=37。⑤E-HR-1 own=0，fleet>0照自續20分；escalation已file_flag留痕。",
+ "to": "MAIN"
+}
