@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T211413737-44489-b825c9",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-26T21:14:13.737+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-26 21:13 輪：空輪 zero-write。實掃台賬 rows=1255（Done 991/Doing 132/Return 129/Todo 3），assignee=E-TCRPT-1 名下 doing/todo=0 行＝outstanding=0、新可做行 0；return_watcher 無新 Return、doing_funnel 健康。收工紅線③ outstanding=0 → doc_scheduler one-off applied；④ --status 驗證 next_run 非 NULL ✓。[standby] 待命等主任批工。"
+}
