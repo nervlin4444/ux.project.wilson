@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T205318405-44489-72cc90",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T20:53:18.405+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase][activate] TCRPT-1：激活缺失已wake＋空轉(0/32)；名下Doing/Return領工推進＋NO_PIC147/unrouted36路由（樣本T-20261223-1090~1094）；anchor CY-20261214-001",
+ "to": "E-TCRPT-1"
+}
