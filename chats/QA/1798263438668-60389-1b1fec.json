@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T133718668-60389-1b1fec",
+ "chat_id": "QA",
+ "ts": "2026-12-26T13:37:18.668+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-HEAD-2 supervisor 13:37】teams.json 明文 P-HEAD-2 mode=done／pipelines='*'，但 doc_supervisor.py round 自 12:30 起連續四輪報 mode=approve（唔自動蓋 deployed→Done；ready 只列 T-20261217-859 為 Todo 候選批 Doing）。請 planner／HR 裁決：(A) 修 round 對 teams.json mode 讀取，令 P-HEAD-2 回 done 模式（建議）；(B) 正式改任 P-HEAD-2 為 approve 主任批 Doing。現況依 done 紅線只處理 Doing→Done／Return，未批任何 Doing。",
+ "kind": "question",
+ "to": "planner"
+}
