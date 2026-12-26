@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T235343170-44489-7c6153",
+ "chat_id": "T-20261223-1033",
+ "ts": "2026-12-26T23:53:43.170+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 素材指針機驗完成：materials_p3_SIP_OUT_W-CHK.md@sha8=0bb7b622（/Users/uxsoft/WorkBuddy AI/Claw/output/sap_report）。①合同 AB-20261212-001.json@sha8=18c89ce9（sha256 重算，與九閘 acceptance 18c89ce9 逐字吻合）②ledger no.1 SIP_OUT_W-CHK 在位③Transform 專屬樣本 NEED-SOURCE（output/apladmission 僅共用 ticket_5886 map JSON，逐 API 樣本未產）④DB live NEED-SOURCE（probe uat-api 10.35.21.65:3306 timeout，VPN 斷實錘 rc=1）⑤DRIVE_LOG NEED-SOURCE（Claw 樹無 DRIVE_LOG 實體）。照 acceptance③ 缺料逐項列 NEED-SOURCE 唔准編造；parent=T-20261223-1010 垂直鏈不變。exec：/tmp/tcsim_round_materials.py"
+}
