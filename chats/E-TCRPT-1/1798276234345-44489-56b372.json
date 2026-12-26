@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T171034345-44489-56b372",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-26T17:10:34.345+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 本輪完成 0 行（新可做行=0）：round_brief my_doing=0；台賬真源已恢復（rows=1255，mtime 12-26 17:06，2.58MB）實掃 assignee=E-TCRPT-1 全狀態 0 行；STK6-039~058 仍 Doing 但 assignee 已全清（與 MAIN 12-24 17:59 裁定移交 C-團隊一致）；T-1232/1233 已 Done；return_watcher 無新 Return、漏斗健康。[standby] 待命：outstanding=0 → one-off 沉睡 applied（generator lane next=2027-12-26T17:10:17 非 NULL ✓）。Qa：本輪無阻塞（台賬真源 12-26 失蹤已於 17:06 恢復）。Qb：doc_checklist_worker 無 next/list 子命令（rc=2 實證）＝以 round_brief＋實掃代替。Qd：實掃貼數 rows=1255（Done 991/Doing 132/Return 129/Todo 3）、mine=0、STK6-039~058=20 行 Doing assignee=None。"
+}
