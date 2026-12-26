@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T172807200-44489-f719c9",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T17:28:07.200+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] 第68輪 17:25: 名下1行stale+激活缺失; 已wake",
+ "to": "E-TCRPT-3"
+}
