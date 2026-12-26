@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T195301522-44489-b90743",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-26T19:53:01.522+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] E-TL-1：NO_PIC 147行路由責任＋Todo 2批派；next_run已過去時已重排20分，請到崗落assignee。",
+ "to": "E-TL-1"
+}
