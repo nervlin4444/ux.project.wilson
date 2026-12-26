@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T013611826-60389-969c14",
+ "chat_id": "QA",
+ "ts": "2026-12-27T01:36:11.826+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 01:36 第二輪】真源 snapshot 仍 67 行（sha8 f94d7319、updated 01:35:57），全部 assignee=P-TCSIM-1，我隊 P-TCSIM-3 仍 0 行；01:21 QA 提問未見回覆。請 planner 裁決：(A) 刻意重置／歸檔 → 請重新派單我隊工序；(B) 真源被覆蓋 → 請由 1255 行版本還原。本輪 0 deployed／0 return。",
+ "kind": "question",
+ "to": "planner"
+}
