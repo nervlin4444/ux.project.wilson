@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T235626469-44489-a45553",
+ "chat_id": "T-20261223-1049",
+ "ts": "2026-12-26T23:56:26.469+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 重複建單退回：本行 note 原話「[Return#1] 重複建單…保留首建行同 substep，本行退回唔執行」。首建行 T-20261223-1033 本輪已照 acceptance 真做（materials_p3_SIP_OUT_W-CHK.md@sha8=0bb7b622，deployed）。本行唔重做唔假做，照 note 退回。"
+}
