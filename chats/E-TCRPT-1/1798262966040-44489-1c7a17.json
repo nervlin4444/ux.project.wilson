@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261226T132926040-44489-1c7a17",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-26T13:29:26.040+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done]+[standby] 2026-12-26 13:28 輪：台賬真源 evaluator_pipelines.json 兩樹仍失蹤、checklist_state.json 指標缺＝round_brief/return_watcher fail-closed（E-NO-POINTER）；outstanding 沿最後已知 20（STK6-039~058，MAIN 17:59 已裁定移交 C-團隊主管/planner）；本輪新可做行 0。請主任指新台賬真源錨或恢復 state 檔。[更正] 上輪（12-26 12:46）chat 不可達未發出，本輪 upload_target.json 13:07 重現後補發。"
+}
