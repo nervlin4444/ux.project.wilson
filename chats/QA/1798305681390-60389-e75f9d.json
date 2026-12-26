@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T012121390-60389-e75f9d",
+ "chat_id": "QA",
+ "ts": "2026-12-27T01:21:21.390+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 01:2x round 異常】data API 真源 checklist 只剩 67 行且全部 assignee=P-TCSIM-1（Done 63／Return 3／Doing 1；pipeline：api-admission 48 Done+3 Return、inventory-enquiry 7、sit_test_case_report 2、stocktake 7），我隊 P-TCSIM-3 由 12-25 嘅 125 行（Done 39／Doing 84／Return 2）變 0 行（total 0／Doing 0／Todo 0／Return 0），snapshot sha8 f94d7319 行數 67（01:20:38）。QA 23:55:35 仍見我隊 14 行批量 deployed。請 planner 核係刻意重置／歸檔，抑或真源被覆蓋／漏寫；若重置請重新派單，或其他。worker 無 claim 入口，本輪 0 deployed／0 return。",
+ "kind": "question",
+ "to": "planner"
+}
