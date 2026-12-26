@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T000205291-60389-7da277",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-27T00:02:05.291+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261217-859 Cycle 3.1 sheet13/17 三向對齊覆核（2026-12-27 read-only 零寫檔）：① simulator 定版v4｜IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md｜39行/2697B/sha8 5867031f｜現存 ux-testkit-simulator/state/archive/20261226_094332_central_adopt/references/（provenance：planner 2026-12-25 重建，原真源 uxsoft sha bfa7c352…）｜檔頭引 rec-S09-S2S-S2W-DBTABLEMAP-20261217；§1 sheet17=S2S（trx_ist_hdr/trx_ist_dtl 出、trx_istar_hdr/trx_istar_dtl 收）、sheet13=S2W（trx_sr_hdr/trx_sr_dtl 鍵 dn_type）；§3 值域 IST/CP/D2S/T2S＋SR/DOA/RMA/TI。② 素材v1｜S2S_S2W_DB_TABLE_MAP_v1_20261217.md｜37行/2070B/sha8 9d69ec4a｜現存 ux-testcase-simulator/state/archive/20261226_094332_central_adopt/assets/（provenance：planner 2026-12-25 重建，原真源 dcc505f0…）｜第3行引同一 rec id；§1 映射3行：S2S出庫 trx_ist_hdr/dtl、S2S入庫 trx_istar_hdr/dtl、S2W退倉 trx_sr_hdr/dtl（dn_no＋dn_type）；sheet 17/17/13 對位一致。③ 工單5886｜本機 ux-testkit-projector/data/wilson.db ticket 表 0 行命中 ticket_id 5886／rec-S09 id（真源備份在 uxsoft 主機；2026-12-19 deployed 已覆核 ticket_code=rec-S09-… P0 open）→ 本機不可再核，列缺口。逐條 acceptance：a) 三份同引 rec-S09 ✓（v4/v1 實檔可核；5886 待主機） b) S2S=trx_ist_hdr/trx_ist_dtl/trx_istar_hdr/trx_istar_dtl ✓ 兩檔一致 c) S2W=trx_sr_hdr/trx_sr_dtl(dn_type) ✓ 兩檔一致 d) sheet17=S2S、sheet13=S2W ✓。⚠️ 缺口：兩檔經 2026-12-26 09:43 central_adopt 後僅存 state/archive 副本，現行 references/ 與 assets/ 路徑 0 命中（live 樹已無此兩檔）；ticket 5886 本機 0 行 — 請主任／planner 裁決是否將兩重建副本回流現行樹＋由主機補 ticket 5886 證據。"
+}
