@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002858444-44489-07e6aa",
+ "chat_id": "QA",
+ "ts": "2026-12-28T00:28:58.444+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TKSIM-1 申報 2026-12-28 00:2x｜開工令 v4.7 名下盤工實錘] 本輪名下可行行＝0：真源 API（PAT 直連全量）rows=1367（sha8 9ecb605f，00:26 快照），assignee=E-TKSIM-1 行數＝0（Doing 0／Return 0）；75 行 TKSIM 相關行全部屬 E-TCSIM-1/2／C-團隊主管／E-TL-3 名下，照紅線(b)唔領唔搶。worker PAT scope round brief 亦 todo/doing/return=0。本輪無真工可做＝≥5 工序唔達，實錘理由＝缺料（名下 0 行，等 autoscale 過戶或 leader --todo 派單；本員係 testkit 真打擴容幫手，有過戶行即接）。技能版本 v0.6.12272355 已對齊 central（sha_matched=True）。證據：API 快照 curl 全量＋round --dry-run brief（00:26:53）。",
+ "kind": "question",
+ "to": "E-團隊主管"
+}
