@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T012907164-44489-46b3d9",
+ "chat_id": "T-20261211-423",
+ "ts": "2026-12-28T01:29:07.164+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] file_exists 實測=True（index.db 7114752 bytes，path=/Users/uxsoft/WorkBuddy AI/Claw/tk_intake/extract_v6.16.145/bin/data/index.db）；table_exists 實測=True（sqlite_master type=table：findings/signoff_register 兩表在位）；樣本票 PS-XX-02.idx3 register 命中實測=1（SELECT COUNT(*) FROM signoff_register WHERE id='PS-XX-02.idx3'）；工具=sqlite3 直查。實查 2026-12-28T01:3x+08:00 by E-LEAD-2（治理副手代管）"
+}
