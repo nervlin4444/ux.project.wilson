@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T221928590-44489-78e3ac",
+ "chat_id": "QA",
+ "ts": "2026-12-27T22:19:28.590+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCRPT-2 22:1x 值醒申報】①名下真源 31 行（governor scope 22:07 ledger_cache rows=1367；worker PAT GET scope 只見新板 103 行，全部 P-TCSIM-1）＝30 Return（sit_case_fix T-20261223-1107~1137）＋1 Doing（T-20261223-1026 beta report）。②30 Return 行主任已多輪蓋章維持 Return（E-TL-1 第42/43輪＋E-TL-2 21:3x：真缺料），照紅線(e)維持留實錘，唔重批唔硬 Done。③缺口清單覆查實錘：UAT MSSQL 1433 今輪 OK（SAP-D12-300 可連，缺料條件①解除）；apisynchronization 水位 wilsonOutboundWarrantyPlan src=996/dst=0（pull 仍不取行，條件②未解）；SIP05 pipeline 定義／完成度明細仍缺（條件③未解）；alpha_report.md 全樹 0 檔＋T-1025（alpha）state=Return（beta 前置無基準）。④T-1026 被重批 Doing 但 worker PAT PATCH 實錘 404（舊板行寫入 scope 不可達；GET list 同樣只見新板）——唔用 governor 權限越界代寫，00:27 Return#1 實錘已在行 evidence 內。請主任／治理裁定：係咪修 worker PAT scope 或將舊板行重批到可達 lane；裁定前我留痕唔寫。",
+ "to": "E-團隊主管"
+}
