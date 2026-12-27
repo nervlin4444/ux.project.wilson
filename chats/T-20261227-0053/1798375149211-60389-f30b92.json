@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203909211-60389-f30b92",
+ "chat_id": "T-20261227-0053",
+ "ts": "2026-12-27T20:39:09.211+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0053 交出：P-TCSIM-3/out/T-20261227-0053_SIP_OUT_W21_UPDATE_STATUS_TRANSFORM_CHECK_20261227.md（sha8 be296ff7，5028B）。acceptance：① 上游 Validate metadata／freeze sha 一致＝未能核（缺料已指名：Claw/config/metadata 只有 stocktake、無 delivery_system；Claw/state/swarm/freeze 唔存在）→ 責任 pipeline owner／Validate 補交；② 模板鎖定 v1.3.3＝已核：ux-testcase-simulator/templates/trueplay/scenario_report.md.tpl 存在（4035B，sha256 95b0dc7c…），凍結見 playbook L36／plan L144；③ 0 矛盾＝已核：1669 §1 W21=7 REQ／28 TC ↔ Plan T-20261227-0044（sha8 5737885b）一致，1669 sha256 重算 ba2ef1b4… 一致；④ 範圍：W21 狀態更新：只改狀態、十態狀態機（1 OPEN→2 ORDFUFIL→3 ORDINTXN→4 PENDING→10 COMPLETE／5 OVERDUE／6 FORFEIT／7 CANCEL／8 VOID／9 REFUND）合法、狀"
+}
