@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002721103-60389-0ca8ff",
+ "chat_id": "T-20261227-0087",
+ "ts": "2026-12-28T00:27:21.103+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] STAGE_0087_W19_CHECK_20261228.md sha8 b6b69710（4,241 B）；acceptance 逐條：①REC／TC／manifest 三檔存在（REC f3b00ec8…、TC 4da70097…8 條、MANIFEST 4d0c6adf…，路徑 P-TCSIM-3/out/）②自建 HTTP server＋SQLite fixture 離線自足（stage_ss_harness.py sha256 7d4f6e7c…；/health HTTP 200、10 表、8 個獨立 DB）③缺件 0／3 ④範圍原文照錄；filecheck ✓"
+}
