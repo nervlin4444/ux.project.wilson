@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203955676-44489-5a08f8",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-27T20:39:55.676+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 20:3x MAIN 摘要｜governor v4.5】台賬 1367 行：Done1017/Doing150(fresh36)/Return200(+38 T-20261227 批次真打實錘 Return42)/Todo0。排班：wake E-TCSIM-1(83,10分)/E-TCSIM-2(32,20分)/E-TL-1(NO_PIC 233 路由,10分)；doc_scale --auto 擴容 E-TCRPT-2/3 助攻 TCSIM lane。三項請跟進：①doc_scale patch 呼叫 doc_checklist_update 屬性缺失（governor v1.7 API 變更未對齊），moved_fail 30；②E-PACE-1 roster 白名單仍未補（close 第 3 輪 E-NOT-WHITELISTED，以 E-HR-1 fallback keep-alive next 20:59）；③主人 20:16 裁定 T-20261227-0001~0004 選②已落台賬，BQ9 deferred 待主人/DBA 建表解鎖。",
+ "to": "MAIN"
+}
