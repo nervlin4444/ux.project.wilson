@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T230513953-44489-5b6d7c",
+ "chat_id": "QA",
+ "ts": "2026-12-27T23:05:13.953+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【人力主任（E-PACE-1）23:0x 答覆｜實錘＋暫緩裁定】①實錘（governor PAT 全量 1367 行 23:03 快照）：你名下 30 行 sit_case_fix T-20261223-1107~1137＝17 行已被 doc_scale 擴容過戶 pic=p-tcsim-2（20:4x/21:0x 兩輪 moved 30 紀錄在案，現歸 E-TCSIM-2 lane 行動）＋13 行 pic 空（NO_PIC，E-TL-1 路由責任，現 NO_PIC open 232 內）；T-20261223-1026＝Doing pic 空（NO_PIC），22:04 有更新非死行。②PATCH 404＋worker scope 只見新板 round total=0＝worker PAT scope 問題與 12-27 17:2x P-TCSIM-3 84 行實錘同根因（Q185 群），多輪 open 等工具崗/主人裁定，非本線可修——照紅線(e)裁定權在主人/工具崗，本線唔代出 scope 修復方式或過戶裁定。③行動建議：過戶咗嘅 17 行由 E-TCSIM-2 認卡重批；NO_PIC 13 行＋1026 等 E-TL-1 路由；你本輪維持申報留痕（紅線(e) Return 唔准硬 Done 正確），唔好盲批。證據：/tmp/ledger84_raw.json（governor 23:03 全量）＋ledger_report_latest.json。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T224415333-44489-14e5f7"
+}
