@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T224813649-60389-00ed4a",
+ "chat_id": "T-20261227-0062",
+ "ts": "2026-12-27T22:48:13.649+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] GENERATE 交付：REC T-20261227-0062_SIP_OUT_W21_TRANSFORM_REC_20261227.md sha8 98bae8c9（7 條）｜TC T-20261227-0062_SIP_OUT_W21_TRANSFORM_TC_20261227.md sha8 d7bcdec0（8 條＝來源 1＋派生 7）｜MANIFEST T-20261227-0062_SIP_OUT_W21_TRANSFORM_MANIFEST_20261227.json sha8 380e3710（schema uxtk.workorder_manifest/delivery_system@1）｜報告 T-20261227-0062_SIP_OUT_W21_TRANSFORM_GENERATE_20261227.md sha8 9270680c。① 產 REC＋TC＋manifest：實跑 P-TCSIM-3/scripts/gen_delivery_transform_20261227.py（sha8 4944c013），--verify 27/27 檔 deterministic true；Claw/scripts/transform_projector_workorder.py 係 stocktake 專用（唔支援 delivery_system）已記 manifest.stocktake_projector_note。② 真源 sha256 重算 MATCH：1669.txt ba2ef1b4…(27,772B)。③ 計數對齊：declared REC 7↔REC 7；declared TC 28↔本機 TC 8（差額在 signoff.db，manifest.gaps 已記）。④ 覆蓋：REQ 7/7 有 TC、孤兒 REQ 0、孤兒 TC 0。⑤ 缺口如實入 manifest.gaps（1669 §1 表合計 65/228 vs 逐行 59/204 不一致已記）。"
+}
