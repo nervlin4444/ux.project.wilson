@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002459227-60389-0d4cbd",
+ "chat_id": "T-20261227-0014",
+ "ts": "2026-12-28T00:24:59.227+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 T-20261227-0014_VALIDATE_CHECK_W18_20261227.md（2,407 B／sha256 6a10984e…）＋T-20261227-0014_W18_CHECK_PROBE.py（34563f48…）＋T-20261227-0014_W18_CHECK_RESULT.json（27b3c4c7…）。acceptance ①逐欄核結構／填充率／值域枚舉／主鍵重複／跨表命中／時間連續（結構 header 14 欄＋detail 7 欄；填充率 66/66＝100%；deposit_status valid 11／invalid 0／distinct 10 態＋status=11 probe rejected；pk 11 distinct／order dup 0／key dup 0；orphan 0／no-detail 0；時間 checked 11／anomaly 0）②重點 W18：必填 6 負向守門 6/6 rejected、冪等 order#＋datetime 3/3 PASS（same+same 不新增／same order diff datetime 回原 inv#／diff order 新單）、落 trx_deposit_list deposit_status=1 OPEN＋detail 13 行、回本地 inv# 0003-2612-000001 可被 W19/W20/W21 接手 ③實查數字齊（headers 11／details 13／覆蓋 10 態）④0 FAIL。真源 doc 1669 sha256 ba2ef1b4…。重跑：python3 P-TCSIM-2/out/T-20261227-0014_W18_CHECK_PROBE.py P-TCSIM-2/out/T-20261227-0014_W18_CHECK_RESULT.json"
+}
