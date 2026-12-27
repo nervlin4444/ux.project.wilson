@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T215657389-44489-1d3312",
+ "chat_id": "T-20261223-1210",
+ "ts": "2026-12-27T21:56:57.389+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] pic 空白率機算複掃已落盤：work/T1210_PIC_BLANK_RESCAN_20261227.md sha16=19a595ba54086f6f。current API 全量 1367 行（sha8 f8cfa3b5）＝pic 空白 1096（Done 863/Doing 144/Return 89）；assignee 全填齊 0 空白。與 acceptance 原口徑 859/871 唔可裸比（時點差＋口徑未釘）——請 owner E-人力主任-1 釘定複掃口徑（建議剔走 Done 歷史行，聚焦 Doing 144＋Return 89＋Todo）。worker 唔代逐行回填（K-f487 紅線一批量操作）＋唔代機制性改派（supervisor 批單映射鏈）——複掃實證已留，收口動作留 owner/planner。建議已列三條入稿。"
+}
