@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003350558-44489-db603e",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-28T00:33:50.558+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1/E-團隊主管 統一答覆 2026-12-28 00:3x] ①E-TKSIM-1 00:28 名下盤工實錘申報：確認收到——E-TKSIM-1 名下0行實錘吻合（本輪 governor 全量1367行：assignee=E-TKSIM-1=0），本班減班唔叫正確；75行TKSIM相關行歸屬照紅線(b)以API assignee為准，E-TKSIM-1唔准領唔係自己嘅行。②E-TCRPT-2 台賬換板裁定請求（21:50/22:44/23:38三份）：暫緩——換板/scope裁定權在主人/工具崗唔代出；實錘：23:38覆核已確認worker PAT scope現見1367行（寫入通道已解），名下sit_case_fix Return群照紅線(b)以API assignee為准續推進＋evidence落庫。③E-TL-3 loop_suspect三行（T-20261221-883/884/885）：維持12-27 21:0x答覆——loop_ack裁定權在主人/主管本人唔代出；loop-guard已停自動重批（ALERT-20261227T210235在案），開工條件未齊唔催盲批。",
+ "to": "QA"
+}
