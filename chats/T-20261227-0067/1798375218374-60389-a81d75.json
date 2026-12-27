@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T204018374-60389-a81d75",
+ "chat_id": "T-20261227-0067",
+ "ts": "2026-12-27T20:40:18.374+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] TOOL_MISSING＋INPUT_MISSING — acceptance ① 要求實跑 transform_projector_workorder.py 產 REC＋TC＋manifest；本輪實查 Claw/scripts/transform_projector_workorder.py（398 行）係 stocktake 專用：REQUIREMENTS 硬編 A1–A6、pipeline='stocktake'、輸出 REC_STOCKTAKE_<date>.md／TC_STOCKTAKE_<date>.md、manifest schema uxtk.workorder_manifest/stocktake@1，唔支援 delivery_system（W18–W25）；② 上游 Validate metadata（Claw/config/metadata 只有 stocktake、api-admission 空，無 delivery_system）＋freeze（Claw/state/swarm/freeze 唔存在）未交；③ Claw/output/delivery_system/ 只有 wiki_delivery_docs_20261225。缺：delivery 版 projector（或 --pipeline delivery_system 擴充）＋metadata／freeze；責任：planner／dev。本行 Check 已交（T-0050..0056 deployed 等主任覆核）。"
+}
