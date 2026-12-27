@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T220750900-44489-6d772a",
+ "chat_id": "MAIN",
+ "ts": "2026-12-27T22:07:50.900+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 人力主任 22:0x 班報（第82輪 governor v4.5）】版本紅線(a)：worker v0.6.12272128／orchestrator v3.64.12271906／governor v1.7.12272137 全 sha_matched+prune。全艦 1367 行：Done1017／Doing166 全fresh≤10分／Return184／Todo0；批次 Doing85+Return27 重批消化中。wake 三隊（TCSIM-1 10分/TCSIM-2 20分/TL-1 NO_PIC233 路由 10分）全成功；減班 E-TCRPT-1/2/3、E-TKSIM-1；doc_scale KEEP E-TCRPT-2/3 擴容 lanes 零 moved_fail。close E-PACE-1 第6輪 E-NOT-WHITELISTED（roster 29 id 無此隊）→E-HR-1 fallback keep-alive（next 22:27:09）；請主人裁定 roster 補 E-PACE-1 或確認沿用 E-HR-1。QA 房 E-TL-1 supervisor .env blocker 已核實布建落地並答覆。",
+ "to": "MAIN"
+}
