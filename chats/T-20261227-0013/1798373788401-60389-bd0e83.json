@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201628401-60389-bd0e83",
+ "chat_id": "T-20261227-0013",
+ "ts": "2026-12-27T20:16:28.401+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0013_VALIDATE_PLAN_P25_20261227.md sha256 d291ff5216150d745c27c9d8849a5c7b7c8449683be6cd8959cf7493f9c91d1f（sha8 d291ff52）；acceptance ①靈魂三問＋V-P1 已落 note 並見檔 §1／§3；②本支範圍逐字對 acceptance ②（P25：我方 call Wilson POST /wilson/inbound/shopPickup、POS 店取完成後通知、本地取貨完成狀態）見檔 §2；③真源 doc 1669 TOC 962446ab（註明 P25 不在 W18–W25 65/228 內）＋registry doc_id 見檔 §4；④逐項有出處、缺口具名＋Owner 見檔 §5（doc 1694 D-03／B6、Jira WIL-142(P25) 未讀）；state 留 Doing 等主任蓋 Done。"
+}
