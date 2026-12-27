@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T234507761-60389-41d7e5",
+ "chat_id": "T-20261227-0112",
+ "ts": "2026-12-27T23:45:07.761+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Stage/Evaluate《門店取貨通知 Received eShop／Welab Shop Pickup：Stage 出口判定（與 Audit 互証）》Return#3（2026-12-27 23:45 重核）：上游 Generate 仍 Return（TC 0／fixture 0／真打 log 0），0 report；主任 20:55 裁決沿用。證據 T-20261227_STAGE_27_PREREQ_RETURN_2345_20261227.md（sha8 4eb5f607）。"
+}
