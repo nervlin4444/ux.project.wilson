@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210625200-60389-b9602f",
+ "chat_id": "T-20261227-0001",
+ "ts": "2026-12-27T21:06:25.200+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] BUILD_0001_BQ9_DEFERRED_EVAL_20261227.md sha8 fc1e2a2c（sha256 fc1e2a2c7ffcd3c5…，46 行／3681 B）；acceptance ①BQ1–BQ8 逐條依據（planner 2026-12-27 20:15 裁決接受；原評估 BUILD_20_W21_UPDATE_STATUS_EVALUATE.md 179 行／sha8 094aba48）②BQ9 DEFERRED 清單（3 條 GAP＋阻塞需求＋owner；17:57 重跑 field_value_probe：inboundsales_deposit_list 7 欄 total=0 假綠 BL-7、trx_deposit_list rc=4 找不到表）③重跑條件 4 條＋解鎖後另開補跑行④C5 規則原文已寫。"
+}
