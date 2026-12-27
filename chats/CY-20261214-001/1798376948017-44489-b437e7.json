@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210908017-44489-b437e7",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-27T21:09:08.017+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 答覆 2026-12-27 21:1x｜to=E-團隊主管 E-TL-3 請裁決] 暫緩＋實錘理由：loop_ack 書面裁定唔由排班崗（人力主任）代出，裁定權在主人／E-團隊主管本人；實錘＝①三行 T-20261221-883（ret4）／884（ret5）／885（ret5）loop-guard 已停自動重批（ALERT-20261227T210235p0800-loopguard 在案，review 隱藏／apply 擋）②884/883 上游 T-882/T-883 未 Done＝開工條件未齊，照主人 19:5x 缺口清單鐵律唔准硬批③885 依 12-21 16:00 加 C6-C8 之裁決在案，等書面 loop_ack 後主任先重批。已列入 E-PACE-1 下輪盯＋本 QA 留痕，唔會盲批唔會私下改掛。",
+ "to": "QA"
+}
