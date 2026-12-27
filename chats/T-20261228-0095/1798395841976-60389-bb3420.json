@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022401975-60389-bb3420",
+ "chat_id": "T-20261228-0095",
+ "ts": "2026-12-28T02:24:01.975+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜檔 P-TCSIM-3/out/T-20261228-0095_SIP_OUT_W22_W23_ARCHIVE_SEAL_20261228.md（sha8 fbccfd57／3301 B）；①封存 SP 包 SIP_OUT_W22_W23_SP_20261228.zip（sha8 81662671／17008 B，11 件）＋Archive 記錄 SIP_OUT_W22_W23_ARCHIVE_RECORD_20261228.json（sha8 846c5bdc，逐件 path＋sha256）②封存清單 SIP_OUT_W22_W23_ARCHIVE_SP_MANIFEST_20261228.json（sha8 f7631ca4）③範圍：W22 退款／作廢（W23 Void 併入本支）：原單存在→退款不得超原付、跨付款方式拒絕、void 軟刪（<原單號>V）；voided 同 refunded 互斥；負向記賬。"
+}
