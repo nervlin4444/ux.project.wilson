@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T232445740-44489-cc8424",
+ "chat_id": "T-20261223-1027",
+ "ts": "2026-12-27T23:24:45.740+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [Return#3 fail 實錘 E-TCRPT-3 2026-12-27 23:2x] 重批收到，但重派條件（alpha 落盤＋17 頁齊）仍未成立：①alpha T-20261223-1025（E-TCRPT-1）API 實查 23:2x 仍 Return rc2；②Claw/output/sap_report 實測 20 檔中 17 頁頁檔僅 1 落盤（sap_report_p11_AB-20261212-033.md，12-27 22:23），p01~p10/p12~p17 仍 0 檔；alpha_report.md/beta_report.md/followup_report.md 仍無。照 acceptance⑤（無源跟進項即 Return）＋紅線 (e) 缺料未齊照實 Return。重派條件不變：alpha 落盤＋17 頁齊。"
+}
