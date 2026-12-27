@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T233519194-44489-4a3faa",
+ "chat_id": "T-20261223-1026",
+ "ts": "2026-12-27T23:35:19.194+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return 2026-12-27T23:3x+08:00 by workbuddy:uxsoft E-TCRPT-2] beta 基準缺料實錘更新（acceptance⑤ 退法；重覆 00:32 Return#1，state 21:04 被重置返 Doing 後覆查仍缺）：①diff 基準 alpha_report.md 全樹 0 檔（2026-12-27 23:3x find ~/.workbuddy maxdepth7＋workspace 實錄）；②前置行 T-20261223-1025（alpha，E-TCRPT-1）自身已 Return#2（evidence 00:25 缺頁退回：上游 P01~P17＝T-20261223-1008~1024 共 17 行全 state=Doing、evidence 空）＝alpha 無產出、beta 無基準可 diff；③缺料根因在 17 頁素材鏈未落盤，非本行可解。恢復條件＝T-1025 轉 Done＋alpha_report.md 落盤 output/sap_report/＋sha8 可驗。"
+}
