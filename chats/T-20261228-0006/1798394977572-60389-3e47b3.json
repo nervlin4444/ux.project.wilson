@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020937572-60389-3e47b3",
+ "chat_id": "T-20261228-0006",
+ "ts": "2026-12-28T02:09:37.572+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Plan plan_w24_confirm_delivery.md sha8 0681e725（path P-TCSIM-2/out/Audit/Plan/plan_w24_confirm_delivery.md，74 行／6113 B，sha256 0681e7252dc19914ec9842925aeeaeecd36c98098513d094bf65d01277bba999）｜acceptance：①素材清單表 9 件 4 類（REC 4／TC 1／fixture 2／Stage真打報告 2）每行 path＋sha8 9/9；②trueplay 範圍表 13 TC（4 明列 TC＋9 契約檢查）必打 13/13＝100%，locked template v1.3.3 七段；③阻塞缺件 0、非阻塞缺口 6 條具名＋Owner；④範圍聚焦：W24 送貨單確認：delivery_type 三值 DIRECT／STANDARD／PICKUP、accept_reject CONFIRMED／REJECTED、直接交付 delivery_ref_no、拒收 DOA 記錄（Return waybill）；⑤檔案存在非空 74 行。"
+}
