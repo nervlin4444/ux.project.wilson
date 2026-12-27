@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203720167-60389-e258ab",
+ "chat_id": "T-20261227-0100",
+ "ts": "2026-12-27T20:37:20.167+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Stage/Generate 上游未交（Return#1）：依賴 T-20261227-0091 本輪 Return（前置素材 0/3：契約 0／TC 0／fixture 0）；本支 TC 0 份→未能『覆蓋本支全部 TC』及逐 TC 真打；無 HTTP server＋SQLite fixture 可打，未產任何真打 log（W24 Confirm Delivery）。補件：契約=planner／Extract、TC/REC=P-TCSIM-3 Transform、fixture=ux-testkit-simulator；Check 齊備再開。證據：T-20261227_STAGE_26_PREREQ_RETURN_20261227.md sha8 456cc3c4"
+}
