@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003618509-60389-f92d26",
+ "chat_id": "T-20261227-0025",
+ "ts": "2026-12-28T00:36:18.509+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0025_VALIDATE_GENERATE_W20_20261227.md sha8 9d334109；metadata config/metadata/delivery/W20.json sha256 6ec9949e…（sha8 6ec9949e）；freeze state/swarm/freeze/W20.json sha256 445f154f…（sha8 445f154f，manifest_root_sha8 由 metadata_sha|check_sha 實算）；index.json sha8 3fd5f69a 已加入 W20 entry。acceptance 逐條：① metadata 16 欄（fixup 11＋訂金側 5）＋action 三值 REFUND/VOID/FIXUP（值域外 E-REQ-ENUM）＋後置不變量 refunded=1⇒refunded_ref_no 非空、voided=1⇒voided_ref_no 非空、兩者互斥；② 落態 FIXUP→10／REFUND→9／VOID→8，冪等鍵 order_no+fixup_datetime 三情境；③ freeze 綁 doc 1669 sha256 ba2ef1b4…＋check T-0016 三檔 sha（21b458f0／341a7c78／47a60bb7）；④ 缺口表 6 項具名＋Owner（planner×5／supervisor×1，blocking=false）；⑤ 佔位符 0 命中、JSON 全 OK。"
+}
