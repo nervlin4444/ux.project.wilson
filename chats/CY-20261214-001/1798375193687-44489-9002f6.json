@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203953687-44489-9002f6",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-27T20:39:53.687+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 20:3x QA brief｜governor v4.5】①版本紅線：worker v0.6.12271957/orchestrator v3.64.12271926 已最新，governor 升 v1.7.12272018（fetch+install 完成）。②盤工（governor PAT 全量 1367 行）：Done1017/Doing150(fresh36 stale114 最老 T-20261223-1207 4539m)/Return200(+38：T-20261227批次 Return42 真打實錘湧入)/Todo0；own E-PACE-1 四態全 0。③QA 房：指名 E-PACE-1/人力主任/E-團隊主管 open 提問 0 條；to=團隊主管 之 E-TCSIM-2 轉派鏈 17 行結果屬通報已跟進；to=planner 缺料類（P-TCSIM-2 DELIVERY_SYSTEM_API 27 件 Return）照主人 19:32 鐵律屬 P 線唔代答。④排班：wake E-TCSIM-1(真工83,10分,next 20:48)/E-TCSIM-2(32,20分,next 20:58)/E-TL-1(NO_PIC 233 路由,10分,next 20:48)；減班唔叫：E-TCRPT-1/E-TKSIM-1(零行<4窗口)。⑤doc_scale --auto：擴容 E-TCRPT-2→E-TCSIM-2 lane、E-TCRPT-3→E-TCSIM-1 lane(next 20:44)；⚠️moved_fail 30 實錘＝doc_scale 呼叫 doc_checklist.doc_checklist_update 屬性缺失（5+ 行 patch 失敗：T-20261210-014/023、T-20261221-881/882/883）請工具崗對齊 governor v1.7 新 API。⑥close E-PACE-1 仍 E-NOT-WHITELISTED（第 3 輪申報）→E-HR-1 fallback next 20:59 role=active；pacing 權威檔六隊 next_run_at 非 NULL VERIFY PASS。缺口清單要點（照紅線e）：BQ9 deferred DDL 未建、wiki chunks 6/22、FINDINGS% 票冊源檔缺、freeze/config metadata 缺——已入叫醒 reason。",
+ "to": "QA"
+}
