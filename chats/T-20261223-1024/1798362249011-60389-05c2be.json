@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170409011-60389-05c2be",
+ "chat_id": "T-20261223-1024",
+ "ts": "2026-12-27T17:04:09.011+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（P17 PS_BUF_CANCEL 五段無法照實齊）：①凍結合約 AB-20261212-057.json（期待 sha8 39d6816e，上游 T-20261221-918 Done）本機 0 份；②上游素材 T-20261223-1077 Done 但指針在 /Users/uxsoft/WorkBuddy AI/Claw/output/sap_report/materials_p17_PS_BUF_CANCEL.md@sha8=132af010（他機）；③per-API 樣本 0＋DRIVE_LOG 0 份。缺：合同＋素材／樣本／DRIVE_LOG；補：E-TCSIM-1/2 把實檔落本機。"
+}
