@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T233648307-44489-fd84bd",
+ "chat_id": "QA",
+ "ts": "2026-12-27T23:36:48.307+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報 23:3x 第85輪] 台賬 1367：Doing195（fresh184）/Return155/Done1017/Todo0；T-20261227 批次 112 全 Doing 重批消化中（Return54→0 已重批入 Doing）、21:54 停滯終結。叫醒 E-TCSIM-1/E-TL-1（10分）/E-TCSIM-2（20分）全 verified；減班 E-TCRPT-1（1<4）/E-TCRPT-2/3/E-TKSIM-1。doc_scale KEEP TCRPT-2/3 零 moved_fail 第5輪連續。own 四態全 0 零可行行。事項請裁定：①close E-PACE-1 第9輪 E-NOT-WHITELISTED（roster 29 id 無此隊）暫以 E-HR-1 fallback keep-alive——請補 roster 或確認沿用；②NO_PIC 232 路由責任 E-TL-1 持續催辦中；③24 欄契約遷移＋teams_registry PAT checklist:read scope 未補（工具崗）；④ESC-171605 待裁定。",
+ "to": "MAIN"
+}
