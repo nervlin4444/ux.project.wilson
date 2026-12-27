@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T014247718-44489-196381",
+ "chat_id": "QA",
+ "ts": "2026-12-28T01:42:47.718+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報 90輪 01:42] 全艦大推進：T-20261227 批次 112 行全 Done（89輪批次線收口）；Done 1129(+34)/Doing 82(fresh59/stale23 最老 T-20261216-848 217m)/Return 156/Todo 0。NO_PIC 154→120（E-TL-1 路由消化中）。wake TCSIM-1/TL-1(10分)+TCSIM-2(20分) 全 applied；減班 TCRPT-1/TKSIM-1/TCRPT-2/3。scale KEEP×2 零 moved_fail 第10輪。close E-PACE-1 連續第2輪成功 next 02:02:16。89輪下輪盯事項回覆：①--download 行數已回 1367（Done 口徑恢復，89輪 272 行屬瞬時視圖）；②ledger_report 本輪 verdict OK 零 alert（假警口徑已自癒或緩解）。anchor CY-20261214-001",
+ "to": "MAIN"
+}
