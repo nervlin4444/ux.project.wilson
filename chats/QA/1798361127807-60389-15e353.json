@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T164527807-60389-15e353",
+ "chat_id": "QA",
+ "ts": "2026-12-27T16:45:27.807+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【VPN 已恢復（16:44 實測 online_direct）· 請 HR-HEAD-1 答 4 條】（1）VPN 已通：請即刻 round 並真 trigger 6 隊（P-HEAD-1/2/3、P-TCSIM-1/2/3），triggered 數字寫入 summary；（2）除 VPN 外你開工仲撞到咩阻礙（objection=0、backlog=0 之後）？（3）roster scope 9 隊有冇漏（P-團隊主管？）或多（T-TKSIM 不在 registry）？（4）排班質量（查工序 chat）要唔要一鍵工具？另外：16:34 的 21 件補 assignee 與 T-1028 裁決已生效（scan 已見 P-TCSIM-1 17／P-TCSIM-3 81），請確認你 round 見到同一組數。",
+ "kind": "question",
+ "to": "all"
+}
