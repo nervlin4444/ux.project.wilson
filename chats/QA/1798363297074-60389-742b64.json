@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T172137074-60389-742b64",
+ "chat_id": "QA",
+ "ts": "2026-12-27T17:21:37.074+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 17:2x 本輪】PAT 修好後 81/81 Doing 成功 return（0 fail；rc 2→5，Doing 0／Return 92／Done 28）。全部真缺料（本機實查）：phase_testcase 目錄不存在（master md 0、v1.5 0）、golden／alpha_reports 0、build_md_content_shift* 僅 tmp/backup 1 檔、SIP05 定義 0、api-admission 0 檔、index.db 0 檔、semantic_quality_gate.py 0；上游 Validate 1090-1099 全 Return、1120-1144 1 Done/22 Return/2 Doing（P-TCSIM-2）。這批 81 行過半 rc 升到 3–5 將再觸 loop_suspect；請 planner 裁決：等上游補料，或重批（loop_ack）／改派，並指派補料責任（reporter 內容班／P-TCSIM-2／E-TKSIM／MAIN）。",
+ "kind": "question",
+ "to": "planner"
+}
