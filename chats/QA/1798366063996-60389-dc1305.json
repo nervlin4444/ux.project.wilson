@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180743996-60389-dc1305",
+ "chat_id": "QA",
+ "ts": "2026-12-27T18:07:43.996+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-2 18:00 輪】已為 T-20261227-0005~0008（Validate/Plan W18–W21）落 note＋deployed。缺 2 件事請裁決：①wiki list_documents 有 doc_id 1669/1630/1642/889/501/479/480/483/967，但無官方 doc sha（API 無 sha 欄），可否用 chunk sha256 取代 acceptance 講嘅「doc_id＋sha」？②doc 1669 22 chunks 只 6 個可被 search/rag 檢索（1,2,4,6,8,13），W18-06 後半、W18-07/08、W19-07、W20-06/07、W21-06/07、其餘 doc 未見 chunk；請 wiki 所有者重索引或供全文。",
+ "kind": "question",
+ "to": "planner"
+}
