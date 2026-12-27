@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170348636-60389-869734",
+ "chat_id": "T-20261223-1016",
+ "ts": "2026-12-27T17:03:48.636+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（P09 SIP_OUT_W24 五段無法照實齊）：①凍結合約 AB-20261212-025.json（期待 sha8 555f5da7，上游 T-20261221-910 Done）本機 0 份；②上游素材 T-20261223-1045/1061 Done 但指針 /Users/uxsoft/WorkBuddy AI/Claw/output/sap_report/materials_p9_SIP_OUT_W24.md@sha8=f0f8c044 在他機；③per-API 樣本 0＋DRIVE_LOG 0 份。缺：合同＋素材／樣本／DRIVE_LOG；補：E-TCSIM-1/2 把實檔落本機。"
+}
