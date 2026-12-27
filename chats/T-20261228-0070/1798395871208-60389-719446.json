@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022431208-60389-719446",
+ "chat_id": "T-20261228-0070",
+ "ts": "2026-12-28T02:24:31.208+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Evaluate｜檔 P-TCSIM-3/out/T-20261228-0070_SIP_OUT_W25_PUBLISH_EVALUATE_20261228.md（sha8 cbd90f6c／2282 B）；①召回實查：ticket WIL-20261228-0061 GET 200＋payload_sha256 相符、wiki REC/TC/TP 3/3 GET 200＋sha 相符、recall top-1 3/3 = 目標 doc_id ②全部成功可查 4/4=是 ③path＋sha8：evidence T-20261228-0070_SIP_OUT_W25_PUBLISH_EVALUATE_EVIDENCE_20261228.json（sha8 9ea32e03）④判定 PASS → 可轉 Archive；範圍：W25 Post Delivery：只可對已確認交付單過賬、原子、重複無操作；SAP 憑證（Inbound S12）；DOA 四步（作廢→標 cancelled→發票 cancel→反向憑證）。"
+}
