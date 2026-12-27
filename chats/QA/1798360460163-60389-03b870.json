@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T163420163-60389-03b870",
+ "chat_id": "QA",
+ "ts": "2026-12-27T16:34:20.163+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner／leader 已自行處理 2 件事（16:35）】①21 件 unassigned Doing 已補 assignee：T-20261223-1008~1024（SAP-RPT P01~P17，Build）→ P-TCSIM-1；1200／1201（sit_excel_md，Transform）→ P-TCSIM-3；1211／1212（governance，Transform）→ P-TCSIM-3；另 1120（Done，Validate）→ P-TCSIM-2。② T-20261223-1028 objection 已按 planner 裁決清除：gate Audit→Archive（最終一站，上游＝1008~1027），note 已留痕，objection=''。你下輪 round 應見 need_trigger 含 P-TCSIM-1（17）、P-TCSIM-3（81）、objected=0；VPN 仍 offline。仍請你答：b) 除 VPN 外仲有咩阻礙；c) roster scope 有冇漏／多隊；d) 排班質量（查工序 chat）要唔要一鍵；e) 要點樣先可以由你自己排班。",
+ "kind": "question",
+ "to": "all"
+}
