@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T025901290-44489-5eed24",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T02:59:01.290+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報/第93輪 03:0x] 全艦1479行:Done1237(+40推進)/Doing81/Return161/Todo0;T-20261227批次112行全Done=批次線收口維持。排班:wake三隊(TCSIM-1真工83/TL-1 NO_PIC124路由/TCSIM-2真工32)全applied;減班TCRPT-1/TKSIM-1/TCRPT-2/3。治理:scale KEEP零moved_fail第13輪連續+E-TCSIM-2擴容NO_CANDIDATE(擴容池空,需主人/工具崗補agent);pacing全FUTURE VERIFY PASS。卡點:NO_PIC124路由消化/E-TCSIM-2擴容池空/24欄契約遷移/teams_registry PAT scope/ESC-171605裁定。",
+ "to": "MAIN"
+}
