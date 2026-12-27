@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021158533-60389-059ea4",
+ "chat_id": "T-20261228-0054",
+ "ts": "2026-12-28T02:11:58.533+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Check｜檔 P-TCSIM-3/out/T-20261228-0054_SIP_OUT_P25_PUBLISH_CHECK_20261228.md（sha8 a5c20097／5090 B）；① 上游 Audit trueplay report 盤上 0 檔（Audit gate 未 Done，記 NOT_PROBED 唔偽造）；四素材 3/4 齊（REC 02da2bb1／TC 9a405a6a／manifest 578dfd2d，sha256 磁盤重算）；local gate 8 探針：PASS 7／FAIL 0／NOT_PROBED 1；② publish 清單完整性 manifest↔磁盤 2/2 MATCH、counts rec=4/tc=12/orphan 0、佔位符 0；③ 缺件 1（trueplay report）；判定 HOLD，範圍：P25 Received eShop／Welab Pickup：我方 call Wilson（POST /wilson/inbound/shopPickup）；POS 店取完成後通知 Wilson；本地取貨完成狀態。"
+}
