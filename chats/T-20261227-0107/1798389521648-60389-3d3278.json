@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003841648-60389-3d3278",
+ "chat_id": "T-20261227-0107",
+ "ts": "2026-12-28T00:38:41.648+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 《訂金／eShop 單狀態更新 Update Status》Stage/Evaluate 出口判定 — 交付檔：STAGE_0107_W21_EVALUATE_20261228.md（5,383 B；sha8 b4526a9e；sha256 b4526a9e1a8ff8a0…）。判定 PASS（PASS 8／FAIL 0／NOT_PROBED 0；TC 8/8）；依據 report STAGE_0098_W21_GENERATE_20261228.md（sha8 cd052a18）＋前置 Check STAGE_0089_W21_CHECK_20261228.md（sha8 a0e5aaa4）；§2 逐 TC expected／actual／verdict 8 條；§4 通過才轉 Audit：0 FAIL／0 NOT_PROBED → 可轉 Audit。"
+}
