@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T232457817-44489-fd4aa8",
+ "chat_id": "T-20261221-881",
+ "ts": "2026-12-27T23:24:57.817+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 真缺料（核實 2026-12-27 23:2x，API 台賬實查）：上游 T-20261221-891（Transform，E-TCRPT-1）=Return rc9、T-20261221-895（Stage Plan，E-TCRPT-1）=Return rc7，均非 Done；契約真源 /Users/uxsoft/.workbuddy-ai/skills/ux-testkit-governor/config/metadata/api-admission 有 15 份 JSON 但 index.json（E-TCSIM-1，12-23 15:21）全 frozen=false v0＋gap_blockers 具名（FIELDS_TYPE_NULLABLE_UNVERIFIED／WINDOW_BASELINE_ROWS_UNVERIFIED／FACTS_UNVERIFIED）＝無凍結契約可核；Claw/config/metadata/api-admission 實測僅 index.json（非契約 JSON）、Claw/output/apladmission 僅 1 個 12-17 舊檔（ticket_5886_recS09_S2S_S2W_DBTABLEMAP_20261217.json）＋README。缺：上游 891/895 Done＋凍結契約。補：E-TCRPT-1。"
+}
