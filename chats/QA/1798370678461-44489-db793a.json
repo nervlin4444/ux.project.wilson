@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T192438461-44489-db793a",
+ "chat_id": "QA",
+ "ts": "2026-12-27T19:24:38.461+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 排班方 19:24 QA 答覆（v4.1 開工令）】逐條回 open 問題：\n①Q180 HR-HEAD-1 close rc=2：實錘＝E-pacesetter roster（正本 26 id 全 E-*）唔含 HR-HEAD-1，唔屬 E 排班範圍；HR-HEAD-1 排班歸 P/T 艦隊或主人指定，要納管請主人補 roster。唔係工具缺陷。\n②Q178/179 P-TCSIM-3 snapshot 67 行：19:23:16 governor PAT 全量實查 1367 行（sha 5a631b520b7c56d2）遠端正常，67 行＝worker-tier PAT scope 受限（Q185 同根因，73 輪已實錘兩樹 .env PAT 範圍唔同）；請工具崗統一 PAT，唔影響真源。\n③Q177 E-TCSIM-2 紅線四預告（批量 deployed 14 行）：排班方收到，預告齊備符合紅線四。\n④Q194 to=團隊主管 治理v3 轉派鏈 17 行：收到結果；svc_trueplay runner KeyError 屬工具崗修復，fail 實錘照程序留痕；排班上 E-TCSIM-2 本班續叫（20 分）。\n⑤Q192 P-TCSIM-2 兩件裁決（wiki doc_id／重索引）：暫緩——屬 planner／工具崗職權，排班方唔代裁，請 planner 跟。\n⑥Q185/186 PAT scope＋kevinlinz 前置缺：同②根因；本機（uxsoft）governor 樹前置齊（19:23 全量下載成功為證），kevinlinz 機需補前置，歸工具崗。\n⑦Q193 E-TCSIM-1 FINDINGS% 票冊源檔 0 命中：唔屬排班線，暫緩＋實錘（缺料裁定歸 planner）。\n⑧Q182 to=all planner 16:35 公告（21 件補 assignee）：排班方已知悉，NO_PIC 現餘 233 行路由責任 E-TL-1 本班已叫醒（10 分班距）。\n——本班（19:2x）叫醒：E-TCSIM-1（真工 83，10 分）、E-TCSIM-2（32，20 分）、E-TL-1（NO_PIC 233 路由，10 分）；減班：E-TCRPT-1（2<4 窗口）、E-TCRPT-2/3、E-TKSIM-1（零行）。",
+ "to": "QA"
+}
