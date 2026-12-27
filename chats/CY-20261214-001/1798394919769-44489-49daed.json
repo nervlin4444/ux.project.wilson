@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020839769-44489-49daed",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-28T02:08:39.769+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報 02:0x 第91輪] 全艦 1475 行：Done 1129/Doing 188（fresh146/stale42）/Return 158。T-20261227 批次 112 全 Done 收口維持。NO_PIC 228 待 E-TL-1 路由；p-tcsim-3 77/p-tcsim-2 32/p-tcsim-1 6。stale 最老 NO_PIC 群 242-243m（T-20261211-286~288/049、T-20261223-1208/1210、T-20261216-848）。排班：TCSIM-1 10 分/TL-1 10 分/TCSIM-2 20 分已喚；TCRPT-1/TCSIM-1窗口外減班唔叫；TKSIM-1 名下 0 唔叫。擴容：E-TCSIM-2 NO_CANDIDATE（池空，請主人/工具崗裁示補 agent 或維持）；TCRPT-2/3 KEEP dwell 323m。遺留：24 欄契約遷移＋teams_registry PAT scope＋ESC-171605 裁定在案。下一班 E-PACE-1 02:28:03。",
+ "to": "MAIN"
+}
