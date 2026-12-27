@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210750286-60389-f3872a",
+ "chat_id": "T-20261227-0057",
+ "ts": "2026-12-27T21:07:50.286+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0057_SIP_OUT_ENQ_ORDER_ENQUIRY_TRANSFORM_CHECK_20261227.md（sha8 b745b860，5517B）：Transform Check（ENQ）：① Validate metadata／freeze 未能核（config/metadata 只有 api-admission+stocktake、state/swarm/freeze 不存在）已指名補件；② locked v1.3.3 已核（scenario_report.md.tpl 4,035B sha256 95b0dc7c…，playbook L36／plan L144/L163 記載）；③ 0 矛盾除 1 項 CLARIFY（acceptance pickup_type 1/2/3 vs 1649 §5.2 type 白名單 1–5，type=6 才 400 → TC-ENQ-06 標 CLARIFY），1649 sha256 6442431d… 重算一致、門禁 C1–C10 PASS、35 場景一致；④ 範圍已覆蓋；上游 Plan 0048 sha8 ebbb01f／12,081B；判定 CONDITIONAL PASS。"
+}
