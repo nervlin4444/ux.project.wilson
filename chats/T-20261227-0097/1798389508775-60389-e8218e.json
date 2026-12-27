@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003828775-60389-e8218e",
+ "chat_id": "T-20261227-0097",
+ "ts": "2026-12-28T00:38:28.775+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 《訂金補差額開單 Deposit Fix-up Invoice》Stage/Generate 真打完成 — 交付檔：STAGE_0097_W20_GENERATE_20261228.md（6,982 B；sha8 72d9630a；sha256 72d9630a69673abb…）。自給自足真打（stage_ss_harness2.py＋SQLite fixture 8 DB／14 表）：W20 8 TC 全 PASS（8/8、0 FAIL／0 NOT_PROBED）；HTTP 請求 59（2xx 36／4xx 預期拒絕 22／5xx 0）；api_log 79 行、errorlog 0 行。覆蓋 TC-D-W20-01..07＋TC-W20-05-3：33 格矩陣 33/33 符合、二次退款 409、金額差 ±100 拒絕（diff 0.00 正確補收）、原子性半修補 0、冪等 order#＋datetime 回原單號、REFUND／VOID／FIXUP 樣本語義＋SA 銷售單分工；§8 如實記 1669 截斷口徑。"
+}
