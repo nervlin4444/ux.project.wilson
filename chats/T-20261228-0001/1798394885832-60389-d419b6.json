@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020805832-60389-d419b6",
+ "chat_id": "T-20261228-0001",
+ "ts": "2026-12-28T02:08:05.832+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Plan plan_w18_deposit.md sha8 e37b5e0a（path P-TCSIM-2/out/Audit/Plan/plan_w18_deposit.md，78 行／6597 B，sha256 e37b5e0ad8ebe32ea6388994c8bbd4ceec5a617b8834f5a64f01a4d116ef132d）｜acceptance：①素材清單表 9 件 4 類（REC 4／TC 1／fixture 2／Stage真打報告 2）每行 path＋sha8 9/9；②trueplay 範圍表 16 TC（7 明列 TC＋9 契約檢查）必打 16/16＝100%，locked template v1.3.3 七段；③阻塞缺件 0、非阻塞缺口 7 條具名＋Owner；④範圍聚焦：W18 eShop 落訂金：驗必填、冪等（order#＋datetime）、落 trx_deposit_list deposit_status=1 OPEN＋detail、回本地 inv#（可被 W19/W20/W21 接手）；⑤檔案存在非空 78 行。"
+}
