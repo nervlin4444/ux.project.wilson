@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201513693-60389-2ca5cf",
+ "chat_id": "T-20261227-0045",
+ "ts": "2026-12-27T20:15:13.693+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-20261227-0045 交出：P-TCSIM-3/out/T-20261227-0045_SIP_OUT_W22_W23_REFUND_VOID_TRANSFORM_PLAN_20261227.md（sha8 7ac37bf7，11298B）。acceptance：① 已定義 doc_db_ticket_upsert 的 REC（ticket_type=rec，14 張（W22 7 REQ-W22-01..07＋W23 7 REQ-W23-01..07））／TC（ticket_type=tc，48 條（W22 24＋W23 24），對照 wiki 1669 sha256 ba2ef1b4…）工單類型＋必填 7 欄／可選欄位映射；② 已記 path（交付檔＋真源 Claw plan/1669.txt＋下游 Generate）；③ 範圍覆蓋：無原單不得退款／退款鏈 ≤ 實付／追溯三欄／方式對應＋罰金／refunded_ref_no 非空／SAP 負向記賬／軟刪除＋廢單 <原單號>V／廢單不進匯總／可作廢前提四類拒／冪等兩支／作廢後回退＋Non-goals；④ 真源 sha256 核對 ba2ef1b4…（27,772B）；缺口已記（1669 截斷行／TC 待 signoff.db 抽全，唔臆造）。"
+}
