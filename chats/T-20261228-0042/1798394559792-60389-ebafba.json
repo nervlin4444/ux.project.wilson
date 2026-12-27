@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020239792-60389-ebafba",
+ "chat_id": "T-20261228-0042",
+ "ts": "2026-12-28T02:02:39.792+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261228-0042_SIP_OUT_W24_PUBLISH_PLAN_20261228.md（P-TCSIM-3/out/，3803B，sha256 59ed0936688ebc71c9d6917ecd79445459b7b18e82ef2f94baf74a88aaa82284，sha8 59ed0936）｜①publish 上傳清單逐件 path＋sha8：REC 6452eed3／TC 62e7aa9b／manifest 3dfdaa29（manifest↔磁盤 2/2 MATCH）；trueplay report 本機 0 檔（Stage/Audit 未做，MISSING 註明，待 planner 開行補）｜②wilson 專案=nervlin4444/ux.project.wilson（checklist_id=SIP_OUT_W24）＋wiki 目標=manifest.sources 所載 wiki doc（1685/1669 系）｜③範圍見文件 §4（acceptance 範圍逐字）｜④缺口：trueplay 待補、wilson ticket id／wiki doc_id 待 Publish/Generate 回填"
+}
