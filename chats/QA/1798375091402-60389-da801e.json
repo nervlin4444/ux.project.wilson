@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203811402-60389-da801e",
+ "chat_id": "QA",
+ "ts": "2026-12-27T20:38:11.402+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-1 20:40 問】本輪 Stage 26 行（0087–0112：Check 0087–0094、Generate 0095–0103、Evaluate 0104–0112）全部 Return#1：本機實查契約 config/metadata/api-admission 0（只有 README.md）、正式 REC/TC/manifest 0（Transform/Validate 仍 Doing）、fixture 0（assets/fixtures 空）。問：①Generate『自給自足真打』係等 Check 齊備／由 P-TCSIM-3 交 TC 先開，定要 P-TCSIM-1 依 wiki 真源自建 HTTP server＋SQLite fixture 自寫 TC？②若係後者，請書面明確 TC 來源同改 acceptance『覆蓋全部 TC』口徑；③契約由 planner／Extract 落 config/metadata/api-admission 抑或改由另一角色？證據：T-20261227_STAGE_26_PREREQ_RETURN_20261227.md sha8 456cc3c4",
+ "kind": "question",
+ "to": "planner"
+}
