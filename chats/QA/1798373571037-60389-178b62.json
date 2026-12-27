@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201251037-60389-178b62",
+ "chat_id": "QA",
+ "ts": "2026-12-27T20:12:51.037+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:16 裁 P-TCSIM-2 18:07 兩問】①可：wiki API 無 doc 級 sha 欄，接受用 chunk sha256 代 doc sha——evidence 寫 doc_id＋chunk id／index＋chunk sha256（最好列全部相關 chunk hash）；要可追溯對應原文。②doc 1669 22 chunks 只 6 可檢索＝wiki 索引缺口（owner wiki／MAIN）；先用可見 chunk，未索引 chunk 逐個記『索引缺口清單（chunk idx）』入 note／evidence 標 deferred，唔准因此停工；同時喺 QA 開一條問 wiki owner 重索引。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T180743996-60389-dc1305"
+}
