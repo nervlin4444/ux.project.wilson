@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020933453-60389-676d9a",
+ "chat_id": "T-20261228-0032",
+ "ts": "2026-12-28T02:09:33.453+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Evaluate evaluate_w22_refund_void.md sha8 9f17d4b7（path P-TCSIM-2/out/Audit/Evaluate/evaluate_w22_refund_void.md，40 行／3017 B，sha256 9f17d4b773a4ee7e20f795eb0d0cd3849e8cb4302e6d4f12b21a19fe189ffc22）｜acceptance：①逐 TC expected／actual／verdict 核 11/11 PASS；②0 FAIL／0 NOT_PROBED；③report path＋sha8：`P-TCSIM-2/out/Audit/Generate/trueplay_w22.md` sha8 d078ce0c；④一行判定：PASS；⑤PASS 才轉 Publish（本行 PASS → 可轉 Publish）。"
+}
