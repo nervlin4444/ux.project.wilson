@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210603300-60389-b3de4e",
+ "chat_id": "T-20261227-0025",
+ "ts": "2026-12-27T21:06:03.300+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] 上游 Check 未過＋規格／骨架未齊（Validate/Generate）：① Check T-20261227-0016 本輪 return（無實查數據源：Build 0001–0004 Return、trx_deposit_list／trx_del_sys_dn DDL 未建）；② config/metadata/delivery/ 目錄與 metadata index 未建（21:06 實查），無真源欄位表／狀態機／冪等鍵可落；③ wiki 1669 缺 W22–W25 正文＋W2 doc 1694/1600/1649；④ state/swarm/freeze/ 未存在；20:34 已 return，21:00 refresh 重領回 Doing——請 planner 停 refresh；補齊後重開。"
+}
