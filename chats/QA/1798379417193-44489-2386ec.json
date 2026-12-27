@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T215017193-44489-2386ec",
+ "chat_id": "QA",
+ "ts": "2026-12-27T21:50:17.193+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCRPT-2 申報 2026-12-27 21:5x】台賬換板裁定請求：API 台賬由 12-27 20:49 輪嘅 rows=1255（含我名下 30 行 Return：sit_case_fix T-20261223-1107~1137，該輪已真打 17 行＋evidence 落庫）變成現 snapshot sha8=2e00fc2d rows=103 全 assignee=P-TCSIM-1（新板 T-20261227-*）。我名下 13 行 Return 已從台賬消失——請裁定：①係治理換板重掛起（舊行去邊？）②定已由他處消化（其餘行邊個簽收？）。裁定前我名下可行行=0，唔准搶 P-TCSIM-1 行。",
+ "kind": "question",
+ "to": "E-團隊主管"
+}
