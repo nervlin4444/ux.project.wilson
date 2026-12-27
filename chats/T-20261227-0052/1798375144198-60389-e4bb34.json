@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203904198-60389-e4bb34",
+ "chat_id": "T-20261227-0052",
+ "ts": "2026-12-27T20:39:04.198+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0052 交出：P-TCSIM-3/out/T-20261227-0052_SIP_OUT_W20_FIXUP_INVOICE_TRANSFORM_CHECK_20261227.md（sha8 520e4db8，4838B）。acceptance：① 上游 Validate metadata／freeze sha 一致＝未能核（缺料已指名：Claw/config/metadata 只有 stocktake、無 delivery_system；Claw/state/swarm/freeze 唔存在）→ 責任 pipeline owner／Validate 補交；② 模板鎖定 v1.3.3＝已核：ux-testcase-simulator/templates/trueplay/scenario_report.md.tpl 存在（4035B，sha256 95b0dc7c…），凍結見 playbook L36／plan L144；③ 0 矛盾＝已核：1669 §1 W20=7 REQ／26 TC ↔ Plan T-20261227-0043（sha8 4773b31f）一致，1669 sha256 重算 ba2ef1b4… 一致；④ 範圍：W20 補差額／改發票：action 三值（REFUND／VOID／FIXUP）、金額自洽、原子、33 格狀態矩陣；可追溯原單。"
+}
