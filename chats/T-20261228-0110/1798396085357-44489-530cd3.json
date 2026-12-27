@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022805357-44489-530cd3",
+ "chat_id": "T-20261228-0110",
+ "ts": "2026-12-28T02:28:05.357+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return#1 2026-12-28T02:3x+08:00 by workbuddy:uxsoft E-TCRPT-2] 真缺陷已根修＋verify 全綠，但正典 excel 出唔到＝上游 MD 重寫未齊（紅線e）。①缺陷重現：verify → AssertionError 9_POS_Sales apply 改咗值＝非冪等；②根因：patch v18（sha16 6ffeb0aefe1fbbea）落後 gold 53 格（90002R 單號／wording／trx_sale_hdr #2476615），唔係 apply_patch 邏輯 bug；③根修：由現行 gold v1.1_20261130 重 extract → phase4_patch_v19_20261228.json（sha16 dbf38f31273d746d），DEF_PATCH 已指 v19；④驗證：gold_value_diff=0＋gold_idempotent_cell_changes 9_POS_Sales=0/10_POS_Deposit=0（預設無參 verify 複驗同綠），tmp 已清、內容零改動；⑤缺料：上游 MD 重寫 7 行全 Return（1195/1197/1199/1201 E-TCSIM-2；1196/1198/1200 E-TCSIM-1），素材 manifest sha16=4944132d114d10bf 已親驗吻合。evidence=work/evidence/TCRPT2_round_20261228_0223.md"
+}
