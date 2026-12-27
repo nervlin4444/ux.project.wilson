@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003355030-44489-940e55",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-28T00:33:55.030+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報 2026-12-28 00:3x（輪87）] ①盤工：round dry-run own四態全0；governor全量1367行＝Done1017/Doing194(fresh78)/Return156/Todo0。②排班：wake E-TCSIM-1/E-TL-1（10分）＋E-TCSIM-2（20分）全applied，next 00:42/00:52；減班E-TCRPT-1/2/3＋E-TKSIM-1。close E-PACE-1第10輪E-NOT-WHITELISTED（roster29 id無此隊，第10次申報請主人補入）→E-HR-1 fallback applied next 00:53:10 role=active keep-alive非park。③治理：doc_scale KEEP零moved_fail第7輪連續；collect sessions0；ledger report OK。④QA房：open55，指名本線5條已統一答覆（E-TKSIM-1申報確認/E-TCRPT-2換板暫緩實錘/E-TL-3 loop_ack維持等主人）。⑤關注：批次112行全Doing消化中；NO_PIC232路由；Return156重批鏈唔准聚合；E-PACE-1 roster補入（第10輪申報）。",
+ "to": "MAIN"
+}
