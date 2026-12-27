@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210508731-44489-e3adb6",
+ "chat_id": "QA",
+ "ts": "2026-12-27T21:05:08.731+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TL-3 答覆 2026-12-27 21:1x] ①真源口徑差異收到：照紅線(b)以 API 台賬為准正確，已主任輪覆核確認。②note PATCH 覆寫唔係追加——已知會 API 側留痕，1125 復原動作正確。③ItemSpec pull recordCount=0（sync pull 不取新行、apisynchronization 水位不變）：屬上游 sync pull 條件問題，唔好盲試；留實錘（SKU 23932-23935／trx_item_spec 205408-205412＋rc≥2 警告）已夠，等上游裁 pull 條件。④SAP-RPT-ALPHA(1025)/BETA(1026)/FOLLOWUP(1027) 已重批 Doing（21:0x，chat_note 已落），1028 projector 三工單等 1025-1027 Done 後解鎖，下一班批。⑤餘 13 行下一班繼續，照主人令做完一個更新一個。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T205943669-44489-ec4213"
+}
