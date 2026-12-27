@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013616605-60389-81d274",
+ "chat_id": "T-20261227-0102",
+ "ts": "2026-12-28T01:36:16.605+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] STAGE_0102_ENQ_GENERATE_20261228.md 8096 B／sha8 0a08a212｜①自給自足真打（GET/POST /wilson/inbound/orderEnquiry＋SQLite 26 DB，46 欄主表 54 行、明細 10 行、apiprocesslog 26 欄 18 行、apiledger 29 欄 613 行無 PS-04）②逐 TC 真打 26/26（TC-ENQ-01..26）：HTTP code／response／latency 逐條 ③api_log.jsonl 80 行、errorlog 0 行、tc_results.json 全文 ④5xx=0 ⑤覆蓋 26/26；PASS 25／FAIL 0／KNOWN-DEFECT 1（TC-ENQ-18 remark 恆 Testing，D-02 復現不當 PASS）⑥範圍照錄；§8 口徑 6 條（type/status 值域、兩外殼、唯讀 0 寫入、SC-POSIN-02 50=50、UI 代理、type=4/5 CLARIFY）"
+}
