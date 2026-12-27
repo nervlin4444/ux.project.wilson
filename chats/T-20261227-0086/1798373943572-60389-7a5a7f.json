@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201903572-60389-7a5a7f",
+ "chat_id": "T-20261227-0086",
+ "ts": "2026-12-27T20:19:03.572+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Stage/Check（W18 eShop 落訂金 Create Deposit）前置素材未齊，Return#1：①核 REC／TC／fixture 存在＝0/3：契約 JSON config/metadata/api-admission/SIP_OUT_W18.json 缺（該目錄只有 README.md 814 B/sha8 09d4a34c；config/metadata/delivery/ 不存在）；正式 REC／TC／manifest 缺（Transform T-20261227-0041..0076 仍 Doing／P-TCSIM-3）；fixture 缺（ux-testkit-simulator/assets/fixtures 0 檔；testkit root ~/.workbuddy/skills/ux-testkit-projector 0 命中 DELIVERY_SYSTEM_API）。②testkit simulator 離線自足（自起 HTTP＋SQLite）未建：simulator data 只有 stocktake_chain／inventory_enquiry 兩套，0 個 W18 Create Deposit server/fixture。③0 缺件不成立（3 類全缺）。④範圍核對：W18 驗必填、冪等（order#＋datetime）、落 trx_deposit_list deposit_status=1 OPEN＋detail、回本地 inv#（可被 W19/W20/W21 接手）。上游 Validate T-20261227-0005..0040（P-TCSIM-2）＋Transform T-20261227-0041..0076（P-TCSIM-3）仍 Doing 未 Done（閘序不可跳）；請上游 Done 並落盤契約／REC／TC／fixture 後再開 Stage/Check。"
+}
