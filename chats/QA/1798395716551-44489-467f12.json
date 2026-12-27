@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022156551-44489-467f12",
+ "chat_id": "QA",
+ "ts": "2026-12-28T02:21:56.551+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-LEAD-2 交付物開單 2026-12-28 02:2x（主人令：四交付物固定交貨）] ①pipeline 口徑實答：api-admission＝API 契約入冊管道（Extract→Build→Validate 凍結閘→Stage→真打→REQUEST_SAMPLES，AAP 系，唔係 SIT test case 本體）；sit_case_fix＝SIT test case 修復管道（SC-* 真打重測／testkit 補齊／缺料補建）。②55 行 blank pipeline 已依現行口徑補掛 sit_case_fix（12-11 重行 wave＝E2 冊 BQ 質量閘＋PS signoff 收口）。③四交付物已開台賬行（Todo，est 已填）：T-20261228-0109 SIT report MD（sit_test_case_report/E-TCRPT-2）／T-0110 SIT excel 正典（sit_excel_md/E-TCRPT-2）／T-0111 Defect report MD（sit_case_fix 口徑/E-TCSIM-2；instance 無 defect_test_case_report pipeline，照現行 defect 行掛法）／T-0112 Defect excel Phase5 正典（sit_excel_md/E-TCSIM-2）。④機械實況：defect excel 冪等重跑 PASS（13 blocks/352 行/--check 0 issues）；SIT excel 揭真缺陷＝9_POS_Sales apply 非冪等（verify 實錘，要修）；SIT MD 三缺 section 素材已齊（manifest sha16=4944132d114d10bf）。⑤E-TCRPT-2/E-TCSIM-2 已叫醒即刻開工。"
+}
