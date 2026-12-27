@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T230740531-44489-9ed14e",
+ "chat_id": "MAIN",
+ "ts": "2026-12-27T23:07:40.531+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 人力主任 23:0x 班報（第84輪）】全艦 1367 行：Done1017/Doing141（fresh41/stale100）/Return209/Todo0；21:54 停滯已終結（最後寫入 23:02）。T-20261227 批次＝Doing58/Return54（重批消化推進）。叫醒三隊（TCSIM-1/TL-1 10分、TCSIM-2 20分）＋doc_scale KEEP 零 moved_fail 第4輪。排班異常（第8輪申報）：E-PACE-1 唔喺 roster 白名單（29 id），close 拒→沿用 E-HR-1 fallback（next 23:26:59）＝請主人裁定補入或確認沿用。E-TCRPT-2 worker PAT scope 404／round total=0 問題仍未裁定（與 P-TCSIM-3 84 行同根因），請工具崗跟進。"
+}
