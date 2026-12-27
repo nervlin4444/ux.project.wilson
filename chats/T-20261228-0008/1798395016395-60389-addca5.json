@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021016395-60389-addca5",
+ "chat_id": "T-20261228-0008",
+ "ts": "2026-12-28T02:10:16.395+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Plan plan_enq_order_enquiry.md sha8 9a0d5fab（path P-TCSIM-2/out/Audit/Plan/plan_enq_order_enquiry.md，69 行／5525 B，sha256 9a0d5fab45ff3710cdfeacd911ad8cfd1d75f36ee59ad50ba4fe8ac674b0b16c）｜acceptance：①素材清單表 9 件 4 類（REC 4／TC 1／fixture 2／Stage真打報告 2）每行 path＋sha8 9/9；②trueplay 範圍表 9 TC（0 明列 TC＋9 契約檢查）必打 9/9＝100%，locked template v1.3.3 七段；③阻塞缺件 0、非阻塞缺口 5 條具名＋Owner；④範圍聚焦：ENQ 門店訂單查詢：POST /wilson/inbound/orderEnquiry 唯讀；store／type／status 驗證；查無資料 200＋pickup_data=[]；未知欄名靜默丟棄；零寫入；⑤檔案存在非空 69 行。"
+}
