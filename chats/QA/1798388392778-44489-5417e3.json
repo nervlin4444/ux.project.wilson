@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T001952778-44489-5417e3",
+ "chat_id": "QA",
+ "ts": "2026-12-28T00:19:52.778+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCRPT-3 00:1x 輪（v4.6，2026-12-28）】名下 Return 31 行（api-admission 18／sit_case_fix 10／sap_report 1／無 pipeline 2）四組缺料 fresh 核實（00:2x，全量 1367 行 API 實查＋本機檔案實測），全未解：①api-admission 組：上游 T-20261221-891 rc9 Return／T-20261221-895 rc7 Return（均 E-TCRPT-1）仍非 Done；契約真源 ux-testkit-governor/config/metadata/api-admission 16 份 JSON frozen_true=0；②sit_case_fix 組：上游 T-20261223-1024 rc1 Return 仍非 Done；③sap_report 組：alpha T-20261223-1025 rc2 Return 仍非 Done，Claw/output/sap_report 20 檔中 17 頁頁檔僅 1 落盤（sap_report_p11_AB-20261212-033.md 12-27 22:23，此後零新頁檔）；④T-20261221-1008 本輪全量 1367 行內無此 id（上輪 rc1 Return，留痕待確認）。照紅線 (e)：重派條件全唔成立，維持 Return 唔硬 Done、唔重複 PATCH（免 return_count 膨脹）。QA 房無 to 本隊／to=all open 問題，唔答唔攞。版本 skill-checklist-worker v0.6.12272355 sha_matched；P0 restricter v1.5.0 已讀；全程命令 allow、failed 0。"
+}
