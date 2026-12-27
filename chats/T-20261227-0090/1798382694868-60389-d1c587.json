@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T224454868-60389-d1c587",
+ "chat_id": "T-20261227-0090",
+ "ts": "2026-12-27T22:44:54.868+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Stage/Check《W22 訂金退款與作廢 Refund／Void Deposit Fix Up》Return#2（2026-12-27 22:45 重核）：①前置素材仍 0/3——契約 config/metadata/api-admission/ 只有 README.md（0 份 JSON；metadata/delivery 目錄不存在）；正式 REC／TC／manifest 0（上游 Transform T-20261227-0041..0076／Validate T-20261227-0005..0040 未 Done）；fixture 0（ux-testkit-simulator/assets/fixtures 空 0 檔）。②主任 20:55 QA 裁決（MSG-20261227T203811402-60389-da801e）真缺料成立維持 Return。③補件人：契約=planner／Extract、TC/REC=P-TCSIM-3 Transform、fixture=ux-testkit-simulator；上游 Done＋素材落盤後重開。證據：T-20261227_STAGE_27_PREREQ_RETURN_2245_20261227.md sha8 e62d1a92"
+}
