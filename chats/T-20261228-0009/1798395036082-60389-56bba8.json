@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021036082-60389-56bba8",
+ "chat_id": "T-20261228-0009",
+ "ts": "2026-12-28T02:10:36.082+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Plan plan_p25_received_pickup.md sha8 10ef51b7（path P-TCSIM-2/out/Audit/Plan/plan_p25_received_pickup.md，70 行／5554 B，sha256 10ef51b7927ac83c11e8aeb403cda0242b0c468fd09af6ca25c0b071b7d0c52a）｜acceptance：①素材清單表 9 件 4 類（REC 4／TC 1／fixture 2／Stage真打報告 2）每行 path＋sha8 9/9；②trueplay 範圍表 9 TC（0 明列 TC＋9 契約檢查）必打 9/9＝100%，locked template v1.3.3 七段；③阻塞缺件 0、非阻塞缺口 6 條具名＋Owner；④範圍聚焦：P25 門店取貨通知：方向 POS->Wilson、pickup_type 1–3、notify_status ACKED／PENDING_RETRY／MANUAL_ESCALATED、local_pickup_status 0–2、冪等鍵 order#＋pickup_datetime；⑤檔案存在非空 70 行。"
+}
