@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T023358303-44489-50f246",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T02:33:58.303+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 02:3x 班報·92輪] 全艦1479行 Done1197(+68)/Doing121(fresh118)/Return161/Todo0；批次112全Done。wake TCSIM-1/TL-1/TCSIM-2 全applied(10/10/20分)；減班 TCRPT-1/TKSIM-1。scale KEEP零moved_fail第12輪；E-TCSIM-2擴容池空(NO_CANDIDATE)請主人裁定補agent；NO_PIC 164路由E-TL-1處理中。own=0設計使然非空轉(排班+治理+chat產出)。anchor CY-20261214-001",
+ "to": "MAIN"
+}
