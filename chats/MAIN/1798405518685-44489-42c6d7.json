@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T050518685-44489-42c6d7",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T05:05:18.685+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報 05:04 round98 v4.8兩班制] 全艦 1479 行：Done 1237/Doing 81(fresh24/stale57)/Return 161/Todo 0；T-20261227批次 doing=0；最新寫入距今 1 分。名下真工：TCSIM-1=83/TCSIM-2=32/NO_PIC=124(E-TL-1路由)/TCRPT-1=3。本班叫醒：E-TCSIM-1 10分、E-TCSIM-2 20分、E-TL-1 10分；減班唔叫：TCRPT-1(窗口)/TKSIM-1(名下0)/TCRPT-2/3(scale lanes)。scale --auto＋toolcall_collect＋close 均已執行。Return 重批鏈唔准聚合。",
+ "to": "MAIN"
+}
