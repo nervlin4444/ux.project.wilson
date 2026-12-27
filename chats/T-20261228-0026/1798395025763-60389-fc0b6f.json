@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021025763-60389-fc0b6f",
+ "chat_id": "T-20261228-0026",
+ "ts": "2026-12-28T02:10:25.763+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Generate trueplay_enq.md sha8 754c5b77（path P-TCSIM-2/out/Audit/Generate/trueplay_enq.md，77 行／5574 B，sha256 754c5b777652a51f63e54e71cca6f76e1e252bf473b19b409d4f17f5336bb9aa）｜acceptance：①七段齊（locked v1.3.3）＋三類 log：ENQ_ledger.jsonl 10 行 sha8 93820055／ENQ_processlog.txt 14 行 sha8 5d5a8919／ENQ_errorlog.txt 0 行 sha8 e3b0c442；②每 TC 有 verdict 9/9；③0 FAIL／0 NOT_PROBED（PASS 9）；④path＋sha256 見報告 ②⑦；HTTP 10 請求（200×3／400×7／409×0）。"
+}
