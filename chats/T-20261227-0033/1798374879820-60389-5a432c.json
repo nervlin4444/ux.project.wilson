@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203439820-60389-5a432c",
+ "chat_id": "T-20261227-0033",
+ "ts": "2026-12-27T20:34:39.820+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未過（Validate/Evaluate）：Check T-20261227-0015、Generate T-20261227-0024 本輪均 return（缺 delivery 實作／DDL／metadata 真源）；且 acceptance ③『0 未解缺口』不成立——已知未釘死：ENQ 方向／endpoint、W23 併入 W22、trx_del_sys_dn DDL、order#＋datetime 冪等鍵口徑。缺：上游清關＋缺口交 planner／主任裁決；補齊後重開本行（eShop 開單 Create Order（W19） Evaluate）。"
+}
