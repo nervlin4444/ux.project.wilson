@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013223991-60389-4f45b4",
+ "chat_id": "T-20261227-0022",
+ "ts": "2026-12-28T01:32:23.991+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0022_VALIDATE_CHECK_P25_20261228.md（sha8 50929d21，P-TCSIM-2/out/）＋T-20261227-0022_P25_CHECK_PROBE.py（sha8 092a84b4）＋T-20261227-0022_P25_CHECK_RESULT.json（sha8 266f4b60）；acceptance ①逐欄核：C1 結構 2 表 12 必填全對／C2 填充 166/166 100.0%／C3 枚舉 valid 54 invalid 0 覆蓋 {\"trx_deposit_list.pickup_type\":3,\"trx_deposit_list.picked\":2,\"trx_deposit_list.local_pickup_status\":3,\"trx_wilson_pickup_notify.pickup_type\":3,\"trx_wilson_pickup_notify.direction\":1,\"trx_wilson_pickup_notify.notify_status\":2}／C4 pk dup 0（{\"trx_deposit_list.order_no\":{\"rows\":10,\"distinct\":10,\"duplicates\":0},\"trx_wilson_pickup_notify.notify_id\":{\"rows\":8,\"distinct\":8,\"duplicates\":0},\"trx_wilson_pickup_notify.order_no\":{\"rows\":8,\"distinct\":8,\"duplicates\":0}}）／C5 orphan 0 hit 100.0%／C6 檢查 18 異常 0；②重點：{\"picked_orders\":8,\"notify_rows\":8,\"coverage\":true,\"ack_consistency_violations\":0,\"retry_over_limit\":0,\"payload_fields_violations\":0,\"local_picked_rollback_violations\":0,\"local_status_violations\":0}；③實查數字：fixture {\"engine\":\"sqlite3 :memory:\",\"trx_deposit_list_rows\":10,\"trx_wilson_pickup_notify_rows\":8}；④0 FAIL；⑤無佔位符。"
+}
