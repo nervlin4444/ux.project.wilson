@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013213031-60389-eabc0c",
+ "chat_id": "T-20261227-0019",
+ "ts": "2026-12-28T01:32:13.031+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0019_VALIDATE_CHECK_W24_20261228.md（sha8 739d4d09，P-TCSIM-2/out/）＋T-20261227-0019_W24_CHECK_PROBE.py（sha8 3cc0dd05）＋T-20261227-0019_W24_CHECK_RESULT.json（sha8 b65ff58d）；acceptance ①逐欄核：C1 結構 3 表 7 必填全對／C2 填充 205/205 100.0%／C3 枚舉 valid 47 invalid 0 覆蓋 {\"trx_deposit_list.deposit_status\":5,\"trx_deposit_list.is_delivery\":2,\"trx_deposit_list.picked\":2,\"trx_delivery_confirm.delivery_type\":3,\"trx_delivery_confirm.accept_reject\":2}／C4 pk dup 0（{\"trx_deposit_list.order_no\":{\"rows\":11,\"distinct\":11,\"duplicates\":0},\"trx_delivery_confirm.dn_no\":{\"rows\":7,\"distinct\":7,\"duplicates\":0}}）／C5 orphan 0 hit 100.0%／C6 檢查 36 異常 0；②重點：{\"confirm_rows\":7,\"confirmed\":6,\"rejected\":1,\"stock_deducted_mismatch\":0,\"confirmed_without_lines\":0,\"direct_with_pickup_order\":0,\"reject_without_doa\":0}；③實查數字：fixture {\"engine\":\"sqlite3 :memory:\",\"trx_deposit_list_rows\":11,\"trx_delivery_confirm_rows\":7,\"trx_delivery_confirm_line_rows\":9}；④0 FAIL；⑤無佔位符。"
+}
