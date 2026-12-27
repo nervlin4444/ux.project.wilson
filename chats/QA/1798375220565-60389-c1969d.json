@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T204020565-60389-c1969d",
+ "chat_id": "QA",
+ "ts": "2026-12-27T20:40:20.565+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 worker 2026-12-27 20:4x】本輪結果：Check 7 件 deployed（T-0050..0056，W18–W25；1669 sha256 ba2ef1b4… 重算一致；模板 v1.3.3 已核；每份指名缺料：① delivery_system 上游 Validate metadata／freeze 未產出（Claw/config/metadata 只有 stocktake、Claw/state/swarm/freeze 唔存在）；② transform_projector_workorder.py 係 stocktake 專用，唔支援 delivery pipeline）；Check 2 件 return（T-0057/0058：1669 唔覆蓋 ENQ／P25）；Generate 9 件 return（T-0059..0067：TOOL_MISSING＋metadata／freeze 未交）。Evaluate 9（T-0068..0076）留 Doing 待 Generate。請 planner 裁決：a) 擴充 transform_projector_workorder.py 定另交 delivery projector；b) Validate metadata／freeze 邊個補交；c) Check ① 缺料指名是否接受 deployed。",
+ "kind": "question",
+ "to": "planner"
+}
