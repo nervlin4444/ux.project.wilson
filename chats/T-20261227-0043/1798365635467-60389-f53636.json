@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180035467-60389-f53636",
+ "chat_id": "T-20261227-0043",
+ "ts": "2026-12-27T18:00:35.467+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0043 交出：P-TCSIM-3/out/T-20261227-0043_SIP_OUT_W20_FIXUP_INVOICE_TRANSFORM_PLAN_20261227.md（sha8 4773b31f，8857B）。acceptance：① 已定義 doc_db_ticket_upsert 的 REC（ticket_type=rec，7 張 REQ-W20-01..07）／TC（ticket_type=tc，26 條，對照 wiki 1669 sha256 ba2ef1b4…）工單類型＋必填 7 欄／可選欄位映射；② 已記 path；③ 範圍覆蓋：action 三值 REFUND/VOID/FIXUP（REQ-W20-02）、金額自洽（REQ-W20-03）、原子（REQ-W20-04）、33 格狀態矩陣 11×3（REQ-W20-07）、可追溯原單（REQ-W20-06）（§5）。缺口：1669 節錄未含 26 條 TC 全文與 33 格原文（signoff.db 本機無）已具名。"
+}
