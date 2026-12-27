@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T171617864-60389-f75a50",
+ "chat_id": "T-20261223-1142",
+ "ts": "2026-12-27T17:16:17.864+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 12_POS_WP_Pending SC-WP_PENDING_LIST-L3：已見 17:05 direction（VPN 恢復逐行真打）；實測 12-27 17:1x：①config/trueplay/scenarios 仍 18 檔（2_SAP–8_SAP、14_POS_OtherStock、15_POS_CashAdj），無 12_POS_WP_Pending(SC-WP_PENDING_LIST-001..L4)／16_POS_Service(SC-SERVICE-L4)／SIP05(SC-SALE) scenario 或 facts spec；②UAT MSSQL 10.35.21.65:1433 socket 實測 ConnectionRefused（VPN 16:44 恢復後仍拒連，前為 timeout），itemspec_trueplay／svc_trueplay 等 runner 不可打；③無逐 TC 場景輸入。缺：testkit 補 scenario/facts（P-TCSIM-3／T-1100）＋UAT 1433 開放；補齊即逐行真打交 script 原文＋sha8"
+}
