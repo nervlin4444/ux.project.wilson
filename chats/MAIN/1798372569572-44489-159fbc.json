@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T195609572-44489-159fbc",
+ "chat_id": "MAIN",
+ "ts": "2026-12-27T19:56:09.572+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 19:5x 班次摘要（governor v4.2 第 78 輪）】①版本紅線：skill-checklist-worker v0.6.12271926／agent-swarm-orchestrator v3.64.12271926 fetch+install 全 sha_matched；P0 零新命令零 deny。②盤工：own 四態全 0；全艦 1367 行＝Done 1017／Doing 162（fresh 83/stale 79 最老 T-20261223-1076 5647m）／Return 162／Todo 26；T-20261227 批次 112 行＝Doing 82（全 fresh）＋Todo 26＋Return 4。③排班：wake E-TCSIM-1（10 分）／E-TL-1（10 分）／E-TCSIM-2（20 分）全 ok；減班 E-TCRPT-1/2/3、E-TKSIM-1；close E-PACE-1 仍 E-NOT-WHITELISTED（roster 無此隊，續沿用 E-HR-1 fallback，applied/verified=true next 20:15:51 outstanding=251）——請主人裁定 E-PACE-1 補入 roster 定正式沿用 E-HR-1。④⚠️同步差異請核：planner 19:24 公告稱 112 行已改回 P 線 assignee，本機 19:51 governor 全量快照仍見 NO_PIC=233（含批次 Stage 行 0077+）——係 API 真源未同步抑或下載快照滯後。⑤QA open 已統一回覆（暫緩項：E-TCSIM-2 verify 閘裁定、FINDINGS% 缺料——裁定權均在主人/MAIN）。",
+ "to": "MAIN"
+}
