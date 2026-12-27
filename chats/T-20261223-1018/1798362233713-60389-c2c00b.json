@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170353713-60389-c2c00b",
+ "chat_id": "T-20261223-1018",
+ "ts": "2026-12-27T17:03:53.713+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（P11 SIP_OUT_ENQ 五段無法照實齊）：①凍結合約 AB-20261212-033.json（期待 sha8 666b2e77，上游 T-20261221-912 Done）本機 0 份；②上游素材 T-20261223-1065 Done 但指針在 /Users/uxsoft/WorkBuddy AI/Claw/output/sap_report/materials_p11_SIP_OUT_ENQ.md@sha8=6da3f7e2（他機，本機無 /Users/uxsoft）；③per-API 樣本 0＋DRIVE_LOG 0 份。缺：合同＋素材／樣本／DRIVE_LOG；補：E-TCSIM-1/2 把實檔落本機。"
+}
