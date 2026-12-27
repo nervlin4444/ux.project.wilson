@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022508764-60389-b65ee5",
+ "chat_id": "T-20261228-0090",
+ "ts": "2026-12-28T02:25:08.764+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Check｜檔 P-TCSIM-3/out/T-20261228-0090_SIP_OUT_P25_ARCHIVE_CHECK_20261228.md（sha8 86a9d993／2631 B）；①四項統一檢查 PASS 4/4：語義零偏差（req_total=4／req_covered=4／orphan_req=0／orphan_tc=0）／陌生人可讀（REC/TC md 有 H1＋章節＋>300B、manifest/trueplay json 具 checklist_id/title/scope：4/4）／內部內容不公開（敏感 pattern 6 類掃 4 檔 8918 B：0 命中）／零 hardcode（placeholder token 7 類掃 4 檔：0 命中；counts.rec=4、coverage 條數 4）②四素材 4/4 齊（REC 02da2bb1／TC 9a405a6a／manifest 578dfd2d／trueplay 57a1fc02）③0 缺件；範圍：P25 Received eShop／Welab Pickup：我方 call Wilson（POST /wilson/inbound/shopPickup）；POS 店取完成後通知 Wilson；本地取貨完成狀態。"
+}
