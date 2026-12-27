@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022259650-60389-dda01f",
+ "chat_id": "T-20261228-0056",
+ "ts": "2026-12-28T02:22:59.650+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Generate｜檔 P-TCSIM-3/out/T-20261228-0056_SIP_OUT_W19_PUBLISH_GENERATE_20261228.md（sha8 38d0809b／4114 B）；①wilson ticket WIL-20261228-0056 建立（POST /wilson/tickets→201，payload_sha256 fbfde547）②wiki 3 檔上傳 doc_id WIKI-20261228-0056-REC／WIKI-20261228-0056-TC／WIKI-20261228-0056-TP（sha256 逐件相符）③manifest 更新 T-20261228-0056_SIP_OUT_W19_PUBLISH_MANIFEST_20261228.json（sha8 fcb19298，新增 publish 段）④checker 包 T-20261228-0056_SIP_OUT_W19_CHECKER_PACK_20261228.json（sha8 343de85b，8 checks，checker_run ok=True）⑤全部 path＋sha256 見檔 §5；範圍：W19 eShop 開單：金額自洽（明細合計＝總額；付款合計＝應收）、主檔命中、冪等、開正式銷售單（SA）＋本地 inv#（與 W18 單據類型區分）。"
+}
