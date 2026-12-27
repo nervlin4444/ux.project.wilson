@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013210185-60389-930106",
+ "chat_id": "T-20261227-0018",
+ "ts": "2026-12-28T01:32:10.185+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0018_VALIDATE_CHECK_W22_20261228.md（sha8 7e944486，P-TCSIM-2/out/）＋T-20261227-0018_W22_CHECK_PROBE.py（sha8 3d106617）＋T-20261227-0018_W22_CHECK_RESULT.json（sha8 a987d5c9）；acceptance ①逐欄核：C1 結構 2 表 8 必填全對／C2 填充 204/204 100.0%／C3 枚舉 valid 61 invalid 0 覆蓋 {\"trx_deposit_list.deposit_status\":6,\"trx_deposit_list.payment_method\":2,\"trx_deposit_list.refunded\":2,\"trx_deposit_list.voided\":2,\"trx_deposit_refund.action\":2,\"trx_deposit_refund.refund_method\":2,\"trx_deposit_refund.sap_doc_type\":2}／C4 pk dup 0（{\"trx_deposit_list.order_no\":{\"rows\":10,\"distinct\":10,\"duplicates\":0},\"trx_deposit_refund.refund_no\":{\"rows\":7,\"distinct\":7,\"duplicates\":0}}）／C5 orphan 0 hit 100.0%／C6 檢查 24 異常 0；②重點：{\"refund_rows\":7,\"refunded_orders\":4,\"voided_orders\":2,\"cumulative_refund_mismatch\":0,\"over_paid_violations\":0,\"void_amt_nonzero\":0,\"refunded_voided_mutex_violations\":0,\"void_v_suffix_mismatch\":0,\"negative_posting_mismatch\":0}；③實查數字：fixture {\"engine\":\"sqlite3 :memory:\",\"trx_deposit_list_rows\":10,\"trx_deposit_refund_rows\":7}；④0 FAIL；⑤無佔位符。"
+}
