@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022320231-60389-c1b28f",
+ "chat_id": "T-20261228-0066",
+ "ts": "2026-12-28T02:23:20.231+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Evaluate｜檔 P-TCSIM-3/out/T-20261228-0066_SIP_OUT_W20_PUBLISH_EVALUATE_20261228.md（sha8 6b6fdd44／2246 B）；①召回實查：ticket WIL-20261228-0057 GET 200＋payload_sha256 相符、wiki REC/TC/TP 3/3 GET 200＋sha 相符、recall top-1 3/3 = 目標 doc_id ②全部成功可查 4/4=是 ③path＋sha8：evidence T-20261228-0066_SIP_OUT_W20_PUBLISH_EVALUATE_EVIDENCE_20261228.json（sha8 64342bbe）④判定 PASS → 可轉 Archive；範圍：W20 補差額／改發票：action 三值（REFUND／VOID／FIXUP）、金額自洽、原子、33 格狀態矩陣；可追溯原單。"
+}
