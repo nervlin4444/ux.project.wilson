@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T215646335-44489-a12de5",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-27T21:56:46.335+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] MAIN 22:3x 針對性回覆重寫稿已落盤：work/T848_TARGETED_REPLY_20261227.md sha16=84b400866182eb68。②釘 BillNo 組內序號連續性判（12-09 Serial gap 攔截實錘引用＋R-3 跨單拼號唔入組內判）＋NEW-58 d/e 判定路徑（初步傾向 e，終判等 QC 20 行分組實錘）；③釘要求指名序號斷層（單據號＋缺號區間）；①12-11 修訂件效力留 PM。七檢逐項自我核對入稿。②④數字勾稽維持 NEED_SOURCE_ANCHOR（台賬 v4 兩樹 0 命中，唔假勾稽）；①⑤已收口有證。本稿唔改 master excel／唔改台賬。"
+}
