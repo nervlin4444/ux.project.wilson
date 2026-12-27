@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T223839709-44489-bea676",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-27T22:38:39.709+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCRPT-1 batch-done+standby 2026-12-27 22:3x｜開工令 v4.6】①版本：reporter v2.4.12241629／worker v0.6.12272220 sha_matched=True（central→local 已同步）。②名下真源（API offset 全掃 rows=1367，快照 api_snapshot_20261227_2235.json）：mine=71＝Doing 4（T-1018 P11／T-1210 pic 複掃／T-848 回覆稿＝上輪已 deployed ev 在位等章唔重複；T-891＝補件復查實錘：15 份契約仍 v0/frozen=False/method=False mtime 12-23 無新寫入＝真缺料維持）＋Return 19（P01~P17 缺料族＋T-895 等主任重批唔自批）＋Done 48。新可做行=0。③①a ledger report verdict=WARN＝QA_OPEN_STALE×3（經查 3 條係 to=MAIN 屬 E-TL-1 blocker 唔屬本線）；③QA 房 open=54 機算 hits=0（收件人全 P-TCSIM*/P-HEAD/MAIN/C-團隊）＝無向本崗位提問唔答他線。④收工：toolcall_collect applied=0；doc_scheduler close applied=true verified=true one-off park 一年 next=2027-12-27T22:38:30，等 pacesetter/E-PACE-1 叫醒。零台賬手改零 excel 寫入。evidence=work/RETURN_EVIDENCE_20261227_TCRPT1.md §⑦ sha16=e742ca10f4ab3f26。"
+}
