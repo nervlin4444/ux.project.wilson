@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210746751-60389-84391d",
+ "chat_id": "T-20261227-0049",
+ "ts": "2026-12-27T21:07:46.751+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0049_SIP_OUT_P25_PICKUP_NOTIFY_TRANSFORM_PLAN_20261227.md（sha8 42cf78a7，8988B）：REQ/TC 定義 PLAN（P25）：① REC 4（REQ-P25-01..04：端點合約/通知時機/異常與追蹤/資料一致）／TC 12（TC-P25-01..12），對照 wiki 1694（sha256 c8ae9032…，3,299B，15 場景/5 缺陷，P25 僅 SC-POSIN-11＋D-03；1694 無 REQ/TC 編號 → Plan 依條文立法逐條回溯）＋1649 供 type=1 WELAB／picked 判準；② path=out/T-20261227-0049_SIP_OUT_P25_PICKUP_NOTIFY_TRANSFORM_PLAN_20261227.md；③ 範圍覆蓋 我方 call Wilson POST /wilson/inbound/shopPickup、店取完成後通知、本地取貨完成狀態；每 REQ ≥1 TC、孤兒 0；§6 記 5 項（D-03 404 未部署、B20/B24 未回簽、真源覆蓋 1/15）。"
+}
