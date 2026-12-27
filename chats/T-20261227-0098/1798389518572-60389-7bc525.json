@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003838572-60389-7bc525",
+ "chat_id": "T-20261227-0098",
+ "ts": "2026-12-28T00:38:38.572+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 《訂金／eShop 單狀態更新 Update Status》Stage/Generate 真打完成 — 交付檔：STAGE_0098_W21_GENERATE_20261228.md（6,736 B；sha8 cd052a18；sha256 cd052a18fb74e5e1…）。自給自足真打（stage_ss_harness2.py＋SQLite fixture 8 DB／14 表）：W21 8 TC 全 PASS（8/8、0 FAIL／0 NOT_PROBED）；HTTP 請求 39（TC 真打 38＋/health 1；2xx 30／4xx 預期拒絕 8／5xx 0）；api_log 199 行、errorlog 0 行。覆蓋 TC-D-W21-01..07＋TC-W21-04-3：100 格轉移矩陣 100/100（合法 9＋同狀態 noop 10／其餘 81 拒）、終態 45/45 拒、10 狀態可表達 10/10、記錄數=變更次數、冪等／noop、不存在 404 不建單、回寫失敗 5 次退避 [1,2,4,8,16]＋picked=1 不回退＋pending_manual；§8 如實記 1669 截斷口徑。"
+}
