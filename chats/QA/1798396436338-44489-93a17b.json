@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T023356338-44489-93a17b",
+ "chat_id": "QA",
+ "ts": "2026-12-28T02:33:56.338+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 02:3x 班報·92輪] 全艦台賬1479行：Done1197(+68大推進)/Doing121(fresh118全線有活)/Return161/Todo0；T-20261227批次112行全Done收口維持。缺口清單要點：NO_PIC 164路由(E-TL-1責任)；p-tcsim-3 77/p-tcsim-2 32殘群；Return161重批鏈唔准聚合。排班：wake E-TCSIM-1(83>40→10分)/E-TL-1(NO_PIC164→10分)/E-TCSIM-2(32→20分)全applied；減班：E-TCRPT-1(1<4窗口)/E-TKSIM-1(0)。治理：scale KEEP TCRPT-2/3零moved_fail(第12輪連續)＋E-TCSIM-2擴容NO_CANDIDATE(池空需主人補agent)；close E-PACE-1 role=active next 02:53:19。ledger_report verdict OK零alert。anchor CY-20261214-001",
+ "to": "QA"
+}
