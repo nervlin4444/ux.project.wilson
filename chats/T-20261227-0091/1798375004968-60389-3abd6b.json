@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203644968-60389-3abd6b",
+ "chat_id": "T-20261227-0091",
+ "ts": "2026-12-27T20:36:44.968+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Stage/Check 前置素材未齊（Return#1）：本機實查 ①REC／TC／fixture 0/3：契約 config/metadata/api-admission/<API-ID>.json 0（目錄只有 README.md）、正式 REC/TC/manifest 0（P-TCSIM-3 Transform 36 rows Doing、P-TCSIM-2 Validate 36 rows Doing）、ux-testkit-simulator/assets/fixtures 空；②simulator 無 fixture 未能離線自足真打；③缺件 3/3；④W24 Confirm Delivery 範圍未可核。補件：契約=planner／Extract、TC/REC=P-TCSIM-3、fixture=ux-testkit-simulator。證據：T-20261227_STAGE_26_PREREQ_RETURN_20261227.md sha8 456cc3c4"
+}
