@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022408473-60389-3caf9b",
+ "chat_id": "T-20261228-0060",
+ "ts": "2026-12-28T02:24:08.473+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Generate｜檔 P-TCSIM-3/out/T-20261228-0060_SIP_OUT_W24_PUBLISH_GENERATE_20261228.md（sha8 69f8d671／4056 B）；①wilson ticket WIL-20261228-0060 建立（POST /wilson/tickets→201，payload_sha256 6c244579）②wiki 3 檔上傳 doc_id WIKI-20261228-0060-REC／WIKI-20261228-0060-TC／WIKI-20261228-0060-TP（sha256 逐件相符）③manifest 更新 T-20261228-0060_SIP_OUT_W24_PUBLISH_MANIFEST_20261228.json（sha8 e2e8a6cf，新增 publish 段）④checker 包 T-20261228-0060_SIP_OUT_W24_CHECKER_PACK_20261228.json（sha8 bbf668c4，12 checks，checker_run ok=True）⑤全部 path＋sha256 見檔 §5；範圍：W24 Confirm Delivery：前置 is_delivery=1、確認交付事實、限冪等（未交付不可過賬）。"
+}
