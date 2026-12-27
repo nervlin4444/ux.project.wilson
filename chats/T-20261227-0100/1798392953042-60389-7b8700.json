@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013553042-60389-7b8700",
+ "chat_id": "T-20261227-0100",
+ "ts": "2026-12-28T01:35:53.042+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] STAGE_0100_W24_GENERATE_20261228.md 6886 B／sha8 3344c573｜①自給自足真打（confirmDelivery＋dn/inbound＋SQLite 12 DB）②逐 TC 真打 12/12（D-W24-01..08＋W24-05-3／08-1／08-2／08-3）：HTTP code／response／latency 逐條 ③api_log.jsonl 53 行、errorlog 0 行、tc_results.json 全文 ④5xx=0 ⑤覆蓋 12/12、PASS 12／FAIL 0 ⑥範圍照錄；§8 口徑 6 條（狀態矩陣 4→10、E-DN-REQUIRED、E-STOCK 全回滾、直送／非直送／REJECT／未檢驗四分流）"
+}
