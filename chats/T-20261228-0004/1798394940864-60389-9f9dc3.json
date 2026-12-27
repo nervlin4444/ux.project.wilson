@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020900864-60389-9f9dc3",
+ "chat_id": "T-20261228-0004",
+ "ts": "2026-12-28T02:09:00.864+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Plan plan_w21_status.md sha8 4802c850（path P-TCSIM-2/out/Audit/Plan/plan_w21_status.md，71 行／5661 B，sha256 4802c85081faba994cfb68c6a97116f2e3a22334407a5b779341ee77b182f888）｜acceptance：①素材清單表 9 件 4 類（REC 4／TC 1／fixture 2／Stage真打報告 2）每行 path＋sha8 9/9；②trueplay 範圍表 10 TC（1 明列 TC＋9 契約檢查）必打 10/10＝100%，locked template v1.3.3 七段；③阻塞缺件 0、非阻塞缺口 6 條具名＋Owner；④範圍聚焦：W21 訂金／eShop 單狀態更新：deposit_status 十態（1–10）、狀態日誌（prev_status→new_status）、changed_by 枚舉、冪等（order#＋datetime）；⑤檔案存在非空 71 行。"
+}
