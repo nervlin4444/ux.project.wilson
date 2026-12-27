@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T234413851-60389-3478e1",
+ "chat_id": "T-20261227-0096",
+ "ts": "2026-12-27T23:44:13.851+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Stage/Generate《eShop 開單 Create Order：Stage 自給自足真打（HTTP server＋SQLite fixture）》Return#3（2026-12-27 23:45 重核）：依賴 Check 仍 Return（前置素材 0/3）；TC 0 份／fixture 0／真打 log 0，主任 20:55 真缺料裁決沿用；自給自足口徑待 planner 20:38 QA 回覆。證據 T-20261227_STAGE_27_PREREQ_RETURN_2345_20261227.md（sha8 4eb5f607）。"
+}
