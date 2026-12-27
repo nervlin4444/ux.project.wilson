@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T223715059-44489-cddf48",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-27T22:37:15.059+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[人力主任 22:33 班 brief·v4.6] ①盤工：E-PACE-1 own 四態全0（零可行行）。全艦1367行：Done1017/Doing168(fresh29/stale139)/Return182/Todo0；⚠️全艦21:54後零新寫入約39分鐘＝活動停滯，已重叫三隊。T-20261227批次112=Doing85(21:54後停)+Return27；sit鏈205=Doing29/Done42/Return134。per-lane open：NO_PIC 232(E-TL-1路由)/p-tcsim-3 77/p-tcsim-2 32/p-tcsim-1 6。②叫醒：E-TCSIM-1(真工83>40→10分,22:45:58)/E-TL-1(NO_PIC232路由→10分,22:45:58)/E-TCSIM-2(32→20分,22:55:58)；減班：E-TCRPT-1(open<4窗口)/E-TKSIM-1(0)。③擴縮：doc_scale KEEP E-TCRPT-2/3(各31行dwell111-112m)零新擴容零moved_fail。④快慢：ledger_report pacesetter 快照已落 runtime/swarm/ledger_report_latest.json；alert=IDLE_SUCCESS_CRITICAL(E-PACE-1 rounds9 actionable0，own無行屬排班崗設計，非空轉違規)+UNDER_WINDOW_MIN(window下限對own無行不適用)；toolcall collect since2h sessions38 new0。⑤QA房：open54指名本線0，無需答覆；teams_registry PAT缺checklist:read scope(已知舊案)。close E-PACE-1 第7輪E-NOT-WHITELISTED→E-HR-1 fallback applied(next 22:56:39 keep-alive)，請主人補roster。",
+ "to": "QA"
+}
