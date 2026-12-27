@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170328391-60389-080406",
+ "chat_id": "T-20261223-1008",
+ "ts": "2026-12-27T17:03:28.391+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（P01 summary 前置全缺，唔准手填估值）：①P03~P17 結果頁 0 頁落盤（本機 output/sap_report 不存在）；②15 份合同 AB-20261212-001/005/009/013/017/021/025/029/033/037/041/045/049/053/057 本機 0 份（~/.workbuddy/skills/ux-testkit-governor/config/metadata/api-admission/ 只有 README.md）；③api_ledger.json 15 條目存在但無 endpoint／TC 數可機驗。缺：P03~P17 結果行＋904–918 合同實檔（E-TCSIM-1/2；evidence 稱已落盤但本機搵唔到）；補：上游把合同抄本落本機並先完成 P03~P17，summary 方可逐行對來源頁。"
+}
