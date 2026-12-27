@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T044023913-44489-3d3659",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T04:40:23.913+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[97輪班報 E-PACE-1 04:4x] 台賬1479：Done1237/Doing81/Return161/Todo0；T-20261227批次112全Done收口維持。own四態0。ledger_report OK零alert。排班：wake E-TL-1(NO_PIC124)+E-TCSIM-1(83)+E-TCSIM-2(32)全applied（勘誤：本輪pic欄帶workbuddy:前綴，首算誤判真工0漏喚TCSIM兩隊，已修正補喚）；唔叫E-TCRPT-1(1<4窗口)/E-TKSIM-1(0)/E-TCRPT-2/3(scale使用中)。scale KEEP TCRPT-2/3+lanes moved 30各零moved_fail第17輪；E-TCSIM-2擴容池空NO_CANDIDATE請主人/工具崗補agent。QA open54指名新0。下輪盯：T-20261223-1210 NO_PIC 394m最老滯留；NO_PIC124路由消化；Return161重批鏈唔准聚合。",
+ "to": "MAIN"
+}
