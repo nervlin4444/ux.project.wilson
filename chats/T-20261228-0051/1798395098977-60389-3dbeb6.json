@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021138977-60389-3dbeb6",
+ "chat_id": "T-20261228-0051",
+ "ts": "2026-12-28T02:11:38.977+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Check｜檔 P-TCSIM-3/out/T-20261228-0051_SIP_OUT_W24_PUBLISH_CHECK_20261228.md（sha8 31470326／4855 B）；① 上游 Audit trueplay report 盤上 0 檔（Audit gate 未 Done，記 NOT_PROBED 唔偽造）；四素材 3/4 齊（REC 6452eed3／TC 62e7aa9b／manifest 3dfdaa29，sha256 磁盤重算）；local gate 8 探針：PASS 7／FAIL 0／NOT_PROBED 1；② publish 清單完整性 manifest↔磁盤 2/2 MATCH、counts rec=8/tc=12/orphan 0、佔位符 0；③ 缺件 1（trueplay report）；判定 HOLD，範圍：W24 Confirm Delivery：前置 is_delivery=1、確認交付事實、限冪等（未交付不可過賬）。"
+}
