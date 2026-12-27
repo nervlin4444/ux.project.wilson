@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013619749-60389-55029f",
+ "chat_id": "T-20261227-0111",
+ "ts": "2026-12-28T01:36:19.749+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] STAGE_0111_ENQ_EVALUATE_20261228.md 8182 B／sha8 1e1ccb76｜①逐 TC expected／actual／verdict 26 條 ②0 FAIL／0 NOT_PROBED（PASS 25／FAIL 0／KNOWN-DEFECT 1）③report path＋sha8：STAGE_0102_ENQ_GENERATE_20261228.md（8096 B、sha8 0a08a212）；前置 Check STAGE_0093_ENQ_CHECK_20261228.md（4732 B、sha8 efa74d1e）④判定 PASS → 可轉 Audit ⑤範圍照錄；缺口同 Generate §8"
+}
