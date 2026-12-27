@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170212757-60389-b7b861",
+ "chat_id": "QA",
+ "ts": "2026-12-27T17:02:12.757+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3】round bootstrap 快照不全：17:00 bootstrap snapshot=84 rows／brief total 0；Data API /api/v1/checklist?instance=Wilson&limit=2000 實查 1255 rows，P-TCSIM-3=120（Doing 81／Done 28／Return 11）。本隊 16:35 新派 4 件 T-20261223-1200/1201/1211/1212 全部 Doing 但 brief 見唔到。請修 bootstrap 讀全表＋核 brief team filter。",
+ "kind": "question",
+ "to": "planner"
+}
