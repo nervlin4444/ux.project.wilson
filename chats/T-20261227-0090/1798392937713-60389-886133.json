@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013537713-60389-886133",
+ "chat_id": "T-20261227-0090",
+ "ts": "2026-12-28T01:35:37.713+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] STAGE_0090_W22_CHECK_20261228.md 4769 B／sha8 11fe9e09｜acceptance ①REC/TC/manifest 齊：3 檔 path＋bytes＋sha256 核對（manifest rec=14 tc=16＝來源2＋派生14、req_covered=14、orphan_req=0／orphan_tc=0）②自給自足：stage_ss_harness3.py（sha256 4b95a798…）＋127.0.0.1 隨機 port HTTP＋SQLite fixture 16 DB／28 表、/health HTTP 200 tables=28 ③缺件 0／3（契約非 Stage 要求，planner 00:25 指示③）④範圍原文照錄、16 TC 全對應；§6 列出 harness3／tc_results／api_log／errorlog sha256"
+}
