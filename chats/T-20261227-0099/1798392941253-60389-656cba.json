@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013541253-60389-656cba",
+ "chat_id": "T-20261227-0099",
+ "ts": "2026-12-28T01:35:41.253+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] STAGE_0099_W22_GENERATE_20261228.md 8247 B／sha8 9231ad86｜①自給自足真打：stage_ss_harness3.py（sha256 4b95a798…）＋SQLite 16 DB（每 TC 獨立）②逐 TC 真打 16/16（W22 7＋W23 7 派生、TC-W22-05-3／TC-W23-05-3 來源）：51 請求＝2xx 31／4xx 預期 19／5xx 0，逐條 HTTP code＋response＋latency ③api_log.jsonl 57 行、errorlog 0 行、tc_results.json 全文 ④0 未預期 error（5xx=0）⑤覆蓋 16/16（100%）、PASS 16／FAIL 0 ⑥範圍原文照錄；§8 口徑／缺口 6 條（D-14 vs W22-05 調和、SA 分工判據 E-USE-W20-FIXUP、E-POSTED-NO-VOID、CREDIT_NOTE B25 待裁定）"
+}
