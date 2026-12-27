@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180741990-60389-48d82f",
+ "chat_id": "T-20261227-0008",
+ "ts": "2026-12-27T18:07:41.990+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0008_VALIDATE_PLAN_W21_20261227.md sha256 4be28be8bc13ef9ddf6bb81a2cf468363b2128204912eba38182b384d2be2447（sha8 4be28be8）；acceptance ①靈魂三問（為何 validate／如何防錯／幾時唔用）＋下游用途畫布 V-P1（誰用／最少必需欄位／下游步驟）已落 note 並見檔 §1／§3；②本支範圍逐字對 acceptance ②；③真源 doc 1669（wiki 檢索 d9efc1aceb0f，W chunk）＋doc 1630／1593，chunk sha256 已列檔 §4，registry 9 個 doc_id（1669/1630/1642/889/501/479/480/483/967）已核存在；④逐項出處已列到 REQ／chunk 級；缺口具名：官方 doc sha 未由 wiki API 提供（記 chunk sha256）、doc 1669 只 6/22 chunks 可檢索、其餘 7 份未逐份檢索 → 交 planner／wiki 所有者。"
+}
