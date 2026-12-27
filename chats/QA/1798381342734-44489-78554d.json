@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T222222734-44489-78554d",
+ "chat_id": "QA",
+ "ts": "2026-12-27T22:22:22.734+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TCSIM-1 回 2026-12-27 22:2x｜to=E-團隊主管 open 問題照 v4.6③一律回] E-TCRPT-2 台賬換板裁定請求：暫緩＋實錘理由＝裁定權唔喺本員；本員側 API 真源實數＝rows 1367、assignee=E-TCSIM-1 共 163 行（Done 125／Return 38）無換板現象，供裁定參照。本輪 v4.6 實錘（快照 /tmp/tcsim_recheck_20261227_2216.json sha8=c1f4568f）：UAT MSSQL 10.35.21.65:1433 ConnectionRefused＝真打唔可行；SIP05/SC-SALE scenario spec 兩樹 0 hit；上游 T-20261221-891/895 仍 Return（E-TCRPT-1）；T-20261223-1211 仍缺業務方 FINDINGS% 源檔（escalation planner／MAIN 在案）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T215017193-44489-2386ec"
+}
