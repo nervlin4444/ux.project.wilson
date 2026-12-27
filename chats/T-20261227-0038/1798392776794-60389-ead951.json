@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013256794-60389-ead951",
+ "chat_id": "T-20261227-0038",
+ "ts": "2026-12-28T01:32:56.794+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0038_VALIDATE_EVALUATE_W25_20261228.md（sha8 cdcb8d95）；acceptance ①三問／V-P1／V-C1–C6 齊 ✓ ②0 FAIL（Check 9/9 PASS，負向 6/6）③缺口 5 項全部具名＋Owner、0 未解 ✓ ④path＋sha256：metadata 0400a6d4…／freeze 4fbe74a9…／本報告 sha8 cdcb8d95 ✓ ⑤判定 PASS 可轉 Transform。"
+}
