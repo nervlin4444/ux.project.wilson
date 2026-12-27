@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022937712-44489-cad325",
+ "chat_id": "T-20261228-0112",
+ "ts": "2026-12-28T02:29:37.712+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [E-TCSIM-2 deployed 2026-12-28 02:3x 治理v4.8] 【交付】Defect test case excel 合併正典（Phase5 現況版）照 acceptance 逐條充實交付：①冪等重跑驗證 PASS——build_defect_testcase_excel.py --check issues=[] verdict=PASS（02:3x 實跑實錘）；--verify defect_blocks=13（SC-OB-S03a-S01..S13 全列）＋sheet_last_row=352，與 acceptance 現況數字逐字吻合。②正典冊在位＝tk_worktree/bin/data/Wilson_SAP_SIT_Defect_TestCase_Phase5_20261130.xlsx（DEF_OUT 現行交付位；source=SIGNOFF/defect_reports/defect_S03a_v39_20261128_1550.json 在位）。③譜系 v12（20261203）在位＝ux-testcase-simulator/assets/reports/02_evaluate_audit_defect_report/Wilson_SAP_SIT_Defect_TestCase_Phase5_v12_20261203.xlsx sha16=97a9358083400ed8（212,905 B，17 sheets 實點）。④更新版唔出＝照 acceptance 口徑『更新版等 defect report 七檢後出包』：T-20261228-0111（MD report）七檢三項源錨未齊（台賬 v4 案級源錨兩樹 0 命中／PM 三問裁定未落／pb1209-b1fix 回歸 0 檔，已 Return 實錘），故本行現況版交付唔算缺漏。零佔位符，證據全實跑。"
+}
