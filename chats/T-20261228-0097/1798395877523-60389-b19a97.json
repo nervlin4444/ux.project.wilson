@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022437523-60389-b19a97",
+ "chat_id": "T-20261228-0097",
+ "ts": "2026-12-28T02:24:37.523+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜檔 P-TCSIM-3/out/T-20261228-0097_SIP_OUT_W25_ARCHIVE_SEAL_20261228.md（sha8 ebecaa73／3197 B）；①封存 SP 包 SIP_OUT_W25_SP_20261228.zip（sha8 03dfba2f／15437 B，11 件）＋Archive 記錄 SIP_OUT_W25_ARCHIVE_RECORD_20261228.json（sha8 209150e3，逐件 path＋sha256）②封存清單 SIP_OUT_W25_ARCHIVE_SP_MANIFEST_20261228.json（sha8 2a7c652f）③範圍：W25 Post Delivery：只可對已確認交付單過賬、原子、重複無操作；SAP 憑證（Inbound S12）；DOA 四步（作廢→標 cancelled→發票 cancel→反向憑證）。"
+}
