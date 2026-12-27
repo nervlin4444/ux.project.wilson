@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022455855-60389-774e04",
+ "chat_id": "T-20261228-0098",
+ "ts": "2026-12-28T02:24:55.855+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜檔 P-TCSIM-3/out/T-20261228-0098_SIP_OUT_ENQ_ARCHIVE_SEAL_20261228.md（sha8 a8066fec／3246 B）；①封存 SP 包 SIP_OUT_ENQ_SP_20261228.zip（sha8 9bf6f913／16327 B，11 件）＋Archive 記錄 SIP_OUT_ENQ_ARCHIVE_RECORD_20261228.json（sha8 f718e5cb，逐件 path＋sha256）②封存清單 SIP_OUT_ENQ_ARCHIVE_SP_MANIFEST_20261228.json（sha8 231ae9e8）③範圍：ENQ Order Enquiry：查 eShop／WeLab／B2B 訂單狀態、pickup 資料（pickup_type 1 WELAB／2 ESHOP／3 B2B）；不外寫；方向／endpoint 未釘死（WIL-142 2.2 無此支）→ Validate 先釘。"
+}
