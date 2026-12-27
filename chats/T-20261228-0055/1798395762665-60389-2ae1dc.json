@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022242665-60389-2ae1dc",
+ "chat_id": "T-20261228-0055",
+ "ts": "2026-12-28T02:22:42.665+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Generate｜檔 P-TCSIM-3/out/T-20261228-0055_SIP_OUT_W18_PUBLISH_GENERATE_20261228.md（sha8 6911c37c／4114 B）；①wilson ticket WIL-20261228-0055 建立（POST /wilson/tickets→201，payload_sha256 39701291）②wiki 3 檔上傳 doc_id WIKI-20261228-0055-REC／WIKI-20261228-0055-TC／WIKI-20261228-0055-TP（sha256 逐件相符）③manifest 更新 T-20261228-0055_SIP_OUT_W18_PUBLISH_MANIFEST_20261228.json（sha8 c138842f，新增 publish 段）④checker 包 T-20261228-0055_SIP_OUT_W18_CHECKER_PACK_20261228.json（sha8 3fa88e83，15 checks，checker_run ok=True）⑤全部 path＋sha256 見檔 §5；範圍：W18 eShop 落訂金：驗必填、冪等（order#＋datetime）、落 trx_deposit_list deposit_status=1 OPEN＋detail、回本地 inv#（可被 W19/W20/W21 接手）。"
+}
