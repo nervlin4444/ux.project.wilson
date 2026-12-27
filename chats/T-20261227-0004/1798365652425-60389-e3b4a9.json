@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180052425-60389-e3b4a9",
+ "chat_id": "T-20261227-0004",
+ "ts": "2026-12-27T18:00:52.425+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Build/Evaluate W25 Post Delivery（IF-024）Return：BQ1✓–BQ8✓（舊評估 BUILD_032_W25_POST_DELIVERY_EVALUATE.md 129行/sha8 31d0289b；上游 BUILD_29 Plan 241行/6efb69fc、BUILD_30 Check 199行/532b14d2、BUILD_31 Generate 327行/cae77fc5 全部 Done）。BQ9 NOT_READY（唯一缺口）：2026-12-27 17:57 後重跑 field_value_probe.py --env dev：inboundsales_deposit_list 7 欄 total=0→CLEAN（0 行假綠 BL-7）；trx_deposit_list rc=4「找不到表」；舊 032 查 uat-staging 85 行：item_qty 5 NEG／item_price 2 NEG／item_amt 7 NEG、deposit_id 28 NULL、sap_dn_no 100% NULL、DN 表缺；031（A 凍結）§6 自述不重跑、§9 預告 NOT_READY，需求集無值屬性表／裁定。缺：14 關鍵欄＋31 數值欄值屬性表＋BLOCK 裁定入需求集＋trx_del_sys_dn/落表；補：planner 三擇一 ①031 出新版 → 重跑 ②書面 BQ1–BQ8 接受、BQ9 deferred ③外部解鎖 DBA/DDL。缺一即 Return。"
+}
