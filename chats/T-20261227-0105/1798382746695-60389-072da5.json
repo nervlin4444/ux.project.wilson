@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T224546695-60389-072da5",
+ "chat_id": "T-20261227-0105",
+ "ts": "2026-12-27T22:45:46.695+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Stage/Evaluate《W19 eShop 開單 Create Order》Return#2（22:45 重核）：上游 Generate 0096 仍 Return（TC 0／fixture 0／真打 log 0），逐 TC expected／actual／verdict 無從核，0 FAIL／0 NOT_PROBED 不成立，未產 report。主任 20:55 裁決維持 Return。補件：先齊 Check（契約／TC／fixture）＋Generate 真打 log（planner／P-TCSIM-3／ux-testkit-simulator）。證據：T-20261227_STAGE_27_PREREQ_RETURN_2245_20261227.md sha8 e62d1a92"
+}
