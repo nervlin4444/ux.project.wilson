@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203855300-60389-31ae73",
+ "chat_id": "T-20261227-0050",
+ "ts": "2026-12-27T20:38:55.300+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0050 交出：P-TCSIM-3/out/T-20261227-0050_SIP_OUT_W18_CREATE_DEPOSIT_TRANSFORM_CHECK_20261227.md（sha8 9641b6ef，4869B）。acceptance：① 上游 Validate metadata／freeze sha 一致＝未能核（缺料已指名：Claw/config/metadata 只有 stocktake、無 delivery_system；Claw/state/swarm/freeze 唔存在）→ 責任 pipeline owner／Validate 補交；② 模板鎖定 v1.3.3＝已核：ux-testcase-simulator/templates/trueplay/scenario_report.md.tpl 存在（4035B，sha256 95b0dc7c…），凍結見 playbook L36／plan L144；③ 0 矛盾＝已核：1669 §1 W18=8 REQ／29 TC ↔ Plan T-20261227-0041（sha8 06a89f06）一致，1669 sha256 重算 ba2ef1b4… 一致；④ 範圍：W18 eShop 落訂金：驗必填、冪等（order#＋datetime）、落 trx_deposit_list deposit_status=1 OPEN＋detail、回本地 inv#（可被 W19/W20/W21 接手）。"
+}
