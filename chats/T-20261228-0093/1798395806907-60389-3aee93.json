@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022326907-60389-3aee93",
+ "chat_id": "T-20261228-0093",
+ "ts": "2026-12-28T02:23:26.907+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜檔 P-TCSIM-3/out/T-20261228-0093_SIP_OUT_W20_ARCHIVE_SEAL_20261228.md（sha8 b8ff0a41／3161 B）；①封存 SP 包 SIP_OUT_W20_SP_20261228.zip（sha8 24bdbd3a／15173 B，11 件）＋Archive 記錄 SIP_OUT_W20_ARCHIVE_RECORD_20261228.json（sha8 d0f3fdef，逐件 path＋sha256）②封存清單 SIP_OUT_W20_ARCHIVE_SP_MANIFEST_20261228.json（sha8 91ed10c7）③範圍：W20 補差額／改發票：action 三值（REFUND／VOID／FIXUP）、金額自洽、原子、33 格狀態矩陣；可追溯原單。"
+}
