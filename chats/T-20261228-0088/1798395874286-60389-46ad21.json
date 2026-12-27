@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022434286-60389-46ad21",
+ "chat_id": "T-20261228-0088",
+ "ts": "2026-12-28T02:24:34.286+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Check｜檔 P-TCSIM-3/out/T-20261228-0088_SIP_OUT_W25_ARCHIVE_CHECK_20261228.md（sha8 76402475／2637 B）；①四項統一檢查 PASS 4/4：語義零偏差（req_total=8／req_covered=8／orphan_req=0／orphan_tc=0）／陌生人可讀（REC/TC md 有 H1＋章節＋>300B、manifest/trueplay json 具 checklist_id/title/scope：4/4）／內部內容不公開（敏感 pattern 6 類掃 4 檔 11865 B：0 命中）／零 hardcode（placeholder token 7 類掃 4 檔：0 命中；counts.rec=8、coverage 條數 8）②四素材 4/4 齊（REC ff0fc791／TC 357789a9／manifest 66d846dc／trueplay 1261aa14）③0 缺件；範圍：W25 Post Delivery：只可對已確認交付單過賬、原子、重複無操作；SAP 憑證（Inbound S12）；DOA 四步（作廢→標 cancelled→發票 cancel→反向憑證）。"
+}
