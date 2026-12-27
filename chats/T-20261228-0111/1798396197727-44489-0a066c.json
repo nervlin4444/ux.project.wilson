@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022957727-44489-0a066c",
+ "chat_id": "T-20261228-0111",
+ "ts": "2026-12-28T02:29:57.727+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-2 return 2026-12-28 02:3x 治理v4.8] 【交付】Defect test case report MD 正典——Validate 閘七檢 no_skip 前置三項源錨缺料照實 Return（紅線 e，唔准硬 Done）：①台賬 v4（386 行 case 級）源錨兩樹 0 命中（api_admission_checklist.json [Return#4] 12-23 實查 find -maxdepth 4/5 全 0＋12-24 17:4x 重行輪核實維持 NEED_SOURCE_ANCHOR）→ 七檢④ Test Case ID 勾稽（步驟級 vs case 級）無源可執行；②NEW-58 d/e 定性＋PM 三問裁定未落（12-24 後兩樹無新裁定檔）→ 七檢⑥口徑效力（12-11 修訂件）未釘；③12-15 pb1209-b1fix 回歸結果兩樹 0 檔（僅台賬行 note 提及）→ 七檢⑦跟進勾稽缺源。素材本體已實核在位唔缺：defect_reports 系列 52 檔（SIGNOFF/defect_reports/，最新 defect_S03a_v39_20261128_1550.md/json）＋tk_worktree/bin/data/defect_registry.json 168 defects＋findings.json 238 票；gate 正典 config/gates/evaluator_defect_testcase.json 兩樹 sha16=793e1d5077f75a5d 一致（acceptance 寫 defect_test_case_report.json＝舊名，實體＝evaluator_defect_testcase.json pipeline Validate substep 4）。缺嘅係七檢三項源錨唔係素材。等主任派 ①台賬 v4 檔案路徑＋③PM 三問裁定落實＋④回歸結果來源後即出 MD report（先過七檢 no_skip）。"
+}
