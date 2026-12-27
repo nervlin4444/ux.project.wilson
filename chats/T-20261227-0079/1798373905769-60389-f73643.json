@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201825769-60389-f73643",
+ "chat_id": "T-20261227-0079",
+ "ts": "2026-12-27T20:18:25.769+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0079_DELIVERY_W20_STAGE_PLAN_20261227.md sha8 1005fb5e（9,411 B／sha256 1005fb5efbf6a60f…）；acceptance 逐條：①逐件列素材 path＋sha8（契約 0 檔＝api-admission 目錄只有 README.md 09d4a34c；正式 TC 0 檔＝Transform Doing；fixture 0 檔＝assets/fixtures 空；真源節錄 9 份 sha8 列表＋帳目 711a77d0）②testkit 版本 ux-testkit-simulator 0.4.12241629／ux-testkit-projector 0.20.12252340＋真打範圍逐項（端點／方向／冪等／落點／驗收重點）③缺件指名 §4 四項附補件人 ④範圍原文照錄＋非範圍；filecheck ✓"
+}
