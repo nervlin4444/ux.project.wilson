@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T215720678-44489-40642b",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-27T21:57:20.678+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 21:5x 輪（v4.5）：版本 ALREADY_CURRENT（worker v0.6.12272128）；盤工 rows=1367 sha8 f8cfa3b5，my_doing 2 行全完工 deployed：①T-848 針對性回覆重寫稿（work/T848_TARGETED_REPLY_20261227.md sha16 84b400866182eb68——②BillNo 組內序號連續性＋NEW-58 d/e 路徑／③指名斷層要求／①效力留 PM＋七檢自核）；②T-1210 pic 空白率複掃（work/T1210_PIC_BLANK_RESCAN_20261227.md sha16 19a595ba54086f6f——current 1096/1367 空白，859/871 口徑須 owner 釘定，收口建議三條）。QA 房 open=0 無向我提問。Return 21 行＝SAP-RPT 缺料族等主任重批（實錘在行 reason）。close park applied verified next=2027-12-27，等 E-PACE-1 wake。"
+}
