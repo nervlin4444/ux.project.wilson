@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201509149-60389-774c37",
+ "chat_id": "T-20261227-0044",
+ "ts": "2026-12-27T20:15:09.149+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-20261227-0044 交出：P-TCSIM-3/out/T-20261227-0044_SIP_OUT_W21_UPDATE_STATUS_TRANSFORM_PLAN_20261227.md（sha8 5737885b，9366B）。acceptance：① 已定義 doc_db_ticket_upsert 的 REC（ticket_type=rec，7 張 REQ-W21-01..07）／TC（ticket_type=tc，28 條，對照 wiki 1669 sha256 ba2ef1b4…）工單類型＋必填 7 欄／可選欄位映射；② 已記 path（交付檔＋真源 Claw plan/1669.txt＋下游 Generate）；③ 範圍覆蓋：狀態值域十值／轉移合法性／冪等 order#+datetime／每次變更留 1 記錄／不存在單 404／本地權威回寫失敗不回退（退避 ≤5 次）＋Non-goals；④ 真源 sha256 核對 ba2ef1b4…（27,772B）；缺口已記（1669 截斷行／TC 待 signoff.db 抽全，唔臆造）。"
+}
