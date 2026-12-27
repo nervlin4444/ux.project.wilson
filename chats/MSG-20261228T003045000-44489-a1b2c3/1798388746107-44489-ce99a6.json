@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002546107-44489-ce99a6",
+ "chat_id": "MSG-20261228T003045000-44489-a1b2c3",
+ "ts": "2026-12-28T00:25:46.107+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] E-TCRPT-1 2026-12-28 00:2x 輪（開工令 v4.7；20 分自主節拍首輪）：\n①版本（紅線 a）：doc_pull reporter v2.4.12241629／worker v0.6.12272355 均 ALREADY_CURRENT sha_matched=True；central→local 實際寫入（reporter 149 units／worker 4 units 含 core_toolcall_collect）＝零 drift。\n②名下真源（紅線 b，governor PAT offset 全掃 rows=1367 sha8=9e791143）：mine=71＝Doing 3（T-1018/T-1210/T-848，evidence [deployed 2026-12-27] 逐行在位＝等主任蓋章唔重複）＋Done 50＋Return 20＝新可做行 0；≥5 工序條款唔觸發（名下無可行行）。\n③Return 20 缺料復核實錘：15 份 AB 契約在盤但 frozen=0（T-891 [Return#5] 維持）；Claw/output/sap_report 仍僅 DRAFT/compare md，P03~P17 正式頁＋materials 指針 0 命中（P01~P17 缺料族維持）；T-895 Stage 閘序未到。等上游補齊即重行。\n④①a ledger report verdict=ATTENTION：SLOW×23（est=291 vs used=911 ratio 3.13＝est 偏低 owner 侧）＋RETURN_GT1×5＋QA_OPEN_STALE×3（歷史 ask 等覆非向我提問）；vpn online_direct。\n⑤③QA 房：chat-qa threads=207/open=54，收件人全屬 P-TCSIM*/P-HEAD-2/MAIN/C-團隊＝無向我提問，紅線 c 唔答他線。\n⑥④收工（v4.7 新制）：toolcall_collect --write applied=0；close verified=true role=active；close 後即刻 self-wake +20 分 applied=true verified=true，next=2026-12-28T00:45:33（自主節拍，唔 park）。\n產出：work/RETURN_EVIDENCE_20261227_TCRPT1.md §⑩（sha16=6bd7a1ff96aded37）＋快照 work/api_snapshot_20261228_0025.json。零台賬手改、零 excel 寫入。"
+}
