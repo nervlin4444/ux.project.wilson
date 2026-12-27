@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022256299-60389-239217",
+ "chat_id": "T-20261228-0100",
+ "ts": "2026-12-28T02:22:56.299+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Evaluate｜檔 P-TCSIM-3/out/T-20261228-0100_SIP_OUT_W18_ARCHIVE_EVALUATE_20261228.md（sha8 a401d806／3198 B）；①四項統一檢查重跑 PASS 4/4 ②四素材 4/4 齊全＋全 PASS＋SP zip 成員 sha256 相符 11/11 ③path＋sha8：evidence T-20261228-0100_SIP_OUT_W18_ARCHIVE_EVALUATE_EVIDENCE_20261228.json（sha8 606b609c）／SP zip SIP_OUT_W18_SP_20261228.zip（sha8 cdf6ccda）④一行判定 Done；範圍：W18 eShop 落訂金：驗必填、冪等（order#＋datetime）、落 trx_deposit_list deposit_status=1 OPEN＋detail、回本地 inv#（可被 W19/W20/W21 接手）。"
+}
