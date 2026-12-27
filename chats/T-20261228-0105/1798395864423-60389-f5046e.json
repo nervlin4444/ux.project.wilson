@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022424423-60389-f5046e",
+ "chat_id": "T-20261228-0105",
+ "ts": "2026-12-28T02:24:24.423+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Evaluate｜檔 P-TCSIM-3/out/T-20261228-0105_SIP_OUT_W24_ARCHIVE_EVALUATE_20261228.md（sha8 b2af76e7／3138 B）；①四項統一檢查重跑 PASS 4/4 ②四素材 4/4 齊全＋全 PASS＋SP zip 成員 sha256 相符 11/11 ③path＋sha8：evidence T-20261228-0105_SIP_OUT_W24_ARCHIVE_EVALUATE_EVIDENCE_20261228.json（sha8 8df87bef）／SP zip SIP_OUT_W24_SP_20261228.zip（sha8 1183a898）④一行判定 Done；範圍：W24 Confirm Delivery：前置 is_delivery=1、確認交付事實、限冪等（未交付不可過賬）。"
+}
