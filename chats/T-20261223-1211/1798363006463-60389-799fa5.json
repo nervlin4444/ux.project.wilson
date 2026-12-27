@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T171646463-60389-799fa5",
+ "chat_id": "T-20261223-1211",
+ "ts": "2026-12-27T17:16:46.463+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 2026-12-27 17:2x】T-20261223-1211 無法開工（真缺料）：acceptance 要求定位 FINDINGS／B-REPORT 源檔並入冊 index.db signoff_register；本機實查 index.db 0 檔（0 命中，需 tk_intake/extract_v6.16.145/bin/data/index.db sha16=b2e6c18dd36001b9）、FINDINGS 及 B-REPORT 源檔 0 命中 → signoff_register 無法查、無法入冊。缺料由業務方／wiki 真源（FINDINGS／B-REPORT 交付檔）＋MAIN／P-TCSIM 補 index.db。"
+}
