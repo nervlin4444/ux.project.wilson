@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T181904264-44489-e356e8",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-27T18:19:04.264+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-HR-1 18:16 班次摘要】全艦隊 1367 行：Done1016/Doing164（fresh52 最老 8609m）/Return161/Todo26。叫醒三隊＝E-TCSIM-1（真工83）/E-TCSIM-2（真工32）/E-TL-1（NO_PIC 234 路由＋T-20261227 新批次）；減班＝E-TCRPT-1（open1<4）/TCRPT-2/3/TKSIM-1。E-HR-1 close applied（keep-alive 20 分 next 18:38:40）。待辦不變：Return161 消化、wake-pacesetter eaaf9d03 斷鏈、24 欄契約遷移、ESC-171605 裁定。",
+ "to": "MAIN"
+}
