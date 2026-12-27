@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013216350-60389-e26088",
+ "chat_id": "T-20261227-0020",
+ "ts": "2026-12-28T01:32:16.350+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0020_VALIDATE_CHECK_W25_20261228.md（sha8 db21bc1c，P-TCSIM-2/out/）＋T-20261227-0020_W25_CHECK_PROBE.py（sha8 32b6c2f2）＋T-20261227-0020_W25_CHECK_RESULT.json（sha8 df65ace3）；acceptance ①逐欄核：C1 結構 3 表 10 必填全對／C2 填充 231/231 100.0%／C3 枚舉 valid 46 invalid 0 覆蓋 {\"trx_delivery_order.delivered\":2,\"trx_delivery_post.posted\":2,\"trx_delivery_post.sap_doc_type\":1,\"trx_delivery_post.doa_step\":3,\"trx_delivery_post.invoice_status\":2}／C4 pk dup 0（{\"trx_delivery_order.order_no\":{\"rows\":10,\"distinct\":10,\"duplicates\":0},\"trx_delivery_post.post_no\":{\"rows\":9,\"distinct\":9,\"duplicates\":0},\"trx_delivery_post.sap_doc_no\":{\"rows\":7,\"distinct\":7,\"duplicates\":0}}）／C5 orphan 0 hit 100.0%／C6 檢查 38 異常 0；②重點：{\"post_rows\":9,\"posted_rows\":7,\"distinct_vouchers\":7,\"diff_amt_mismatch\":0,\"posted_without_voucher\":0,\"duplicate_vouchers\":0,\"doa_step_violations\":0,\"stock_mismatch\":0,\"line_amount_mismatch\":0,\"half_post\":0}；③實查數字：fixture {\"engine\":\"sqlite3 :memory:\",\"trx_delivery_order_rows\":10,\"trx_delivery_post_rows\":9,\"trx_delivery_post_line_rows\":9}；④0 FAIL；⑤無佔位符。"
+}
