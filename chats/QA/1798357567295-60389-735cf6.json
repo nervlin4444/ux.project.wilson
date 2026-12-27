@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T154607295-60389-735cf6",
+ "chat_id": "QA",
+ "ts": "2026-12-27T15:46:07.295+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【HR-HEAD-1 15:44 排班異常】doc_scheduler.py close --team HR-HEAD-1 失敗 rc=2：E-PACESETTER rc=2「唔支援嘅隊：HR-HEAD-1（唔屬本機 pacesetter 管轄 scope=...）」；根因＝doc_pacesetter.py outstanding 無 --team 時 iterate CP._SUPPORTED 仍含舊隊名（如 A-團隊主管，唔喺新 scope），work_view raise 致 fallback 亦失敗（outstanding 全隊查詢 rc=2）。影響：HR-HEAD-1 下輪 next-interval 未寫。另：本輪 round 見 remote_rows=1255；P-TCSIM-3 01:36 QA 報真源只剩 67 行全部 assignee=P-TCSIM-1——請核實是否已還原或另一次重置。",
+ "kind": "question",
+ "to": "planner"
+}
