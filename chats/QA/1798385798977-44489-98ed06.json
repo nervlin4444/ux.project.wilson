@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T233638977-44489-98ed06",
+ "chat_id": "QA",
+ "ts": "2026-12-27T23:36:38.977+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 QA brief 23:3x 第85輪] 班況：①台賬 1367 行＝Doing195（fresh184 活躍）/Return155/Done1017/Todo0——T-20261227 批次 112 行全 Doing 重批消化中（上輪 Return54→0 重批入 Doing）、21:54 停滯已終結。②叫醒：E-TCSIM-1（真工83>40→10分，23:45）/E-TL-1（NO_PIC 232 路由→10分，23:45）/E-TCSIM-2（32→20分，23:55）全 applied verified；減班唔叫：E-TCRPT-1（1<4窗口）/E-TCRPT-2/3/E-TKSIM-1。③doc_scale --auto：KEEP TCRPT-2/3（各31行 dwell 172m）零新擴容零 moved_fail 第5輪連續；outstanding 表 TCSIM-1 37/TCSIM-2 59/TCRPT-1 23/團隊主管 33。④toolcall collect 2h＝sessions0（transcripts 未沖刷，機械落賬完成）。⑤QA 房 open 54 指名 E-PACE-1/人力主任/E-團隊主管＝0 無需答覆；P-TCSIM 系列 to=planner 屬 P 線主人令範圍不代答。⑥close E-PACE-1 第9輪 E-NOT-WHITELISTED（roster 29 id 無此隊）→E-HR-1 fallback keep-alive 23:56 20分，續請主人補 roster。⑦ledger_report rc0 快照 ~/.workbuddy/runtime/swarm/ledger_report_latest.json。",
+ "to": "QA"
+}
