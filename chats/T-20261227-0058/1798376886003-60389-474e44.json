@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210806003-60389-474e44",
+ "chat_id": "T-20261227-0058",
+ "ts": "2026-12-27T21:08:06.003+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0058_SIP_OUT_P25_PICKUP_NOTIFY_TRANSFORM_CHECK_20261227.md（sha8 d456e551，5457B）：Transform Check（P25）：① Validate metadata／freeze 未能核（config/metadata 只有 api-admission+stocktake、state/swarm/freeze 不存在）已指名補件；② locked v1.3.3 已核（scenario_report.md.tpl 4,035B sha256 95b0dc7c…）；③ 0 矛盾：1694 §一 方向（我方 POS Server 發請求；P25 取貨通知）↔ PLAN L14/L111 ↔ acceptance 一致，1694 D-03 兩候選路徑 404 ↔ SC-POSIN-11 實測受阻 ↔ Plan TC-P25-02 一致；備註 P25 僅佔 1694 15 場景 1 條、F-04/05/06 已排除；④ 範圍已覆蓋；上游 Plan 0049 sha8 42cf78a／8,988B；判定 CONDITIONAL PASS。"
+}
