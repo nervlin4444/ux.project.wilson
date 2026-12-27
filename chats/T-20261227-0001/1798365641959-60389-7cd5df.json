@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180041959-60389-7cd5df",
+ "chat_id": "T-20261227-0001",
+ "ts": "2026-12-27T18:00:41.959+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Build/Evaluate W21 狀態更新（IF-021）Return：BQ1✓–BQ8✓（舊評估 BUILD_20_W21_UPDATE_STATUS_EVALUATE.md 179行/sha8 094aba48；上游 BUILD_17 Plan 232行/e510a900、BUILD_18 Check 150行/14f95495、BUILD_19 Generate 274行/aa5b0479 全部 Done）。BQ9 NOT_READY（唯一缺口，config/build_quality.json v1.1.0）：2026-12-27 17:57 後重跑 field_value_probe.py --env dev：inboundsales_deposit_list 7 欄 total=0→CLEAN（0 行表假綠 BL-7）；trx_deposit_list rc=4「找不到表嘅列信息」；BUILD_19（A 凍結）§6 自述唔重跑值屬性探測，需求集無值屬性表、無 BLOCK 裁定寫入。缺：每字段值屬性表＋BLOCK 裁定（負值／全零／單值／未定義枚舉）＋落表欄名；補：planner 三擇一 ①上游 Generate 出新版（附值屬性表＋裁定＋可探落表）→ 重跑 Evaluate ②書面接受 BQ1–BQ8 交貨、BQ9 列 deferred（planner 批＋owner）③外部解鎖：DBA pin／建 trx_deposit_list DDL＋灌資料。缺一即 Return。"
+}
