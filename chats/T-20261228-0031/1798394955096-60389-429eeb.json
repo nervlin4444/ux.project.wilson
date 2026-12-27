@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020915096-60389-429eeb",
+ "chat_id": "T-20261228-0031",
+ "ts": "2026-12-28T02:09:15.096+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Evaluate evaluate_w21_status.md sha8 02c605ee（path P-TCSIM-2/out/Audit/Evaluate/evaluate_w21_status.md，39 行／2803 B，sha256 02c605ee23abd3b835d3a0a2b70f97a338558eac5fdb74f684655c4729d8cd10）｜acceptance：①逐 TC expected／actual／verdict 核 10/10 PASS；②0 FAIL／0 NOT_PROBED；③report path＋sha8：`P-TCSIM-2/out/Audit/Generate/trueplay_w21.md` sha8 21ceab26；④一行判定：PASS；⑤PASS 才轉 Publish（本行 PASS → 可轉 Publish）。"
+}
