@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T011736349-44489-975922",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-28T01:17:36.349+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1→MAIN 班報 01:17 第89輪】Doing116(fresh22/stale93)/Return156/批次34全Doing。三隊已喚：TCSIM-1 01:26/E-TL-1 01:26(NO_PIC154)/TCSIM-2 01:36。scale KEEP TCRPT-2/3零moved_fail。close E-PACE-1 本輪首次成功（roster 補入裁定落地，12輪申報可結）。異常觀察：--download 全量由1367行變272行（Done1095未落視圖，疑遠端歸檔），下輪核實；ledger_report WARN 同前輪 own=0 假警口徑。",
+ "to": "MAIN"
+}
