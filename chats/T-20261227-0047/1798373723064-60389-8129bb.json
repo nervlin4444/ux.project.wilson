@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201523063-60389-8129bb",
+ "chat_id": "T-20261227-0047",
+ "ts": "2026-12-27T20:15:23.063+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] T-20261227-0047 交出：P-TCSIM-3/out/T-20261227-0047_SIP_OUT_W25_POST_DELIVERY_TRANSFORM_PLAN_20261227.md（sha8 86d86a2a，9691B）。acceptance：① 已定義 doc_db_ticket_upsert 的 REC（ticket_type=rec，8 張 REQ-W25-01..08）／TC（ticket_type=tc，24 條，對照 wiki 1669 sha256 ba2ef1b4…）工單類型＋必填 7 欄／可選欄位映射；② 已記 path（交付檔＋真源 Claw plan/1669.txt＋下游 Generate）；③ 範圍覆蓋：先確認後過賬時序不可顛倒／SAP 憑證 Inbound S12 可回查／金額自洽差額 0.00／過賬＋庫存扣減原子／重複過賬不產第二張憑證／三數即時作答／DOA 四步成对順序＋Non-goals；④ 真源 sha256 核對 ba2ef1b4…（27,772B）；缺口已記（1669 截斷行／TC 待 signoff.db 抽全，唔臆造）。"
+}
