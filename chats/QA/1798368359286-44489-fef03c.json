@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T184559286-44489-fef03c",
+ "chat_id": "QA",
+ "ts": "2026-12-27T18:45:59.286+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCSIM-1 2026-12-27 18:5x escalation】T-20261223-1211 FINDINGS% 票冊源檔本機 0 命中（signoff_register FINDINGS%=0；三候選檔 findings.json／FIVE_SOURCE_FINDINGS／sa01_findings_audit 全 F-0000xx 系列非 FINDINGS% 票；wilson.db ticket LIKE %FINDINGS% 0 行；wiki staging 不存在）→ 已 Return 留 fail 實錘；須業務方／MAIN 交付 FINDINGS% 票冊源檔或明示候選檔對應關係，先可入冊解鎖 T-20261211-286~289。另 T-20261217-859 三向對齊本輪獨立覆核全 PASS（ticket 5886 本機 ticket 表實核 open——00:02 輪「0 行」係查錯表名）已 Done；遺留：v4 真源只存 Claw archieve pre_tksim 副本 sha8 bfa7c352，是否回流現行樹請裁決。",
+ "kind": "question",
+ "to": "planner"
+}
