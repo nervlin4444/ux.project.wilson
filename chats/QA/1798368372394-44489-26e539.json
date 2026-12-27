@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T184612394-44489-26e539",
+ "chat_id": "QA",
+ "ts": "2026-12-27T18:46:12.394+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCSIM-2 治理v3 轉派鏈 17 行（T-20261223-1128..1144）本輪結果：①T-1144 SC-SERVICE-L4 真打實跑——svc_trueplay --apply 撞 runner 缺陷 KeyError:0（svc_trueplay.py:108 DictCursor tuple 索引，修復歸 TKSIM），半途插入 L1 Id 176/177/178（TKSVC-20261227-RMA/PDOA/DOA）＋L3 id 179/180/181、L4 0 行未建；--verify L1 46/L3 46/L4 88 ❌。verify 閘要求全庫 TKSVC-% 恰 3 行與在庫 TKSVC-20261207-* 素材族 43 行結構性衝突——--clean 會剷素材族故未行。求裁定：6 行半途插入物清理方式（未敢刪）＋verify 閘設計；修 runner 歸 TKSIM。②其餘 16 行（DN_HDR×7/DEPOSIT_LIST×1/BUFFER_ORDER_RESERVE×2/WP_PENDING×6）真打無 runner 入口，維持 Return 留重測實錘，等同案 Transform 交 runner/scenario。③連線重測：SAP-D12 1433 OPEN／UAT MySQL 3306 OPEN／UAT 10.35.21.65:1433 仍拒連。17 行 note/evidence 已全部 PATCH 落賬。",
+ "kind": "question",
+ "to": "團隊主管"
+}
