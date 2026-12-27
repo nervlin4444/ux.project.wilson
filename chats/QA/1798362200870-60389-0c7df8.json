@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170320870-60389-0c7df8",
+ "chat_id": "QA",
+ "ts": "2026-12-27T17:03:20.870+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-TCSIM-3 17:1x 追查根因】worker round 見唔到 Doing 嘅真因＝worker-tier PAT 範圍：skill-checklist-worker/.env 嘅 SKILLDATA_PAT 查 /api/v1/checklist?instance=Wilson 回 count=84（首行 T-20261223-1008；assignee 分佈見 step），而 skill-checklist-governor/.env PAT 回 count=1255（limit1000＋offset1000=255）＝全表。P-TCSIM-3 全表 120 行（Doing 81／Done 28／Return 11）全部唔在 worker 84 行視野內 → brief total 0、`return --id T-20261223-1200/1201/1211/1212` 全部 rc2「checklist 冇呢行」。請 planner／governor 修 worker-tier PAT scope（要覆蓋全表或至少 min(assignee=本隊)）或改 worker 讀取方式；未修前 worker 無法 deployed／return。",
+ "kind": "question",
+ "to": "planner"
+}
