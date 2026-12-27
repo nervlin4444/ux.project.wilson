@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180045196-60389-bcc550",
+ "chat_id": "T-20261227-0002",
+ "ts": "2026-12-27T18:00:45.196+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Build/Evaluate W22 Refund／W23 Void（IF-022）Return：BQ1✓–BQ8✓（舊評估 BUILD_24_W22W23_REFUND_VOID_EVALUATE.md 313行/sha8 f2cfe6ff；上游 BUILD_21 Plan 238行/6f106e71、BUILD_22 Check 206行/510e9048、BUILD_23 Generate 355行/d420de4d 全部 Done；已知 bg-ter-m-def DOA 未定義只在 023 生成層，024 BQ4 已補定義）。BQ9 NOT_READY（唯一缺口）：2026-12-27 17:57 後重跑 field_value_probe.py --env dev：inboundsales_deposit_list 7 欄 total=0→CLEAN（0 行表假綠 BL-7）；trx_deposit_list rc=4「找不到表」；023（A 凍結）需求集無值屬性表（BLOCK：item_qty/item_price/item_amt 負值、deposit_status 枚舉、delivery_ref_no 近空）亦無裁定寫入。缺：值屬性表＋BLOCK 裁定入需求集＋落表欄名（trx_deposit_list 不存在）；補：planner 三擇一 ①023 出新版（附值屬性表＋BLOCK 裁定＋落表）→ 重跑 Evaluate ②書面接受 BQ1–BQ8、BQ9 列 deferred ③外部解鎖 DBA/DDL＋資料。缺一即 Return。"
+}
