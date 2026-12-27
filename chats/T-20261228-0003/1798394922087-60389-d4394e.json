@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020842087-60389-d4394e",
+ "chat_id": "T-20261228-0003",
+ "ts": "2026-12-28T02:08:42.087+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Plan plan_w20_fixup.md sha8 fc55bbee（path P-TCSIM-2/out/Audit/Plan/plan_w20_fixup.md，72 行／5625 B，sha256 fc55bbee5bd1ea50030fcd2d674f0894313b85e3370538aff13505dac804d37e）｜acceptance：①素材清單表 9 件 4 類（REC 4／TC 1／fixture 2／Stage真打報告 2）每行 path＋sha8 9/9；②trueplay 範圍表 10 TC（1 明列 TC＋9 契約檢查）必打 10/10＝100%，locked template v1.3.3 七段；③阻塞缺件 0、非阻塞缺口 7 條具名＋Owner；④範圍聚焦：W20 補差額／改發票：action 三值（REFUND／VOID／FIXUP）、金額自洽、原子、33 格狀態矩陣、可追溯原單；⑤檔案存在非空 72 行。"
+}
