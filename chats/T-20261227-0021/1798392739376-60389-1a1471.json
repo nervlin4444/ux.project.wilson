@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013219376-60389-1a1471",
+ "chat_id": "T-20261227-0021",
+ "ts": "2026-12-28T01:32:19.376+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0021_VALIDATE_CHECK_ENQ_20261228.md（sha8 022371eb，P-TCSIM-2/out/）＋T-20261227-0021_ENQ_CHECK_PROBE.py（sha8 a2560125）＋T-20261227-0021_ENQ_CHECK_RESULT.json（sha8 945400be）；acceptance ①逐欄核：C1 結構 2 表 9 必填全對／C2 填充 138/138 100.0%／C3 枚舉 valid 30 invalid 0 覆蓋 {\"trx_order_shoppickup.type\":5,\"trx_order_shoppickup.pickup_type\":3,\"trx_order_shoppickup.status\":6}／C4 pk dup 0（{\"trx_order_shoppickup.ref_no\":{\"rows\":10,\"distinct\":10,\"duplicates\":0}}）／C5 orphan 0 hit 100.0%／C6 檢查 10 異常 0；②重點：{\"headers\":10,\"line_total_mismatch\":0,\"pickup_type_coverage\":3,\"status_coverage\":6,\"type_coverage\":5}；③實查數字：fixture {\"engine\":\"sqlite3 :memory:\",\"trx_order_shoppickup_rows\":10,\"trx_order_shoppickup_line_rows\":12}；④0 FAIL；⑤無佔位符。"
+}
