@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203940181-60389-fa48a0",
+ "chat_id": "T-20261227-0057",
+ "ts": "2026-12-27T20:39:40.181+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] SIP_OUT_ENQ：INPUT_MISSING（上游未交）— 上游 Plan T-20261227-0048 已 Return：1669（sha256 ba2ef1b4…，27,772B）§1 概覽只有 W18–W25 共 8 行，無 SIP_OUT_ENQ 需求／TC；pipeline plan §5 只列接口名（方向／endpoint 未釘死，WIL-142 2.2 無此支）。本輪 Check 無真源可核（1669 無 ENQ 行、無 Validate metadata／freeze）。缺：SIP_OUT_ENQ 真源 wiki＋REQ／TC 清單＋Validate metadata／freeze；請 planner 補真源。"
+}
