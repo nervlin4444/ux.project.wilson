@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022418950-60389-07e4bc",
+ "chat_id": "T-20261228-0096",
+ "ts": "2026-12-28T02:24:18.950+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜檔 P-TCSIM-3/out/T-20261228-0096_SIP_OUT_W24_ARCHIVE_SEAL_20261228.md（sha8 671cf902／3121 B）；①封存 SP 包 SIP_OUT_W24_SP_20261228.zip（sha8 1183a898／15310 B，11 件）＋Archive 記錄 SIP_OUT_W24_ARCHIVE_RECORD_20261228.json（sha8 61f97dc7，逐件 path＋sha256）②封存清單 SIP_OUT_W24_ARCHIVE_SP_MANIFEST_20261228.json（sha8 c8460162）③範圍：W24 Confirm Delivery：前置 is_delivery=1、確認交付事實、限冪等（未交付不可過賬）。"
+}
