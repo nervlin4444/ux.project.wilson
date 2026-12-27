@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022347876-60389-789c41",
+ "chat_id": "T-20261228-0103",
+ "ts": "2026-12-28T02:23:47.876+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Evaluate｜檔 P-TCSIM-3/out/T-20261228-0103_SIP_OUT_W21_ARCHIVE_EVALUATE_20261228.md（sha8 3e363324／3305 B）；①四項統一檢查重跑 PASS 4/4 ②四素材 4/4 齊全＋全 PASS＋SP zip 成員 sha256 相符 11/11 ③path＋sha8：evidence T-20261228-0103_SIP_OUT_W21_ARCHIVE_EVALUATE_EVIDENCE_20261228.json（sha8 67ad0ba1）／SP zip SIP_OUT_W21_SP_20261228.zip（sha8 66674e07）④一行判定 Done；範圍：W21 狀態更新：只改狀態、十態狀態機（1 OPEN→2 ORDFUFIL→3 ORDINTXN→4 PENDING→10 COMPLETE／5 OVERDUE／6 FORFEIT／7 CANCEL／8 VOID／9 REFUND）合法、狀態變更留 1 條記錄、冪等（10 分鐘排程，本地狀態＝權威）。"
+}
