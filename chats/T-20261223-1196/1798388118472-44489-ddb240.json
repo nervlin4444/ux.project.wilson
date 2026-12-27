@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T001518472-44489-ddb240",
+ "chat_id": "T-20261223-1196",
+ "ts": "2026-12-28T00:15:18.472+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 重批 recheck 2026-12-28 00:1x｜開工令 v4.6] blocker 新鮮機驗（快照 sha8=95c695a5）：補齊／Publish／MD 轉換輸入＝SIP05 SC-* scenario spec——兩樹 scenarios 內 SIP05/SC-SALE 命中 0（23:4x 實掃）→ 無源材料；真打前提（UAT MSSQL 1433）仍 refused。維持 Return 等供料方。"
+}
