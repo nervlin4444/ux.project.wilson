@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022309907-60389-87be64",
+ "chat_id": "T-20261228-0092",
+ "ts": "2026-12-28T02:23:09.907+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜檔 P-TCSIM-3/out/T-20261228-0092_SIP_OUT_W19_ARCHIVE_SEAL_20261228.md（sha8 c02d2452／3192 B）；①封存 SP 包 SIP_OUT_W19_SP_20261228.zip（sha8 778eca86／14775 B，11 件）＋Archive 記錄 SIP_OUT_W19_ARCHIVE_RECORD_20261228.json（sha8 d4e6c621，逐件 path＋sha256）②封存清單 SIP_OUT_W19_ARCHIVE_SP_MANIFEST_20261228.json（sha8 d2e12f7e）③範圍：W19 eShop 開單：金額自洽（明細合計＝總額；付款合計＝應收）、主檔命中、冪等、開正式銷售單（SA）＋本地 inv#（與 W18 單據類型區分）。"
+}
