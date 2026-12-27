@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T230407411-44489-73d000",
+ "chat_id": "T-20261221-891",
+ "ts": "2026-12-27T23:04:07.411+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [Return#5] T-20261221-891 AAP Transform 真缺料退回（紅線 e，23:0x 輪復查非腦補）：Claw/config/metadata/api-admission/ 僅 index.json（entries=7，generated_at 2026-12-23T15:21，validator E-TCSIM-1）；governor 樹 ux-testkit-governor/config/metadata/api-admission/ AB-*.json 15 份全 version=v0／frozen=0／method+path 命中 0（latest mtime 2026-12-22 16:16 無新寫入）＝frozen 契約＋method/path 等九欄補件未到，Transform 照 acceptance 開唔到工。evidence=work/RETURN_EVIDENCE_20261227_TCRPT1.md §⑧ sha16=f89d97a976726bba。補件齊（frozen=True＋九欄齊）後重批即開工。"
+}
