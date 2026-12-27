@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003608389-60389-b8c7ea",
+ "chat_id": "T-20261227-0016",
+ "ts": "2026-12-28T00:36:08.389+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0016_VALIDATE_CHECK_W20_20261227.md sha8 21b458f0（22 行）；probe T-20261227-0016_W20_CHECK_PROBE.py sha8 341a7c78；result T-20261227-0016_W20_CHECK_RESULT.json sha8 47a60bb7。acceptance 逐條：① 9 項檢查 C1–C9 全 PASS、FAIL 0；② fixture SQLite :memory: 10 張訂金單／7 筆修補交易（3 FIXUP＋2 REFUND＋1 VOID＋1 冪等新單）；③ fill 42/42=100%、deposit hit 7/7 100%、orphan 0；④ 冪等 order#+datetime 3/3（同 order 同 datetime 不新增、同 order 異 datetime 回原單、新 order 新單）；⑤ 負向 6/6 rejected（action 值域外 E-REQ-ENUM／缺 deposit_id／缺 amt／二次退款被拒／FIXUP 金額差額不等／REFUND 缺 refunded_ref_no）；⑥ 金額自洽 deposit_amt+ΣFIXUP=goods_total 差額 0.00、refunded/voided 互斥 0 違規；⑦ sha256 實算＝21b458f0b051…／341a7c78…／47a60bb7…。"
+}
