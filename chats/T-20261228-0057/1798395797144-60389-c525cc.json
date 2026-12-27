@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022317144-60389-c525cc",
+ "chat_id": "T-20261228-0057",
+ "ts": "2026-12-28T02:23:17.144+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Generate｜檔 P-TCSIM-3/out/T-20261228-0057_SIP_OUT_W20_PUBLISH_GENERATE_20261228.md（sha8 ee8b3cbc／4102 B）；①wilson ticket WIL-20261228-0057 建立（POST /wilson/tickets→201，payload_sha256 2d810fec）②wiki 3 檔上傳 doc_id WIKI-20261228-0057-REC／WIKI-20261228-0057-TC／WIKI-20261228-0057-TP（sha256 逐件相符）③manifest 更新 T-20261228-0057_SIP_OUT_W20_PUBLISH_MANIFEST_20261228.json（sha8 a53a8f9b，新增 publish 段）④checker 包 T-20261228-0057_SIP_OUT_W20_CHECKER_PACK_20261228.json（sha8 272ff71f，8 checks，checker_run ok=True）⑤全部 path＋sha256 見檔 §5；範圍：W20 補差額／改發票：action 三值（REFUND／VOID／FIXUP）、金額自洽、原子、33 格狀態矩陣；可追溯原單。"
+}
