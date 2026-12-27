@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002505170-60389-c57807",
+ "chat_id": "T-20261227-0015",
+ "ts": "2026-12-28T00:25:05.170+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 T-20261227-0015_VALIDATE_CHECK_W19_20261227.md（2,256 B／sha256 76e60090…）＋T-20261227-0015_W19_CHECK_PROBE.py（03f466c3…）＋T-20261227-0015_W19_CHECK_RESULT.json（dceb6a5f…）。acceptance ①逐欄核（結構 order 12 欄＋detail 8 欄＋item_master 6 items；填充率 30/30＝100%；item master 命中 7/7＝100%／miss 0；pk 5 distinct／order dup 0／key dup 0；orphan 0／no-detail 0；時間 checked 5／anomaly 0；金額 detail mismatch 0／order_total mismatch 0／paid_total mismatch 0／付款方式覆蓋 5 種）②重點 W19：必填／金額自洽／主檔命中（未命中回 E-ITEM-NOT-FOUND）／冪等 order#＋datetime 3/3 PASS ③實查數字齊（orders 5／details 7）④0 FAIL（9 項檢查全 PASS、負向守門 6/6 rejected）。真源 doc 1669 sha256 ba2ef1b4…。重跑：python3 P-TCSIM-2/out/T-20261227-0015_W19_CHECK_PROBE.py P-TCSIM-2/out/T-20261227-0015_W19_CHECK_RESULT.json"
+}
