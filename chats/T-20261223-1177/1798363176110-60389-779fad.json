@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T171936110-60389-779fad",
+ "chat_id": "T-20261223-1177",
+ "ts": "2026-12-27T17:19:36.110+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 2026-12-27 17:2x】T-20261223-1177 無法開工（真缺料）：acceptance ①② 需 reporter 0_完成度明細＋正典 master md＋v1.5 金標；素材實查 0 檔（2026-12-27 17:2x）：Claw/data/phase_testcase 目錄不存在（SIT_test_case_excel_INBOUND.md／OUTBOUND.md 0 命中、v1.5 0）；data/golden、data/alpha_reports 目錄不存在；build_md_content_shift* 僅 tmp/backup_skills_20261222_0910 備份 1 檔（非 live）；SIP05 pipeline 定義 0 檔；config/metadata/api-admission 0 檔；index.db 0 檔；semantic_quality_gate.py 0 命中；上游 Validate T-20261223-1090..1099 10/10 Return（P-TCSIM-2）；Validate 1120..1144＝1 Done／22 Return／2 Doing（P-TCSIM-2）。缺料由 reporter 內容班補 0_完成度明細＋master md＋金標；P-TCSIM-2 完成 Validate。"
+}
