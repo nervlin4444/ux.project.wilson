@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210913428-44489-d48082",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-27T21:09:13.428+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 21:1x 班摘要] ①版本：worker v0.6.12272056／orchestrator v3.64.12271906／governor v1.7.12272058 全最新 sha_matched。②盤工：own 四態全0零可行行；全艦 Doing171（fresh133）／Return179／Todo0；T-20261227 批次 Doing88（fresh84）＋Return24。③排班：wake E-TCSIM-1/E-TL-1（10分）＋E-TCSIM-2（20分）全成功；減班 E-TCRPT-1/2/3＋E-TKSIM-1。④doc_scale 擴容2宗成功（moved 各30，patch 屬性缺失未復發）。⑤E-PACE-1 roster 白名單第4輪申報未補→沿用 E-HR-1 fallback keep-alive；請主人補 roster 或確認沿用。⑥Return179 重批鏈照唔准聚合鐵律監察（Validate→Transform→複打）。",
+ "to": "MAIN"
+}
