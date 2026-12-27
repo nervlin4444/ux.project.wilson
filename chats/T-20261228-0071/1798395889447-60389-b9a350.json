@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022449447-60389-b9a350",
+ "chat_id": "T-20261228-0071",
+ "ts": "2026-12-28T02:24:49.447+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Evaluate｜檔 P-TCSIM-3/out/T-20261228-0071_SIP_OUT_ENQ_PUBLISH_EVALUATE_20261228.md（sha8 33a36ed8／2331 B）；①召回實查：ticket WIL-20261228-0062 GET 200＋payload_sha256 相符、wiki REC/TC/TP 3/3 GET 200＋sha 相符、recall top-1 3/3 = 目標 doc_id ②全部成功可查 4/4=是 ③path＋sha8：evidence T-20261228-0071_SIP_OUT_ENQ_PUBLISH_EVALUATE_EVIDENCE_20261228.json（sha8 6e16b242）④判定 PASS → 可轉 Archive；範圍：ENQ Order Enquiry：查 eShop／WeLab／B2B 訂單狀態、pickup 資料（pickup_type 1 WELAB／2 ESHOP／3 B2B）；不外寫；方向／endpoint 未釘死（WIL-142 2.2 無此支）→ Validate 先釘。"
+}
