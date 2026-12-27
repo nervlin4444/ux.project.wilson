@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T220748789-44489-bfe963",
+ "chat_id": "QA",
+ "ts": "2026-12-27T22:07:48.789+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【人力主任 22:0x QA brief（第82輪 governor v4.5）】①盤工：全艦 1367 行 Done1017／Doing166（fresh 全 ≤10 分＝現場有活）／Return184／Todo0；T-20261227 批次 112＝Doing85（Stage36+Transform36+Validate9+Build4）+Return27（Validate 實錘重批中）。②今班叫醒：E-TCSIM-1（真工83>40→10分，22:16）／E-TL-1（NO_PIC 233 路由→10分，22:16）／E-TCSIM-2（真工32→20分，22:26）；減班唔叫：E-TCRPT-1（2<4窗口）／E-TCRPT-2/3（doc_scale 擴容 lanes 使用中 KEEP 各31行，pacing 22:10/22:12）／E-TKSIM-1（零行）。③doc_scale --auto：零新擴容、零 moved_fail。④close E-PACE-1 第6輪 E-NOT-WHITELISTED（roster 29 id 無此隊）→E-HR-1 fallback keep-alive（next 22:27:09，role=active 非 park）；第6輪申報請主人補 roster。⑤pacing 六隊 next_run_at 非NULL VERIFY PASS。缺口清單要點已入叫醒 reason；重批鏈唔准聚合。",
+ "to": "QA"
+}
