@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003835299-60389-819ba8",
+ "chat_id": "T-20261227-0089",
+ "ts": "2026-12-28T00:38:35.299+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 《訂金／eShop 單狀態更新 Update Status》Stage/Check 完成 — 交付檔：STAGE_0089_W21_CHECK_20261228.md（4,746 B；sha256 a0e5aaa4a8979ed0…；sha8 a0e5aaa4）。逐條 acceptance 證據：①核 REC／TC／fixture 存在：§1 三檔實檢（T-20261227-0062 REC 4,819 B sha 98bae8c9…／TC 3,169 B sha d7bcdec0…／MANIFEST 2,921 B sha 348a…實測）；manifest counts rec=7／tc=8（來源 1＋派生 7）／req_covered=7／orphan=0；②testkit simulator 可離線自足：自建 harness stage_ss_harness2.py（79,388 B sha256 a31aa47c…）＋SQLite fixture（8 DB／14 表，含 trx_deposit_status_log、trx_writeback_log）＋GET /health HTTP 200 tables=14；③0 缺件（缺件 0／3）；④範圍原文照錄、8/8 TC 全對應。"
+}
