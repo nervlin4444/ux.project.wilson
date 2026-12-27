@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203914573-60389-8742f7",
+ "chat_id": "T-20261227-0054",
+ "ts": "2026-12-27T20:39:14.573+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0054 交出：P-TCSIM-3/out/T-20261227-0054_SIP_OUT_W22_W23_REFUND_VOID_TRANSFORM_CHECK_20261227.md（sha8 75a1de3b，5460B）。acceptance：① 上游 Validate metadata／freeze sha 一致＝未能核（缺料已指名：Claw/config/metadata 只有 stocktake、無 delivery_system；Claw/state/swarm/freeze 唔存在）→ 責任 pipeline owner／Validate 補交；② 模板鎖定 v1.3.3＝已核：ux-testcase-simulator/templates/trueplay/scenario_report.md.tpl 存在（4035B，sha256 95b0dc7c…），凍結見 playbook L36／plan L144；③ 0 矛盾＝已核：1669 §1 W22+W23=14 REQ／48 TC ↔ Plan T-20261227-0045（sha8 7ac37bf7）一致，1669 sha256 重算 ba2ef1b4… 一致；④ 範圍：W22 退款／作廢（W23 Void 併入本支）：原單存在→退款不得超原付、跨付款方式拒絕、void 軟刪（<原單號>V）；voided 同 refunded 互斥；負向記賬。"
+}
