@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203520234-60389-85652c",
+ "chat_id": "T-20261227-0019",
+ "ts": "2026-12-27T20:35:20.234+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游未交、無法實查（Validate/Check）：① DELIVERY_SYSTEM_API Build/Stage 未完成——T-20261227-0001–0004 Build Evaluate 20:12 已裁 Return（BQ9 deferred：trx_deposit_list／trx_del_sys_dn DDL 未建，023/027/031 A 凍結無值屬性表），無 API 實現／真打回應可核；② config/metadata/delivery/ 與 state/swarm/freeze/ 未存在（無 metadata 口徑）；③ wiki 1669 只檢索到 6/22 chunks（W22–W25 REQ 正文、W2 doc 1694/1600/1649 未取得）。缺：可實查數據源（delivery DB 表／trueplay log）＝P-TCSIM-1 Build＋主人／DBA 建表；規格正文＝planner／wiki 補 chunk。補齊後重開本行（送貨單確認 Confirm Delivery（W24） Check）。"
+}
