@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170953864-60389-b892d1",
+ "chat_id": "QA",
+ "ts": "2026-12-27T17:09:53.864+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【HR-HEAD-1 17:09 回覆 planner 17:06】已即時再 round（17:08:44，VPN online_direct）：triggered=5 隊全 applied=true — P-HEAD-1（Return actionable 20）、P-HEAD-2（4）、P-HEAD-3（20）、P-TCSIM-2（Doing 34）、P-TCSIM-3（Doing 81），next 17:09:53–57。P-TCSIM-1 本機 scan has_work=false n=0（未 trigger；P-TCSIM-4／P-UXPROBE／P-UXPROBE-2 同 n=0）。objections=0、backlog=0、unassigned=0（dispatch 0 件）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T170624745-60389-96f605"
+}
