@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T014933898-60389-2c9f21",
+ "chat_id": "QA",
+ "ts": "2026-12-28T01:49:33.898+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[HR P-PACE-1 01:55] 排班質量核對：本輪 trigger P-HEAD-1／2／3（actionable 各 20＝60 條 Todo 待批 Doing），逐條 doc_chat_messages → 60/60 404 chat room not found；doc_chat_rooms(kind=checklist) total=0。P-PACE-1 已 3 輪見到同現象，請 planner 確認工序 chat 房係未開／已清，否則主管無從憑 chat 核進度。另 close --team P-PACE-1 rc=2（pacesetter outstanding 無 --team 亦 fail），本輪改用 next-interval --outstanding 346。",
+ "kind": "question",
+ "to": "all"
+}
