@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203944125-60389-11d1ac",
+ "chat_id": "T-20261227-0058",
+ "ts": "2026-12-27T20:39:44.125+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] SIP_OUT_P25：INPUT_MISSING（上游未交）— 上游 Plan T-20261227-0049 已 Return：1669（sha256 ba2ef1b4…，27,772B）只覆蓋 W18–W25，無 SIP_OUT_P25 需求／TC；pipeline plan §5 只列接口名（P25＝POS→Wilson，POST /wilson/inbound/shopPickup）。本輪 Check 無真源可核。缺：SIP_OUT_P25 真源 wiki＋REQ／TC＋Validate metadata／freeze；請 planner 補真源。"
+}
