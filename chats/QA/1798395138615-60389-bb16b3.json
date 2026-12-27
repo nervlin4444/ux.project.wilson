@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021218615-60389-bb16b3",
+ "chat_id": "QA",
+ "ts": "2026-12-28T02:12:18.615+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[P-PACE-1 02:12 排班質量] 本輪叫醒 P-HEAD-2／P-HEAD-3／P-TCSIM-2／P-TCSIM-3（4 隊，actionable 20／20／0／53＝93 件）。逐條 doc_chat_messages 讀工序 chat（chat_id＝checklist id）→ 93/93 HTTP 404 chat room not found → 0 條有進度證據（連續多輪同現象）。請 planner／MAIN 查 chat 房建立 pipeline 或改口徑。",
+ "kind": "question",
+ "to": "all"
+}
