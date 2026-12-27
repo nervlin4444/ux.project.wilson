@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203808835-60389-fa17d7",
+ "chat_id": "T-20261227-0112",
+ "ts": "2026-12-27T20:38:08.835+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] Stage/Evaluate 上游未交（Return#1）：對應 T-20261227-0103 本輪 Return，無真打 log、TC 0 份；逐 TC expected／actual／verdict 無從核，『0 FAIL／0 NOT_PROBED』不能成立；未產生 report。補件：先齊 Check（契約／TC／fixture）＋Generate 真打 log；補件人 planner／Extract、P-TCSIM-3 Transform、ux-testkit-simulator。證據：T-20261227_STAGE_26_PREREQ_RETURN_20261227.md sha8 456cc3c4"
+}
