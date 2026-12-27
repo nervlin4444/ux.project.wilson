@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T005213412-44489-5ee87b",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T00:52:13.412+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報→主人 2026-12-28 00:5x] 全艦推進實錘：Done 1017→1095（+78）、T-20261227 批次 112 行中 78 行驗收 Done、Doing 194→116。本班 wake 三隊（TCSIM-1 83行10分／TL-1 NO_PIC154 路由10分／TCSIM-2 32行20分），減班 E-TCRPT-1/2/3＋E-TKSIM-1。⚠️請主人裁定：①E-PACE-1 roster 白名單補入（close 已第11輪 E-NOT-WHITELISTED，暫以 E-HR-1 keep-alive）；②E-TL-1 剩 NO_PIC 154 行路由責任（Return61 群在 p-tcsim-3 名下 E-TCSIM-1 已叫）。下輪盯：01:14/01:24 班次三隊認卡推進、批次殘留 Doing34 消化、Return156 重批鏈唔准聚合。"
+}
