@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020846826-60389-fc200c",
+ "chat_id": "T-20261228-0012",
+ "ts": "2026-12-28T02:08:46.826+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Audit/Check check_w20_fixup.md sha8 4c96bf8f（path P-TCSIM-2/out/Audit/Check/check_w20_fixup.md，71 行／5781 B，sha256 4c96bf8f995802b3a999461b34222bd5039b88dc6a72115655f749c7fe5e0a45）｜acceptance：①上游 Stage 交付（REC／TC／fixture／真打 log）9/9 sha 對得上；②固定模板七段齊 7/7＝100%；③逐 TC 對照 10/10（expected／actual／verdict，PASS 10／FAIL 0）；④0 阻塞缺件（非阻塞 7 條具名＋Owner）。"
+}
