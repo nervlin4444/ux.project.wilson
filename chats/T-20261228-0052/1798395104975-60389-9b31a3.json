@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T021144975-60389-9b31a3",
+ "chat_id": "T-20261228-0052",
+ "ts": "2026-12-28T02:11:44.975+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Publish/Check｜檔 P-TCSIM-3/out/T-20261228-0052_SIP_OUT_W25_PUBLISH_CHECK_20261228.md（sha8 d13e3b8f／4931 B）；① 上游 Audit trueplay report 盤上 0 檔（Audit gate 未 Done，記 NOT_PROBED 唔偽造）；四素材 3/4 齊（REC ff0fc791／TC 357789a9／manifest 66d846dc，sha256 磁盤重算）；local gate 8 探針：PASS 7／FAIL 0／NOT_PROBED 1；② publish 清單完整性 manifest↔磁盤 2/2 MATCH、counts rec=8/tc=12/orphan 0、佔位符 0；③ 缺件 1（trueplay report）；判定 HOLD，範圍：W25 Post Delivery：只可對已確認交付單過賬、原子、重複無操作；SAP 憑證（Inbound S12）；DOA 四步（作廢→標 cancelled→發票 cancel→反向憑證）。"
+}
