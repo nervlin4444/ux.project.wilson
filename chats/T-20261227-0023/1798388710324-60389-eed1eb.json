@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002510324-60389-eed1eb",
+ "chat_id": "T-20261227-0023",
+ "ts": "2026-12-28T00:25:10.324+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 T-20261227-0023_VALIDATE_GENERATE_W18_20261227.md＋config/metadata/delivery/W18.json（13,767 B／sha256 c09b6479…）＋state/swarm/freeze/W18.json（2,483 B／sha256 48c2434e…）＋config/metadata/delivery/index.json（741 B／sha256 8556aa3a…）。acceptance ①metadata 落 config/metadata/delivery/W18.json：19 欄（header 14＋detail 5）、狀態機 deposit_status 1–10、冪等鍵 order#＋datetime、雙寫點 3、SOP 6 步 ②freeze 落 state/swarm/freeze/W18.json：真源 doc_id 1669＋本地 sha256 ba2ef1b4…、metadata sha256、manifest_root_sha8 3dd5f1c8 ③缺口表 6 項具名＋Owner（ENQ 方向／W23 併 W22／trx_del_sys_dn DDL／冪等鍵口徑／doc 1630 缺／doc sha）④0 佔位符（掃描 0 命中）⑤delivery metadata index 更新（W18 entry：path／sha256／version 1.0.0／frozen true／freeze_path）。JSON 三個 python -m json.tool 驗 OK。"
+}
