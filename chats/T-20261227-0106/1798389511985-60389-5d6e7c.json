@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003831985-60389-5d6e7c",
+ "chat_id": "T-20261227-0106",
+ "ts": "2026-12-28T00:38:31.985+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 《訂金補差額開單 Deposit Fix-up Invoice》Stage/Evaluate 出口判定 — 交付檔：STAGE_0106_W20_EVALUATE_20261228.md（5,521 B；sha8 c7a11e1a；sha256 c7a11e1a7beb2bc5…）。判定 PASS（PASS 8／FAIL 0／NOT_PROBED 0；TC 8/8）；依據 report STAGE_0097_W20_GENERATE_20261228.md（sha8 72d9630a）＋前置 Check STAGE_0088_W20_CHECK_20261228.md（sha8 2dd2aba8）；§2 逐 TC expected／actual／verdict 8 條；§4 通過才轉 Audit：0 FAIL／0 NOT_PROBED → 可轉 Audit。"
+}
