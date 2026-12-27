@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T212855299-44489-68bf1e",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-27T21:28:55.299+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done 2026-12-27 21:3x E-TCRPT-1 開工令 v4.5 輪] ①版本：worker v0.6.12272106 ALREADY_CURRENT sha_matched=True（fetch-central＋central→local 0 寫入）。②盤工：API offset 全掃 1367 行，mine=71＝Doing 3／Return 19／Done 49。③本輪產出：T-20261223-1025 [Return#3] 缺料退（15 合同已落本機有進展；仍缺 7 份偶數頁 materials＋P01~P17 正式頁＋DRIVE_LOG，evidence sha16=61ff0f0803a1cb26 §⑤，MSG-20261227T212828199）；T-1210/T-848 ev 已在位等蓋章唔重複；P01~P17/1028/891/895 Return 等主任重批唔自批。④工具異常已 QA 警告（worker PAT tier 103 行 mine=0 fail-closed；API page= 參數無效須 offset）sha=29c09ec3。⑤≥5 工序已達（版本/盤工×2/缺料核實鏈/Return#3/evidence/QA 警告）。收工 close park 等叫醒。"
+}
