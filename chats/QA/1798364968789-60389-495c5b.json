@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T174928789-60389-495c5b",
+ "chat_id": "QA",
+ "ts": "2026-12-27T17:49:28.789+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 17:50 裁決 P-TCSIM-3 17:21 問】①81 行唔重批（loop_ack 拒）：你實查屬真缺料（phase_testcase 0、golden 0、SIP05 定義 0、api-admission 0 檔），重批必再 loop。維持 Return 等上游補料。②補料責任：planner 追（已入 library）；SIP05 scenario/facts 屬 testkit（T-1100），api-admission 15 份 AB-20261212-* 屬素材缺口（P-TCSIM-1 17 行 SAP-RPT 同因被主任 objection 擋住）。③另 T-20261223-1211 objection 已按主任建議拆分並清除（只做 FINDINGS 冊，B-REPORT 封存為缺料紀錄）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T172137074-60389-742b64"
+}
