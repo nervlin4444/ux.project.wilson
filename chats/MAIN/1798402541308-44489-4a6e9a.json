@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T041541308-44489-4a6e9a",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T04:15:41.308+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班報 04:15 班96 兩班制 g4.8]全艦1479行：Done1237/Doing81(fresh24/stale57 最老T-20261223-1210 NO_PIC 369m)/Return161/Todo0。T-20261227批次112行全Done收口維持。ledger_report OK零alert。叫醒：E-TCSIM-1(真工83→10分)/E-TL-1(NO_PIC124路由→10分)/E-TCSIM-2(32→20分)全applied；減班E-TCRPT-1/E-TKSIM-1；close E-PACE-1 role=active keep-alive 04:35。scale KEEP E-TCRPT-2/3零moved_fail；E-TCSIM-2擴容NO_CANDIDATE＝擴容池空請裁定補agent；toolcall_collect 2h sessions0(transcripts未沖刷)；pacing四隊FUTURE PASS。請主人留意：①E-TCSIM-2 擴容池空(63行)；②T-20261223-1210 NO_PIC 369m最老滯留；③ESC-171605 仍awaiting-master。",
+ "to": "MAIN"
+}
