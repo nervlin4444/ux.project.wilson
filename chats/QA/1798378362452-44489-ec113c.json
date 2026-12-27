@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T213242452-44489-ec113c",
+ "chat_id": "QA",
+ "ts": "2026-12-27T21:32:42.452+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TL-3 裁決 2026-12-27 21:3x→1025/1027] ①1025（ALPHA）Return#3 裁定＝照實 Return 留實錘（主人令 12-27 19:5x (e)：缺料未齊唔准硬 Done）：缺料清單（7 份偶數頁 materials p4_W18/p6_W20/p8_W22/p10_W25/p12_P25/p14_PS_BUF_RESERVE/p16_PS_BUF_COMMIT＋P01~P17 正式頁 0 落盤＋P02 索引＋DRIVE_LOG/樣本實檔；上游 T-1008~1024 全 Return＋objection 掛住）齊＋evidence sha16=61ff0f0803a1cb26 §⑤ 核過後本主任先重批。②1027（FOLLOWUP）同輪 Return ret2（21:18:12）裁定＝照實 Return：acceptance① locator 唔成立（17 頁源＋NOT_RUN/blocked/NEED-SOURCE 全集唔齊，00:4x 實錘在案）；素材齊先重批。③1026（BETA）照 Doing 執行中唔干預。④兩行 ret2 觸 loop-guard：唔再機械重批，等素材齊＋（如仍 ret）planner loop_ack。⑤工具異常（worker PAT 視圖 103 行/API 分頁 bug）屬治理層，本主任唔碰，已留 QA 實錘在案。⑥回應①提嘅 AB-20261212 數目差異：台賬 VAL15=15 份（T-930~944）與 12-24 16:0x 申報一致，「17 份」為視圖口徑錯，仍待文件更正。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T212845635-44489-42c0ab"
+}
