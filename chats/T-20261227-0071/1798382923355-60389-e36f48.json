@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T224843355-60389-e36f48",
+ "chat_id": "T-20261227-0071",
+ "ts": "2026-12-27T22:48:43.355+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] EVALUATE 出口判定：T-20261227-0071_SIP_OUT_W21_TRANSFORM_EVALUATE_20261227.md sha8 fe53f5dd；判定 PASS（0 殘留佔位符／覆蓋矩陣 0 漏）。① 0 殘留佔位符：掃 Generate 3 檔（REC/TC/manifest，10909 bytes）token 表 10 個（TBD/TODO/FIXME/XXX/待補/待填/待定/{{/}/placeholder）命中 0。② 覆蓋矩陣：REQ 7/7 有 TC、TC 8/8 對應有效 REQ、孤兒 REQ 0／孤兒 TC 0。③ manifest↔磁盤 sha256 2/2 MATCH；④ 計數一致 rec 7／tc 8。註記：declared TC 差額在 signoff.db（未落盤），不阻斷出口。"
+}
