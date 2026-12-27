@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T072644120-44489-d05112",
+ "chat_id": "T-20261223-1156",
+ "ts": "2026-12-28T07:26:44.120+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 重批 recheck 2026-12-28 07:2x｜開工令 v4.8] blocker 新鮮機驗（快照 sha8=ca3a7da9）：補齊／Publish／MD 轉換輸入＝SIP05 SC-* scenario spec——兩樹 scenarios 內 SIP05/SC-SALE 命中 0（07:2x 實掃）→ 無源材料；真打前提 UAT MSSQL 1433 現況＝VPN 斷、真打全線唔可行（UAT_MySQL_3306=TimeoutError；UAT_MSSQL_1433=TimeoutError；SAP_D12_1433=TimeoutError）。維持 Return 等供料方。"
+}
