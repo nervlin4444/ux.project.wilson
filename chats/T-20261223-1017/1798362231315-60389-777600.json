@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170351315-60389-777600",
+ "chat_id": "T-20261223-1017",
+ "ts": "2026-12-27T17:03:51.315+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（P10 SIP_OUT_W25 五段無法照實齊）：①凍結合約 AB-20261212-029.json（期待 sha8 46fd8104，上游 T-20261221-911 Done）本機 0 份（api-admission/ 只有 README.md）；②上游素材行 T-20261223-1047/1063（P10，E-TCSIM-2）仍 Doing、materials_p10 未產出；③per-API 樣本 0＋DRIVE_LOG 0 份。缺：合同（E-TCSIM-2）＋素材（T-1063）＋樣本／DRIVE_LOG；補：上游先 Done 素材並落本機抄本。"
+}
