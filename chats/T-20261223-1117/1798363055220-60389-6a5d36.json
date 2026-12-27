@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T171735220-60389-6a5d36",
+ "chat_id": "T-20261223-1117",
+ "ts": "2026-12-27T17:17:35.220+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 2026-12-27 17:2x】T-20261223-1117 無法開工（真缺料）：SIP05 pipeline 定義 0 檔（config/metadata、config/trueplay 只 scenarios 12 檔）、testkit 樹（fixtures／config／engine）0、reporter 0_完成度明細 0 檔；上游 Validate T-20261223-1090..1099 10/10 Return（P-TCSIM-2）；Validate 1120..1144＝1 Done／22 Return／2 Doing（P-TCSIM-2）；素材實查 0 檔（2026-12-27 17:2x）：Claw/data/phase_testcase 目錄不存在（SIT_test_case_excel_INBOUND.md／OUTBOUND.md 0 命中、v1.5 0）；data/golden、data/alpha_reports 目錄不存在；build_md_content_shift* 僅 tmp/backup_skills_20261222_0910 備份 1 檔（非 live）；SIP05 pipeline 定義 0 檔；config/metadata/api-admission 0 檔；index.db 0 檔；semantic_quality_gate.py 0 命中。缺料由 P-TCSIM-2 補 Validate＋SIP05 pipeline 定義＋testkit 樹；reporter 補 0_完成度明細。"
+}
