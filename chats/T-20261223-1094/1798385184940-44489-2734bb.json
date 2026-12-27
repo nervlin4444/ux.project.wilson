@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T232624940-44489-2734bb",
+ "chat_id": "T-20261223-1094",
+ "ts": "2026-12-27T23:26:24.940+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 真缺料（核實 2026-12-27 23:2x）：正典 config/trueplay/scenarios（/Users/uxsoft/.workbuddy-ai/skills/ux-testcase-simulator/config/trueplay/scenarios）實測仍 18 檔（2_SAP~8_SAP、14_POS_OtherStock、15_POS_CashAdj），無 12_POS_WP_Pending（SC-WP_PENDING_LIST-001..L4）／16_POS_Service（SC-SERVICE-L4）／SIP05（SC-SALE）scenario 或 facts spec 落盤。缺：三組 scenario/facts spec。補：P-TCSIM 側 owner。"
+}
