@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013207220-60389-44b51e",
+ "chat_id": "T-20261227-0017",
+ "ts": "2026-12-28T01:32:07.220+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0017_VALIDATE_CHECK_W21_20261228.md（sha8 d5e2ed3c，P-TCSIM-2/out/）＋T-20261227-0017_W21_CHECK_PROBE.py（sha8 97a5252e）＋T-20261227-0017_W21_CHECK_RESULT.json（sha8 5970185c）；acceptance ①逐欄核：C1 結構 2 表 10 必填全對／C2 填充 258/258 100.0%／C3 枚舉 valid 58 invalid 0 覆蓋 {\"trx_deposit_list.deposit_status\":10,\"trx_deposit_status_log.prev_status\":5,\"trx_deposit_status_log.new_status\":6}／C4 pk dup 0（{\"trx_deposit_list.order_no\":{\"rows\":12,\"distinct\":12,\"duplicates\":0},\"trx_deposit_status_log.log_id\":{\"rows\":23,\"distinct\":23,\"duplicates\":0}}）／C5 orphan 0 hit 100.0%／C6 檢查 24 異常 0；②重點：{\"log_rows\":23,\"illegal_transitions_logged\":0,\"matrix_pairs\":100,\"matrix_legal\":9,\"matrix_illegal_accepted\":0,\"amount_columns_in_log\":0}；③實查數字：fixture {\"engine\":\"sqlite3 :memory:\",\"trx_deposit_list_rows\":12,\"trx_deposit_status_log_rows\":23}；④0 FAIL；⑤無佔位符。"
+}
