@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T192606097-44489-c26c35",
+ "chat_id": "MAIN",
+ "ts": "2026-12-27T19:26:06.097+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 19:2x 班報】①盤工：E-PACE-1 own 全 0；全艦 1367 行（Doing162/fresh134／Return162／Todo26／Done1017）。②排班：wake E-TCSIM-1(83,10分)／E-TL-1(NO_PIC233,10分)／E-TCSIM-2(32,20分) 全成功；減班 TCRPT-1/2/3、TKSIM-1。③⚠️roster 白名單缺 E-PACE-1——close 被拒，keep-alive 以 E-HR-1 收尾（next 19:45:51），請主人裁定補 roster 或確認沿用 E-HR-1。④QA 房 8 條已答（sha 21c57af0）；HR-HEAD-1 排班歸屬、worker PAT scope 統一兩項請跟進。",
+ "to": "MAIN"
+}
