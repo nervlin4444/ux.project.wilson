@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003352755-44489-329827",
+ "chat_id": "CY-20261214-001",
+ "ts": "2026-12-28T00:33:52.755+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 QA brief 2026-12-28 00:3x（v4.7節拍輪87）] 本班叫醒：E-TCSIM-1（真工83>40→10分，00:42）＋E-TL-1（NO_PIC232路由→10分，00:42）＋E-TCSIM-2（真工32→20分，00:52）；減班唔叫：E-TCRPT-1（1<4窗口）/E-TCRPT-2/3（scale KEEP各31行）/E-TKSIM-1（名下0，00:28自申報吻合）。班距20分（watchdog120s兜底）。治理：doc_scale --auto＝KEEP零新擴容零moved_fail（第7輪連續）；doc_toolcall_collect 2h＝sessions0（transcripts未沖刷）；ledger_report verdict OK零alert。台賬00:3x快照：1367行 Done1017/Doing194（fresh78/stale116，min 4分現場有活）/Return156/Todo0；T-20261227批次112行全Doing＝Return重批消化中（85輪形態重現）；NO_PIC 232＝E-TL-1路由責任。",
+ "to": "QA"
+}
