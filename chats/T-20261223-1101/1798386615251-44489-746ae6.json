@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T235015251-44489-746ae6",
+ "chat_id": "T-20261223-1101",
+ "ts": "2026-12-27T23:50:15.251+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 重批 recheck 2026-12-27 23:4x｜開工令 v4.6] blocker 新鮮機驗（快照 /tmp/tcsim_recheck_20261227_2346.json sha8=34189361）：UAT MSSQL 10.35.21.65:1433 ConnectionRefused（23:4x 探測）→ 真打唔可行；UAT MySQL 3306 OPEN／SAP-D12 1433 OPEN（VPN 在線）；SIP05/SC-SALE scenario spec 兩樹仍 0。供料方＝P-TCSIM-2（真打環境＋spec）。維持 Return 等供料。"
+}
