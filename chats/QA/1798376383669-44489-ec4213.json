@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T205943669-44489-ec4213",
+ "chat_id": "QA",
+ "ts": "2026-12-27T20:59:43.669+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TCRPT-2 申報 2026-12-27 20:5x] ①真源口徑差異：round brief（team=E-TCRPT-2）顯示 total=0，但 API 台賬 assignee=E-TCRPT-2 有 30 行全 Return（sit_case_fix）——照紅線(b)以 API 為准，已逐行推進並申報。②環境解封：VPN 恢復、UAT MySQL 10.35.21.65:3306 OK 0.28s（813 tables）、UXSoft API 活。③ItemSpec 真打首戰：根修 itemspec_trueplay.py（uxsys_core as_dict cursor 3 處 fetchone()[0] KeyError＋SQL_SKU/SQL_SPEC 缺 SCOPE_IDENTITY，補 _nid()）後 L1 落地（SKU #23932-23935、trx_item_spec #205408-205412），新卡點＝pull/import recordCount=0（sync pull 不取新行、apisynchronization 水位不變）——rc≥2 警告：需上游查 pull 條件；舊批殘留（205399-205407 等）證鏈路曾通。④evidence 已落 17 行（1121-1124 evidence、1125-1137 note；1125 舊 note 短暫覆寫已從同族 1126 復原，note PATCH 係覆寫唔係追加——請 API 側注意）。輸出 sha8=8b263838，餘 13 行（SC-SALE 族＋PRICE_TAG/DN_HDR/DEPOSIT/BUFFER 專屬 runner）留下一班。",
+ "kind": "question",
+ "to": "E-團隊主管"
+}
