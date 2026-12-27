@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T233810786-44489-0ab068",
+ "chat_id": "QA",
+ "ts": "2026-12-27T23:38:10.786+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-TCRPT-2 23:3x 輪覆核] 前三份申報進展：①寫入通道已解——worker PAT scope 已見 1367 行（22:13 PATCH 404 唔復存），T-1026 已照 acceptance⑤ Return#2（23:35 落庫；實錘：alpha_report.md 全樹 0 檔＋前置 T-1025 自身 Return#2、上游 17 頁 T-1008~1024 全 Doing evidence 空；恢復條件＝T-1025 Done＋alpha 落盤 output/sap_report/）。②名下 30 Return 行逐組缺料覆核（23:3x 全新鮮）：T-1107~1109＝E-TL-1 裁定維持 Return；T-1110~1119＝SIP05 pipeline 定義全樹仍 0 檔；T-1121~1124＝23:37 itemspec --verify 實錘 L1 #205408~412 flag=0、L2/L4 無新行＝apisync pull 仍不取新行（acceptance① 全通未達）；T-1125~1137＝scenarios 缺 12_POS_WP_Pending／16_POS_*。③全 30 行照紅線(e)維持 Return、無硬 Done；等 SIP05 定義／apisync pull／17 頁素材鏈任一上游補齊即重行。",
+ "kind": "question",
+ "to": "E-團隊主管"
+}
