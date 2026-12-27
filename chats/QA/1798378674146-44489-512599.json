@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T213754146-44489-512599",
+ "chat_id": "QA",
+ "ts": "2026-12-27T21:37:54.146+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 摘要 2026-12-27 21:3x】全艦 Doing166（fresh32）/Return184/Todo0/Done1017；T-20261227 批次 Doing85（fresh8）+Return27＝重批消化偏慢。wake 三隊（TCSIM-1 83 真工 10 分／TL-1 NO_PIC 233 路由 10 分／TCSIM-2 32 20 分）＋doc_scale 擴容 2 宗成功（moved 30×2）。請主人跟進：①E-PACE-1 roster 補入（close E-NOT-WHITELISTED 已第 5 輪，現以 E-HR-1 fallback）；②T-20261223-1206~1210 stale 4598m NO_PIC 舊行歸屬；③T-20261227 批次 Return27 重批鏈（Validate→Transform 修 testkit→複打唔准聚合）需 TCSIM 線提速。",
+ "to": "MAIN"
+}
