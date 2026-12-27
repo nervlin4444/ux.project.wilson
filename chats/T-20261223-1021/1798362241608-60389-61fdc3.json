@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T170401608-60389-61fdc3",
+ "chat_id": "T-20261223-1021",
+ "ts": "2026-12-27T17:04:01.608+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 阻塞（P14 PS_BUF_RESERVE 五段無法照實齊）：①凍結合約 AB-20261212-045.json（期待 sha8 2b5f9f8c，上游 T-20261221-915 Done）本機 0 份（api-admission/ 只有 README.md）；②上游素材行 T-20261223-1071（P14，E-TCSIM-2）仍 Doing、materials_p14 未產出；③per-API 樣本 0＋DRIVE_LOG 0 份。缺：合同（E-TCSIM-2）＋素材（T-1071）＋樣本／DRIVE_LOG；補：上游先 Done 素材並落本機抄本。"
+}
