@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T234445711-60389-91696f",
+ "chat_id": "T-20261227-0036",
+ "ts": "2026-12-27T23:44:45.711+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] 上游未交（Validate/Evaluate）：上游 Check／Generate 未過，『0 未解缺口』唔成立（ENQ 方向／W23 併入 W22／trx_del_sys_dn DDL／冪等鍵口徑未定）；① DELIVERY_SYSTEM_API Build/Stage 未完成——T-20261227-0001–0004 Build Evaluate 20:12 已裁 Return（BQ9 deferred：trx_deposit_list／trx_del_sys_dn DDL 未建，023/027/031 A 凍結無值屬性表），無 API 實現／真打回應可核；② 23:47 實查 config/metadata/ 只有 _schema.json／api-admission／index.json／stocktake（無 delivery 目錄），state/swarm/freeze/ 不存在（無 metadata 口徑）；③ wiki 1669 只檢得 6/22 chunks，W22–W25 正文／W2 doc 1694/1600/1649 缺；④ 21:00／23:14 refresh 重領回 Doing（本行第 3 次 return）。缺誰補：P-TCSIM-1 Build（0001–0004）＋主人／DBA 建表（trx_deposit_list／trx_del_sys_dn）＋P-TCSIM-4 metadata/freeze scaffold＋planner 補真源 chunk。補齊後重開：Build Done＋delivery metadata/freeze 落盤＋真源 chunk 齊，本行即重做；請停 refresh 重領已 Return 行。"
+}
