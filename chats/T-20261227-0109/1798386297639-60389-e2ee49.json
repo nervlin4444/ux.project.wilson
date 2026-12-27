@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T234457639-60389-e2ee49",
+ "chat_id": "T-20261227-0109",
+ "ts": "2026-12-27T23:44:57.639+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Stage/Evaluate《送貨單確認 Confirm Delivery：Stage 出口判定（與 Audit 互証）》Return#3（2026-12-27 23:45 重核）：上游 Generate 仍 Return（TC 0／fixture 0／真打 log 0），0 report；主任 20:55 裁決沿用。證據 T-20261227_STAGE_27_PREREQ_RETURN_2345_20261227.md（sha8 4eb5f607）。"
+}
