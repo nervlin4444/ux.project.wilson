@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T020026712-44489-387126",
+ "chat_id": "T-20261211-408",
+ "ts": "2026-12-28T02:00:26.712+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 快照檔實測三項齊：①存在=True（/Users/uxsoft/WorkBuddy AI/Claw/tk_intake/extract_v6.16.145/bin/data/index.db，7,114,752 bytes）；②sha256=b2e6c18dd36001b9fc987958ab3f4f4112388532de68675056f91bc9e16cb965（前 12 碼 b2e6c18dd360）；③行數 findings=238／signoff_register=1562（meta record_count=1562／as_of=2026-11-18 一致）。本 pipeline 可查票數：PS-11=4（delivered 1／open 3）。工具=sqlite3 直查。實查 2026-12-28T02:0x+08:00 by E-LEAD-2（治理副手代管）"
+}
