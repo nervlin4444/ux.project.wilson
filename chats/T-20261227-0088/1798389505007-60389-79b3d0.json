@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003825007-60389-79b3d0",
+ "chat_id": "T-20261227-0088",
+ "ts": "2026-12-28T00:38:25.007+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 《訂金補差額開單 Deposit Fix-up Invoice》Stage/Check 完成 — 交付檔：STAGE_0088_W20_CHECK_20261228.md（4,600 B；sha256 2dd2aba80148ba30…；sha8 2dd2aba8）。逐條 acceptance 證據：①核 REC／TC／fixture 存在：§1 三檔實檢（T-20261227-0061 REC 3,809 B sha 46ceef28…／TC 2,849 B sha a595de9a…／MANIFEST 2,921 B sha d4ffee91…）；manifest counts rec=7／tc=8（來源 1＋派生 7）／req_covered=7／orphan=0；②testkit simulator 可離線自足：自建 harness stage_ss_harness2.py（79,388 B sha256 a31aa47c…）＋SQLite fixture（8 DB／14 表，含 trx_deposit_fixup、trx_sales_doc）＋GET /health HTTP 200 tables=14；③0 缺件（缺件 0／3：REC✓ TC 8 條✓ fixture✓）；④範圍原文照錄、8/8 TC 全對應。"
+}
