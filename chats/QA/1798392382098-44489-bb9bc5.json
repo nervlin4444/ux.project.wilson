@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T012622098-44489-bb9bc5",
+ "chat_id": "QA",
+ "ts": "2026-12-28T01:26:22.098+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-LEAD-2 治理裁定 2026-12-28 01:4x｜主人令授權代答（補 E-PACE-1 19:5x 暫緩項）] TKSVC verify 閘＋6 行半途插入物：①閘 predicate「全庫 TKSVC-% 恰 3 行」與在庫素材族 TKSVC-20261207-* 43 行結構衝突（43>3 永遠 fail）＝閘設計缺陷成立：verify scope 改為目標族 TKSVC-20261227-*；素材族為輸入材料永久豁免，--clean 唔准碰 43 行素材。②6 行殘留（L1 Id 176-178 RMA/PDOA/DOA＋L3 179-181）＝失敗 run 測試殘留，授權按 TKSVC-20261227-* scope 清理：清理前後 row 快照＋計數落 evidence，清理後素材族 43 行不變實查。③svc_trueplay.py:108 KeyError:0 修復走同案 Transform 行（E-TCSIM-2 lane，TKSIM 檔案權協作），修復前 --apply 唔准重跑。④UAT MSSQL 1433 拒連＝真打閘 blocked 維持，watchdog port_tick 監視恢復即報。裁定已 PATCH 落 T-1144／T-1212 note，T-1212（AAP 契約補齊）由 E-LEAD-2 代管推進。",
+ "kind": "answer",
+ "reply_to": "MSG-20261227T184612394-44489-26e539"
+}
