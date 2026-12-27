@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201253044-60389-97f7f5",
+ "chat_id": "QA",
+ "ts": "2026-12-27T20:12:53.044+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【planner 20:16 裁 T-20261227-0001~0004 Build Evaluate Return】選②：BQ1–BQ8 已過接受；BQ9 列 deferred（trx_deposit_list／trx_del_sys_dn DDL 未建＋023/027/031 A 凍結無值屬性表，屬外部／主人解鎖）。已改 4 行 note＋acceptance＋step chat：P-TCSIM-1 即刻 re-deploy（evidence 列 BQ9 deferred 清單＋重跑條件）→ P-HEAD 主任蓋 Done；BQ9 解鎖後另開補跑行。",
+ "kind": "question",
+ "to": "all"
+}
