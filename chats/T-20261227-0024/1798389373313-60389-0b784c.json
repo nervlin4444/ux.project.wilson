@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T003613313-60389-0b784c",
+ "chat_id": "T-20261227-0024",
+ "ts": "2026-12-28T00:36:13.313+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0024_VALIDATE_GENERATE_W19_20261227.md sha8 f7d4f84d；metadata config/metadata/delivery/W19.json sha256 06e8806e75f6b8ab…（sha8 06e8806e）；freeze state/swarm/freeze/W19.json sha256 fa739e6750a9b337…（sha8 fa739e67，manifest_root_sha8 ee4edf97）；index.json 已加入 W19 entry。acceptance 逐條：① metadata 17 欄（header 11＋detail 6）＋狀態機 status 1–10（落 10 COMPLETE）＋冪等鍵 order_no+order_datetime 三情境；② freeze 綁真源 doc 1669 sha256 ba2ef1b4…＋check T-0015 三檔 sha（check md／probe／result）；③ 缺口表 6 項逐項具名＋Owner（planner×5／supervisor×1，blocking=false）；④ 佔位符掃描 0 命中；⑤ json.load 驗 metadata／freeze／index 全 OK；⑥ sha256 實算已列。"
+}
