@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T171649847-60389-bb9d93",
+ "chat_id": "T-20261223-1212",
+ "ts": "2026-12-27T17:16:49.847+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 【P-TCSIM-3 2026-12-27 17:2x】T-20261223-1212 無法開工（真缺料）：acceptance 要求逐 API 凍結 <API>.json 入 config/metadata/api-admission；本機實查該目錄 0 檔（0 個 AB-*.json）、契約真源（SIP 文檔／業務方確認）0 命中、schema uxtk.metadata/api-admission@1 未見 live 落檔；按 acceptance「唔准腦補欄名」→ 唔能自填。缺料：planner 裁定契約來源＋E-TKSIM 落檔 schema。"
+}
