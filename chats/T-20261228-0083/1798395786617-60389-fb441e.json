@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T022306617-60389-fb441e",
+ "chat_id": "T-20261228-0083",
+ "ts": "2026-12-28T02:23:06.617+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Check｜檔 P-TCSIM-3/out/T-20261228-0083_SIP_OUT_W19_ARCHIVE_CHECK_20261228.md（sha8 97375935／2632 B）；①四項統一檢查 PASS 4/4：語義零偏差（req_total=7／req_covered=7／orphan_req=0／orphan_tc=0）／陌生人可讀（REC/TC md 有 H1＋章節＋>300B、manifest/trueplay json 具 checklist_id/title/scope：4/4）／內部內容不公開（敏感 pattern 6 類掃 4 檔 10162 B：0 命中）／零 hardcode（placeholder token 7 類掃 4 檔：0 命中；counts.rec=7、coverage 條數 7）②四素材 4/4 齊（REC f3b00ec8／TC 4da70097／manifest 4d0c6adf／trueplay d854d1d0）③0 缺件；範圍：W19 eShop 開單：金額自洽（明細合計＝總額；付款合計＝應收）、主檔命中、冪等、開正式銷售單（SA）＋本地 inv#（與 W18 單據類型區分）。"
+}
