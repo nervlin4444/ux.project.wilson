@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T180029901-60389-0f2852",
+ "chat_id": "T-20261227-0042",
+ "ts": "2026-12-27T18:00:29.901+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0042 交出：P-TCSIM-3/out/T-20261227-0042_SIP_OUT_W19_CREATE_ORDER_TRANSFORM_PLAN_20261227.md（sha8 b2b8833a，8316B）。acceptance：① 已定義 doc_db_ticket_upsert 的 REC（ticket_type=rec，7 張 REQ-W19-01..07）／TC（ticket_type=tc，23 條，對照 wiki 1669 sha256 ba2ef1b4…）工單類型＋必填 7 欄／可選欄位映射；② 已記 path；③ 範圍覆蓋：金額自洽（REQ-W19-03）、主檔命中（REQ-W19-04）、冪等（REQ-W19-05）、開正式銷售單 SA＋本地 inv#（REQ-W19-01/07）、與 W18 單據類型區分（deposit_amt>0 判據）（§5）。缺口：1669 節錄未含 23 條 TC 全文（signoff.db 本機無）已具名。"
+}
