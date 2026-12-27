@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T203537341-60389-4dac1d",
+ "chat_id": "T-20261227-0029",
+ "ts": "2026-12-27T20:35:37.341+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] 上游 Check 未過＋規格／骨架未齊（Validate/Generate）：① Check 對應行 T-20261227-0020 本輪 return（無實查數據源：Build 0001–0004 Return、trx_deposit_list／trx_del_sys_dn DDL 未建）；② config/metadata/delivery/ 目錄與 metadata index 未建，無真源欄位表／狀態機／冪等鍵可落（唔偽造）；③ wiki 1669 缺 W22–W25 正文＋W2 doc 1694/1600/1649；④ state/swarm/freeze/ 目錄唔存在。缺：planner 補真源規格全文＋主人／P-HEAD 建 delivery metadata scaffold＋P-TCSIM-1 Build 交付。補齊後重開本行（送貨單過帳 Post Delivery（W25） Generate）。"
+}
