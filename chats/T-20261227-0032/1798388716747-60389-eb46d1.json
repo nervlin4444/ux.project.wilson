@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T002516747-60389-eb46d1",
+ "chat_id": "T-20261227-0032",
+ "ts": "2026-12-28T00:25:16.747+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 T-20261227-0032_VALIDATE_EVALUATE_W18_20261227.md（3,507 B／sha256 見 note sha8 ab5cdc5a…）。acceptance ①三問＋V-P1＋V-C1–C6 齊（V-C1 欄位結構 PASS／V-C2 值域枚舉 valid 11 distinct 10 PASS／V-C3 冪等 3/3 PASS／V-C4 跨表 orphan 0＋金額 mismatch 0 PASS／V-C5 時間 anomaly 0 PASS／V-C6 缺口 6 項具名＋Owner）②0 FAIL（Check 9/9 PASS、負向 6/6 rejected）③0 未解缺口：6 項全部具名＋Owner（planner×5／supervisor×1）blocking=false ④記 path＋sha256（metadata config/metadata/delivery/W18.json c09b6479…；freeze state/swarm/freeze/W18.json 48c2434e…）⑤無缺項；判定 PASS 可轉 Transform。"
+}
