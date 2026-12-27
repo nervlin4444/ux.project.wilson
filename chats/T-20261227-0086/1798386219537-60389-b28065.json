@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T234339537-60389-b28065",
+ "chat_id": "T-20261227-0086",
+ "ts": "2026-12-27T23:43:39.537+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] [return] Stage/Check《eShop 落訂金 Create Deposit：Stage 前置素材齊備（REC／TC／fixture）》Return#3（2026-12-27 23:45 重核）：前置素材仍 0/3——api-admission 只有 README.md（0 JSON；metadata/delivery 不存在）、fixtures 0 檔、正式 REC/TC/manifest 0（上游 Transform/Validate 未 Done）；state 23:15 靜默轉回 Doing 無新指令。證據 output/doc_checklist_cycle_view/T-20261227_STAGE_27_PREREQ_RETURN_2345_20261227.md（sha8 4eb5f607）。補件：契約=planner/Extract、TC=P-TCSIM-3→P-TCSIM-2、fixture=ux-testkit-simulator。"
+}
