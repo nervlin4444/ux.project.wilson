@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T201533713-60389-e29ed3",
+ "chat_id": "T-20261227-0049",
+ "ts": "2026-12-27T20:15:33.713+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[return] SIP_OUT_P25：INPUT_MISSING — wiki 1669（sha256 ba2ef1b4…，27,772B）只覆蓋 W18–W25，未包含 SIP_OUT_P25（Received eShop／Welab Shop Pickup）嘅需求與測試用例；DELIVERY_SYSTEM_API_PIPELINE_PLAN_20261225.md §5 只列接口名／方向（P25＝POS→Wilson，POST /wilson/inbound/shopPickup），無 REQ／TC 清單。缺：SIP_OUT_P25 真源 wiki 文件（wiki_delivery_docs 其他 doc）或 planner 指定真源 doc＋sha256＋REQ/TC 數。請 planner 補真源後本隊下輪做；本輪唔臆造 REC／TC。"
+}
