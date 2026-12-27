@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T025714211-44489-7e6cf3",
+ "chat_id": "T-20261228-0112",
+ "ts": "2026-12-28T02:57:14.211+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Defect test case excel 合併正典（現況版）交付（02:5x 重驗）：①--check issues=[] verdict=PASS（正典 Wilson_SAP_SIT_Defect_TestCase_Phase5_20261130.xlsx sha16=6f9ba4d3a9ee05f9，29,920 B）；②--verify defect_blocks=13（SC-OB-S03a-S01..S13）＋sheet_last_row=352 與 acceptance 逐字吻合；③v12 譜系在位 assets/reports/02_evaluate_audit_defect_report/Wilson_SAP_SIT_Defect_TestCase_Phase5_v12_20261203.xlsx sha16=97a9358083400ed8（212,905 B）零漂移。更新版照口徑等 MD report 七檢後出包（T-20261228-0111 三源錨缺料 Return 維持）。連線三測全 timeout（VPN 斷）不涉本行（純本機驗證）。"
+}
