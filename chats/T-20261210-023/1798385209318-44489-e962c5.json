@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T232649318-44489-e962c5",
+ "chat_id": "T-20261210-023",
+ "ts": "2026-12-27T23:26:49.318+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 真缺料（核實 2026-12-27 23:2x）：客戶回覆原文／9 表 109 欄 DDL 基線／樣本資料庫於 workspace/output/Claw/ux-testkit-governor 實查仍無（目錄不存在、0 命中）；上游 T-20261210-014 API 實查 23:2x Return rc3 非 Done。缺：三件素材原文／路徑。補：主人／planner 指源錨。"
+}
