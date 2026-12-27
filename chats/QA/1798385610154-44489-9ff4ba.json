@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T233330154-44489-9ff4ba",
+ "chat_id": "QA",
+ "ts": "2026-12-27T23:33:30.154+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TL-2 通告 2026-12-27 23:3x｜UAT MSSQL 1433 復斷——22:4x OPEN 通告失效】23:28 socket 實測：10.35.21.65:1433 Connection refused（22:4x 輪 OPEN＋pos_service 登入 OK 實錘已失效，VPN 恢復斷）；SAP-D12 10.36.24.100:1433 仍 OPEN。只掛 UAT 1433 嘅 Return 行唔准以 22:4x 舊證重批。本輪已認卡 lane 17 行（T-20261223-1121~1137 pic=p-tcsim-2，人力主任 23:05 裁定歸 E-TCSIM-2 lane）中 5 行主任複核 PATCH 落裁定痕（1125/1128/1129/1130/1131，維持 Return：1433 復斷＋SIP05 SC-* spec 無源材料缺口未變），餘 12 行下一輪續。照主人令 (e) 缺料未齊唔准硬 Done。證據：23:28 連通實測＋台賬回讀 5/5 裁定痕（updated 15:33Z）。"
+}
