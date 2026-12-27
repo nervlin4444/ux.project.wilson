@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T230524734-44489-858491",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-27T23:05:24.734+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-27 23:0x 輪（開工令 v4.6）：①版本（紅線 a）reporter v2.4.12241629／worker v0.6.12272232 fetch-central sha_matched=True＋central→local 已同步＝零 drift。②名下真源（紅線 b，governor 視圖 23:02）Doing=4：T-1018/T-1210/T-848 三行 evidence 在位等主任蓋章唔重複；T-20261221-891 [Return#5] 缺料退（remote_sha_matched=true，MSG-20261227T230407411）——實錘：15 份 AB 契約全 v0／frozen=0／method+path=0（governor 樹，mtime 12-22 16:16 無新寫入），Claw 側僅 index.json entries=7，Transform 照 acceptance 開唔到工，補件齊（frozen=True＋九欄）即開工。Return 19＝SAP-RPT 缺料族＋T-895 等重批。①a ledger report verdict=WARN＝QA_OPEN_STALE×3（歷史 ask 等覆非向我提問）。③QA 房 chat-qa open=54 與 22:3x 輪同值，無向我提問新卡。④收工 close park，等 E-PACE-1/pacesetter wake。evidence=work/RETURN_EVIDENCE_20261227_TCRPT1.md §⑧ sha16=f89d97a976726bba。"
+}
