@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T013233254-60389-3bc094",
+ "chat_id": "T-20261227-0028",
+ "ts": "2026-12-28T01:32:33.254+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0028_VALIDATE_GENERATE_W24_20261228.md（sha8 d77b0552）；metadata config/metadata/delivery/W24.json sha256 c49d29e5…（19 欄，狀態機 deposit_status，冪等鍵 order_no＋confirm_datetime）；freeze state/swarm/freeze/W24.json sha256 b2353688…（manifest_root a40b5934，真源 doc 1669 sha8 ba2ef1b4）；acceptance ①metadata 落盤（path＋sha256）✓ ②freeze 落盤（真源 doc_id＋sha）✓ ③缺口表 5 項具名＋Owner（GAP-W24-W23-MERGE, GAP-W24-DN-DDL, GAP-W24-IDEM-KEY, GAP-W24-DOC-SHA, GAP-W24-REQ-COUNTS）✓ ④佔位符 0（掃 {}／TODO／待補）✓ ⑤metadata index 更新（index sha8 e89ea94d）✓；SOP 6 步、雙寫點 3 個。"
+}
