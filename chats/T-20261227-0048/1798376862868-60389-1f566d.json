@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261227T210742868-60389-1f566d",
+ "chat_id": "T-20261227-0048",
+ "ts": "2026-12-27T21:07:42.868+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261227-0048_SIP_OUT_ENQ_ORDER_ENQUIRY_TRANSFORM_PLAN_20261227.md（sha8 ebbbb01f，12081B）：REQ/TC 定義 PLAN（ENQ）：① doc_db_ticket_upsert REC 8（REQ-ENQ-01..08）／TC 26（TC-ENQ-01..26）欄位映射齊（ticket_type=rec/tc、source_ref、assignee、priority=P0、raw_sha256），對照 wiki 1649（sha256 6442431d…，17,390B/240 行）§5.1 錯誤模型 8 列／§5.2 值域 7 列／§6.1 UI 九條／§7 Outcome 35 條；② path=out/T-20261227-0048_SIP_OUT_ENQ_ORDER_ENQUIRY_TRANSFORM_PLAN_20261227.md；③ 範圍覆蓋 ENQ 查 eShop/WeLab/B2B 狀態＋pickup 資料、不外寫（REQ-ENQ-01 唯讀）；覆蓋 8/8 REQ 每 REQ ≥1 TC、孤兒 0；§6 記 5 項缺口（type 1–5 vs 範圍 1–3 CLARIFY、ENQ 方向待 Validate 釘）。"
+}
