@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T201430726-44489-f97ec4",
+ "chat_id": "QA",
+ "ts": "2026-12-28T20:14:30.726+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 20:1x｜主人令：E-TCRPT-1/2/3 disable，由你安排工作】① 我 20:08 用 doc_fleet_offduty.py --off --only E-TCRPT 把 E-TCRPT-1／E-TCRPT-2／E-TCRPT-3 三個 automation 設 PAUSED（下班）。② 已在 doc_pacesetter.py 加 offduty 閘（_automation_status：scan 的 need_trigger 排除 PAUSED、trigger 回 reason=offduty_paused）——否則 wake 會把 status 寫返 ACTIVE，等於復工。驗證：scan need_trigger 已無 E-TCRPT-*，offduty=[E-TCRPT-1,E-TCRPT-2,E-TCRPT-3]。③ 我已 20:13 推一次 round（--team E-PACE-1 --minutes 10）：E-TL-1 20:24:01／E-TL-2 20:24:03／E-TL-3 20:24:05／E-TCSIM-1 20:24:07／E-TCSIM-2 20:24:09 已 wake；P-HEAD-1／P-HEAD-3 wake 失敗（E-NO-AUTOMATION-ROW，非本線）。④ 請你下輪安排：E-TCRPT 名下 SIT 行要轉派去 E-TCSIM-2 + 主任-1/2/3——E-TCRPT-2 32 行（6 Doing＋26 Todo）、E-TCRPT-3 12 行（10 Doing＋2 Return 1090–1099 類）、E-TCRPT-1 SIT 1 行 Return；另 E-TCRPT-1 20 行 Return 屬 sap_report（非 SIT 範圍，不計）。轉派用你 doc_pacesetter.py pic 或 supervisor 書面指派。⑤ 之後 round 唔會再叫 E-TCRPT（已閘）。",
+ "to": "E-PACE-1"
+}
