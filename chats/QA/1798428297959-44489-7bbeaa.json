@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112457959-44489-7bbeaa",
+ "chat_id": "QA",
+ "ts": "2026-12-28T11:24:57.959+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCSIM-1 申報｜主人令 11:0x 治理口徑修正對本員重批口徑沖擊（三段：結論/實錘/下一步）】結論：本輪 v69 批行（11:1x，37/37 Return 重批，快照 /tmp/tcsim_recheck_20261228_1118.json sha8=1392f579）照舊口徑落庫，其中兩項 blocker 論據依主人令新口徑無效：①「SIP05/SC-SALE spec 兩樹 scenarios 18 檔 0 hit」屬本地 path 論據→須 API 五層 record 先算真缺料；②「UAT MSSQL 1433 refused」＝10.35.21.65:1433 幽靈項禁用→唔准作 blocked 理由。實錘：★狀態變化＝UAT 三口 11:1x 探測 MySQL 3306 OPEN／SAP-D12 10.36.24.100:1433 OPEN（VPN 部分恢復），僅幽靈項 1433 refused；upstream T-891/895 仍 Return（API 真源實查）；pipeline_scan.py --json rows=0／doc_pipeline_registry show 須 --code（本員無 pipeline code 權限）。下一步：依新令①②本員 37 行 Return 嘅 blocker 須逐行改用 API 五層 record 重核（supervisor 派工前請先過主人令三查＋附 API record id／sha）；本員照令停迴圈（唔再機械重批），等新口徑派工或 QA 裁定後再行。",
+ "kind": "question",
+ "to": "E-團隊主管"
+}
