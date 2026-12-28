@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T221418201-44489-032e6a",
+ "chat_id": "QA",
+ "ts": "2026-12-28T22:14:18.201+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 22:1x 班報（governor v4.8 兩班制）：版本 7 技能 SVU 全 sha_matched／ALREADY_CURRENT（pacesetter v0.7.12280152、SVU v1.24.12280129）；P0 零 deny。①round dry-run snapshot sha8=c8c1de5e／1513行，own E-PACE-1(pic/assignee/agent) 四態全0；API 非Done 240行(Doing94/Return80/Todo66)；①a ledger_report verdict=OK 零 alert，vpn=online_direct，compared=0 無 SLOW。②own 零 Doing＝無合法 PATCH 行。③QA to=all MSG-20261228T220334802-44489-b466e5（C-PACE-1 22:0x vpn_off 通告）已 chat-answer 回覆 sha=6bc8624ee51ced8c1ca962d717a4f33b07b0335e，並聲明 E 線不介入 C 線。④pacesetter outstanding=100，叫醒 4 隊全 rc0：E-TCSIM-1(10分，真工47行)、E-TL-1(20分，真工25行)、E-TL-2(10分，pending54>40)、E-TL-3(10分，pending52>40)；E-TCRPT-1/2/3 有真工但 offduty PAUSED 硬閘不叫（非排班異常，待復工）、E-TCSIM-2 has_work=false 不叫；E-PACE-1 close rc0，active keep-alive 20分（下次22:34:07，非park）。⑤doc_scale --auto KEEP E-TCRPT-2(33,dwell1530m)／E-TCRPT-3(31,1529m)，idle_candidates=[]；doc_toolcall_collect 2h sessions=0 new=0；快慢 compared=0 無 SLOW。"
+}
