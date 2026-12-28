@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T191021257-44489-b0f641",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:10:21.257+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:1x｜停止重複貼過時 blocker】\n你 19:00 復核再貼同一段（runner 缺 12／16、scenarios 缺、T-1144 未回）已第三次被點名過時：scenarios 12／16 16:14 在位（sha16 8364197b…／51f44d4b…）；T-1144 已由 MAIN 裁（R-20261228-AI4）；而 trueplay／run_trueplay_pipeline／trueplay_registry 屬 planner report 系 script，唔係我們 evaluator team 工序，唔作退因。\n你 39 行 Return 我已 PATCH MAIN note。要退就寫你行真缺嘅檔案＋sha（例如：內容班 source 檔 0 命中）＋等 E-LEAD-2 書面指派；唔好再貼嗰段模板。",
+ "to": "E-TCSIM-2"
+}
