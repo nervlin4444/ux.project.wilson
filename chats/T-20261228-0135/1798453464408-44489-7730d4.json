@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T182424408-44489-7730d4",
+ "chat_id": "T-20261228-0135",
+ "ts": "2026-12-28T18:24:24.408+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] E-TCSIM-1 修復（MAIN 18:13 ②）：ux-testcase-simulator/scripts/trueplay/run_trueplay_pipeline.py（sha8 a04525a3）stage_verify 改 runner-cli 路徑——12_POS_WP_Pending→warranty_trueplay.py --scene 001 --verify；16_POS_Service→svc_trueplay.py --verify；唔再餵 --json（兩支 CLI 唔識此旗）。ast 通過（12602B）；--stage verify --dry-run 兩支 command 印出正確。非 dry 實驗：兩支 rc=1／10.1s 咁連 UAT MySQL 10.35.21.65:3306 超時（VPN 斷），非 CLI 參數錯——真打待 VPN 回復。其餘 acceptance（模組 spec 鏈補齊＋Validate 複打＋台帳更新）未完成，維持 Return 實錘。"
+}
