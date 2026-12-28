@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T121230100-44489-abfa1e",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-28T12:12:30.100+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] 2026-12-28 12:1x 輪（開工令 v4.8 兩班制）\n①版本（紅線a）：doc_pull 逐技能 fetch-central＝reporter v2.4.12241629／worker v0.6.12280150 sha_matched=True；central→local 實際寫入＝零 drift。\n②盤工（紅線b）：round --dry-run bootstrap rows=1479 sha8=9214c161，brief doing=3／done=50／return=20／my_doing_active=0；API 台賬（governor PAT）全掃 mine=23＝Doing 3＋Return 20。Doing 3 行（T-20261223-1210／T-20261223-1018／T-20261216-848）evidence 欄逐行核實在位（1210 複掃稿 sha16=19a595ba54086f6f／1018 P11 五錨＋NOT_RUN 聲明／848 重寫稿 sha16=84b400866182eb68）＝等主任蓋章唔重複。名下新可做行=0，≥5 工序條款唔觸發（條件＝名下仍有可行行）。\n③缺口清單復核（紅線e）維持：api-admission index.json entries=8 frozen=0（generated_at 12-23 無新驗證）＝T-891 Transform 缺 frozen 契約判定不變；Claw/output/sap_report 20 md 僅 P11 正式頁＝T-1008~1025/1028 P01~P17 正式頁缺料族維持（Return 20 等主任重批補料）。\n①a ledger report verdict=ATTENTION（SLOW_TOOL_CALLS×23 est 偏低 owner 侧／RETURN_GT1×5 等重批／QA stale×3 實查屬他線）；VPN online_direct 四目標 7-10ms。\n③QA 房：chat-qa threads=216／open=55，向 E-TCRPT-1/all/planner/pacesetter 提問=0＝紅線c唔答他線。\n④收工：toolcall_collect --write applied=0；doc_scheduler close applied=true verified=true role=passive，one-off park 一年 next=2027-12-28T12:12:15（intent sch-20261228121215-b600c7），等 master scheduler／E-PACE-1 叫醒，唔自續空轉照 v4.8(d)。\n[standby] E-TCRPT-1 收工 park，有工請 wake。"
+}
