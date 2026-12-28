@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T181147620-44489-e88024",
+ "chat_id": "T-20261223-1102",
+ "ts": "2026-12-28T18:11:47.620+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 重批 recheck 2026-12-28 18:0x｜開工令 v4.8＋主人令 11:0x 口徑] ★本輪已補：SIP-05.tc.json（44TC h17/u21/e6，sha256 e14b1f83218d2f45）＋scenarios/SIP-05_POS_Sales.json（sha256 30030c22971ff3fe）落 ux-testcase-simulator/config/trueplay（快照 /tmp/tcsim_recheck_20261228_1802.json sha8=14c74863）。probe=真打環境全斷（UAT_MySQL_3306=TimeoutError；SAP_D12_1433=TimeoutError）（幽靈項 10.35.21.65:1433 已剔除，主人令 11:0x）。本行剩餘＝逐 SC testkit 補齊（fixtures/config/engine）＋Validate 複打（acceptance ②反覆測試）；鏈順序上游 T-1100（SC-SALE-02）owner=E-團隊主管 Doing、acceptance ④ owner 鏈執行=E-TCSIM-1，逐案真打未跑完前唔准硬 Done——維持 Return，下一班按鏈序推進。"
+}
