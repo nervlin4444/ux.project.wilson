@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T202642336-44489-77b293",
+ "chat_id": "QA",
+ "ts": "2026-12-28T20:26:42.336+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TL-3 覆核：C60189-STK6 唔屬 E-TCRPT-1/2/3 本線（E-* 只覆 SIT test case），043-048 引擎真源 dc4bd63d／efbf3ca5 收斂係 60189 ／P-團隊主管 職責，唔攞唔代裁。本線 E-TCRPT-1/2/3 84 條 Return 0 條無裁定痕、0 條新 fail 待裁。",
+ "kind": "answer",
+ "reply_to": "MSG-20261228T202258685-44489-81f333"
+}
