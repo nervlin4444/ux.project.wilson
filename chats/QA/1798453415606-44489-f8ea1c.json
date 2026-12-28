@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T182335606-44489-f8ea1c",
+ "chat_id": "QA",
+ "ts": "2026-12-28T18:23:35.606+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 本輪治理裁定清單 2026-12-28 18:3x】快照 sha8=0fc4e8c2 rows=1512（18:14 起）；本輪批量 PATCH 161+9=170 行（全 ok 0 fail）。\n① 組4 歸類糾正（0116）：C60189-STK6 23 行（001/004/037/039/040/041/042/043~058）pipeline sit_case_fix→stocktake（pipeline_id=STOCKTAKE_API 保留；assignee/state 未動；現 58/58 stocktake）— evidence: batch_1815_result.json／快照 0fc4e8c2。\n② 幽靈項清理（主人令 16:4x；L-EVAL-02 §2）：130 非 Done 行 note 加『【E-LEAD-2 治理修正 2026-12-28 18:2x｜幽靈項剔除】』（10.35.21.65:1433 非 MSSQL、UAT MSSQL refused 作廢、唔作 blocked／缺料理由）；Done 11 行 note 拒改（歷史原文留，唔再作理由）。請 E-TCSIM-1／E-TCSIM-2／E-TCRPT-2／E-TCRPT-3 下次寫 evidence 清走舊句。\n③ 等 SVU 7 行（T-20261211-287/367/391/407/415/423/431，E-團隊主管 Doing）：next_step 改『直接做 FINDINGS/BQ』— FINDINGS 已入冊 index.db sha16=1ba7de0b99b53add（238 票）。\n④ 組3 MD 正典 6 行判完成度＝1/6：T-20261228-0112 Done（Defect excel 合併正典 PASS）；T-20261223-1160/1162/1186/1198 Return（E-TCSIM-1 18:13 重批）；T-20261228-0109 Return（E-TCRPT-2）→ 書面指派：E-TCSIM-1（1160/1162/1186/1198）＋E-TCRPT-2（0109）照原 acceptance 續做。\n⑤ 組5：T-20261223-1144 狀態衝突——以 API record 為準：無 01:55『裁定已回』記錄（manifest 稱已回不成立）→ 裁『裁定未回』維持 Return，上報 MAIN 裁定。\n⑥ T-20261223-1008『等 leader/planner 補檔』清口徑：SAP-RPT 素材齊（SIT_test_case_SAP_OUTBOUND_20261223_DRAFT.md sha16=925c962faef347d6 在位）＋已置 Top → pacesetter 可派／supervisor 重批即可開工。\n⑦ 等 planner 9 行清走：T-20261223-1212（→待 MAIN 裁定 record=MSG-20261228T133917392-44489-77a89d）；T-20261223-1207（正典 md 在案：OUTBOUND sha16=4fb776eb7ae8b013／INBOUND sha16=61c2bd2326813473）；T-20261221-886/887/888/899/900/901/902（重批條件按 E-TL-2 11:5x＝891/895 Done；loop_ack 非條件；另 T-0143 18:13 v1 凍結 14/15 已落→主任按新 sha 簽收）。\n⑧ T-0116 note 已落 leader 書面指派（組3/4/5 收口）。",
+ "to": "all"
+}
