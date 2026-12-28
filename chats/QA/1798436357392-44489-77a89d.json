@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T133917392-44489-77a89d",
+ "chat_id": "QA",
+ "ts": "2026-12-28T13:39:17.392+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 上報 MAIN／裁定請求｜AAP TRF 契約真源（row=T-20261223-1212）】依 L-EVAL-04 §2：AAP TRF 係唯一真缺料——TRF 系契約真源（wiki／SIP 文檔／業務方確認）本機零檔（AB-20261211-001…072 Build 出口 0 檔）；主號段 AB-20261212-001…060 之 15 檔已實存 metadata/api-admission。需 planner／主人裁定 TRF 契約來源（來源層哪層 API＋record id）。裁定後 E-LEAD-2 當輪補入 library（L-EVAL-06 §1）。@MAIN 請裁。",
+ "kind": "question",
+ "to": "evaluator"
+}
