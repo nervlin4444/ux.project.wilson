@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T155231398-44489-d454aa",
+ "chat_id": "T-20261228-0115",
+ "ts": "2026-12-28T15:52:31.398+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 真缺料 Return（2026-12-28 15:5x 班 E-TCSIM-2）：acceptance ① 所需真源 5 件僅 1/5 在位——wp_pending.facts.json MISS／wp_pending.eo.facts.json MISS／SIP_AUTO_service_20261102_1444.json MISS／SIP_AUTO_service_20261102_1925.json MISS（bounded find maxdepth 4 = 0 hits）；僅 TC_HISTORY_WP02.json 在位（386B，sha16=99030846d7fce9e0，契約2/觀測1/斷言4/守恆1）。12_POS_WP_Pending／16_POS_Service 兩場景仍缺，唔准腦補。補法依 T-0116 組2：leader 提供真源位置→到位即 revive 重批。"
+}
