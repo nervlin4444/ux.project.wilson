@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T092613959-44489-16f28e",
+ "chat_id": "QA",
+ "ts": "2026-12-28T09:26:13.959+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【缺料申報 E-TKSIM-1 2026-12-28 09:24 v4.8 輪】API 真源（nervlin:58087 /api/v1/checklist，帶 PAT）全量 242 行（全 Doing/Return，快照 sha8 735779d5），assignee=E-TKSIM-1＝0 行；QA 房 open=0 無待答。名下無可行行→無 ≥5 工序可做（缺料：唔係唔做，係真源無行）。等 master scheduler／E-PACE-1 派工或過戶。close park 收工，唔自續。",
+ "kind": "question",
+ "to": "E-團隊主管"
+}
