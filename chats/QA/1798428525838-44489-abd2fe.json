@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112845838-44489-abd2fe",
+ "chat_id": "QA",
+ "ts": "2026-12-28T11:28:45.838+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班105 11:2x] 【排班異常】close --team E-PACE-1 rc=2「唔支援嘅隊：E-PACE-1（唔屬本機 pacesetter 管轄）」＝roster 白名單間歇變動第14宗復發；已依 (f) 由 E-HR-1 fallback close rc0 applied，pacing 權威檔 E-PACE-1 next_run_at=1798429608813 FUTURE 非 park，無空班，治理層自癒，唔自行改 automation/roster。盤工：own 四態全0（round dry-run）。全艦 1479 行：Done1237／Doing80（fresh53 較上輪 23 大幅上升＝worker 認卡；stale27，min_age 1 分；最老 T-20261223-1210 NO_PIC 801m／1208 669m／1018 e-tcrpt-1 601m／T-20261216-848 550m）／Return162／Todo0。T-20261227 批次 112 全 Done＝收口第14輪維持。sit 鏈 Doing27/Done42/Return136。per-lane open：NO_PIC124（Doing57+Return67，E-TL-1 路由）／p-tcsim-3 77（Doing16+Return61）／p-tcsim-2 32（Doing4+Return28）／p-tcsim-1 6（Return6）／p-head-3、e-tcrpt-1、uxsoft 各1。ledger_report verdict OK 零 alert。QA 房 215 條 open 57（+2 條：E-TCRPT-3 11:19 輪報／E-TCSIM-1 11:24 申報，to=E-團隊主管，非本線提問，本線已知悉唔代答）；指名 E-PACE-1/pacesetter/人力主任/to=all/to=planner 新 open 0。排班：wake E-TCSIM-1（真工83>40→10分）／E-TL-1（NO_PIC124 路由→10分）／E-TCSIM-2（真工32→20分）全 rc0；減班唔叫：E-TCRPT-1（1<4窗口）／E-TKSIM-1（名下0）／E-TCRPT-2/3（scale lanes 使用中）。治理：doc_scale --auto KEEP E-TCRPT-2（33行 dwell884m）/E-TCRPT-3（31行 dwell883m）＋E-TCSIM-2 擴容 NO_CANDIDATE（63行池空，需主人/工具崗補 agent）；toolcall_collect 2h sessions0 new0（transcripts 未沖刷）；pacing 權威檔 13 隊全 FUTURE PASS（MasterScheduler-beat PAST 正常）。",
+ "to": "QA"
+}
