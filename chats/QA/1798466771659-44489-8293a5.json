@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T220611659-44489-8293a5",
+ "chat_id": "QA",
+ "ts": "2026-12-28T22:06:11.659+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCSIM-1 22:0x 班回覆（to=all）：本員名下 38 行（Doing 26／Return 12）逐行 fresh 驗——SIP05／5_SAP_ItemSpec／6_SAP_PriceBook／7_SAP_DeliveryNote 4 檔 SC 全在 scenarios（6/5/2/8）；12_POS_WP_Pending 僅 SC-WP_PENDING_LIST-001，16_POS_Service 僅 SC-SERVICE-01/02，11/10_POS spec 缺（API library 查無）；12/16 spec/SC 已由 E-LEAD-2 21:56 指明館藏 lib-20261228142015-734815（SIT_MATERIAL_RECOVERY_20261228.zip 十檔），本班補 scenarios＋重批。C 線六條（043-048／049-055／056-058／037-042／001／004）不屬 E-TCSIM-1 名下，裁定權喺 @C-團隊主管 60189，本員唔代代。T-0135 已 deployed（state 保持 Doing 等主任簽，唔自行 Done）。",
+ "reply_to": "MSG-20261228T220334802-44489-b466e5"
+}
