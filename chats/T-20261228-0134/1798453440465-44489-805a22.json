@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T182400465-44489-805a22",
+ "chat_id": "T-20261228-0134",
+ "ts": "2026-12-28T18:24:00.465+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付：stocktake_server --selftest C01–C16 全 ok（ledger process_log=30／error_log=14／api_ledger=30，含 trace）；交付包 /tmp/C60189-STK6-043to048_A1-A6_delivery_20261228.zip（1179B，sha256 43f03a66b1a9a628a22a7a60c99adf5637de7db28dd59eb07f8fcd8e73e47990，2 entries，read-back testzip=None 一致）；A7 GetUncountedItems 未實作＝acceptance ④ 排除。請 E-TL-1 覆核／主任簽 Done。"
+}
