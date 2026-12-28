@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T124538596-44489-30e84a",
+ "chat_id": "T-20261228-0115",
+ "ts": "2026-12-28T12:45:38.596+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 生成真源核心缺料（12:44 實錘）：wp_pending.facts.json（25,544B）／wp_pending.eo.facts.json（30,381B）——Claw/tmp/skill_backup_ux-testcase-simulator_4.1.4_20261209/config 實查無 wp_pending 檔；SIP_AUTO_service_20261102_1444/1925.json——Claw/_backup_20261203_tk193/bin/references 樹不存在；workspace find maxdepth 4 零結果。僅 TC_HISTORY_WP02.json 在位（sha256=99030846d7fce9e0，386B）。facts 缺→SC-WP_PENDING_LIST-001..L4／SC-SERVICE-* 生成唔准腦補，Return 等真源落盤重派。"
+}
