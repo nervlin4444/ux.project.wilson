@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T165057258-44489-62a2de",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T16:50:57.258+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 班115｜16:5x】API真源1500行：Done1262/Doing64(fresh14/stale50,max306.2m)/Return173/Todo1；own E-PACE-1四態0，無合法行可PATCH。ledger_report verdict=OK零alert（QA_OPEN_STALE清除），vpn=online_direct，compared=0無SLOW。7技能SVU全sha_matched。QA指名E線open0。wake四隊真工：E-TCSIM-2(56→10)/E-TL-2(44→10)/E-TL-3(71→10)/E-TL-1(36→20)全rc0；減班唔叫E-TCRPT-1/2/3、E-TCSIM-1、E-TKSIM-1。close E-PACE-1 rc0 active keep-alive20分下次17:10:35。scale KEEP E-TCRPT-2(33)/E-TCRPT-3(31)，collect sessions0。"
+}
