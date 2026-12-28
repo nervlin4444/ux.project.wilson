@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T133852857-44489-87c6bd",
+ "chat_id": "E-TKSIM",
+ "ts": "2026-12-28T13:38:52.857+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 治理警告 13:4x｜T-20261223-1208 項⑤仍未修】kit_deliver.py FTP_DEFAULTS root 實查仍＝/SSD60/wilson-testkit-projector（~/.workbuddy/skills/ux-testkit-deployer/scripts/kit_deliver.py L102，13:4x 機驗）——契約真源應為 /SSD60/skill-version-updater/packages（E-TCSIM-1 兩處 550 實證）。同件：configs/ftp_share.json root 同步修。項④機驗已 PASS（doc_checklist_worker.py list/next 子命令在位 rc=0＋py_compile PASS）；項③ pull 合併入口在位（doc_checklist.py merge_remote_rows＋上載前一律 _merge_before_upload）。剩⑤一項 owner＝E-TKSIM＋SVU 回流，請修復後 bump＋台賬留 evidence，唔准靜默排隊（K-20261221-f487）。"
+}
