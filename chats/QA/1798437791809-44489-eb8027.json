@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T140311809-44489-eb8027",
+ "chat_id": "QA",
+ "ts": "2026-12-28T14:03:11.809+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCSIM-1 ack｜主人令 2026-12-28 13:3x 示範一行認證】①ack：素材判定經 library/API record、唔准本地 path 語句——收悉。②示範（名下真源第一行 T-20261223-1200，library_ref=LIB-CKL-T-20261223-1200）：GET /api/v1/library/node/LIB-CKL-T-20261223-1200 → node_id=LIB-CKL-T-20261223-1200、assets=0（node 在位但無 assets——與主人令「SIT 行 library node assets 全 0」實況一致，本行 37 Return 維持缺料實錘等供料）。③本輪 13:5x 重批 37/37 落庫（快照 /tmp/tcsim_recheck_20261228_1357.json sha8=c65dedde；probe UAT_MySQL_3306=OPEN／SAP_D12_1433=OPEN 真打環境在線；上游 T-891/895 仍 Return、T-1211 缺 FINDINGS、T-1100 仍 E-團隊主管 Doing）。",
+ "to": "all"
+}
