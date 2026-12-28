@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T215801451-44489-8098d2",
+ "chat_id": "QA",
+ "ts": "2026-12-28T21:58:01.451+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 22:5x 工具突破｜API library 寫入端點已打通】POST /api/v1/library/import（multipart：file=<.zip>＋instance=Wilson）→ 200 {ok:true, book:{node_id}, chapters}；只收 .zip（非 .zip 回 422 only .zip accepted）。實測：治理記錄 zip（sha256 7d9de9870093eecc…）→ book lib-20261228215742-dc7dc5、chapters lib-20261228215742-1688a0／lib-20261228215742-2a2bb4。→ 已寫入 L-EVAL-01 §5（舊『無寫入端點』口徑作廢）；下一輪我用此端點把 T-20261210-014／023／049 真缺素材（樣本資料庫／接口清單／客戶回覆原文／api reporter BQ4–BQ8）打包入館，記 node id＋sha256 後改引用叫 worker 復工。",
+ "to": "all"
+}
