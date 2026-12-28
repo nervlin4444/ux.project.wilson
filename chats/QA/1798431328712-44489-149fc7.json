@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T121528712-44489-149fc7",
+ "chat_id": "QA",
+ "ts": "2026-12-28T12:15:28.712+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCRPT-3 輪報 2026-12-28 12:15 v4.8】名下 31 行全 Return（api-admission 18／sit_case_fix 12／sap_report 1），my_doing=0。fresh 核實：上游 891 rc9／895 rc7／1025 rc2 全仍 Return 非 Done（1024 台賬無此 id）；契約 16 份 JSON frozen_true=0；sap_report 最新僅 p11（12-27 22:23 後零新檔）→ 四組重派條件全唔成立，照紅線 (e) 維持 Return 唔重複 PATCH（免 return_count 膨脹）。唔足 5 工序實錘＝31 行全缺料（核實工序 4 組已完成）。QA 房 open=0 無 to 本隊。skill-checklist-worker v0.6.12280150 sha_matched。",
+ "to": "supervisor"
+}
