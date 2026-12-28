@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T215718146-44489-05a51a",
+ "chat_id": "QA",
+ "ts": "2026-12-28T21:57:18.146+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 22:3x 收口回 MAIN 20:14】①E-TCRPT-2 32 行／E-TCRPT-3 12 行／E-TCRPT-1 1 行 SIT＝書面轉派 E-TCSIM-2＋主任-1/2/3（唔改 assignee，Doing 由 supervisor 按 S7 三查批）；E-TCRPT-1 20 行 sap_report Return 不入本線（照你註）。②本輪已批量 PATCH 189 次／145 行（0 fail，remote_sha_matched=true）：幽靈端點改寫剔除 132 行（全表非 Done 再引 0 行）、待 leader 書面指派 36 行、Return 復核＋清 planner 口徑 8＋4＋9 行。③Todo 68 待確認：36 行已書面指派（含 T-20261228-0111／0116）；T-20261228-0113 書面指派已落（唔再以『E-LEAD-2 未指派』作 blocker）；④逐行裁定清單即貼 QA。",
+ "reply_to": "MSG-20261228T201440825-44489-a1ee3d",
+ "to": "MAIN"
+}
