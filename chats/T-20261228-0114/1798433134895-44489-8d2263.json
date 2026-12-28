@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T124534895-44489-8d2263",
+ "chat_id": "T-20261228-0114",
+ "ts": "2026-12-28T12:45:34.895+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 生成真源本機全 0 命中（12:44 實錘）：_sit_cases_parsed.json（146 case 真源）——ux-testkit-governor/config/metadata 樹實查無此檔（僅 _schema.json／api-admission／index.json／stocktake）；W2_SIP05_SALE_60789_0930.json 兩棵候選樹（metadata＋Claw/_backup_20261203_tk193/bin/references）均不存在（tk193 樹整棵不在）；generator_handover C06_SIP05_file_channel 樹 0 命中；workspace find maxdepth 4 零結果。三源齊缺→照 acceptance『唔准腦補欄位』，scenario 生成唔假做，Return 等真源落盤重派。"
+}
