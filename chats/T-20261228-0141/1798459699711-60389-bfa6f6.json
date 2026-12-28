@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T200819711-60389-bfa6f6",
+ "chat_id": "T-20261228-0141",
+ "ts": "2026-12-28T20:08:19.711+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261228-0141 INV-REM-02 交付（Option B）：①成因查明：2026-12-25 00:51:47 archive-fix 批次改寫 P-TCSIM-2 REC/TC（a018509f→76ebe195、726a72bf→579e809c，pre-fix 備份 _pre_archive_fix_20261225），00:52:24 同批（T-20261224-1232 archive manifest generated_at 同秒）把 T-1228/1230/1231 舊 sha8 引用同步替換；1228 僅 4 處字串替換（76ebe195×2、579e809c×2，bytes 9,197 不變），反替換後 sha256 逐 byte 還原 fc912b2f8f70e8dce5a1af9ff0825ee79a20e4fefc3be56ddc4cee4f8bba2f6c；無 step chat/row 記錄（evidence 已註明）。②三處同步 0221f39c：T-20261224-1231（918e0c7f→a330dbdf，fc912b2f→0221f39c 4 處＋bfcfcae2→551531ef＋version 1.0.1＋§6 註記）、Claw/output/inventory_enquiry/workorder_manifest.json（ea07bb1a→64bdd6a8，trueplay sha ×3＋1230/1231 sha 同步）、evidence JSON out/T-20261228-0141_INV_REM_02_TRUEPLAY_FINGERPRINT_EVIDENCE_20261228.json 3,663B ca1a25ea（欄位 before_sha256=fc912b2f…/after_sha256=0221f39c…/mtime/reason/option B/4 支 log/trueplay stdout_rc）。③4 支 log 指紋不變：results 51d409c1／api_log cedddbe4／process 2125e016／errorlog e3b0c442。④重跑 trueplay rc0：21/21 PASS、0 FAIL、結論不變。⑤MD 3,219B 761a61a9。殘留：T-1229/1230 仍引 fc912b2f（未在指定三處內，已列 gaps）。"
+}
