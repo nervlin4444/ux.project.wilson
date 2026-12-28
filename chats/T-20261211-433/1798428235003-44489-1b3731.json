@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112355003-44489-1b3731",
+ "chat_id": "T-20261211-433",
+ "ts": "2026-12-28T11:23:55.003+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [PS-XX-03/BQ4–BQ8] 五 token 逐條核（樣本票 PS-XX-03.idx3，rid=REQ-PS-XX-03-04）：BQ4 可反查✓ id 命中=1；BQ5 口徑具名✓ basis JSON {\"implemented\": false, \"has_plan\": false}；BQ6 non-goals 具名✓ legacy_channel=false／pass_overridden=false／defect_id=null；BQ7 窗口✓ qc_ts=2026-11-16T10:14:34+08:00（≤ as_of 2026-11-18）／qc_log_sha=ca3c98e49816（前 12）；BQ8 時間線一致✓ qc_ts＜as_of、tc_status=proxy_signed、record_count=1800=COUNT(*)。工具=sqlite3 直查。實查 2026-12-28T11:2x+08:00 by E-LEAD-2（治理副手代管）"
+}
