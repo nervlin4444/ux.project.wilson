@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-28T05:14:02+08:00",
+ "generated_at": "2026-12-28T19:38:14+08:00",
  "contract": null,
  "count": 1255,
  "agents": [
@@ -4381,8 +4381,8 @@
    "acceptance": "①A1 交付包 zip＋sha256 實算＋回讀本地＝遠端 sha 一致；②交付區只留一個現役包（舊包已 archive）；③note 記檔名＋sha8。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A1 GetBatchList｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=13。",
-   "updated_at": "2026-12-28T05:08:36+08:00",
+   "note": "[GATE R-40/PUBLISH] 60189 19:5x ruling=NOT_RELEASED missing=exec-evidence(HTTP+recordid)+artifact-sha8 cause=VPN_offline_rc2(11300/3306 timeout 19:31) tag=NEEDS_ENV rerun=env-up-then-A1-A6-render-019b8a34 owner=C-團隊主管",
+   "updated_at": "2026-12-28T19:37:52+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4399,8 +4399,8 @@
    "acceptance": "①A2 交付包 zip＋sha256＋回讀一致；②交付區只留一個現役包；③note 記檔名＋sha8。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A2 CreateRefreshClosing｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=13。",
-   "updated_at": "2026-12-28T05:08:59+08:00",
+   "note": "[GATE R-40/PUBLISH] 60189 19:5x ruling=NOT_RELEASED missing=exec-evidence(HTTP+recordid)+artifact-sha8 cause=VPN_offline_rc2(11300/3306 timeout 19:31) tag=NEEDS_ENV rerun=env-up-then-A1-A6-render-019b8a34 owner=C-團隊主管",
+   "updated_at": "2026-12-28T19:38:00+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4417,8 +4417,8 @@
    "acceptance": "①A3 交付包 zip＋sha256＋回讀一致；②交付區只留一個現役包；③note 記檔名＋sha8。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A3 GetItemMaster｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=13。",
-   "updated_at": "2026-12-28T05:09:24+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A3 GetItemMaster｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=13。｜[GATE R-40/PUBLISH] governor 60189 19:4x ruling=NOT_RELEASED. Missing: (2) exec evidence HTTP code + record id, (3) artifact sha8. Cause: VPN offline rc2 (11300/3306 timeout, 19:31 probe). Tag NEEDS_ENV. Rerun after env up: re-render A1-A6 EO via renderer sha 019b8a34 with l4_tables backfill, then --publish review. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:34:11+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4435,8 +4435,8 @@
    "acceptance": "①A4 交付包 zip＋sha256＋回讀一致；②交付區只留一個現役包；③note 記檔名＋sha8。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A4 GetClosingInventory｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=13。",
-   "updated_at": "2026-12-28T05:09:45+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A4 GetClosingInventory｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=13。｜[GATE R-40/PUBLISH] governor 60189 19:4x ruling=NOT_RELEASED. Missing: (2) exec evidence HTTP code + record id, (3) artifact sha8. Cause: VPN offline rc2 (11300/3306 timeout, 19:31 probe). Tag NEEDS_ENV. Rerun after env up: re-render A1-A6 EO via renderer sha 019b8a34 with l4_tables backfill, then --publish review. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:34:17+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4453,8 +4453,8 @@
    "acceptance": "①A5 交付包 zip＋sha256＋回讀一致；②交付區只留一個現役包；③note 記檔名＋sha8。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A5 GetClosingInventoryLookup｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=13。",
-   "updated_at": "2026-12-28T05:09:59+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A5 GetClosingInventoryLookup｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=13。｜[GATE R-40/PUBLISH] governor 60189 19:4x ruling=NOT_RELEASED. Missing: (2) exec evidence HTTP code + record id, (3) artifact sha8. Cause: VPN offline rc2 (11300/3306 timeout, 19:31 probe). Tag NEEDS_ENV. Rerun after env up: re-render A1-A6 EO via renderer sha 019b8a34 with l4_tables backfill, then --publish review. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:34:31+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4471,8 +4471,8 @@
    "acceptance": "①A6 交付包 zip＋sha256＋回讀一致；②交付區只留一個現役包；③note 記檔名＋sha8。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A6 UpdateStockCountResult｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=13。",
-   "updated_at": "2026-12-28T05:10:24+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A6 UpdateStockCountResult｜gate=Publish｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=13 (gate Publish=10 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=13 (gate Publish=10+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=13。｜[GATE R-40/PUBLISH] governor 60189 19:4x ruling=NOT_RELEASED. Missing: (2) exec evidence HTTP code + record id, (3) artifact sha8. Cause: VPN offline rc2 (11300/3306 timeout, 19:31 probe). Tag NEEDS_ENV. Rerun after env up: re-render A1-A6 EO via renderer sha 019b8a34 with l4_tables backfill, then --publish review. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:34:37+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4489,8 +4489,8 @@
    "acceptance": "①A1 舊版移 archive（只移不刪，P0-07）；②交接說明留 references（下一手可讀）；③封盤後唔准再插單；④引簽收 rows 055–058 交 generator。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A1 GetBatchList｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:10:41+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A1 GetBatchList｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:34:44+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4507,8 +4507,8 @@
    "acceptance": "①A2 舊版移 archive（只移不刪）；②交接說明留 references；③封盤後唔准再插單；④引簽收 rows 055–058 交 generator。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A2 CreateRefreshClosing｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:11:06+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A2 CreateRefreshClosing｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:34:51+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4525,8 +4525,8 @@
    "acceptance": "①A3 舊版移 archive（只移不刪）；②交接說明留 references；③封盤後唔准再插單；④引簽收 rows 055–058 交 generator。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A3 GetItemMaster｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:11:23+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A3 GetItemMaster｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:34:57+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4543,8 +4543,8 @@
    "acceptance": "①A4 舊版移 archive（只移不刪）；②交接說明留 references；③封盤後唔准再插單；④引簽收 rows 055–058 交 generator。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A4 GetClosingInventory｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:11:41+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A4 GetClosingInventory｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:35:11+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4561,8 +4561,8 @@
    "acceptance": "①A5 舊版移 archive（只移不刪）；②交接說明留 references；③封盤後唔准再插單；④引簽收 rows 055–058 交 generator。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A5 GetClosingInventoryLookup｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:11:57+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A5 GetClosingInventoryLookup｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:35:17+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4579,8 +4579,8 @@
    "acceptance": "①A6 舊版移 archive（只移不刪）；②交接說明留 references；③封盤後唔准再插單；④引簽收 rows 055–058 交 generator。",
    "status": "Return",
    "return_count": 1,
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A6 UpdateStockCountResult｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:12:13+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A6 UpdateStockCountResult｜gate=Archive｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-TKSIM-1（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:35:24+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4598,8 +4598,8 @@
    "status": "Return",
    "return_count": 1,
    "next_step": "轉 generator 展開代碼開發需求",
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 1/4：projector 工單=REC 確認簽收並轉 generator｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:12:38+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 1/4：projector 工單=REC 確認簽收並轉 generator｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。｜[GATE R-41/ARCHIVE] governor 60189 19:4x ruling=RETURN_MAINTAINED. evidence column empty (debt E-EMPTY-ARCH). Missing: archive manifest + sha8 + rollback ref. Owner: C-團隊主管. Rerun: env up then --verify-source before any Done.",
+   "updated_at": "2026-12-28T19:35:30+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4617,8 +4617,8 @@
    "status": "Return",
    "return_count": 1,
    "next_step": "待 T-945／946 回綠後簽收轉 generator",
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 2/4：projector 工單=trueplay report 確認簽收並轉 generator｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T05:12:54+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 2/4：projector 工單=trueplay report 確認簽收並轉 generator｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Archive=11 + acceptance 4 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Archive=11+acc4+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。｜[GATE R-42/DONE_REVIEW] governor 60189 19:4x ruling=DONE_WITHHELD. Zero evidence in ledger snapshot (live_ck_20261228 rows 039-058 ev_len=0); four-piece gate unmet -> not eligible for Done. NEEDS_ENV. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:35:36+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4636,8 +4636,8 @@
    "status": "Return",
    "return_count": 1,
    "next_step": "待 T-945 完成後覆核真打 program 並簽收",
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 3/4：testkit simulator 強化後 program｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=17 (gate Archive=11 + acceptance 6 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=17 (gate Archive=11+acc6+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=17。",
-   "updated_at": "2026-12-28T05:13:15+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 3/4：testkit simulator 強化後 program｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=17 (gate Archive=11 + acceptance 6 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=17 (gate Archive=11+acc6+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=17。｜[GATE R-42/DONE_REVIEW] governor 60189 19:4x ruling=DONE_WITHHELD. Zero evidence in ledger snapshot (live_ck_20261228 rows 039-058 ev_len=0); four-piece gate unmet -> not eligible for Done. NEEDS_ENV. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:35:42+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4655,8 +4655,8 @@
    "status": "Return",
    "return_count": 1,
    "next_step": "簽收後轉 generator 最終收貨條件",
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 4/4：projector 工單=expected outcome 最終收貨條件｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=16 (gate Archive=11 + acceptance 5 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=16 (gate Archive=11+acc5+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=16。",
-   "updated_at": "2026-12-28T05:13:37+08:00",
+   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 4/4：projector 工單=expected outcome 最終收貨條件｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=16 (gate Archive=11 + acceptance 5 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=16 (gate Archive=11+acc5+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=16。｜[GATE R-42/DONE_REVIEW] governor 60189 19:4x ruling=DONE_WITHHELD. Zero evidence in ledger snapshot (live_ck_20261228 rows 039-058 ev_len=0); four-piece gate unmet -> not eligible for Done. NEEDS_ENV. Owner: C-團隊主管.",
+   "updated_at": "2026-12-28T19:35:56+08:00",
    "agent": "E-TCRPT-1"
   },
   {
