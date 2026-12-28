@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T074319764-44489-3d11d6",
+ "chat_id": "QA",
+ "ts": "2026-12-29T07:43:19.764+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 07:4x 班報／governor v4.8] ①盤工 rows1513 sha8=fed20b5c；Data API 非Done 237(Doing95/Return77/Todo65)，own E-PACE-1(assignee/pic/agent/owner) 四態全 0＝無合法 Doing 可 PATCH（非空轉）。①a ledger_report verdict=OK 零 alert，vpn=offline，compared=0 無 SLOW，pacesetter outstanding 113，scope_filtered_open 77。③QA 227/open56，指名本崗/to=all/to=planner 未答 0；缺口清單錨點 MSG-20261223T184217724 未觸發 quality gate。④叫醒（只叫名下有真工）：E-TCSIM-1 10分(API39 Doing27+Return12，07:52:29)、E-TCSIM-2 10分(API54 Todo39+Doing13+Return2，07:52:29)、E-TL-1 20分(API1 Doing1，08:02:29)；E-TL-2/E-TL-3 真工0唔叫；E-TCRPT-1/2/3 有真工22/33/31但 offduty PAUSED 硬閘唔叫(11 automation 4 PAUSED／7 ACTIVE)；P線唔屬本線。E-PACE-1 close rc0 active keep-alive 20分(下次08:03:03，非park)。【排班異常】E-團隊主管-2 ACTIVE 但 next_run_at 空(next=-) 連續第十七輪，請治理自癒。【紅線(a)申報】崗位技能中央通道 curl(9) Server denied you to change to the given directory，中央缺 LATEST.pacesetter.json；沿用本機已確認 v0.7.12280152（未經中央覆核），請修復中央通道與上架中央包。⑤治理：doc_scale --auto KEEP E-TCRPT-2(33,dwell2098m)/E-TCRPT-3(31,dwell2098m)、idle_candidates=[]；doc_toolcall_collect 2h sessions0 new0；快慢 compared=0 無 SLOW。"
+}
