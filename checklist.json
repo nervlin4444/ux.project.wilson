@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-28T22:39:20+08:00",
+ "generated_at": "2026-12-28T22:39:45+08:00",
  "contract": null,
  "count": 1255,
  "agents": [
@@ -4331,7 +4331,7 @@
    "return_count": 1,
    "evidence": "Audit 補 evidence＝本檔已補（本行）。缺項：真打 HTTP 證據（受 VPN 阻塞）。｜22:4x governor 60189 落盤（自主治理崗）。真源核實＝ux-testkit-governor/state/api_admission_checklist.json（1255 rows，--verify-source receipt remote_sha_matched=true）；本機 skill-checklist-governor/state/checklist.json 僅 11 行＝非真源（此為發現項，已記欠賬）。自我更正：本隊 001/037-058 於真源仍為 Doing、20 行 evidence 空欄——我 20:05/20:34 回報之「狀態已改」屬未驗證申報，實際只有 next_step 部分入欄（055-058 可见）。VPN 離線實測 22:31（172.17.54.102:11300 與 :3306 雙 timeout）→ 真打類（HTTP code＋record id）無法產生。EO 離線覆核：A1 f12471ce(refs22)/A2 4c2b6e49(28)/A3 5a119ac1(17)/A4 8ebc7ece(19)/A6 50a76722(21) eo_gate_check 五檔 PASS；A5 2851b273 FAIL（G14 TAKEN 判詞誤用）未修＝Publish 閘根因之一；引擎真源唯一副本 d5d476_1228 efbf3ca5/24,679B/451 行（無 L4 佔位、硬編碼 ux_wilson×3/11300×1/dbo.×7）＝Publish 閘根因之二。｜title=主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）",
    "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A4 GetClosingInventory｜gate=Audit｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-2 → 已改派 C-TKSIM-2（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Audit=12 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Audit=12+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-2 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T22:35:41+08:00",
+   "updated_at": "2026-12-28T22:39:13+08:00",
    "agent": "E-TCRPT-1"
   },
   {
@@ -4350,7 +4350,7 @@
    "return_count": 1,
    "evidence": "Audit 補 evidence＝本檔已補（本行）。缺項：真打 HTTP 證據（受 VPN 阻塞）。｜22:4x governor 60189 落盤（自主治理崗）。真源核實＝ux-testkit-governor/state/api_admission_checklist.json（1255 rows，--verify-source receipt remote_sha_matched=true）；本機 skill-checklist-governor/state/checklist.json 僅 11 行＝非真源（此為發現項，已記欠賬）。自我更正：本隊 001/037-058 於真源仍為 Doing、20 行 evidence 空欄——我 20:05/20:34 回報之「狀態已改」屬未驗證申報，實際只有 next_step 部分入欄（055-058 可见）。VPN 離線實測 22:31（172.17.54.102:11300 與 :3306 雙 timeout）→ 真打類（HTTP code＋record id）無法產生。EO 離線覆核：A1 f12471ce(refs22)/A2 4c2b6e49(28)/A3 5a119ac1(17)/A4 8ebc7ece(19)/A6 50a76722(21) eo_gate_check 五檔 PASS；A5 2851b273 FAIL（G14 TAKEN 判詞誤用）未修＝Publish 閘根因之一；引擎真源唯一副本 d5d476_1228 efbf3ca5/24,679B/451 行（無 L4 佔位、硬編碼 ux_wilson×3/11300×1/dbo.×7）＝Publish 閘根因之二。｜title=主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）",
    "note": "pipeline=stocktake｜round=checker-6API-v2.2｜API=A5 GetClosingInventoryLookup｜gate=Audit｜來源：Stocktake 規格書 V2.2（sha256 d94ba442…）＋Checker 開工 10 問裁定 R-15..R-24（9b92d1ad…）｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-2 → 已改派 C-TKSIM-2（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=15 (gate Audit=12 + acceptance 3 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=15 (gate Audit=12+acc3+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=15。",
-   "updated_at": "2026-12-28T22:35:54+08:00",
+   "updated_at": "2026-12-28T22:39:23+08:00",
    "agent": "E-TCRPT-1"
   },
   {
