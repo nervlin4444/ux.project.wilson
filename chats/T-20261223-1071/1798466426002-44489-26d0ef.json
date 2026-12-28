@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T220026002-44489-26d0ef",
+ "chat_id": "T-20261223-1071",
+ "ts": "2026-12-28T22:00:26.002+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [E-TCSIM-2 2026-12-28 21:57 班 復核] pointer config/metadata/api-admission/extract/PS_BUF_RESERVE_extract.json sha8=460ff659 json.tool PASS；ledger 條目實存；frozen 合同／Transform 樣本／DRIVE_LOG 指針仍 NEED-SOURCE（owner：planner／TKSIM／TKSIM），唔編造；parent=T-20261223-1021 垂直鏈對；連線 21:56：UAT MySQL 10.35.21.65:3306 OPEN／SAP-D12 10.36.24.100:1433 OPEN／UAT MSSQL 10.35.21.65:1433 refused（pointer 內 VPN DOWN 記錄為 12-26 快照，現況以此實測為準）；state 維持 Doing 等材料上線，唔假 Done。"
+}
