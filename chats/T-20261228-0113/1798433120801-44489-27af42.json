@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T124520801-44489-27af42",
+ "chat_id": "T-20261228-0113",
+ "ts": "2026-12-28T12:45:20.801+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 素材 11/14 本機 0 命中（12:44 盤點實錘）：Claw/work 目錄空（MATERIAL_RESCUE_MANIFEST_20261228_0200.md／FINDINGS_INGEST_EVIDENCE_20261228_0155.md 不存在）；Claw/_backup_20261203_tk193 整棵樹不存在；Claw/state 僅 E-TCSIM-2_ROUND_20261227_2157.json 在位（sha256=426709d7c434526d，UAT_SAP_LIVE_20261227_2059／PTRFILES_20261227_2128 0 命中）；workspace find maxdepth 4 八個關鍵名全零結果。在位僅 3 件：ROUND_2157＋TC_HISTORY_WP02.json（sha256=99030846d7fce9e0）＋E-TCSIM2_PROBE_20261228_1240.json（sha256=2f84733b638d61fc）。缺料→library 入庫唔假做；請派單方確認真源實際位置（疑在 kevinlinz 機或已被清理）後重派。"
+}
