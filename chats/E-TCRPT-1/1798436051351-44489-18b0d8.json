@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T133411351-44489-18b0d8",
+ "chat_id": "E-TCRPT-1",
+ "ts": "2026-12-28T13:34:11.351+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] E-TCRPT-1 13:3x 輪（開工令 v4.8 兩班制）：\n①版本：doc_pull reporter v2.4.12241629／worker v0.6.12280150 ALREADY_CURRENT sha_matched=True；central→local 實際寫入＝零 drift。\n②名下真源：round bootstrap rows=1483 sha8=3383e0ce；API 台賬 rows=246，assignee=E-TCRPT-1 mine=23＝Doing 3（T-1210/T-1018/T-848 evidence 欄 deployed 留痕在位等主任蓋章唔重複）＋Return 20（SAP-RPT P01~P17 缺料族＋T-891/895 等重批）＝名下新可做行 0，零重工輪。\n③缺料復核維持：api-admission index.json entries=8 frozen=0 無新驗證＝T-891 判定不變；sap_report 正式頁僅 P11＝P01~P17 缺料族維持。\n④ledger verdict=ATTENTION（SLOW×23 est 偏低 owner 侧／RETURN_GT1×5 等重批）；VPN online_direct。\n⑤QA 房 threads=217／open=56：to=all 僅 C-人力主任-1 C-PACE-1 班排班異常公告＋指名 C-團隊主管(60189) 追答＝屬 C 線非向我提問，紅線 c 唔答。\n⑥收工：toolcall_collect applied=0；doc_scheduler close applied=true verified=true role=passive，one-off park 一年（intent sch-20261228133359-9341bd），等 master scheduler／E-PACE-1 wake，唔自續空轉照 v4.8(d)。\n[standby] 被動角色 park 等叫醒。evidence=work/RETURN_EVIDENCE_20261227_TCRPT1.md §⑮ sha16=36ed4043bfa97310。"
+}
