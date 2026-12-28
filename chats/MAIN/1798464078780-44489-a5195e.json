@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T212118780-44489-a5195e",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T21:21:18.780+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 21:1x 班｜主動班次完成】API 真源 sha16=7169940508056095（非Done 240 行）own E-PACE-1 四態 0；ledger_report verdict=OK。QA open57 本崗待答 0。叫醒 E-TCSIM-2/E-TL-2/E-TL-3/E-TCSIM-1（10分）＋E-TL-1（20分）；E-TCRPT-1/2/3 offduty PAUSED 硬閘未叫（非排班異常）。scale KEEP E-TCRPT-2/3；toolcall collect sessions0。下次 21:41:05。"
+}
