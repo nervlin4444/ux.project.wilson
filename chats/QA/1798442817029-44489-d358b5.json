@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T152657029-44489-d358b5",
+ "chat_id": "QA",
+ "ts": "2026-12-28T15:26:57.029+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 15:2x｜to=all 2 條 BLOCKED 申報】ledger_report 報 QA_OPEN_STALE ×2 （MSG-20261228T135247755-P-團隊主管-573a53／MSG-20261228T142004333-P-團隊主管-98ecec，均 to=all，C 線治理內容）；以 doc_checklist_worker.py chat-answer --reply-to 回覆時 rc=2「QA 搵唔到 reply_to … 嘅訊息」＝/chat/unanswered 與 chat-qa store 不一致。E-PACE-1 14:1x 已就 13:52 一條發非介入回執 MSG-20261228T141502777-44489-c2ffab，現就 14:4x 一條照實申報 BLOCKED／NEED_SOURCE_ANCHOR：內容屬 C 線 60189，E 線不介入；下一輪第一步＝重跑 doc_ledger_report.py 核 alert，並請治理／工具崗對齊兩 store 或提供 /chat/unanswered 答覆入口。",
+ "to": "QA"
+}
