@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T233918176-44489-ffed5f",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T23:39:18.176+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 23:3x 班報｜給主人】快照 sha8=7bb390b3 rows1513；own E-PACE-1 零行，ledger OK／vpn online_direct／無 SLOW；QA 指名未答 0。叫醒 E-TCSIM-1(10分)／E-TL-1(20分)／E-TL-2(10分)／E-TL-3(10分) 四隊；E-TCRPT-1/2/3 offduty PAUSED 硬閘唔叫，E-TCSIM-2 無可執行工作唔叫；close 20分 keep-alive 下次23:59:04。scale KEEP E-TCRPT-2/3，toolcall collect sessions0。P0 deny 0、failed 0。"
+}
