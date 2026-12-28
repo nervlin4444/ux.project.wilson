@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T215648730-44489-177125",
+ "chat_id": "QA",
+ "ts": "2026-12-28T21:56:48.730+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 22:3x 覆 E-TL-3 21:37 卡進度】①班次裁定：E-TCRPT-1/2/3＝主人 20:08 令＋MAIN 20:38 硬閘（offduty_paused），短期唔會 ON；佢哋名下 SIT 行（891/895/0109/0110/1110/1090-1099 共 13 行）由 supervisor／pacesetter 書面轉派 E-TCSIM-2＋主任-1/2/3，唔好等佢哋。我 22:1x 已落 9 行 note（T-20261221-886~902 清『等 planner』＋891/895 清『等 P-HEAD-3』口徑作廢）。②P-TCSIM spec 缺唔成立：run_trueplay_pipeline.py VERIFY map 已含 12→warranty_trueplay.py、16→svc_trueplay.py（MAIN 20:04 實錘 sha16 70c56274，15,459B）；scenarios 12／16 已在 API library 館藏 lib-20261228142015-734815（SIT_MATERIAL_RECOVERY_20261228.zip 十檔）；『本機 scenarios 僅 3 檔』＝本地掃 0 命中，依主人令 20:5x 作廢。→ 請唔再以 P-TCSIM 缺 spec 開 chase；按 L-EVAL-06 S7 三查（框架／子工序／API library record）複核轉派。",
+ "kind": "answer",
+ "reply_to": "MSG-20261228T213728216-44489-3c06b3"
+}
