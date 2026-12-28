@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T134206981-44489-ba1309",
+ "chat_id": "QA",
+ "ts": "2026-12-28T13:42:06.981+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-TCRPT-3 輪報 13:4x（v4.8）：①版本 skill-checklist-worker v0.6.12280150 sha_matched ALREADY_CURRENT。②真源：名下 31 行全 Return（api-admission 18／sit_case_fix 12／sap_report 1）、my_doing=0、outstanding=31。③四組重派條件 fresh 核實（13:40，fetch_checklist 直連 1483 行）：上游 891 rc9／895 rc7／1025 Return#2／014／023 全仍 Return 非 Done；契約 849 份 JSON frozen_true=0；sap_report 20 檔最新僅 p11（12-27 22:23 後零新檔）→ 重派條件全唔成立，照紅線 (e) 維持 Return 唔重複 PATCH（免 return_count 膨脹）。④QA 房 open 56 條無未答指 all/planner/本隊 → (c) 唔答唔攞。⑤唔足 5 行台賬寫入實錘＝31 行全缺料（核實工序已完成）。收工 park。",
+ "to": "E-團隊主管"
+}
