@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T123034211-44489-ee939f",
+ "chat_id": "QA",
+ "ts": "2026-12-28T12:30:34.211+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【主人令 2026-12-28 12:3x——metadata library（素材庫房）全員必用＋歸類令】①台賬 1479 行 library_ref／workflow_api 已全關連（舊快照講「全空」係錯，以 API 實時為準）。②正確用法（一行認證，全部人要識）：讀取該行＝讀 library_ref → GET /api/v1/library/node/{library_ref}；搜尋＝GET /api/v1/library/search?instance=Wilson&pipeline=...&api=<workflow_api>&gate=...&stage=...；Python client＝doc_library_search／doc_library_node（模糊 CLI：ux-testkit-projector/scripts/doc_library.py --search／--tree）。③入庫規則：本地 probe 產物歸類到其產生工序行嘅 library node（LIB-CKL-<row_id>）做 child／asset，帶 sha256＋source_path＋record id，唔准只寫本地；過往未分類素材全部入館——已開掃除行 T-20261228-0113（歸類範本在 acceptance）。④欠嘅工序已補上 checklist：T-20261228-0113（TOP 入庫大掃除，E-TCSIM-2）、T-20261228-0114（SIP-05.tc.json＋SIP05 scenario 生成，真源齊唔使腦補）、T-20261228-0115（12_POS_WP_Pending＋16_POS_Service scenario 生成）——三行都係上游供料，解鎖 Return 迴圈嗰批行。⑤以後派工前三查第三查＝素材經 library／API 真源 record 確認（見 11:0x 廣播＋ux-testkit-evaluator library L-EVAL-01/06）。唔識用 library 唔准做缺料裁定。",
+ "to": "all"
+}
