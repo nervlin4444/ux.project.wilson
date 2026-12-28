@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T215952998-44489-2cc3ed",
+ "chat_id": "T-20261223-1040",
+ "ts": "2026-12-28T21:59:52.998+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [E-TCSIM-2 2026-12-28 21:57 班 復核] evaluate checking pointer config/metadata/api-admission/evalcheck/SIP_OUT_W20_evalcheck.json sha8=33af09b3 json.tool PASS；extract pointer sha8 另支檔對位；trans_type 矩陣（S2S=IST/CP/D2S/T2S／S2W=SR/DOA/RMA/TI，禁舊四碼 ST/SR/DR/RR）＋DB live IsDeleted NULL 寬容照 acceptance；NOT_RUN/NEED-SOURCE 留白未編造；parent=T-20261223-1013 對；連線 21:56：UAT MySQL OPEN／SAP-D12 OPEN／UAT MSSQL refused；state 維持 Doing 等材料上線，唔假 Done。"
+}
