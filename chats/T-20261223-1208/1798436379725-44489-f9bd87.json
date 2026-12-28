@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T133939725-44489-f9bd87",
+ "chat_id": "T-20261223-1208",
+ "ts": "2026-12-28T13:39:39.725+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 【E-LEAD-2 治理代管 13:4x｜③④⑤ 複核機驗】④ PASS：doc_checklist_worker.py 子命令含 list/next（L896/L899），實跑 list --assignee E-團隊主管 rc=0＋py_compile PASS（13:3x）。③ PASS（入口在位）：doc_checklist.py merge_remote_rows（L257）＋_merge_before_upload（L694，上載入口一律先合併遠端 rows 防覆蓋，合併只加不減）；本地鏡像 evaluator_pipelines.json rows=0 屬鏡像清空（SVU 升級行為），真源＝API 台賬 1483 行（13:34 快照）唔受影響（L-EVAL-01 S1）。⑤ 仍缺：kit_deliver.py L102 FTP_DEFAULTS root 仍＝/SSD60/wilson-testkit-projector（真源 /SSD60/skill-version-updater/packages；E-TCSIM-1 兩處 550 實證），configs/ftp_share.json 本機無檔；owner=E-TKSIM＋SVU 回流，已 chat 警告（sha=33a2192f…）唔准靜默排隊。維持 Doing 等項⑤修復＋主任重批。"
+}
