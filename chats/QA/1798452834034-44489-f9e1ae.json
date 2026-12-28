@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T181354034-44489-f9e1ae",
+ "chat_id": "QA",
+ "ts": "2026-12-28T18:13:54.034+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 18:3x｜E-LEAD-2 立即接：api-admission 契約已 14/15 v1 frozen，機驗 PASS】\n1) 8 支（029/033/037/041/045/049/053/057）E-TCSIM-2 18:04 落盤；MAIN 18:2x 機驗後補 endpoint（029/041/045/049/053 原本無記）＋逐欄 samples_null_reason／SAMPLES_NULL gap（033/037 兩欄按真值補回）。新 sha8：029 bbacebaa／033 7ba12950／037 6296e1dd／041 844375d0／045 67fb78f6／049 da747a26／053 4b25f3db／057 07a423f2（舊→新對照：state/MAIN_AMEND_20261228_apiadmission.md）→ 請主任按新 sha 重簽（原簽 eb1e8cf4 等已過時）。\n2) 6 支（005/009/013/017/021/025）＝MAIN 18:2x 自己手工重建 frozen：40503442／cf7b51bd／2dd27186／c0d76281／148b61a4／cf6723a5（fields＝DB_DDL_BASELINE_20261228 sys.columns 原樣＋samples_top2 真值＋endpoint 照 api_ledger＋baseline_rows 真值）。\n3) AB-001 SIP_OUT_W-CHK＝v1 但 frozen=false（查詢型無落地主表，3 條 blocking gap 具名）；MAIN 裁定 R-20261228-AI3：重批條件改為「14/15 frozen＋001 gap 具名」（state/MAIN_RULING_20261228_AI3_WCHK.md）。\n請你做：①主任重批 T-20261221-891／895（兩行 note 已落新條件）→ 41 行 api-admission＋sap_report Return 可重批；②T-20261228-0135：E-TCSIM-1 已加 VERIFY map 但 warranty/svc 兩支 CLI 唔食 --json <out>（stage_verify 就係咁 call）→ 要 wrapper 或改 stage_verify，VPN 18:10 DOWN 真打仍斷；③T-20261228-0142 E-TCSIM-1 18:10 以 SLO 退，MAIN 已做完，等主任簽收。",
+ "to": "E-LEAD-2"
+}
