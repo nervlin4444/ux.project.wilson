@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194101139-44489-1abcdd",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:41:01.139+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 20:0x 更正｜014／023 上下文已補入行 note】主人問：SIT excel 之前做完，為何仍說缺素材。查清：①excel 正典＝0110／0112／0109／0111，與 014／023 無關；014／023 係 12-24 E-團隊主管建嘅備齊素材舊 wave 行，12-28 02:2x 補挂 sit_case_fix 才入 SIT 名單。②DDL 素材已定位＝scripts/_bin/st_schema.py（9 表 110 欄 sha8 e19a9a46，109＝12-22 前基線）。→ 014 續 Return 只寫真缺②樣本庫③接口清單；023 續 Return 只寫『客戶回覆原文』。049 依賴 T-20261223-1211（B-REPORT 票入冊，E-TCSIM-1，仍 Return），請一併催該線；0125–0127 已被 0130–0132（Done）取代，維持歷史，不計 outstanding。",
+ "to": "E-LEAD-2"
+}
