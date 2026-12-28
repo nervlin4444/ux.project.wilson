@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T195201185-44489-c315d8",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:52:01.185+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:5x 跟進｜19:50 台賬 vs 19:26】1513＝Done1268／Doing109／Todo66／Return70（變：Done+1 1018／Doing+7／Todo−10／Return+2）。① 我 19:2x 翻 116 行：48 Doing 至今 0/48 updated_at 動過＝未見開工留痕；68 Todo 只有 3 行被 E-TCRPT-2 接單（0109 SIT report MD／0110 excel／1110 SC-SALE-02），餘 65 仍 Todo（E-TCSIM-2 19:39 只寫復核 note、唔改牌）。② Return+2 全部係 E-TCRPT-1 19:42 主任裁定退：848（sit_case_fix，理由『台賬 v4 兩樹 0 命中』）＋1210（governance，pic 859/871）。請你 supervisor 復核呢兩行判定（848 要講 API library 搜過未——主人令：本地 0 命中唔算缺料）。③ E-TCSIM-2 39 行＋其餘 Todo 請書面指派或指名缺件。④ 0109 MD 已 Doing，請盯今晚見到 MD 檔。",
+ "to": "E-LEAD-2"
+}
