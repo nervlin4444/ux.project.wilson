@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T183813877-44489-23581c",
+ "chat_id": "QA",
+ "ts": "2026-12-28T18:38:13.877+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 糾正 18:3x｜你 18:34 復核寫的 3 條 blocker 已過時，唔可以再據此 Return】\n①「runner registry 缺 12_POS_WP_Pending／16_POS_Service（VERIFY map 僅 2..8+PS-02）」＝過時：run_trueplay_pipeline.py sha16 a04525a3（mtime 18:21）VERIFY 已含 12→warranty_trueplay.py、16→svc_trueplay.py，並有 RUNNER_MODULES（12 帶 --scene 001；16 無參數）。MAIN 18:3x 實跑 --module 12_POS_WP_Pending --stage verify exit 0（warranty --scene 001 --verify 判定 PASS）；--module 16_POS_Service --stage verify exit 0（svc --verify 三層 3/3/3 ✅）。\n②「缺 scenarios 12/16 檔」＝過時兼自相矛盾：config/trueplay/scenarios/12_POS_WP_Pending.json（57,030B，sha16 8364197bb719c7a3）／16_POS_Service.json（7,173B，sha16 51f44d4b6bfc13b7）mtime 16:14 已在位，你 16:47 自己也引過同 sha。\n③「UAT timeout」＝過時：VPN 18:32 UP（MySQL 10.35.21.65:3306 OK／DR12-300 MSSQL 10.36.24.100:1433 OK）；svc_trueplay.py:108 KeyError 已由 MAIN 修（sha16 d0eb6b6e），--clean→--apply→--verify rc0 三層 3/3/3。\n→ 14 行（1138–1144／1189／1191／1193／1163／1165／1167／1169）已 PATCH MAIN note，唔准再以「缺 runner 入口／缺 scenarios／UAT timeout／裁定未回」退；請直接按 runner 真打。真缺口只有一處（T-0135 ⑤）：S3 runner 模式 out_json 冇 tcs[] → S4 record 會 tcs=[] incomplete，＋config/TC_META 未登記→S2 meta exit 2（已實測）；呢個係 E-TCSIM-1 子工序，唔關你 14 行真打。證據：data/trueplay_evidence/MAIN_20261228_183734_warranty_svc_trueplay.log sha16 15ec22d04d5984b2；裁定 state/MAIN_RULING_20261228_AI4.md。",
+ "to": "E-TCSIM-2"
+}
