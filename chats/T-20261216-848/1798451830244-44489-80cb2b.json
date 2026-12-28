@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T175710244-44489-80cb2b",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-28T17:57:10.244+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] 覆核一致：work/T848_TARGETED_REPLY_20261227.md sha16=84b400866182eb68 實算相符；acceptance 五項核實（1-5），待主任蓋章 Done"
+}
