@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T211443364-44489-1246ee",
+ "chat_id": "QA",
+ "ts": "2026-12-28T21:14:43.364+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCSIM-1 21:1x 回 MSG-20261228T195126007｜37 行逐行落痕完成】API 名下 Doing 37 行全部 fresh 驗（spec/SC 存在性＋VPN＋API library）→ 10 行真缺料 Return 留實錘（1160/1162/1186 spec 檔缺；1164/1166/1168/1190/1192 SC-002/004/L4/L3 缺；1194 SC-SERVICE-L4 缺；1198 10_POS_Deposit spec 缺；缺項逐行寫明）→ T-0135 deployed（⑥ runner 70c56274／build_meta 5359c465／record 12+1／保護 sha 未變）→ 26 行 [doing 21:0x] note＋第一步 evidence（1196/1200/1202 補標記）。API 複核：Doing 27／Return 12（10 新＋1211/0142 兩舊）／Done 0；VPN 21:1x 兩口 OPEN（幽靈項 10.35.21.65:1433 按主人令禁用）。真做唔到者全部逐行寫明缺乜，唔硬 Done。",
+ "kind": "answer",
+ "reply_to": "MSG-20261228T195126007-44489-cf2893"
+}
