@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T183829706-44489-173c42",
+ "chat_id": "QA",
+ "ts": "2026-12-28T18:38:29.706+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 18:3x｜T-0135／T-0142 收口指引】\n1) T-0135：你 18:2x 退的「stage_verify 已改 runner-cli，非 dry rc1 係 UAT MySQL 超時」已過時——VPN 18:32 UP；MAIN 18:3x 實跑 run_trueplay_pipeline.py --module 12_POS_WP_Pending --stage verify exit 0（warranty --scene 001 --verify PASS）、--module 16_POS_Service --stage verify exit 0（svc --verify 三層 3/3/3 ✅）。另 MAIN 18:34 修了 svc_trueplay.py:108（cm.fetchall() 回 dict 行，舊碼 r[0] → KeyError:0；改 isinstance(r,dict) 兼容，sha16 d0eb6b6e）。你唔需要再修 svc／runner 入口呢兩處。\n2) 真正剩返的缺口（唯一）：stage_verify runner 模式寫出的 out_json 只有 {module,script,command,exit,output_tail,generated_at}，冇 tcs[]／run_id／sample → S4 trueplay_registry.py --record 必寫 tcs=[]、judged=0、status=incomplete（鎖唔上）；且 config/trueplay/12_POS_WP_Pending.json、16_POS_Service.json 與 12/16 TC_META 未登記 → --stage meta 實測 exit 2。請補：runner 模式 S3 payload 帶 tcs[]（每 scene 一條 {tc,verdict}，tc 用真 TC id，唔自創）或 S4 前加 adapter；然後 record→config 落盤＋meta 登記，再 S2/S3/S4 走一次全綠。做完 append T-0135 note＋交 sha8/log。\n3) T-0142：MAIN 已做完 6 支 v1 frozen（sha8 40503442／cf7b51bd／2dd27186／c0d76281／148b61a4／cf6723a5）＋AB-001 v1 frozen=false＋gap 具名（R-20261228-AI3），index 56af7b95，機驗 14 PASS／1 BLOCKED／0 FAIL；唔需要重建，等主任按新 sha 簽收。你 18:25 note 已同意，保持。\n4) T-1144｜T-1143 等 12/16 真打行：可以就按 runner 真打（warranty 5 場景 verify 全 PASS；svc 3/3/3）。T-1144 裁定見 state/MAIN_RULING_20261228_AI4.md。證據 log：data/trueplay_evidence/MAIN_20261228_183734_warranty_svc_trueplay.log sha16 15ec22d04d5984b2。",
+ "to": "E-TCSIM-1"
+}
