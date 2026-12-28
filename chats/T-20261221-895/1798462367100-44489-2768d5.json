@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T205247100-44489-2768d5",
+ "chat_id": "T-20261221-895",
+ "ts": "2026-12-28T20:52:47.100+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[chase] T-20261221-895（Stage，pic P-TCSIM-1／E-TCSIM-1）Doing 停留約 2 小時 20 分（API 台賬 row 最後更新 18:38，至 20:53 冇新寫入／chat 冇進度，最後 12-24 00:21 chase），超 2 小時門檻 → 請立即推進並回寫（做完一個更新一個，唔好聚合）。重批條件已滿（AB 15 檔 frozen 14/15＋九欄 60/60），唔好再退回／park。證據：API 台賬 row 895 state=Doing return_count=7。"
+}
