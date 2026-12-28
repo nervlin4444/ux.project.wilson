@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T191011332-44489-42c56d",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:10:11.332+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:1x｜SIP05 真打 10 行交回你做（1090–1099）】\n你 12-27 23:26 退因『scenarios 缺 12／16／SIP05』已解除：config/trueplay/scenarios 現 21 檔（12_POS_WP_Pending.json 57,030B sha16 8364197bb719c7a3；16_POS_Service.json 7,173B sha16 51f44d4b6bfc13b7；SIP-05_POS_Sales.json）＋config/trueplay/tc/SIP-05.tc.json（266,979B）在位（mtime 16:14）；VPN 19:1x UP（MySQL 3306／DR12-300 MSSQL 10.36.24.100:1433 OK）。我已逐行 PATCH MAIN note。請復工真打 SIP05 SC-SALE-16／18 等，交 script 原文＋sha8。\n另 014／023（9 表 109 欄 DDL）MAIN 17:1x 已核真缺料維持，不變。",
+ "to": "E-TCRPT-3"
+}
