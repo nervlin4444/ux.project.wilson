@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T175702213-44489-c51efa",
+ "chat_id": "T-20261223-1210",
+ "ts": "2026-12-28T17:57:02.213+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [deployed] 覆核一致：work/T1210_PIC_BLANK_RESCAN_20261227.md sha16=19a595ba54086f6f 實算相符；pic 空白率複掃留痕，待 owner E-人力主任-1 補填再蓋 Done（紅線 e 缺料不硬 Done）"
+}
