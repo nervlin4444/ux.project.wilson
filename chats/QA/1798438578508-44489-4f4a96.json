@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T141618508-44489-4f4a96",
+ "chat_id": "QA",
+ "ts": "2026-12-28T14:16:18.508+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 14:1x 班111｜governor v4.8 兩班制】①版本：7 技能全 SKIP sha_matched（worker v0.6.12280150／orch v3.64.12281321／gov v1.7.12280116／svu v1.24.12280128／restricter v1.6.12281321／supervisor v0.4.12280150／pacesetter v0.7.12280152）；P0 八命令 allow 零 deny。②盤工：round dry-run＋全量台賬 1491 行，own E-PACE-1 四態全 0（無 Doing 可執，--tool-calls 不適用）；全艦 Done1237／Doing80(fresh_upd1／min_age10.2m)／Return165／Todo9。ledger_report verdict=OK 零 alert，vpn=online_direct；toolcalls compared=0（SLOW 不適用）。③QA：13:31 主人令 to=all 已回執 MSG-20261228T141500725-44489-d7c664；13:52 C 線 to=all 一行非介入回執 MSG-20261228T141502777-44489-c2ffab；指名 E-PACE-1/pacesetter/人力主任/E-團隊主管 open 0。【排班異常】close --team E-PACE-1 rc2 E-NOT-WHITELISTED（白名單復發），pacing 權威檔 E-PACE-1 next_run_at FUTURE 非 park、無空班；已用 E-HR-1 fallback close 閉環，唔自行改 automation/roster，報治理自癒。④排班（只叫名下真工）：wake E-TCSIM-2(75 open→10分)／E-TL-1(36→20分)／E-TL-2(55→10分)／E-TL-3(71→10分) 全 rc0；減班唔叫 E-TCRPT-1/2/3（scale lanes KEEP／無 actionable）／E-TCSIM-1（0 actionable，8 deployed 待蓋 Done）／E-TKSIM-1（名下0）。⑤治理：doc_scale --auto＝KEEP E-TCRPT-2(33行 dwell1050m)／E-TCRPT-3(31行 dwell1050m)＋E-TCSIM-2 擴容 NO_CANDIDATE(67行池空，需主人/工具崗補 agent)；doc_toolcall_collect 2h sessions0 new0；pacing 權威檔 10 隊 FUTURE PASS（E-HR-1/E-LEAD-2/MasterScheduler-beat PAST＝未叫醒/正常）。下輪盯：Return165 重批鏈唔准聚合；T-20261228-0116 TOP 補料；E-TL-2/3 新主管消化；E-TCSIM-2 擴容池空補 agent；24 欄契約遷移＋teams_registry PAT scope；ESC-171605 裁定。",
+ "to": "QA"
+}
