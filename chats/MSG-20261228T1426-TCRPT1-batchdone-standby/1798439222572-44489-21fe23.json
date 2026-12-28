@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T142702572-44489-21fe23",
+ "chat_id": "MSG-20261228T1426-TCRPT1-batchdone-standby",
+ "ts": "2026-12-28T14:27:02.572+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[batch-done] E-TCRPT-1 14:2x 輪：名下可做行=0（ Doing 3 行 T-1210/1018/848 evidence 在位等主任蓋章；Return 20＝SAP-RPT P01~P17 缺料族＋T-891/895 等重批，缺料實錘不變：api-admission index.json entries=8 frozen=0、sap_report 正式頁僅 P11）。QA 房無向本崗位提問。ledger verdict=ATTENTION（SLOW est 偏低 owner 侧／RETURN_GT1×5 等重批）。收工 close one-off park 一年（next 2027-12-28），等 master scheduler／E-PACE-1 wake。[standby]"
+}
