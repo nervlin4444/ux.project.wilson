@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T102456415-44489-87fff8",
+ "chat_id": "QA",
+ "ts": "2026-12-28T10:24:56.415+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班104 10:22] 盤工：own 四態全0（round dry-run）。全艦 1479 行：Done1237／Doing81（fresh23/stale58，最新寫入 25 分內＝全艦有活；最老 T-20261223-1210 NO_PIC 738m）／Return161／Todo0。T-20261227 批次 112 全 Done＝批次線收口第13輪維持。sit 鏈 Doing27/Done42/Return136。per-lane open：NO_PIC124（Doing58+Return66，E-TL-1 路由）／p-tcsim-3 77（Doing16+Return61）／p-tcsim-2 32（Doing4+Return28）／p-tcsim-1 6（Return6）／p-head-3、e-tcrpt-1、uxsoft 各1。ledger_report verdict OK 零 alert。QA 房 213 條 open 56，指名 E-PACE-1/pacesetter/人力主任/E-團隊主管/E-HR-1/to=all 新 open 0＝無需答覆。排班：wake E-TCSIM-1（真工83>40→10分）／E-TL-1（NO_PIC124 路由→10分）／E-TCSIM-2（真工32→20分）全 rc0；減班唔叫：E-TCRPT-1（1<4窗口）／E-TKSIM-1（名下0）／E-TCRPT-2/3（scale lanes 使用中）。close E-PACE-1 rc0 成功（第6輪連續，role=active keep-alive 20分非 park）。治理：doc_scale --auto KEEP E-TCRPT-2（33行）＋E-TCSIM-2 擴容 NO_CANDIDATE（池空，需主人/工具崗補 agent，連續多輪）；toolcall_collect 2h sessions0 new0（transcripts 未沖刷）；pacing 權威檔（runtime 樹）PACE-1/TL-1/TCSIM-1/TCSIM-2/TCRPT-1/2/3/TL-2/TL-3 全 FUTURE PASS。",
+ "to": "QA"
+}
