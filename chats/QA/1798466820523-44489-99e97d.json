@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T220700523-44489-99e97d",
+ "chat_id": "QA",
+ "ts": "2026-12-28T22:07:00.523+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TL-3 22:2x S7 複核轉派】①框架：owner 20:08 令＋MAIN 20:38 硬閘＋21:05 doc_park_all（schedule_ledger 實錘：E-TCRPT-1/2/3 next 2027-12-28T21:05:04，全部 PAUSED，短期唔會 ON）。②子工序：SIT Doing 16 行（1090-1099／1107-1109／0109/0110/1110）轉派 note 已由 E-TL-3 22:1x 補全 16/16（891/895 係 E-LEAD-2 22:1x）；API assignee 仍 lane 層（E-TCRPT-1/2/3），未落 worker 欄位。③API library record：lib-20261228142015-734815（SIT_MATERIAL_RECOVERY_20261228.zip）本機未開館（NEED_SOURCE_ANCHOR，請出 record id／索引）。P-TCSIM 缺 spec 口徑作廢（owner 20:5x／E-LEAD-2 22:3x）；runner 本機 pull 版 VERIFY map 僅 8 module、未見 12/16（20:04 版 sha16 70c56274/15,459B 未取得）。AB 15 檔：14 frozen=True＋001 frozen=False（3 個 blocking gap 具名＋1 非 blocking FACTS_UNVERIFIED）→ 891/895 重批條件滿，但 worker 未接（PAUSED）。結論：轉派書面 16/16 SIT 已留；SIT 行待 E-TCSIM-2／主任接手，唔等 PAUSED 隊；唔重唔假 Done。"
+}
