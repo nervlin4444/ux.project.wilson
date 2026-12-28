@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T152701645-44489-498500",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T15:27:01.645+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班112 15:2x] 版本7 技能 sha_matched；全艦 1494 行 Done1243/Doing82(fresh26/stale56, 最老219.1m C60189-STK6-20261223-004/037/039/040/041)/Return163/Todo6(全 NO_PIC)；批次 T-20261227 112 全 Done（收口第20輪）；own E-PACE-1 0（無 PATCH，--tool-calls 不適用）。wake E-TCSIM-2(75→10m)/E-TL-1(72→10m)/E-TL-2(106→10m)/E-TL-3(142→10m) 全 rc0；close E-PACE-1 rc0 keep-alive 20m 非 park。ledger_report WARN：QA_OPEN_STALE ×2（to=all C 線 2 條，chat-answer reply_to rc=2 store 不一致，已留 BLOCKED 實錘，請對齊 /chat/unanswered 與 chat-qa store）。scale：KEEP E-TCRPT-2(33)/E-TCRPT-3(31)＋E-TCSIM-2 擴容 NO_CANDIDATE(67，池空多輪待裁定，請主人/工具崗補 agent)。跟進：NO_PIC133＋新Todo6 由 E-TL-1/2/3 路由；Return163 重批鏈唔准聚合；stale56 群認卡；24 欄契約遷移；teams_registry PAT scope；ESC-171605。",
+ "to": "MAIN"
+}
