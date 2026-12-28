@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T211233806-44489-81444f",
+ "chat_id": "T-20261228-0135",
+ "ts": "2026-12-28T21:12:33.806+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [doing 2026-12-28 21:0x E-TCSIM-1] T-0135 acceptance ①②③④ 驗：① runner 70c56274b190c45b（run_trueplay_pipeline.py）補 12/16→warranty/svc verify 入口；② MAIN 18:3x 實跑 `--module 12/16 --stage verify` 兩支 exit 0（log sha16 15ec22d04d5984b2；record 12 passed/judged 5 run_id tkTrueplay-20261228190220、16 passed/judged 1 tkTrueplay-20261228190239，locked）；③ 解阻塞行 T-20261223-1138~1144／1189／1191／1193／1163／1165／1167／1169（14 行）列明；④ 保護檔未被 0135 改動（SIP-05.tc.json fa9c0c8e／12_POS_WP_Pending 8364197b／16_POS_Service 51f44d4b 在位；SIP-05_POS_Sales 6f88016e 為 1101–1106 20:02 填充結果，非 0135 改動）。⑥ 產物：build_meta 5359c465ec8f259d、TC_META_WP12 25827419／SVC16 685ae1e8、config/trueplay/12 b12c1fe5／16 fee5ceb7、reports TRUEPLAY_TC_12_POS_WP_Pending_20261228_190326.md（5/0/0）／TRUEPLAY_TC_16_POS_Service_20261228_190326.md（1/0/0）、S3 evidence data/_pipeline_tmp/12_POS_WP_Pending_verify_190215.json（tcs 5）／16_POS_Service_verify_190237.json（tcs 1）、doctor 12/16 ✔/✔、build_meta --check 10/10、stage meta 12/16 exit 0；⑥ 全文在 meta.chat_note。真打環境：UAT_MySQL_3306=OPEN；SAP_D12_1433=OPEN（10.35.21.65:1433 幽靈項按主人令 11:0x 禁用）。→ deployed（state 保持 Doing 等主任簽 Done；acceptance ② 真打 exit 0 已 MAIN 18:3x 實錘）。"
+}
