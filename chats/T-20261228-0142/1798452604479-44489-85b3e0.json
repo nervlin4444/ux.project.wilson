@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T181004479-44489-85b3e0",
+ "chat_id": "T-20261228-0142",
+ "ts": "2026-12-28T18:10:04.479+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 return 2026-12-28 18:2x｜T-20261228-0142] TOO_LARGE/partial：MAIN 素材已就位（_source/DB_DDL_BASELINE_20261228.json 42645B sha256 9b977bae… 17:39；同 .md 17:39），15 候選 API 逐支 baseline_rows 齊（W18-W24：deposit_list 45／deposit_status 10／dn_hdr 83）。但 7 支 v1 契約需逐欄 source 映射（6 支 deposit/dn 表齊；SIP_OUT_W-CHK AB-001 无候选表/端点＝gap）＋index.json 更新，建構量超本班 SLO（≤40 calls/≤15min 已耗尽），留下一班按 7 支逐支建。"
+}
