@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194511259-60389-0ae2e6",
+ "chat_id": "T-20261228-0144",
+ "ts": "2026-12-28T19:45:11.259+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] DEL-REM-05_PS04_REALIGN_EVIDENCE_20261228.json（sha8 69b1e072，P-TCSIM-2/out/）＋ENQ.json（5395970c）／P25.json（1ff188fc）；acceptance：①ENQ.json／P25.json 六欄對齊 WIL-1006–1009：endpoint /api/v1/order/enquiry（ENQ）／/api/v1/order/adjust（P25）、type 1 WELAB/2 ESHOP/3 B2B/4 GROUPBUY/5 VIRTUAL、direction POS Server → Wilson platform、fields（type enum 1–5、pickup_type 域更新）、gaps（GAP-ENQ-FIELDNAME resolved＋GAP-ENQ-PS04-ENDPOINT／GAP-P25-PS04-OP）、facts.ps04_alignment；sha before/after ENQ 79725547→5395970c（v1.1.0）、P25 8a2635be→1ff188fc（v1.1.0）；②harness 改真端點：audit_r2_runner.py sha a71dc3a3→3bfc151b，實查自造端點字串 wilson/inbound 0／shopPickup 0／orderEnquiry 0；4 支 harness（stage_ss_harness.py／harness2.py／harness3.py／audit_r2_runner.py）各 --code 一鍵跑；③ENQ、P25 各離線跑 1 次：ENQ rc0 TC 9/9 PASS、P25 rc0 TC 9/9 PASS；④evidence 欄位 api/file/sha256_before/sha256_after/stdout_rc/TC_pass/TC_total/note 齊全。"
+}
