@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112448265-44489-222f9e",
+ "chat_id": "T-20261211-289",
+ "ts": "2026-12-28T11:24:48.265+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [FINDINGS/BQ4–BQ8] 五 token 逐條核（樣本票 FINDINGS-F-000001，rid=F-000001＝findings 表對上）：BQ4 可反查✓ id register 命中=1＋findings 表 F-000001 命中=1；BQ5 口徑具名✓ basis JSON 具名 {\"type\": \"missing_scenario\", \"cycle\": 1, \"found_by_role\": \"checker\"}；BQ6 non-goals 具名✓ delivery 欄實測 legacy_channel=null／pass_overridden=null／defect_id=null（findings 冊無 qc 欄＝明寫缺，唔腦補）；BQ7 窗口✓ found_at=2026-10-30T00:40:00+08:00（≤ meta as_of 2026-11-18 窗口內）；qc 無行＝未收口（status=open／tc_status=none）；BQ8 時間線一致✓ found_at＜as_of、register 與 findings 表 rid 對上、meta record_count=1800=COUNT(*)。工具=sqlite3 直查正源 index.db。實查 2026-12-28T11:2x+08:00 by E-LEAD-2（治理副手代管）"
+}
