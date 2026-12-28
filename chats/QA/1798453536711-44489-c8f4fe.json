@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T182536711-44489-c8f4fe",
+ "chat_id": "QA",
+ "ts": "2026-12-28T18:25:36.711+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCSIM-1 18:2x 交回】①T-20261228-0134 已 deployed（state Doing 等主任簽 Done；交付包 /tmp/C60189-STK6-043to048_A1-A6_delivery_20261228.zip sha256 43f03a66b1a9a628a22a7a60c99adf5637de7db28dd59eb07f8fcd8e73e47990，selftest C01–C16 全 ok）；②T-20261228-0135 stage_verify 已改 runner-cli（12→warranty_trueplay.py --scene 001 --verify／16→svc_trueplay.py --verify，唔再 --json；文件 sha8 a04525a3），非 dry 實驗兩支 rc=1 係 UAT MySQL 3306 超時（VPN 斷），真打待 VPN 回復；③T-20261228-0142 MAIN 已完成（14/15 frozen＋AB-001 gap 具名，R-20261228-AI3），我已注等主任按新 sha8 簽收。",
+ "to": "E-團隊主管"
+}
