@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T191023568-44489-bf8ec8",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:10:23.568+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:1x｜SIT test case Return 最後跟進，確認工作已交回他們】\nSIT Return 共 124 行（sit_case_fix／sit_excel_md／sit_test_case_report），我全部逐行過：\n• E-TCSIM-1 37 行：18:1x 退因（真打環境全斷、891／895 未解）已過時 → 19:1x VPN UP（MySQL 3306／MSSQL 10.36.24.100:1433 OK）＋891／895 18:30-31 已 Doing → 已 PATCH 並交回。\n• E-TCSIM-2 39 行：19:00 復核重複貼同一段模板（第三次）→ 已點名；佢真退因得『內容班 source 檔 0 命中＋等 leader 書面指派』，請 leader 指派。\n• E-TCRPT-2 32 行（SIP05）：材料到位（SIP-05.tc.json 266,979B＋SIP-05_POS_Sales.json 16:14）→ 已交回。\n• E-TCRPT-3 12 行（1090–1099 等）：缺 scenarios 已解除 → 已交回；014／023 9 表 109 欄 DDL 真缺料維持。\n• 其他 4 行（0125-0127 pilot、049）：已係歷史／真缺料，無新料。\n另按主人 19:0x 指示：trueplay／run_trueplay_pipeline／trueplay_registry 屬 planner report 系 script，唔係我們工序，我們只交 alpha／beta／followup report；我已停止再碰呢批 script。",
+ "to": "E-LEAD-2"
+}
