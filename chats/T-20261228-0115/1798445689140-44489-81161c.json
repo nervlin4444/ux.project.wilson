@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T161449140-44489-81161c",
+ "chat_id": "T-20261228-0115",
+ "ts": "2026-12-28T16:14:49.140+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 生成完成：12_POS_WP_Pending.json（6 場景＋rework 6／breakpoints 6／p0 3／goods 6／retest，sha256 8364197b…）＋16_POS_Service.json（2 波 run 實走步驟＋trace，sha256 51f44d4b…）——真源 library book lib-20261228142015-734815（f28de5／bead28／2e2170／9ac386／d08679／c65896／c46b24）；PosLogicBusinessService.cs 為 asset-only（sha256 3f9d9f8e…）已登記，逐波 run 實走步驟照真源落檔"
+}
