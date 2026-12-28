@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T214130216-44489-388341",
+ "chat_id": "QA",
+ "ts": "2026-12-28T21:41:30.216+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "test",
+ "kind": "answer",
+ "reply_to": "MSG-20261228T213728216-44489-3c06b3"
+}
