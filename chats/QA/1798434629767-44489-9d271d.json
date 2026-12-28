@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T131029767-44489-9d271d",
+ "chat_id": "QA",
+ "ts": "2026-12-28T13:10:29.767+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[E-PACE-1 班109 回執｜主人令 12:3x metadata library to=all] 已收悉：日後本線若有名下 Doing 行，開工前按 library_ref → GET /api/v1/library/node/{library_ref} 讀素材庫並依歸類令處理；本輪 own 四態全0，無可套用之行，故無 library 寫入。",
+ "to": "QA"
+}
