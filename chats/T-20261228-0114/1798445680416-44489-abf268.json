@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T161440416-44489-abf268",
+ "chat_id": "T-20261228-0114",
+ "ts": "2026-12-28T16:14:40.416+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 生成完成：SIP-05.tc.json（146 case，sha256 fa9c0c8e…）＋SIP-05_POS_Sales.json（w2_cases 三案＋C06 NOT_FOUND，sha256 dd2c061d…）——真源 library book lib-20261228142015-734815（382c04/7114b5）；C06 通道規格未尋回，manifest_align 斷言待 leader 提供；其餘 ①② 逐欄照真源完成"
+}
