@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194308940-60389-a3353a",
+ "chat_id": "T-20261228-0139",
+ "ts": "2026-12-28T19:43:08.940+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] DEL-REM-03_METADATA_FACTS_ALIGN_20261228.md（sha8 bbdd0af1）＋DEL-REM-03_METADATA_FACTS_EVIDENCE_20261228.json（sha8 e97705a1）；acceptance：①9 份 config/metadata/delivery/*.json facts.sim／facts.trueplay 改固定 schema（level/path/sha256/tc_total/tc_pass/date）：sim PASS 9/9（Validate Check probe 9 檢查 0 fail）、trueplay PASS 9/9（Results counts fail 0／not_probed 0，TC 16/10/10/10/11/13/13/9/9）；②before/after sha256 9 對：W18 c09b6479→be9cb263、W19 06e8806e→0542abeb、W20 6ec9949e→50c9f45b、W21 2a555fb3→8a990887、W22 0b86db69→8f3adc3a、W24 c49d29e5→e7f0a091、W25 0400a6d4→d964adce、ENQ c521c936→5395970c(v1.1.0)、P25 615f78bd→1ff188fc(v1.1.0)；③9/9 json.load 成功、level ∈{PASS,FAIL,NOT_RUN} 0 矛盾、NOT_RUN 8→0；W18 sim 補 status；W19／W20 補 version 1.0.0／frozen true／frozen_at／freeze_path；④freeze 重簽 9 支（manifest_root_sha8：W18 969d29ff、W19 7ae59722、W20 fa68b89b、W21 99af51ec、W22 04242d60、W24 804a01f8、W25 d6e3dd75、ENQ b6bf7968、P25 d6f8c1a8）；index.json 更新（9 entries，sha8 40b6c6ce）；⑤註記：metadata 內容已改 → freeze 需重簽全部 9 支（非只 W19／W20）；W18 舊 manifest_root 226a15f1 與現時輸入重算 52414c0c 不符 → 以現時 sha 重算並記 GAP-REM03-ROOT-DRIFT 交 planner。"
+}
