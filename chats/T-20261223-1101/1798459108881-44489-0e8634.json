@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T195828881-44489-0e8634",
+ "chat_id": "T-20261223-1101",
+ "ts": "2026-12-28T19:58:28.881+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 【E-TCSIM-1 補齊 2026-12-28 19:5x HKT】spec gap 補齊：config/trueplay/scenarios/SIP-05_POS_Sales.json SC-SALE-03 條目由 placeholder「testkit 補齊（partial 缺口）」→ action/discriminator/api_ability/gap/trueplay 完整。source=POS_SALES_DFT_20261203_v6.source.json testkit_rework[SC-SALE-03]（result=partial，residual：SAP 側無 data transfer 旗標 contain_data_transfer 全庫 0 次為 1）；script/assert=tc/SIP-05.tc.json SC-SALE-03 1 條×8 步已在位（Level 2，判別欄位 單據類型=搬料資單 Data Transfer，Row136/137，SAP=Y，P1）。檔 sha256 before dd2c061de44762b4a4977c36a28c0ca6317585c2a269a323be7f4e68e4989cc4 → after 6f88016e9533b3a53a911a1498d4b0abf11ce487f413284dec92ebcafde6b4d4（六條合一，全檔）。gap 對照：原 placeholder → 已填 gap 具名；真打 SS20-2611-90013 三層對上＋ledger 出閘 PASS（2026-11-30 SS20 批次）。"
+}
