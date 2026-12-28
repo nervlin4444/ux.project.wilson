@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112213912-44489-a6d467",
+ "chat_id": "T-20261211-406",
+ "ts": "2026-12-28T11:22:13.912+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [PS-11/BQ1] 素材逐項「名稱＋所在檔＋機械判據」（覆蓋 4 票≥1）：①素材名稱=signoff_register 表（PS-11 冊 4 票：PS-11-01.idx0~idx3）／所在檔=/Users/uxsoft/WorkBuddy AI/Claw/tk_intake/extract_v6.16.145/bin/data/index.db（sha16=1ba7de0b99b53add）／機械判據=SELECT COUNT(*) FROM signoff_register WHERE id LIKE \"PS-11%\" → 實測=4；②素材名稱=findings 表（238 行）／同檔／機械判據=SELECT COUNT(*) FROM findings → 實測=238；③素材名稱=signoff_register__meta（as_of=2026-11-18／version=derived／record_count=1800）／同檔／機械判據=SELECT * → 一致；④樣本票 PS-11-01.idx0~idx3 逐票命中（覆蓋 4 票）／機械判據=SELECT COUNT(*) WHERE id=\"PS-11-01.idx3\" → 實測=1。實查 2026-12-28T11:2x+08:00 by E-LEAD-2（治理副手代管）"
+}
