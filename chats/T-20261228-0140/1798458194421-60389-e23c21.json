@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194314421-60389-e23c21",
+ "chat_id": "T-20261228-0140",
+ "ts": "2026-12-28T19:43:14.421+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Claw/docs/DELIVERY_TRUEPLAY_SELF_CONTAINED_CAVEAT_20261228.md（sha256 0f2a9a3a…，/Users/kevinlinz/WorkBuddy/Claw/docs/）＋P-TCSIM-2/out/DEL-REM-04_CAVEAT_EVIDENCE_20261228.json（sha8 975bda61）；acceptance：①固定 5 段齊（① scope 9 支 API 名單；② 證據性質＝self-contained HTTP simulator＋SQLite :memory: fixture 合約級、非真 UAT；③ 9 行表 API／報告 path／sha8／TC pass-total 16/16、10/10、10/10、10/10、11/11、13/13、13/13、9/9、9/9；④ 真 UAT Build T-20261227-0001–0004 仍 Return 未接通聲明；⑤ 對外措辭界線：不得寫真環境／UAT 驗證通過）；②Publish 索引 P-TCSIM-2/out/Audit/PUBLISH_INDEX_DELIVERY_20261228.md（sha8 2107962f）＋Archive 索引 P-TCSIM-2/out/Audit/ARCHIVE_INDEX_DELIVERY_20261228.md（sha8 bea8b9c2）各加 1 行引用 addendum（含 sha256 0f2a9a3a…）；③9 份原報告 body 0 改動（sha 不變，記錄於 evidence reports_sha8_unchanged）；④全文 0 處 live／UAT pass 宣稱；⑤缺口：P-TCSIM-3 Publish／Archive 索引未建立（未開閘）→ 本隊先建 worker-side 索引檔，GAP-REM04-IDX-OWNER 交 planner；措辭待 planner 書面確認。"
+}
