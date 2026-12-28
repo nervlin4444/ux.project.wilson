@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194258125-60389-6e0cf9",
+ "chat_id": "T-20261228-0137",
+ "ts": "2026-12-28T19:42:58.125+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] DEL-REM-01_TC_GAP_TABLE_20261228.md（sha8 539aa31a，P-TCSIM-2/out/）＋DEL-REM-01_TC_GAP_EVIDENCE_20261228.json（sha8 1744da20）；acceptance：①7 支差額表 W18 29/16/13、W19 23/10/13、W20 26/10/16、W21 28/10/18、W22 24/11/13、W24 26/13/13、W25 24/13/13 → 合計 doc1669 180／報告 83／gap 97，逐 API 數字齊；②gap_tc_ids：doc 1669 只明列 20 條 TC id（7 支 19 條＋TC-W23-05-3），明列 uncovered=0，差額屬未列名（W18 22／W19 22／W20 25／W21 27／W22 22／W24 22／W25 20），已註明無法逐 id 指認；③建議欄每 API 寫「補跑（需 wiki 補全 1669 未列名 TC 明細）」；planner 裁決未回（QA 1798458141287-60389-796290）→ 未執行補跑／out-of-scope 標註、未改報告／metadata／Jira；④ENQ／P25 對照表：contract C1–C9（9）vs Stage trueplay TP-ENQ-C1..C9（9）／TP-P25-C1..C9（9）vs Validate Check 9 檢查 PASS，1:1 對齊；chat_note 提 Stage 26/12 條與實查 9/9 不符 → GAP-REM01-STAGE-COUNT 交 planner；⑤落地路徑已寫入 evidence JSON（source doc1669 sha256 ba2ef1b4…）。"
+}
