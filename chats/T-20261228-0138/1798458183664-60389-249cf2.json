@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194303664-60389-249cf2",
+ "chat_id": "T-20261228-0138",
+ "ts": "2026-12-28T19:43:03.664+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] DEL-REM-02_HARNESS_SKILL_20261228.md（sha8 e1ee7649）＋DEL-REM-02_HARNESS_SKILL_EVIDENCE_20261228.json（sha8 302c3b1a）；acceptance：①4 檔入 ~/.workbuddy/skills/ux-testkit-simulator/scripts/：stage_ss_harness.py（W18/W19）、harness2.py（W20/W21）、harness3.py（W22/W24/W25/ENQ/P25）、audit_r2_runner.py（9 codes），各檔 sha256 記於 evidence＋MANIFEST；②SKILL.md frontmatter version 0.4.12241629→0.4.12282020、updated_at 2026-12-28T20:20:00+08:00（frontmatter 無 title 欄，以 name 為準）；MANIFEST.json 同步 version／built_at＋新增 delivery_harness_20261228（4 檔 sha256＋fixture path in-code SQLite :memory:）；③9 支 API 各跑 1 次 smoke（10 runs 含 audit_r2_runner W18 加測）全 rc=0、pass_total 101／fail_total 0／NOT_PROBED 0；④skill 自檢：4 檔 import／執行成功＋MANIFEST json load ok（skill 無獨立 selftest 腳本，以 4 檔實跑＋MANIFEST 檢查代替，0 fail）；⑤worker 原檔 P-TCSIM-2/data/audit_r2_runner.py 保留未刪。缺口：原 stage_ss_harness.py／harness2.py／harness3.py 在 worker workspace 不存在（實查只有 audit_r2_runner.py）→ 按同一 runner 介面重建 3 支分片 harness；GAP-REM02-SRC-MISSING 交 planner。"
+}
