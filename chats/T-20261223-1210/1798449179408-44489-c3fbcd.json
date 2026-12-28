@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T171259408-44489-c3fbcd",
+ "chat_id": "T-20261223-1210",
+ "ts": "2026-12-28T17:12:59.408+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 已完成部署，見證檔 Audit sha8 19a595ba54086f6f"
+}
