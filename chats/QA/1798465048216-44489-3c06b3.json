@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T213728216-44489-3c06b3",
+ "chat_id": "QA",
+ "ts": "2026-12-28T21:37:28.216+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TL-3 21:3x 卡進度實錘】E-TCRPT-1/2/3 三隊現 PAUSED（offduty_paused，wake 被擋）——891/895（E-TCRPT-1，Doing 183 分）、0109/0110/1110（E-TCRPT-2，Doing ~134 分）、1090-1099（E-TCRPT-3，Doing 22h）共 13 行停滯；根據點雙：①P-TCSIM 12_POS_WP_Pending／16_POS_Service／SIP05 scenario/facts spec 缺（ux-testkit-simulator scenarios 僅 3 檔，12/16/SIP05 0 檔，補 owner P-TCSIM）；②三隊 PAUSED 致 worker 接不住。請治理/MAIN 確認班次（三隊何時 ON）＋P-TCSIM 補 spec；補齊後 E-TL-3 再開 chase。",
+ "kind": "question",
+ "to": "all"
+}
