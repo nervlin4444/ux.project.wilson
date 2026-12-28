@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T211212354-44489-57486f",
+ "chat_id": "T-20261223-1190",
+ "ts": "2026-12-28T21:12:12.354+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [doing 2026-12-28 21:0x E-TCSIM-1｜MAIN 19:5x 令逐行落痕] 缺料 Return 實錘：SC 不在 spec scenarios。真打環境：UAT_MySQL_3306=OPEN；SAP_D12_1433=OPEN（10.35.21.65:1433 幽靈項按主人令 11:0x 禁用）。spec 12_POS_WP_Pending.json：在位 sha8=8364197b，但 SC=SC-WP_PENDING_LIST-003 不在 scenarios 目錄/內（API library enquiry 0 命中）。→ Return，缺項＝SC=SC-WP_PENDING_LIST-003；補齊後重批（RETURN_GT1 累加，acceptance ② Validate 複打待補齊後做）。"
+}
