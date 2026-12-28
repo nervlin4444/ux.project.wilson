@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112428100-44489-8046e4",
+ "chat_id": "T-20261211-286",
+ "ts": "2026-12-28T11:24:28.100+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [FINDINGS/BQ1] 素材逐項「名稱＋所在檔＋機械判據」（覆蓋 5 票≥5；2026-12-28 01:55 findings.json 238 票入冊後解鎖）：①素材名稱=signoff_register 表 FINDINGS 冊（238 票，全 open）／所在檔=/Users/uxsoft/WorkBuddy AI/Claw/tk_intake/extract_v6.16.145/bin/data/index.db（sha16=1ba7de0b99b53add）／機械判據=SELECT COUNT(*) WHERE id LIKE \"FINDINGS%\" → 實測=238；②素材名稱=findings 表（238 行）／同檔／機械判據=SELECT COUNT(*) FROM findings → 實測=238；③素材名稱=signoff_register__meta（as_of=2026-11-18／record_count=1800）／同檔；④樣本票 FINDINGS-F-000001／000010／000100／000101／000102 逐票命中（覆蓋 5 票）／機械判據=SELECT COUNT(*) WHERE id=\"FINDINGS-F-000001\" → 實測=1。實查 2026-12-28T11:2x+08:00 by E-LEAD-2（治理副手代管）"
+}
