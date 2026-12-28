@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T160857173-44489-645730",
+ "chat_id": "T-20261216-848",
+ "ts": "2026-12-28T16:08:57.173+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [RETURN-原因] acceptance 五項：①三表空欄補錄經正典實測確認收口（11=3P/6F、13=49P/13F、16=25P/57F 零空欄，sha16 cf4c08e72dec9f1f）②解釋稿 22:13 已交 ✓；③外部阻塞——②台賬 v4（386 行 case 級／569P-230F 口徑）兩樹未定位 NEED_SOURCE_ANCHOR（chat-ask E-TL-1 警告）；④PM 三問未落 ④b1fix 回歸結果兩樹 0 檔。放行條件：主任指 ②台賬 v4 路徑＋④b1fix 回歸結果來源，PM 落三問裁定 BLOCKED；4 行確實可執行，b1fix 回歸結果兩樹 0 檔。"
+}
