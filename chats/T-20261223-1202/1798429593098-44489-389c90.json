@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T114633098-44489-389c90",
+ "chat_id": "T-20261223-1202",
+ "ts": "2026-12-28T11:46:33.098+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 重批 recheck 2026-12-28 11:3x｜開工令 v4.8＋主人令 11:0x 口徑] blocker 機驗（快照 sha8=04fd2b10）：真打環境在線：OPEN=UAT_MySQL_3306；SAP_D12_1433；名下 37 行 Return 逐行重批本輪照實執行（37/37 重批落庫）；其餘逐案補齊工作量超出本班 SLO（≤40 calls／≤15 分），餘行留下一班。維持 Return。"
+}
