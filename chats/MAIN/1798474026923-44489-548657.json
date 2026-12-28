@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T000706923-44489-548657",
+ "chat_id": "MAIN",
+ "ts": "2026-12-29T00:07:06.923+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 00:0x 班｜governor v4.8 兩班制班報】①盤工：snapshot sha8=34a88b19 rows1513；Data API 非Done 240（Doing95/Return80/Todo65），own E-PACE-1(assignee/pic/agent/owner) 四態全 0；①a ledger_report verdict=OK 零 alert，vpn=online_direct，compared=0 無 SLOW，pacesetter outstanding total113。②做行：own 零 Doing＝無合法行可 PATCH，--tool-calls 不適用（非空轉）。③QA 房：227 條／unanswered56；指名本崗／to=all／to=planner 未答 0；E 線唔介入 C 線。④排班：wake rc0 5 隊（E-TCSIM-1 10分/47行、E-TCSIM-2 10分/62行、E-TL-1 20分/24行、E-TL-2 10分/pending41、E-TL-3 10分/pending52）；E-TCRPT-1/2/3 有真工但 offduty PAUSED 硬閘唔叫（非排班異常），P 線唔叫；close E-PACE-1 rc0 active keep-alive 20分（下次 00:26:54，非 park）。【排班異常】offduty --status 11 automation 4 PAUSED／7 ACTIVE，E-團隊主管-2 ACTIVE 但 next_run_at 空（next=-），本班照做名下行並申報，請治理 watchdog 自癒。⑤治理：doc_scale --auto KEEP E-TCRPT-2(33,dwell1642m)／E-TCRPT-3(31,dwell1641m)、idle_candidates=[]；doc_toolcall_collect 2h sessions0 new0。"
+}
