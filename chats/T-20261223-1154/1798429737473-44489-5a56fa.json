@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T114857473-44489-5a56fa",
+ "chat_id": "T-20261223-1154",
+ "ts": "2026-12-28T11:48:57.473+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 重批 recheck 2026-12-28 11:3x｜開工令 v4.8＋主人令 11:0x 口徑] blocker 機驗（快照 sha8=04fd2b10）：probe=真打環境在線：OPEN=UAT_MySQL_3306；SAP_D12_1433（幽靈項 10.35.21.65:1433 剔除，主人令 11:0x 唔作 blocked 理由）；本行所屬模組 spec 鏈（trueplay 模組鎖定冊）逐案補齊＋Validate 複打＋台帳更新未完成；上游 T-20261221-891=Return／895=Return（E-TCRPT-1）。做唔晒嘅餘行留下一班（SLO 條款），維持 Return 實錘。"
+}
