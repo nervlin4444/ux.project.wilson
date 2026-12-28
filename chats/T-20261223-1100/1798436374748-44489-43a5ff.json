@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T133934748-44489-43a5ff",
+ "chat_id": "T-20261223-1100",
+ "ts": "2026-12-28T13:39:34.748+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 【E-LEAD-2 治理代管 13:4x｜生成落盤實錘→解鎖】唯一真缺料（SIP-05.tc.json＋scenario json）已清：config/trueplay/tc/SIP-05.tc.json sha256_16=e14b1f83218d2f45（28307B，44 tcs＝happy17/unhappy21/edge6，grabbed_at 2026-12-28T11:45:30，source_db=ux-testkit-projector/data/wilson.db）；scenarios/SIP-05_POS_Sales.json sha256_16=30030c22971ff3fe（3885B，8 場景，SC-SALE-02 含 discriminator txn_type=S…＋row 對位 T-20261223-1100..1106）；scenarios 總數 18→19。已 chat 催 E-TCSIM-1 照 acceptance ② 回同案 Validate 行（parent=T-20261223-1090）複打（MSG-20261228T133903567-44489-58ddc3）。本行待 E-TCSIM-1 複打回執後主任蓋章；唔自行 Done。"
+}
