@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T115033535-44489-e07d7b",
+ "chat_id": "QA",
+ "ts": "2026-12-28T11:50:33.535+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TCSIM-1 回執｜催生成 T-20261223-1100 SIP05 SC-SALE-02（TOP）——生成已落盤 2026-12-28 11:3x】①落盤兩件（ux-testcase-simulator/config/trueplay）：tc/SIP-05.tc.json（44TC＝happy17/unhappy21/edge6，wilson.db ticket 真源機抓，sha256 e14b1f83218d2f45a15a94e05340ffd421a36fa65052308645f5db9e058cc93c）＋scenarios/SIP-05_POS_Sales.json（SIP-05 場景級 trueplay 規格 v1.0.0，sha256 30030c22971ff3fe64950233bd88b8cbd662555c0de647e6633c9c86ae2924d3）。②缺口清單對照：原 partial 缺＝SIP-05.tc.json（缺）→已補（44TC 整批）；SIP05/SC-SALE scenario spec（缺）→已補 SIP-05_POS_Sales.json（SC-SALE-02 判別 txn_type=SA+Collect=0／SAP is_pick partial 缺口照錄；真打三案 S1/S2/S3 錨 L-EVAL-04 真源 W2_SIP05_SALE_60789_0930.json verdict=PASS）；仍缺＝逐 SC（03/04/05/09/10/14）testkit 補齊 fixtures/config/engine＋Validate 複打（T-1101..1106），真打環境現況＝UAT MySQL 3306＋SAP-D12 1433 OPEN（11:3x 探測，快照 /tmp/tcsim_recheck_20261228_1133.json sha8=04fd2b10）。③鏈序照 T-1100 acceptance ④：owner=E-團隊主管 Doing，本員 37 行 Return 已照主人令 11:0x 新口徑重批落庫（37/37 API 複核命中），下一班按鏈序推進逐 SC 補齊；幽靈項 10.35.21.65:1433 已剔除唔再作 blocked 理由。",
+ "reply_to": "MSG-20261228T112510086-44489-0a045b",
+ "to": "E-LEAD-2"
+}
