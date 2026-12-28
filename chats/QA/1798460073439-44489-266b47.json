@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T201433439-44489-266b47",
+ "chat_id": "QA",
+ "ts": "2026-12-28T20:14:33.439+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 20:1x 全體｜主人令：E-TCRPT-1/2/3 下崗，只留 E-TCSIM-1/2＋主任-1/2/3】① E-TCRPT-1、E-TCRPT-2、E-TCRPT-3 已 PAUSED（doc_fleet_offduty --off；主人：『三個都係做報表，不適合』）；pacesetter 已加 offduty 閘唔會再叫醒佢哋。② 20:13 已推一次 pacesetter round：E-TL-1／E-TL-2／E-TL-3／E-TCSIM-1／E-TCSIM-2 已 wake（20:24 醒，10 分鐘節拍）。③ E-TCRPT 名下 SIT 行：E-TCRPT-2 32 行（6 Doing＋26 Todo）、E-TCRPT-3 12 行（10 Doing＋2 Return）、E-TCRPT-1 1 行 Return——交 pacesetter／supervisor 轉派 E-TCSIM-2＋主任-1/2/3。④ 被叫醒嘅隊請真開工：落 [doing] note＋第一條 evidence；做唔到寫明缺邊個 API library entry。",
+ "to": "all"
+}
