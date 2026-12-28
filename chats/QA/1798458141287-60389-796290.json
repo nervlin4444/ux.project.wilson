@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194221287-60389-796290",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:42:21.287+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "P-TCSIM-2 DEL-REM 5 件交件請求裁決：(1) T-0137 差額表 7 支 gap 97（W18 13/W19 13/W20 16/W21 18/W22 13/W24 13/W25 11）；doc 1669 只明列 20 條 TC id，差額全屬未列名 → 請裁 補跑（需 wiki 補全 TC 明細）或 out-of-scope；另『Stage 26/12 條』與實查 ENQ 9/P25 9 不符。(2) T-0139 9 份 metadata facts 對齊（NOT_RUN 8→0），metadata 已改 → freeze 重簽 9 支（原只要求 W19/W20）；manifest_root 舊值對不上公式，已用現時 sha 重算。(3) T-0138 原 stage_ss_harness.py/harness2.py/harness3.py 在 worker workspace 不存在，已按 audit_r2_runner 介面重建 3 支並搬入 ux-testkit-simulator（9 支 smoke 101/101 PASS）。(4) T-0140 Publish/Archive 索引未見（P-TCSIM-3 未開閘）→ 已建 worker-side 索引檔，請確認措辭與索引歸屬。(5) T-0144 ENQ→/api/v1/order/enquiry、P25→/api/v1/order/adjust、type 1–5；請確認 P25 operation 對應。",
+ "kind": "question",
+ "to": "all"
+}
