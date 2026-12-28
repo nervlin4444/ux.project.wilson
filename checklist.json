@@ -1,6 +1,6 @@
 {
  "schema": "skcg-checklist-export/1",
- "generated_at": "2026-12-28T19:40:46+08:00",
+ "generated_at": "2026-12-28T19:41:08+08:00",
  "contract": null,
  "count": 1255,
  "agents": [
@@ -4636,8 +4636,8 @@
    "status": "Return",
    "return_count": 1,
    "next_step": "待 T-945 完成後覆核真打 program 並簽收",
-   "note": "pipeline=stocktake｜round=checker-6API-v2.2｜必然交付 3/4：testkit simulator 強化後 program｜[C60189 2026-12-23 改派] 2026-12-23T10:00:29 MAIN 批次誤派 E-TCSIM-1 → 已改派 C-團隊主管（C 隊）；C 隊開工前讀 C60189_Stocktake_A1-A6_交接說明_20261223.md＋本 row acceptance｜[C60189 est 2026-12-28 05:1x] est_tool_calls=17 (gate Archive=11 + acceptance 6 + return_count 0x2 + seeds 0)｜[C60189 est 12-28 05:2x] est_tool_calls=17 (gate Archive=11+acc6+rc0x2+seed0)｜[Return#1] C60189 checker 收口覆核 12-28：Doing 自 2026-12-28 零 evidence；原 assignee E-TCRPT-1 唔喺活体 roster（殭屍派工）。收貨四件缺三：無執行證據(HTTP code+record id)、無產物落點(檔名/資料表+sha256前8)、acceptance 未逐條對照。轉 C-TKSIM-1 補 evidence 後重新領工。est=17。｜[GATE R-42/DONE_REVIEW] governor 60189 19:4x ruling=DONE_WITHHELD. Zero evidence in ledger snapshot (live_ck_20261228 rows 039-058 ev_len=0); four-piece gate unmet -> not eligible for Done. NEEDS_ENV. Owner: C-團隊主管.",
-   "updated_at": "2026-12-28T19:35:42+08:00",
+   "note": "[GATE R-42/DONE_REVIEW] 60189 19:5x ruling=DONE_WITHHELD evidence=ZERO four-piece-gate-unmet tag=NEEDS_ENV owner=C-團隊主管 next=env-up-覆核",
+   "updated_at": "2026-12-28T19:40:42+08:00",
    "agent": "E-TCRPT-1"
   },
   {
