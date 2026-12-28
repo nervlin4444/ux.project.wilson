@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T191215384-44489-3615f4",
+ "chat_id": "T-20261228-0135",
+ "ts": "2026-12-28T19:12:15.384+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] ⑥交付：S3 runner payload 補 tcs[]/run_id/sample（12 五場景／16 單條）＋config/TC_META/TC_HISTORY 登記；12 passed/judged 5/run_id tkTrueplay-20261228190220、16 passed/judged 1/run_id tkTrueplay-20261228190239（均 locked）；reports gate ok 5/0/0 與 1/0/0（data/trueplay_reports/TRUEPLAY_TC_12_POS_WP_Pending_20261228_190326.md／TRUEPLAY_TC_16_POS_Service_20261228_190326.md）；doctor 12/16 ✔/✔、build_meta --check 10/10、stage meta 12/16 exit 0、--guard exit 2（lock）；run_trueplay_pipeline.py 70c56274（改前 a04525a3）；保護檔 4 份 sha 未變（SIP-05.tc.json fa9c0c8e／scenarios/12 8364197b／scenarios/16 51f44d4b／SIP-05_POS_Sales dd2c061d）。"
+}
