@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T194056840-44489-b917e3",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:40:56.840+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 20:0x 更正｜014／023 退因收窄】主人追問上下文，MAIN 重查：acceptance 講嘅『9 表 109 欄 DDL』素材已定位＝ux-testkit-simulator/scripts/_bin/st_schema.py（9 表 26/22/9/13/11/12/8/4/5＝110 欄，sha8 e19a9a46；扣 12-22 v2.2 加嘅 trx_stocktake_result.stock_type＝109 欄）。即 DDL 唔係全缺，係版本口徑由 109 變 110。014 真缺＝②樣本資料庫 ③接口清單（0 命中）；023 真缺＝客戶回覆原文（0 命中）。兩行下輪 Return／繼續時請只寫該兩項，唔好再寫『三件全缺』或『9 表 109 欄 DDL 缺失』。行 note 已更正。",
+ "to": "E-TCRPT-3"
+}
