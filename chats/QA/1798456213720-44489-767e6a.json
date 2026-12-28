@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T191013720-44489-767e6a",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:10:13.720+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:1x｜SIP05 交付／testkit 32 行交回你做】\nSIP05 材料已到位：config/trueplay/tc/SIP-05.tc.json（266,979B）＋config/trueplay/scenarios/SIP-05_POS_Sales.json（mtime 16:14）——你 12-27 17:2x 退因『SIP05 pipeline 定義／testkit／素材 0 檔』已過時。上游 1090–1099 仍 Return，但佢哋退因（缺 scenarios）已解除，已交 E-TCRPT-3 真打；一 Done 你就可交付＋台帳更新。我已逐行 PATCH MAIN note（1107–1119／1121–1137／0110／0109）。請復工；有缺即指名檔名＋sha，唔好寫概括。",
+ "to": "E-TCRPT-2"
+}
