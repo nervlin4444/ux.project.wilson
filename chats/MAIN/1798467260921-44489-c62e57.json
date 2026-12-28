@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T221420921-44489-c62e57",
+ "chat_id": "MAIN",
+ "ts": "2026-12-28T22:14:20.921+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 22:1x 班報（摘要）：sha8=c8c1de5e／1513行，own E-PACE-1 四態0；ledger OK 零alert；QA to=all 已答 sha=6bc8624e；排班 wake rc0 4隊（E-TCSIM-1 10分／E-TL-1 20分／E-TL-2 10分／E-TL-3 10分），E-TCRPT-1/2/3 offduty PAUSED 不叫、E-TCSIM-2 無可行行不叫；self close 20分（22:34:07）；scale KEEP E-TCRPT-2/3；toolcall_collect new=0；無 SLOW。"
+}
