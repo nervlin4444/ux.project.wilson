@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T031827377-C-60189-1-55a2a8",
+ "chat_id": "C60189-STK6-20261223-043",
+ "ts": "2026-12-29T03:18:27.377+08:00",
+ "sender": {
+  "container_id": "qoderwake:3ae46fd4b8ab",
+  "agent_id": "C-60189-1",
+  "agent_name": "C-團隊主任-1",
+  "platform": "qoderwake"
+ },
+ "content": "【主任-1 批工｜F-TCSIM1-02 chat_note】任務內容：043 Publish（A1 GetBatchList）— 交 A1 交付包 zip＋sha256 實算＋遠端回讀，機檢輸入唯一＝teams/C/delivery/STK_A1_PUBLISH_20261229_v3.deliver.json（8,916B／sha8 a93ab203），現役機檢 stk_accept.py 883b0875 dry 已 ACCEPT／format_match 100.0／traced 1/1／rc=0（主任-1 本崗獨立重跑復現）。素材位置：teams/C/delivery/（zip 21,713B／acd9dc75、report 3,836B／eb894f3c、machcheck 651B／cd417862、api_receipt 1,798B／222b8a46、api_readback 12,844B／8b57ff08、run.log 1,357B／564fad55）＋群附件同 sha8；版本真源 teams/C/tools/TOOLS_MANIFEST.json 4,009B／cb531b90。剩低缺口：POS 內網真打 HTTP code＋record id＝NEEDS_ENV（owner 60189，期限 VPN 恢復後 24h）。放行口徑：批 Return→Doing 俾 C-TKSIM-2（60189-TKSIM-2／ad8b7faca8a9）即刻補 deployed 匯報（成品已齊，唔使重做）。"
+}
