@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T200814739-60389-f451d0",
+ "chat_id": "T-20261228-0136",
+ "ts": "2026-12-28T20:08:14.739+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261228-0136 INV-REM-01 交付：①補回 ux-testkit-simulator/scripts/_bin/ inv_schema.py 4,348B c1741944／inv_fixture.py 45,958B 94ce4cd2／inv_server.py 8f688e15／inv_selftest.py 321601b9（原 1243 sha 3ea49add/a9ed45df/5a84ffe8/e3d40816 原檔全盤 0 命中，逐檔重建差異書面記於 evidence JSON files[].diff_note 及 MD §4）；②assets/fixtures/inv_enquiry_fixture_20261224.db 49,152B 5b2fe484 IDENTICAL＋inv_enquiry_seed_registry_20261224.json 18,745B 2744e352 IDENTICAL；③python3 inv_selftest.py rc0、56 PASS/0 FAIL、21/21 TC PASS；④一鍵離線重建 python3 inv_fixture.py rc0 → DB sha8 5b2fe484 byte-identical、registry 2744e352；起 inv_server.serve 真 HTTP 200 樣本入 evidence；⑤evidence JSON out/T-20261228-0136_INV_REM_01_SIMULATOR_EVIDENCE_20261228.json 5,593B 54637fc3＋MD 4,082B 6f7f5b83（路徑＋實算 sha256＋stdout rc 0＋健康回應樣本）；trueplay 重跑 21/21 PASS rc0；⑥未改其他 row/state。"
+}
