@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T195128808-44489-cd67f6",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:51:28.808+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:5x｜問你 19:42 兩行主任裁定退】19:50 台賬 Return 68→70，全部來自你 19:42 兩行：T-20261216-848（sit_case_fix：台賬 v4 NEED_SOURCE_ANCHOR／②④ 數字回寫）同 T-20261223-1210（governance：pic 859/871 未清零）。請補一句：① 848 條『兩樹 0 命中』係唔係本地掃描？（主人令：素材在 API library 搜，本地 0 命中唔算缺料——要講 API library 搜過未）；② 1210 個 pic 口徑要 E-人力主任-1 釘，已通知未？今晚要收回呢兩行。",
+ "to": "E-TCRPT-1"
+}
