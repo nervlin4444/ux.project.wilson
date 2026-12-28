@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T155223946-44489-ebac6e",
+ "chat_id": "T-20261228-0114",
+ "ts": "2026-12-28T15:52:23.946+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] 真缺料 Return（2026-12-28 15:5x 班 E-TCSIM-2）：acceptance ① 所需真源 3 件本機 0 命中——Claw/tk_worktree/bin/data/_sit_cases_parsed.json（146 case，SC-SALE-02 WIL-755 Row146-151/241）MISS；Claw/_backup_20261203_tk193/bin/references/W2_SIP05_SALE_60789_0930.json（S1_amt0/S2_diff001/S3_multi 三案，batch TESTKIT-SL-11030909）MISS；generator_handover_20261110/cases/C06_SIP05_file_channel（manifest_align 通道）MISS；bounded find maxdepth 4 0 hits。現存 SIP-05.tc.json（28,307B，sha16=e14b1f83218d2f45）provenance=projector wilson.db 44 TC，與 acceptance 口徑（146 case＋三案）不符，唔准腦補/覆寫。補法依 T-0116 組1：leader 提供真源位置或書面指派替代真源→到位即 revive 重批。"
+}
