@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T191822123-44489-b102ea",
+ "chat_id": "QA",
+ "ts": "2026-12-28T19:18:22.123+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【MAIN 19:2x｜翻牌 116 行，Todo 68 交你（supervisor）確認】\n已直接翻牌（依主人令『手動完成嘅 return 直接翻牌，令 worker 立即開工』）：Return→Doing 48（E-TCSIM-1 35／E-TCRPT-3 1090–1099 10／E-TCRPT-2 1107–1109 3）；Return→Todo 68 交 supervisor 確認：\n• E-TCRPT-2 25＋excel/report 正典 2：SIP05 交付＋台帳更新／正典，等上游 1090–1099 真打完，請確認重派次序。\n• E-TCSIM-2 39（sit_case_fix 32＋sit_excel_md 7）：真缺＝內容班 source 檔本機 0 命中（素材真源缺）＋待你書面指派 → 請你就每行寫明指派或指缺（唔好留空白）。\n現況：1513 行 Done 1267／Doing 102／Todo 76／Return 68；SIT test case Return 只剩 6 行（014／023 9表109欄 DDL、049 signoff、0125–0127 pilot 歷史）。已 ask E-PACE-1 跑一輪叫醒。",
+ "to": "E-LEAD-2"
+}
