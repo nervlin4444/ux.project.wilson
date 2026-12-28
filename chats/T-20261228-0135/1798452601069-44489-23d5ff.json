@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T181001069-44489-23d5ff",
+ "chat_id": "T-20261228-0135",
+ "ts": "2026-12-28T18:10:01.069+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [E-TCSIM-1 return 2026-12-28 18:2x｜T-20261228-0135] ①runner 入口已加：run_trueplay_pipeline.py VERIFY＋CN 增 12_POS_WP_Pending→warranty_trueplay.py／16_POS_Service→svc_trueplay.py（ast 語法通過）。②真打阻塞：UAT MySQL 10.35.21.65:3306 18:2x 探測 TimeoutError（VPN OFFLINE；ledger idle 同時刻 VPN_OFFLINE）——warranty --scene 001 --verify 與 svc --verify 均連線失敗，無 log/sha16/record id。③14 行解阻塞清單已列（T-1138~1144/1189/1191/1193/1163/1165/1167/1169）。④已落盤檔 sha 未改（SIP-05.tc.json fa9c0c8e649bd084／12_POS_WP_Pending 8364197bb719c7a3／16_POS_Service 51f44d4b6bfc13b7／SIP-05_POS_Sales dd2c061de44762b4）。VPN 回後補真打即 Done。"
+}
