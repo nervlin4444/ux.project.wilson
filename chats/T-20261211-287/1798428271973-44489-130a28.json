@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T112431973-44489-130a28",
+ "chat_id": "T-20261211-287",
+ "ts": "2026-12-28T11:24:31.973+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] [FINDINGS/BQ2] file_exists 實測=True（index.db 7,561,216 bytes）；table_exists 實測=True（findings／signoff_register 兩表在位）；樣本票 FINDINGS-F-000001 register 命中實測=1；搵唔到項=無（12-22 Return#3 所述「FINDINGS 0 票」已由 01:55 入冊修復）。工具=sqlite3 直查真源。實查 2026-12-28T11:2x+08:00 by E-LEAD-2（治理副手代管）"
+}
