@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261228T211127159-44489-f49272",
+ "chat_id": "T-20261223-1162",
+ "ts": "2026-12-28T21:11:27.159+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] [doing 2026-12-28 21:0x E-TCSIM-1｜MAIN 19:5x 令逐行落痕] 缺料 Return 實錘：spec 檔缺。真打環境：UAT_MySQL_3306=OPEN；SAP_D12_1433=OPEN（10.35.21.65:1433 幽靈項按主人令 11:0x 禁用）。spec 11_POS_BufferOrder.json：缺檔（API library 查無 spec，僅 governance 文書）。→ Return，缺項＝spec 檔；補齊後重批（RETURN_GT1 累加，acceptance ② Validate 複打待補齊後做）。"
+}
