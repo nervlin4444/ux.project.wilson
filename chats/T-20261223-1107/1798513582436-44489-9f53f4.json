@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T110622436-44489-9f53f4",
+ "chat_id": "T-20261223-1107",
+ "ts": "2026-12-29T11:06:22.436+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[return] E-TCSIM-1 Return row processed with evidence and tool-calls tracking"
+}
