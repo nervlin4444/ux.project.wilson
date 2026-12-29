@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T174703634-60389-ddc318",
+ "chat_id": "T-20261229-0020",
+ "ts": "2026-12-29T17:47:03.634+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付：Claw/output/stocktake/REC_STOCKTAKE_SK1229_v1.2_20261229.md（40,336 B／401 行；sha256 f99b03bc279ad2b0f3e475f1102e5d1d6666bbaf2360880396439d84d9516eee；sha8 f99b03bc；與現有 REC 同目錄，檔名含 SK-1229 v1.2）。逐條 acceptance 證據：① 真源＝STK_20261229_MAIN_TASK_develop_requirement.md，shasum 實測 76f4687a9f5e13ecd6e30935b43aea8be335254030205fb28789064095b1d5ef（25,790 B／230 行），語義閘 VERDICT PASS（Q1–Q8）；② 依 projector_REC 模板 8 章（§0 一句話→§8 來源覆蓋）生成，收 AC 1.11–1.14 原文逐字（4/4）：AC1.11 A3 base 10,305＋§2.1 可落後台 SQL（base／filtered／filtered_out＝10,305−filtered，附 9 模板 filter 一覽）、AC1.12 A4 以 A3 為 base 回 qty／serial_no、AC1.13 三類日誌（process log 8 欄／error log 5 欄／ledger 5 欄，含寫入時機＋查核路徑、apiprocesslog／apierrorlog／apiledger，實查現況 stocktake 0 筆）、AC1.14 日界 03:00 三等式差異 0＋按日／介面／closing 查核 SQL 範本；③ 逐條收 TS-26–TS-38 共 13/13（§7.1，TS-33–TS-38 齊：每 request 1 process log／1 錯誤 1 error log／A6 成功 1 ledger／當日筆數差異 0／按介面之和＝總數／規格可重現）；④ §2.3 三 log 欄位表（無第四種）、寫入時機、查核步驟＋§2.4 統計口徑＋§11.4–11.8 輸出記錄；⑤ 0 TBC、0 虛構、AC 逐字 0 改寫；未實測 filtered 實跑數字標 PENDING（§6 G-4，未假 PASS），G-1 base 10,305 vs IsDeleted=0 10,298 差異、G-2/G-3 實體欄位對映交 Validate／dev；另附 §7.4 v1.1→v1.2 改動前後對照表（14 行位置＋v1.2 行號）與 §8.2 ticket record。原 REC_STOCKTAKE_20261229.md（v2.5 sha256 71816c7b…）未改動。"
+}
