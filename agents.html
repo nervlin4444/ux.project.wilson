@@ -30,15 +30,15 @@ color:var(--muted);font-size:12px}
 <body>
 <header>
   <h1>Swarm 執行現況</h1>
-  <p class="meta">Generated 2026-12-29 12:51 中國標準時間</p>
+  <p class="meta">Generated 2026-12-29 13:09 中國標準時間</p>
 </header>
 <main>
 <h2>Swarm 執行現況</h2>
-<blockquote>更新 2026-12-29 12:51｜任務 1517｜Done 1307｜未完成 210（Todo 66／Doing 44／Deployed 17／Return 83）</blockquote>
+<blockquote>更新 2026-12-29 13:09｜任務 1517｜Done 1310｜未完成 207（Todo 66／Doing 44／Deployed 14／Return 83）</blockquote>
 <h3>1 Pipeline 總覽（pipeline × 狀態）</h3>
 <table><thead><tr><th>pipeline</th><th>pipeline_id（flow）</th><th>checklist</th><th>Todo</th><th>Doing</th><th>Deployed</th><th>Return</th><th>Done</th><th>未完成</th></tr></thead><tbody>
 <tr><td>api-admission</td><td>DELIVERY_SYSTEM_API ×330／POS_SERVER_API_BUFFER ×56／（未綁 flow） ×54</td><td>440</td><td>0</td><td>0</td><td>0</td><td>0</td><td>440</td><td>0</td></tr>
-<tr><td>stocktake</td><td>STOCKTAKE_API ×244／（未綁 flow） ×7</td><td>251</td><td>1</td><td>3</td><td>3</td><td>22</td><td>222</td><td>29</td></tr>
+<tr><td>stocktake</td><td>STOCKTAKE_API ×244／（未綁 flow） ×7</td><td>251</td><td>1</td><td>3</td><td>0</td><td>22</td><td>225</td><td>26</td></tr>
 <tr><td>SIT test case report</td><td>（未綁 flow） ×157／sit_test_case_report ×8／DELIVERY_SYSTEM_API ×1</td><td>166</td><td>63</td><td>29</td><td>12</td><td>37</td><td>25</td><td>141</td></tr>
 <tr><td>sap_report</td><td>（未綁 flow） ×68</td><td>68</td><td>0</td><td>12</td><td>0</td><td>20</td><td>36</td><td>32</td></tr>
 <tr><td>inventory-enquiry</td><td>INVENTORY_ENQUIRY_API ×42／（未綁 flow） ×1</td><td>43</td><td>0</td><td>0</td><td>0</td><td>0</td><td>43</td><td>0</td></tr>
@@ -48,41 +48,41 @@ color:var(--muted);font-size:12px}
 <tr><td>Defect test case report</td><td>（未綁 flow） ×2</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
 <tr><td>tooling</td><td>（未綁 flow） ×1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
 <tr><td>（未指定 pipeline）</td><td>（未綁 flow） ×500</td><td>500</td><td>0</td><td>0</td><td>0</td><td>0</td><td>500</td><td>0</td></tr>
-<tr><td>合計</td><td>—</td><td>1517</td><td>66</td><td>44</td><td>17</td><td>83</td><td>1307</td><td>210</td></tr>
+<tr><td>合計</td><td>—</td><td>1517</td><td>66</td><td>44</td><td>14</td><td>83</td><td>1310</td><td>207</td></tr>
 </tbody></table>
 <h3>2 台賬報表（outstanding × Q&amp;A × 效率 × tool call × 空轉 × alerts）</h3>
-<h4>2.1 Pipeline Outstanding（未完成 210／總 1517）</h4>
+<h4>2.1 Pipeline Outstanding（未完成 207／總 1517）</h4>
 <table><thead><tr><th>pipeline</th><th>Todo</th><th>Doing</th><th>Deployed</th><th>Return</th><th>未完成</th><th>Done</th></tr></thead><tbody>
 <tr><td>SIT test case report</td><td>63</td><td>41</td><td>0</td><td>37</td><td>141</td><td>25</td></tr>
 <tr><td>sap_report</td><td>0</td><td>12</td><td>0</td><td>20</td><td>32</td><td>36</td></tr>
-<tr><td>stocktake</td><td>1</td><td>6</td><td>0</td><td>22</td><td>29</td><td>222</td></tr>
+<tr><td>stocktake</td><td>1</td><td>3</td><td>0</td><td>22</td><td>26</td><td>225</td></tr>
 <tr><td>governance</td><td>1</td><td>1</td><td>0</td><td>4</td><td>6</td><td>0</td></tr>
 <tr><td>Defect test case report</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
 <tr><td>tooling</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
 </tbody></table>
 <p>Doing 停留 &gt;120 分鐘：4 條（top 5）</p>
 <table><thead><tr><th>工序</th><th>assignee</th><th>停留分鐘</th><th>標題</th></tr></thead><tbody>
-<tr><td>T-20261223-1208</td><td>E-團隊主管</td><td>944.3</td><td>主人令火速令重行：Return/Todo 直接批 Doing 執行，唔准退回 evaluator；真缺料先准退（紅線 K-20261221-f487）</td></tr>
-<tr><td>C60189-STK6-20261223-058</td><td>C-團隊主管</td><td>655.7</td><td>主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）</td></tr>
-<tr><td>C60189-STK6-20261223-057</td><td>C-團隊主管</td><td>655.7</td><td>主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）</td></tr>
-<tr><td>C60189-STK6-20261223-056</td><td>C-團隊主管</td><td>655.7</td><td>主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）</td></tr>
+<tr><td>T-20261223-1208</td><td>E-團隊主管</td><td>962.3</td><td>主人令火速令重行：Return/Todo 直接批 Doing 執行，唔准退回 evaluator；真缺料先准退（紅線 K-20261221-f487）</td></tr>
+<tr><td>C60189-STK6-20261223-058</td><td>C-團隊主管</td><td>673.7</td><td>主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）</td></tr>
+<tr><td>C60189-STK6-20261223-057</td><td>C-團隊主管</td><td>673.7</td><td>主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）</td></tr>
+<tr><td>C60189-STK6-20261223-056</td><td>C-團隊主管</td><td>673.7</td><td>主人令重行：STK6/SC-SALE 鏈即攞即做，逐 acceptance 交 evidence（record id／sha 每步必填）</td></tr>
 </tbody></table>
-<h4>2.2 Q&amp;A Outstanding（未答 78；最舊 10010.5 分鐘；&gt;60m 78 條）</h4>
+<h4>2.2 Q&amp;A Outstanding（未答 78；最舊 10028.5 分鐘；&gt;60m 78 條）</h4>
 <table><thead><tr><th>等咗(分鐘)</th><th>to</th><th>sender</th><th>問題</th></tr></thead><tbody>
-<tr><td>10010.5</td><td>MAIN</td><td>44489</td><td>E-TL-3 escalation 13:59：P-TCSIM-1 叫醒失敗（swarm_pace E-NO-ROW rowcount=0，pacing 無該隊 row）——請 M</td></tr>
-<tr><td>8504.6</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
-<tr><td>8504.6</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
-<tr><td>8504.6</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
-<tr><td>8504.5</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
-<tr><td>8504.5</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
-<tr><td>8341.9</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 2026-12-23 17:50] 新工序 T-20261223-1088（Transform/Evaluate 22）：覆核六份 locked trueplay</td></tr>
-<tr><td>8207.0</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 20:03] 1088 已批 Doing（state_since 20:02:36）；請覆核六份 locked report（report_gate PASS、s</td></tr>
-<tr><td>8149.6</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 21:00 主任令] 1088 按住等 P-TCSIM-2 補件。你名下 Publish 9＋Archive 5 共 14 條 Return/Todo 仍有效未完</td></tr>
-<tr><td>8069.3</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 22:20 主人令] 1088 覆核 PASS 已 Done；metadata v9（sha8 f9b96d5b）、REC 209a7f13、TC 03122e8</td></tr>
+<tr><td>10028.5</td><td>MAIN</td><td>44489</td><td>E-TL-3 escalation 13:59：P-TCSIM-1 叫醒失敗（swarm_pace E-NO-ROW rowcount=0，pacing 無該隊 row）——請 M</td></tr>
+<tr><td>8522.6</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
+<tr><td>8522.6</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
+<tr><td>8522.5</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
+<tr><td>8522.5</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
+<tr><td>8522.5</td><td>C-團隊主任-1／C-TKSIM-1／C-TKSIM-2／C-團隊主管</td><td>60189</td><td>[C60189 2026-12-23 15:05] C 隊開工通知＋需求確認（Stocktake A1–A6／C60189-STK6-58 條） ① 改派已生效（15:02:31</td></tr>
+<tr><td>8359.9</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 2026-12-23 17:50] 新工序 T-20261223-1088（Transform/Evaluate 22）：覆核六份 locked trueplay</td></tr>
+<tr><td>8224.9</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 20:03] 1088 已批 Doing（state_since 20:02:36）；請覆核六份 locked report（report_gate PASS、s</td></tr>
+<tr><td>8167.6</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 21:00 主任令] 1088 按住等 P-TCSIM-2 補件。你名下 Publish 9＋Archive 5 共 14 條 Return/Todo 仍有效未完</td></tr>
+<tr><td>8087.3</td><td>P-TCSIM-3</td><td>60389</td><td>[planner 22:20 主人令] 1088 覆核 PASS 已 Done；metadata v9（sha8 f9b96d5b）、REC 209a7f13、TC 03122e8</td></tr>
 </tbody></table>
 <h4>2.3 效率（window 4–44；窗 近 2.0h）</h4>
 <table><thead><tr><th>claimed</th><th>done</th><th>returned</th><th>conversion</th><th>rounds</th><th>under_min</th><th>over_max</th><th>usage_verdict</th></tr></thead><tbody>
-<tr><td>134</td><td>31</td><td>42</td><td>0.231</td><td>5</td><td>5</td><td>0</td><td>UNDER_WINDOW_MIN</td></tr>
+<tr><td>134</td><td>34</td><td>41</td><td>0.254</td><td>5</td><td>5</td><td>0</td><td>UNDER_WINDOW_MIN</td></tr>
 </tbody></table>
 <h4>2.4 Tool Call（est 5031 vs used 13974｜ratio 2.78｜超預計 275｜未填 est 0｜未量度 17）</h4>
 <table><thead><tr><th>工序</th><th>assignee</th><th>state</th><th>est</th><th>used</th><th>ratio</th></tr></thead><tbody>
@@ -112,13 +112,13 @@ color:var(--muted);font-size:12px}
 </tbody></table>
 <h4>2.6 空轉檢查（VPN offline／offline）</h4>
 <table><thead><tr><th>rounds_executed</th><th>actionable</th><th>writes_in_window</th><th>verdict</th><th>severity</th></tr></thead><tbody>
-<tr><td>5</td><td>149</td><td>242</td><td>VPN_OFFLINE</td><td>INFO</td></tr>
+<tr><td>5</td><td>149</td><td>241</td><td>VPN_OFFLINE</td><td>INFO</td></tr>
 </tbody></table>
 <h4>2.7 Alerts（4；總判定 ATTENTION）</h4>
 <table><thead><tr><th>severity</th><th>code</th><th>notify</th><th>subject</th><th>message</th></tr></thead><tbody>
 <tr><td>HIGH</td><td>SLOW_TOOL_CALLS</td><td>leader,user</td><td>governor scope｜tool call 超預計 ×275</td><td>total est=5031 vs used=13974（ratio 2.78）；最差 T-20261223-1203 est=8 used=128（ratio 16.0）。</td></tr>
 <tr><td>HIGH</td><td>RETURN_GT1</td><td>leader,user</td><td>governor scope｜return 多過 1 次 ×276</td><td>return_count&gt;1 工序：276 條（例 T-20261223-1211 ×42）。</td></tr>
-<tr><td>WARN</td><td>QA_OPEN_STALE</td><td>leader</td><td>governor scope｜Q&amp;A 未答過期 ×78</td><td>未答 78 條，最舊 10010.5 分鐘（&gt;60m）。</td></tr>
+<tr><td>WARN</td><td>QA_OPEN_STALE</td><td>leader</td><td>governor scope｜Q&amp;A 未答過期 ×78</td><td>未答 78 條，最舊 10028.5 分鐘（&gt;60m）。</td></tr>
 <tr><td>WARN</td><td>UNDER_WINDOW_MIN</td><td>leader</td><td>governor scope｜每輪領取少過 window 下限 ×5</td><td>window min=4；有 5 輪 claims 少過下限。</td></tr>
 </tbody></table>
 <h3>3 Pipeline × 九閘 × Checklist 狀態</h3>
@@ -137,12 +137,12 @@ color:var(--muted);font-size:12px}
 <tr><td>stocktake</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>2</td><td>23</td><td>2</td></tr>
 <tr><td>stocktake</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>25</td><td>0</td></tr>
 <tr><td>stocktake</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>0</td><td>31</td><td>0</td></tr>
-<tr><td>stocktake</td><td>Transform</td><td>0</td><td>0</td><td>1</td><td>0</td><td>31</td><td>1</td></tr>
-<tr><td>stocktake</td><td>Stage</td><td>0</td><td>0</td><td>1</td><td>0</td><td>39</td><td>1</td></tr>
-<tr><td>stocktake</td><td>Audit</td><td>1</td><td>0</td><td>1</td><td>5</td><td>36</td><td>7</td></tr>
+<tr><td>stocktake</td><td>Transform</td><td>0</td><td>0</td><td>0</td><td>0</td><td>32</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td><td>40</td><td>0</td></tr>
+<tr><td>stocktake</td><td>Audit</td><td>1</td><td>0</td><td>0</td><td>5</td><td>37</td><td>6</td></tr>
 <tr><td>stocktake</td><td>Publish</td><td>0</td><td>0</td><td>0</td><td>6</td><td>15</td><td>6</td></tr>
 <tr><td>stocktake</td><td>Archive</td><td>0</td><td>3</td><td>0</td><td>7</td><td>6</td><td>10</td></tr>
-<tr><td>stocktake</td><td>小計</td><td>1</td><td>3</td><td>3</td><td>22</td><td>222</td><td>29</td></tr>
+<tr><td>stocktake</td><td>小計</td><td>1</td><td>3</td><td>0</td><td>22</td><td>225</td><td>26</td></tr>
 <tr><td>SIT test case report</td><td>Cycle</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
 <tr><td>SIT test case report</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
 <tr><td>SIT test case report</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
@@ -211,12 +211,12 @@ color:var(--muted);font-size:12px}
 <tr><td>P-團隊主管</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>99</td><td>0</td></tr>
 <tr><td>P-團隊主管</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>87</td><td>0</td></tr>
 <tr><td>P-團隊主管</td><td>Validate</td><td>0</td><td>0</td><td>0</td><td>1</td><td>79</td><td>1</td></tr>
-<tr><td>P-團隊主管</td><td>Transform</td><td>2</td><td>2</td><td>2</td><td>1</td><td>70</td><td>7</td></tr>
-<tr><td>P-團隊主管</td><td>Stage</td><td>0</td><td>0</td><td>1</td><td>0</td><td>74</td><td>1</td></tr>
-<tr><td>P-團隊主管</td><td>Audit</td><td>1</td><td>0</td><td>1</td><td>0</td><td>77</td><td>2</td></tr>
+<tr><td>P-團隊主管</td><td>Transform</td><td>2</td><td>2</td><td>1</td><td>1</td><td>71</td><td>6</td></tr>
+<tr><td>P-團隊主管</td><td>Stage</td><td>0</td><td>0</td><td>0</td><td>0</td><td>75</td><td>0</td></tr>
+<tr><td>P-團隊主管</td><td>Audit</td><td>1</td><td>0</td><td>0</td><td>0</td><td>78</td><td>1</td></tr>
 <tr><td>P-團隊主管</td><td>Publish</td><td>0</td><td>1</td><td>0</td><td>0</td><td>54</td><td>1</td></tr>
 <tr><td>P-團隊主管</td><td>Archive</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0</td></tr>
-<tr><td>P-團隊主管</td><td>小計</td><td>3</td><td>3</td><td>4</td><td>2</td><td>667</td><td>12</td></tr>
+<tr><td>P-團隊主管</td><td>小計</td><td>3</td><td>3</td><td>1</td><td>2</td><td>670</td><td>9</td></tr>
 <tr><td>C-團隊主管</td><td>Cycle</td><td>0</td><td>0</td><td>0</td><td>2</td><td>56</td><td>2</td></tr>
 <tr><td>C-團隊主管</td><td>Build</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td>0</td></tr>
 <tr><td>C-團隊主管</td><td>Extract</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td>0</td></tr>
@@ -243,7 +243,7 @@ color:var(--muted);font-size:12px}
 <tr><td>user</td><td>小計</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>0</td></tr>
 <tr><td>A-團隊主管</td><td>Publish</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
 <tr><td>A-團隊主管</td><td>小計</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td>合計</td><td>—</td><td>66</td><td>44</td><td>17</td><td>83</td><td>1307</td><td>210</td></tr>
+<tr><td>合計</td><td>—</td><td>66</td><td>44</td><td>14</td><td>83</td><td>1310</td><td>207</td></tr>
 </tbody></table>
 <h3>5 進行中（Doing）</h3>
 <table><thead><tr><th>位置</th><th>agent</th><th>內容</th><th>開工</th></tr></thead><tbody>
@@ -302,10 +302,7 @@ color:var(--muted);font-size:12px}
 <tr><td>Transform 8.0</td><td>E-TCSIM-1</td><td>【TOP】7_SAP_DeliveryNote SC-DN_HDR-001 te</td><td>2026-12-28 18:14</td></tr>
 <tr><td>Transform 6.0</td><td>E-TCSIM-1</td><td>【TOP】6_SAP_PriceBook SC-PRICE_TAG-003 te</td><td>2026-12-28 18:14</td></tr>
 <tr><td>Transform 1.0</td><td>E-TCSIM-1</td><td>【Top】供料：補 run_trueplay_pipeline runner 入</td><td>2026-12-28 19:11</td></tr>
-<tr><td>Transform 1.1</td><td>P-TCSIM-3</td><td>SKT-1229-01【projector 工單＝REC】SK-1229 A1</td><td>2026-12-29 12:23</td></tr>
-<tr><td>Stage 1.3</td><td>P-TCSIM-1</td><td>SKT-1229-03 素材：SK-1229 測試資料檔（跨日／當日生效／03:</td><td>2026-12-29 12:23</td></tr>
 <tr><td>Audit 1.0</td><td>E-TL-1</td><td>主人令火速令重行：Return/Todo 直接批 Doing 執行，唔准退回 e</td><td>2026-12-27 22:49</td></tr>
-<tr><td>Audit 1.2</td><td>P-TCSIM-2</td><td>SKT-1229-02 整理 trueplay report：SK-1229 案</td><td>2026-12-29 12:23</td></tr>
 <tr><td>Publish 9.0</td><td>E-TCSIM-1</td><td>【TOP】7_SAP_DeliveryNote SC-DN_HDR-004 交付</td><td>2026-12-28 18:12</td></tr>
 <tr><td>Publish 7.0</td><td>E-TCSIM-1</td><td>【TOP】6_SAP_PriceBook SC-PRICE_TAG-L4 交付＋</td><td>2026-12-28 18:12</td></tr>
 <tr><td>Publish 5.0</td><td>E-TCSIM-1</td><td>【TOP】5_SAP_ItemSpec SC-ITEM_SPEC-L3 交付＋台</td><td>2026-12-28 18:12</td></tr>
