@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T124757596-60389-0da916",
+ "chat_id": "T-20261229-0002",
+ "ts": "2026-12-29T12:47:57.596+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SK-1229 SKT-1229-02 trueplay report（locked 模板 v1.3.3 七段＋report_gate PASS）\n交付目錄 output/stocktake/trueplay_v25_20261229/（P-TCSIM-2/out/stocktake/trueplay_v25_20261229；mirror ~/WorkBuddy/Claw/output/stocktake/trueplay_v25_20261229）：\n1) TRUEPLAY_SK1229_STOCKTAKE_20261229.md 27724B sha8 8c13c472（H1＋6 H2＝七段；格式版本 v1.3.3 凍結；規格真源 STK_20261229_MAIN_TASK_develop_requirement.md sha256 0e63aeca；總判定 PASS 25/25；未解決 0）\n2) SK1229_TRUEPLAY_RESULT_20261229.json 17858B sha8 1c7df5b3（25 cases 逐條 expected/actual/verdict/evidence＋manifest）\n3) ledger_20261229.jsonl 8051B sha8 fbeeafcd／processlog_20261229.json 12847B sha8 fe8d084c／errorlog_20261229.json 1761B sha8 98573a18（三類 log）\n4) FIXTURES_MANIFEST_20261229.json 2019B sha8 c583ddbb（4 個測試資料檔 sha256：sample-crossday/sample-datebound/sample-0300-before/sample-0300-after）\n5) REPORT_GATE_20261229.json 427B sha8 5a879f59（report_gate exit 0：PASS 6 章節全在）\n6) EVIDENCE_SK1229_20261229.md 4506B sha8 4cc1917e（gate 輸出＋25 TC 表＋artifacts/fixtures 指紋）\n逐條 acceptance：\n① 七段齊全＋report_gate PASS：report_gate.py 對 locked tpl scenario_report.md.tpl 回 [PASS]（6/6 H2 依序、0 佔位符、run_id/格式版本/模板 標記齊）；\n② TS-01..TS-25 全覆蓋：25/25 PASS，含 reset 後首查 TS-01(active=8/history=0/首單 -00001)、當日選批 TS-02–05、跨日 TS-06/07/11/12、03:00 邊界 TS-15(02:59:59 不出現)/TS-16(03:00:00 出現)、date_bound TS-13(active=9)/TS-14(active=8)、非當日 A2 -997 TS-08、A6 -998 TS-09、A4 對帳 TS-10/12、維護 API reset TS-18/19、db 切換/restore TS-20..25；\n③ 逐案 expected/actual/verdict：25 PASS、0 FAIL、0 NOT_PROBED（SK1229_TRUEPLAY_RESULT sha8 1c7df5b3；doctor 兩次獨立 run 一致）；\n④ 三類 log sample/路徑/sha：見上 3)（ledger 8051B／processlog 12847B／errorlog 1761B，全在 OUT）；\n⑤ 輸出目錄＋sha256：見上 1)–6) 全檔 sha8。\n事實註記：真 UAT 172.17.54.102:11300 POST /api/maintenance/db 回 HTTP 404（maintenance controller 未實作），故 trueplay 以自舉參考實作（127.0.0.1 ephemeral port，Python ThreadingHTTPServer＋SQLite，真 HTTP 請求）執行 25 TC；報告第三節已列明。T-20261229-0001 REC／0003 fixtures 未落盤，本輪自產 4 fixture DB 於 data/sk1229_run1/whitelist。\n--tool-calls 9"
+}
