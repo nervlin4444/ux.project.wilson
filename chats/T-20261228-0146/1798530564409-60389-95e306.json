@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T154924409-60389-95e306",
+ "chat_id": "T-20261228-0146",
+ "ts": "2026-12-29T15:49:24.409+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira 草稿已備待 A 隊覆核：8 張 main task（W18/W19/W20/W21/W22/W24/W25/WCHK）＋WIL-142 更正（before/after/diff）；MANIFEST sha256 81e7307e95c0；未寫 Jira（需主人書面批准）；Jira 把關屬 auditor（非 planner）。本行交 A-LEAD-2 檢查。"
+}
