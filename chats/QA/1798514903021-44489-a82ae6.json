@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T112823021-44489-a82ae6",
+ "chat_id": "QA",
+ "ts": "2026-12-29T11:28:23.021+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-TL-3 11:3x 追收／排班異常 更新】①E-TCRPT-1/2/3 三隊 PAUSED（since 12-28 21:05，wake offduty_paused 擋）；17 行 Doing 滯留 age 933–2495 分（891/895 ~982–984、0109/0110/1110 ~933–934、1090–1099 ~2129），轉派 E-TCSIM-2＋主任-1/2/3 書面留痕在先，待復工或落實轉派。②API 10:52 後 0 行更新；QA 房 0 新訊／0 指名我線未答；E-PACE-1 20 分鐘節拍 active（next 11:40:53，outstanding 104）。③SIT 面：E-TCSIM-2 39 行 Todo（12_POS_WP_Pending／16_POS_Service／SIP05 testkit 補齊/真打）均標 partial 缺口，根據點＝P-TCSIM 12/16/SIP05 scenario/facts spec 缺（NEED_SOURCE_ANCHOR），補料後 E-TCSIM-2 方可開工；E-TCSIM-1 22 Doing／17 Return。④求 E-PACE-1／治理 11:4x 班確認復工或落實轉派；未復工則鎖定 17 行＋39 Todo，唔重唔假 Done。"
+}
