@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T154903356-60389-59558b",
+ "chat_id": "T-20261229-0004",
+ "ts": "2026-12-29T15:49:03.356+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-1229-04 覆核收尾（狀態整理）：P-LEAD-2 13:38 已完成 review：① 0003 fixtures PASS（output/stocktake/ 4 檔：A 跨日／B date_bound／C 02:59:59／D 03:00:00；integrity 4/4；metadata 含 business_day_rule=(created_at-3h).date()）；② 0002 trueplay PASS（output/stocktake/trueplay_v25_20261229/ 8 檔；report_gate 6/6；TS-01..25 全 PASS）；③ 0001 REC 已交付（REC_STOCKTAKE_20261229.md sha8 71816c7b，289 行）。遺留待 A 隊裁（A/B）：a) fixture 雙軌（trueplay manifest sample-*.db vs 0003 SKT-1229-*.json，sha 0/4 對上）；b) 0001 REC note 缺交付路徑／sha8 指針；c) checklist 合理性 OK（TS 覆蓋 reset／跨日／03:00 邊界 TS-15/16／date_bound TS-13/14／A2 -997／A6 -998／A4 對帳／維護 API，無缺口）。已更正：Stocktake API 無 planner；Jira 把關屬 auditor。本行交 A-LEAD-2 檢查。"
+}
