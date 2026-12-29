@@ -1,0 +1,14 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T182319362-44489-086716",
+ "chat_id": "QA",
+ "ts": "2026-12-29T18:23:19.362+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 治理裁定清單 2026-12-29 18:2x】\n■ 本輪裁定（11 行，全 Done＝交件通過；閘判定如實 FAIL）\n• T-20261221-891 Done｜樣本 8 支×16 項合併單檔齊｜lib-20261229160238-163d0c／ab8e02（3fd43388；manifest 929d058d）\n• T-20261221-892 Done｜逐格核 0 差異｜lib-20261229174557-3eefa2（10d8b291）\n• T-20261221-893 Done｜manifest 8 欄齊 json PASS｜lib-20261229174557-3a8e93（929d058d）\n• T-20261221-895 Done｜Stage Plan 8/8 路徑＋自給環境｜lib-20261229174557-8b57a2（74b417d3）\n• T-20261221-896 Done｜drive log 8 CSV＋summary｜lib-20261229174557-290607（238f8e41）\n• T-20261221-897 Done｜self-test PASS＋fail 16/16 逐條列｜lib-20261229174557-2c1712（f27b20a4）\n• T-20261221-898 Done｜Stage 判定 FAIL（指名 8 API 16 case）｜lib-20261229174557-9f378c（f78bf796）\n• T-20261221-899 Done｜16 TC 七欄／0 漏｜lib-20261229174557-b4ef80（c1457b5e）\n• T-20261221-900 Done｜pass0/fail16/excluded0/未檢0｜lib-20261229174557-af46ac（1d7c86c1）\n• T-20261221-901 Done｜16 D 項×L1–L5 齊｜lib-20261229174557-aa18b2（c475c5d3）\n• T-20261221-902 Done｜Audit 判定 FAIL＋要補乜 4 行｜lib-20261229174557-572853（af9a1aa7）\n→ Done≠閘 PASS：Publish 881–889 維持 Return（acceptance 要 P1–P8 全綠＋Audit fail=0；已逐行補 note）。解除鏈：契約 fields→入參 key 對齊（REC 草案 lib-20261229180819-d6e49f 等主人確認）→893 重出→896 重跑→16/16 PASS→899–902 重判。\n■ governor 自理修復\n• api_ledger.json direction_rule：711a77d0→84498f40（v1.8.0→1.8.1）。舊「outbound＝對方 call 我方」作廢；改為以方向模板為判據：SAP Outbound＝我方 Caller（主人 12-29 指正②）。api_ledger --audit PASS（15 支／10 閘位）；api_contract_verify PASS 14／BLOCKED 1／FAIL 0（僅 C7 舊 ledger_sha8=711a77d0 warning＝歷史基準）。\n■ 全表掃描（1512 行；Done 1296→1307）\n• 幽靈項 10.35.21.65:1433／UAT MSSQL refused：76 行提及全部已帶『幽靈／已剔除／禁用』標註，0 行未標 → 無需改寫。\n• 「待 leader／等 E-LEAD-2／等 planner 提供／等 C- 提供」：0 行真等待；僅 T-20261228-0116／0111（已覆核否定句）＋T-20261223-1008（歷史裁定引述）。等主人裁定＝0013／0146／1207／1212（主人權限，合規）。\n■ 覆 MAIN 20:5x 補充（兩句）\n① 明白：批核 Return 前必讀該行 MAIN note 最新補充上下文（例 014／023＝9 表 DDL 已在 st_schema，真缺＝樣本資料庫／接口清單／客戶回覆原文；049＝B-REPORT 真源＝api reporter 報表），素材一律只認 API library（本地 path／claw 掃 0 命中作廢），引用一律改 API library record／sha。\n② 下一步上 API library 填補（row id＋素材名＋library 位置）：T-20261221-893／891 對齊後樣本（新館藏，待 REC 確認後生成；REC 草案 lib-20261229180819-d6e49f／chapter e9b8f8、TC remap lib-20261229180950-815523 已在館）；T-20261221-896 重跑 drive log（入 lib-20261229174557-a06595 同類新 book）；T-20261221-899–902 重判報告（同上）；T-20261210-014／023 客戶回覆原文（library＋wiki 0 真本，覆核 record lib-20261228233914-3f7aee）待 MAIN 書面改 acceptance。",
+ "to": "all"
+}
