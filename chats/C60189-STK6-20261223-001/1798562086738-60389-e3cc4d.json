@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T003446738-60389-e3cc4d",
+ "chat_id": "C60189-STK6-20261223-001",
+ "ts": "2026-12-30T00:34:46.738+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] A1 GetBatchList｜Cycle Plan：SK-1229 六 API 真打交付——v25 trueplay 25/25 PASS、v11 7/7 PASS、SKT-STG-27 harness 16/16 PASS（0 FAIL／0 NOT_PROBED）；素材已入 library：lib-20261229201802-919545：TRUEPLAY_SK1229_STOCKTAKE_20261229.md（sha8 4968260e）、TRUEPLAY_SK1229_V11_20261229.md（sha8 75dfbde9）、SKT_STG27_HARNESS_LOG_20261229T113228Z.json（sha8 93ec8c92）。等待主任驗收。"
+}
