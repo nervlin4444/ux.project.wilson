@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T124747061-60389-5110f6",
+ "chat_id": "T-20261229-0001",
+ "ts": "2026-12-29T12:47:47.061+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 交付 output/stocktake/REC_STOCKTAKE_20261229.md（sha8 71816c7b，sha256 71816c7baae8ac9df41788cde1faa1f03548749e3649e5eb2150d8e9040c5ec8，25,353B，289 行）。① 真源 SK-1229 Jira draft STK_20261229_MAIN_TASK_develop_requirement.md 重算 sha256 0e63aeca36c0142df3ae0b69cd2846c550d04323b93161e27ace1edd0575d51b（15,501B/170 行）與 acceptance 相符；語義閘 PASS（Q1–Q8）。② 依 projector_REC 模板章節（0 一句話／1 背景／2 需求集／3 錯誤碼／4 不變量／5 範圍外／6 缺口／7 對應 TC／8 來源覆蓋），ticket_type=rec；只寫 output/stocktake/REC_STOCKTAKE_20261229.md 一個檔，冇改其他報告。③ AC 1.1–1.10 逐條對照表：每條列真源§／AC 原文逐字／實作位置／驗收證據；覆蓋 A1 只回今日盤點日批次（created_at 減 3 小時、03:00 日界）、history 只列當日、A1↔A2↔A4↔A6 一致、date_bound 生效日（8/9 條）、A2 409/-997、A6 409/-998（整筆拒絕骨架）、A4 對帳、reset 保留 9 模板＋1 規則、POST /api/maintenance/db（file 切換／restore／切換前備份／sha256／不設 GET）。④ 每條回指 §1.x 及 C-INT-01..12、TS-01..TS-25：AC 10/10、TS 25/25、C-INT 12/12 零漏（§7.1／§7.2）。⑤ 缺口（§6）：G-1 C-INT 出處為同日較早草案 JIRA_TASKS_STOCKTAKE_20261229.md §6（sha256 046da7d6…）；G-2 workorder_manifest.json（REC＋TC 齊）未落盤（本 row 限定只寫 REC 檔、TC 未產），§8.2 已附 rec ticket record 供合併；G-3 REC 為需求工單，執行結果交 trueplay（SKT-1229-02／04）。⑥ 字面 TBC 0 命中、佔位符 0、AC 原文未改寫。"
+}
