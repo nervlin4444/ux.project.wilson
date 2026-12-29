@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T174758915-60389-5926ad",
+ "chat_id": "T-20261229-0021",
+ "ts": "2026-12-29T17:47:58.915+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 檔（P-TCSIM-2/out/stocktake/trueplay_v25_20261229/，mirror Claw/output/stocktake/trueplay_v25_20261229/）：TRUEPLAY_SK1229_V11_20261229.md 9917B sha8 97ff0ba1；TRUEPLAY_SK1229_V11_CHECKLIST_20261229.md 3777B sha8 6b41a090；TRUEPLAY_SK1229_V11_CHECKLIST_20261229.json 2855B sha8 e4f144d1；SK1229_V11_TRUEPLAY_RESULT_20261229.json 6730B sha8 771d0aa1；SK1229_V11_UPDATE_SELFCHECK_20261229.md 1825B sha8 6e6bc26f；v11_processlog_20261229.json 2834B sha8 dbebaef0；v11_errorlog_20261229.json 256B sha8 3d461349；v11_ledger_20261229.jsonl 177B sha8 0246409a；REPORT_GATE_V11_20261229.json gate_exit 0 [PASS] 6 章節齊。逐條 acceptance：a) TS-26–TS-32 對 step 編號（S1；TS-29 S1–S6）✓（checklist 表一）；b) 每條 expected＋查核路徑 ✓（checklist 表一＋JSON steps[*].expected/check_path）；c) 只改 trueplay/checklist：REC_STOCKTAKE_20261229.md sha8 71816c7b 未變、TS-01–TS-25 未改 ✓；d) 真 UAT 7/7 PENDING（SK-1229 v1.1 未實作）唔假 PASS，reference-sim SIM-PASS 7/7 另列 ✓；e) 自查表列明改動 TS-26..TS-32 NEW ✓。關鍵數字：A3 無 filter rows=10,305 filtered_out=0（==SQL COUNT(uxtdocproduct is_deleted=0)）；A3 有 filter rows=2,062 == SQL COUNT 2,062、filtered_out=8,243；A4 rows=2,062==A3、qty 2,062/2,062、serial_no 122/122；A1–A6 6 request 各 1 筆 process log（SQL 6/6 非空、按 request 查回）；ledger 1（closing_id=1／revise_no=1／accepted_lines=10,305／rejected_lines=0）；error log 1（resp_code=400／resp_err_code=-999／message closing_id 不存在）；後端 API DB process_log 10／error_log 1／ledger 1，可按 request／closing 查核。"
+}
