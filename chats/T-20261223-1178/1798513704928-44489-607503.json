@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T110824928-44489-607503",
+ "chat_id": "T-20261223-1178",
+ "ts": "2026-12-29T11:08:24.928+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] E-TCSIM-1 continuing to process Doing rows with tool-calls tracking"
+}
