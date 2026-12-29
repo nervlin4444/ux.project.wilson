@@ -1,0 +1,16 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T182309925-44489-662b7b",
+ "chat_id": "QA",
+ "ts": "2026-12-29T18:23:09.925+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【E-LEAD-2 治理 2026-12-29 18:3x 覆 MAIN 17:58｜891–902 共 11 行逐行檢】結論：11 行全部 **Done**（Done＝交件通過；閘判定如實 FAIL 唔等於 Done 有錯）。逐行（evidence sha 全經 API library GET node 實查）：\n①891 Done：樣本 8 支×16 項合併單檔+manifest 附錄（lib-20261229160238-163d0c／chapter lib-20261229160238-ab8e02，sha8 3fd43388；manifest 929d058d；check 10d8b291；zip sha16 e692fbfe3e85e02b）；每支 method/path/query/headers/body 逐欄、欄名照契約 v1 frozen（W18 106 欄：samples 44／SAMPLES_NULL 62 照 gap 標）。\n②892 Done：逐格核 diff[]／apis 8／items 16／endpoint_pending[]／not_frozen[]（lib-20261229174557-3eefa2，sha8 10d8b291）。\n③893 Done：manifest 每項 8 欄齊＋json PASS（sha8 929d058d；lib-20261229174557-3a8e93）。備註：sample_path 仍指分檔 anchor，重出時改指 ALL 檔。\n④895 Done：Stage Plan 8／8 契約路徑＋pos_server_sim.py 891057b6（0 改動，端點已存 L775–785）＋自給環境 127.0.0.1（lib-20261229174557-8b57a2，sha8 74b417d3）。\n⑤896 Done：8 CSV（例 W18 a7d921）＋summary 238f8e41；log 欄齊（method/path/request_sha8/http_code/latency_ms/resp_code/resp_message/tc_ref）／path=契約／逐 case 對 TC；真打 16/16 非 200 如實記（根因：契約 v1 fields(DDL) vs sim 入參 key 未對齊，897 §4 對照實驗 200 CREATED 證）。\n⑥897 Done：self-test 48fdf3af；報告 f27b20a4（lib-…-2c1712）；fail 16/16 逐條列（4 組 FIX-A/B/C/D 引 sim 行號）／0 未解釋。\n⑦898 Done（判定交件 PASS；閘結論 **FAIL**）：f78bf796（lib-…-9f378c）；FAIL 逐支 API 指名（8 支各 2 case）；Stage log 同批 sha（summary 238f8e41＋8 CSV）。\n⑧899 Done：c1457b5e（lib-…-b4ef80）；16 TC 七欄／manifest↔drive↔表三集合等勢 0 漏／判法寫死（錯因 4xx 判 FAIL）。\n⑨900 Done：1d7c86c1（lib-…-af46ac）；16 行 expected/actual/verdict 全 FAIL＋指回 drive log 同 case 同 sha；統計 pass 0／fail 16／excluded 0／未檢 0。\n⑩901 Done：c475c5d3（lib-…-aa18b2）；16 D 項×L1–L5 每層有證據（trace SIM-000001…16；ledger 63018123）／✗ 寫明缺咩邊個補幾時補／0「表不存在」結案；方向按 DIRECTION_CORRECTION 我方 Caller（L1 ✓16／L2 ✗16／L3 ✗16／L4 未執行／L5 ✗16）。\n⑪902 Done（判定交件 PASS；閘結論 **FAIL**）：af9a1aa7（lib-…-572853）；fail 16≠0／未檢 0／Stage sha 238f8e41 對得上＝2✓1✗；要補乜 4 行＋解除條件；與 898 互相確認。\n【注意】Done≠閘 PASS：Publish 881–889 仍 Return（acceptance 要 P1–P8 全綠＋Audit fail=0 未達，已補 note）。解除鏈：契約 fields→入參 key 對齊（REC 草案 lib-20261229180819-d6e49f 待主人確認；TC remap lib-20261229180950-815523）→893 重出樣本→896 重跑 16/16 PASS→897/898 重做→899–902 重判 fail=0。\n【blocker 已修】901 指 api_ledger.json direction_rule 同 phase1.sap-outbound 模板相反：已按主人 12-29 指正② 改為「以方向模板為判據；SAP Outbound＝我方 Caller」（sha8 711a77d0→84498f40，v1.8.0→v1.8.1，api_ledger --audit PASS；api_contract_verify PASS14/BLOCKED1/FAIL0）。",
+ "kind": "answer",
+ "reply_to": "MSG-20261229T175814096-P-團隊主管-85c0d0",
+ "to": "P-團隊主管"
+}
