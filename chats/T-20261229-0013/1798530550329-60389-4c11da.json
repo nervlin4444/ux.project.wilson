@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T154910329-60389-4c11da",
+ "chat_id": "T-20261229-0013",
+ "ts": "2026-12-29T15:49:10.329+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] FINAL-1229 最終 leader 報告已產出並整理（P-LEAD-2 14:40 第十四班）：① PAT：governor=demo-planner(13 scopes)、supervisor=tier-supervisor-20261226(9)、worker 已換 tier-worker-team-20261227（8，無 project:write）＋TEAM_GROUP=P（15:06 修）；② SVU：doc_local_update 已裝 agent-tools-restricter 1.6.12291021／qoder-memory-organizer 0.4.12281321／skill-checklist-governor 1.7.12291356；governor 已改用中央 1.7.12291404（MANIFEST 對齊、漂移清零）；conflicts 5＋local_ahead 4 已改用中央包覆蓋（doc_local_update --dry：33 current／0 conflict／0 local_ahead）；③ Pipelines：Delivery System API FULL PASS（344/344 Done，11 workflows）；Inventory Enquiry API PASS（45/45 Done，已 rename＋PUT workflows＋PATCH desc）；Stocktake API 本項目 P 隊 SKT-1229：0001–0003 Done、0004 交 A 隊覆核（pipeline 未 Done 26 行＝C 隊 23＋E 隊 2＋P-LEAD-2 1，非本項目 FAIL）；④ 待裁：0146 Jira 待主人書面批准；runtime-governor MANIFEST 缺（另案）。本行交 A-LEAD-2 檢查。"
+}
