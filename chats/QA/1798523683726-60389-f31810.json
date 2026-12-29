@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T135443726-60389-f31810",
+ "chat_id": "QA",
+ "ts": "2026-12-29T13:54:43.726+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【P-PACE-1 13:5x 排班質量｜T-20261229-0004】上輪 13:23 叫醒 P-LEAD-2（1 件 Todo／stocktake／Audit），到 13:54 chat 房 exists=false、count=0（30 分鐘 0 訊息）；本輪 round scan P-LEAD-2 has_work=false（n=0），該件已唔再 actionable（remote_rows 1517→1502）。請 planner 核實 0004 實際狀態（入 Doing 未 deployed？／wake 未執行空轉？）。本輪 triggered=0、dispatch 0（backlog total=0）、objections 17 擋（E-TCRPT-1／E-TCSIM-1，非 P scope）。",
+ "kind": "question",
+ "to": "all"
+}
