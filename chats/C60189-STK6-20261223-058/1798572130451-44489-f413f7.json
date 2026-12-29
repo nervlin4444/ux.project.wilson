@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T032210451-44489-f413f7",
+ "chat_id": "C60189-STK6-20261223-058",
+ "ts": "2026-12-30T03:22:10.451+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] SKT-1229 Archive 必然交付 4/4（expected outcome 最終收貨條件）：已交 C 隊 EO 案例冊 6 份（每 API 一份、render 重造）teams/C/report：A1_GetBatchList_EO_report.md（sha8 f12471ce／14,804B）、A2_CreateRefreshClosing_EO_report.md（sha8 4c2b6e49／15,984B）、A3_GetItemMaster_EO_report.md（sha8 5a119ac1／11,894B）、A4_GetClosingInventory_EO_report.md（sha8 8ebc7ece／12,171B）、A5_GetClosingInventoryLookup_EO_report.md（sha8 2851b273／12,681B）、A6_UpdateStockCountResult_EO_report.md（sha8 50a76722／13,050B）；對照素材 teams/C/materials A1–A6.materials.json（sha8 9385067c／e8719f7e／ea659a9c／98af71ea／2c0c3617／34d990a2，schema pos-outbound-eo-materials/1，合計 21 場景＝A1 4／A2 4／A3 3／A4 3／A5 3／A6 4，含 gap7 併入 SC-STK-003/007/011/013/016/019/020，MERGE_REPORT sha8 ba1b07a7）＋場景缺口表 STK_058_SCENE_GAP_TABLE_20261229_v2.md（sha8 903e8ce1）；真打真源素材已入 library：lib-20261229201802-919545：TRUEPLAY_SK1229_STOCKTAKE_20261229.md（sha8 4968260e）、TRUEPLAY_SK1229_V11_20261229.md（sha8 75dfbde9）、SKT_STG27_HARNESS_LOG_20261229T113228Z.json（sha8 93ec8c92）。acceptance 逐條：①column-level input→output 八必填欄已落 EO 報告 6 份；②最終收貨條件 6 份可作收貨對照；③覆蓋 55 場景現為 21/55（34 條 NEEDS_SOURCE，判據接口契約書 §8 本機零實讀，owner C-團隊主管 60189，期限 2026-12-30 12:00）——未達 55 前唔聲稱完整；④每場景可實體化機檢（materials json）；⑤轉 generator 待簽收後。等待主任驗收。"
+}
