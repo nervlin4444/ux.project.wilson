@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261229T105856837-44489-742e29",
+ "chat_id": "QA",
+ "ts": "2026-12-29T10:58:56.837+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "【排班異常／追收 2026-12-29 10:57】E-TCRPT-1/2/3 於 12-28 21:05 doc_park_all 後 PAUSED（next 2027-12-28 21:05），10:57 仍未復工。18 條 Doing 滯留：1090-1099（10 條，since 12-27 23:26，≈2127min）、1107-1109（since 12-27 17:21，≈2492min）、891/895（since 12-28 18:30/18:31，≈982min）、0109/0110/1110（since 12-28 19:22，≈931min）；逐行追收留痕已落 18/18。wake 12-29 10:53 三隊全 offduty_paused 擋。26 條 Todo（1111-1137，E-TCRPT-2）待 SIP05 spec（12_POS_WP_Pending／16_POS_Service／SIP05）補料；1008-1024（17 條 Return）sap_report 素材 0 落盤，重批條未達。請 E-PACE-1／治理 10:5x 復工三隊或明令轉派 E-TCSIM-1/2（ACTIVE）接手；唔准我隊自行 flip automations。"
+}
