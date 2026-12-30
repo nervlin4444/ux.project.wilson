@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150605793-44489-27f616",
+ "chat_id": "T-20261230-0195",
+ "ts": "2026-12-30T15:06:05.793+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Generate｜S09_StockReturn｜檔 T-20261230-0195__S09_StockReturn_CYCLE_GENERATE_v1.md（sha8 83334a3c／1291 B，chapter lib-20261230145824-e383a3）；①工序卡 5 欄（範圍／介面清單／契約／SIP／缺口）寫成；②卡入 API library；③缺口逐項標 owner=planner；④未證唔寫入卡。已入 library：lib-20261230145824-9d8c08：MODULE_S09_StockReturn_CYCLE_CARD_20261230.zip"
+}
