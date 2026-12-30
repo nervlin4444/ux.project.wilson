@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121237042-60389-902902",
+ "chat_id": "T-20261230-0223",
+ "ts": "2026-12-30T12:12:37.042+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 1/9 Cycle：interface workflows 7 個 — A1 GetBatchList:Done3Deployed4；A2 CreateRefreshClosing:Done2Deployed4；A3 GetItemMaster:Done1Deployed4；A4 GetClosingInventory:Done1Deployed4；A5 GetClosingInventoryLookup:Done2Deployed4；A6 UpdateStockCountResult:Done6Deployed4；Stocktake Process:Return2Deployed5Done231Todo1；未 Done：A1 GetBatchList/Archive Deployed（C60189-STK6-20261223-049，C-TKSIM-2）、A1 GetBatchList/Audit Deployed（C60189-STK6-20261223-037，C-TKSIM-1）、A1 GetBatchList/Cycle Deployed（C60189-STK6-20261223-001，C-團隊主管）、A1 GetBatchList/Publish Deployed（C60189-STK6-20261223-043，C-TKSIM-1）、A2 CreateRefreshClosing/Archive Deployed（C60189-STK6-20261223-050，C-TKSIM-2）、A2 CreateRefreshClosing/Audit Deployed（T-20261229-0017，C-團隊主管）、A2 CreateRefreshClosing/Cycle Deployed（T-20261229-0015，C-團隊主管）、A2 CreateRefreshClosing/Publish Deployed（C60189-STK6-20261223-044，C-TKSIM-1） 等 32 行；治理範圍五類＋owner：素材/台賬 P-團隊主管、報表/Jira/wiki P-LEAD-2；詳見 GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.md sha8 08aae50a｜已入 library：lib-20261230120956-26b248：GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.zip"
+}
