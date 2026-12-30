@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150840620-44489-40fdff",
+ "chat_id": "T-20261230-0218",
+ "ts": "2026-12-30T15:08:40.620+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Check｜outboundtagprice｜檔 T-20261230-0218__outboundtagprice_CYCLE_CHECK_v1.md（sha8 27a9b2f8／1954 B，chapter lib-20261230145825-87a76e）；①12 審計欄＋主鍵 Id（唔用 RowId）＋業務欄＋唯一鍵；②值域紅線；③UAT 要核項（information_schema／SHOW CREATE）；④UAT 實查結果照寫（唔存在→BLOCKED／存在→欄數對位）；⑤0 漏列（卡 §5）。已入 library：lib-20261230145825-e846e8：TABLE_outboundtagprice_CYCLE_CARD_20261230.zip"
+}
