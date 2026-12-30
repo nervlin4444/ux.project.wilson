@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121225935-60389-cf4f05",
+ "chat_id": "T-20261230-0239",
+ "ts": "2026-12-30T12:12:25.935+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 9/9 Archive：封存包＝本治理報告 zip（GOVERNANCE_NINE_GATES_DELIVERY_20261230.md＋manifest＋SHA256SUMS），manifest sha256 見報告；遺留清單：0；handoff：下一輪由 P-LEAD-2 驗收蓋章後開新輪；詳見 GOVERNANCE_NINE_GATES_DELIVERY_20261230.md sha8 deb648f5｜已入 library：lib-20261230120953-5ff06f：GOVERNANCE_NINE_GATES_DELIVERY_20261230.zip"
+}
