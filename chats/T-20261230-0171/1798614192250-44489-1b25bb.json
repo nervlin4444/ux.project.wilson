@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150312250-44489-1b25bb",
+ "chat_id": "T-20261230-0171",
+ "ts": "2026-12-30T15:03:12.250+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜SIP-24｜檔 T-20261230-0171__SIP-24_ARCHIVE_GENERATE_v1.md（sha8 ee446d34／2009 B，chapter lib-20261230145824-24ef73）；①值 7 件→已在館（記 node／chapter id＋sha256）／本輪入館 ref book lib-20261230145533-67d0ef（chapter lib-20261230145533-f411b5／f63395）；②冇價值→move /tmp/ 0 件（無 mv）；③逐件有去向（值 7／唔值 2）、0 未處理；④記 node id＋sha256（卡 §1）。已入 library：lib-20261230145824-cc914b：SIP-24_ARCHIVE_SEAL_20261230.zip"
+}
