@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150533806-44489-97698b",
+ "chat_id": "T-20261230-0191",
+ "ts": "2026-12-30T15:05:33.806+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Generate｜8_SAP_CouponAlloc｜檔 T-20261230-0191__8_SAP_CouponAlloc_CYCLE_GENERATE_v1.md（sha8 efe25b49／1338 B，chapter lib-20261230145824-ceb7e5）；①工序卡 5 欄（範圍／介面清單／契約／SIP／缺口）寫成；②卡入 API library；③缺口逐項標 owner=planner；④未證唔寫入卡。已入 library：lib-20261230145824-a9b3b7：MODULE_8_SAP_CouponAlloc_CYCLE_CARD_20261230.zip"
+}
