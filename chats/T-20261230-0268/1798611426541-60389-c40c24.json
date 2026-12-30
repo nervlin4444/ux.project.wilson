@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T141706541-60389-c40c24",
+ "chat_id": "T-20261230-0268",
+ "ts": "2026-12-30T14:17:06.541+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Develop Requirement Jira Ingestion｜Extract/Evaluate（素材包可消費）：由 jira-content-editor（doc_ingest_develop_requirement.py v1.0.0）執行；抽取：material JSON 解析後交 render.py 產 12 節 draft；draft sha256 已記；materials sha256 可核。指定本地 /Users/kevinlinz/WorkBuddy/jira_content_local/develop_requirement_jira_ingestion；素材 2 件（INVENTORY_ENQUIRY_API_PIPELINE_PLAN_20261229.md sha256 b4380fa9fa8d…、INVENTORY_ENQUIRY_DEVELOP_REQUIREMENT.material.json sha256 cae66a49699c…）；Jira task draft JIRA_TASK_DRAFT_INVENTORY_ENQUIRY_DEVELOP_REQUIREMENT.md（7330B；sha256 ff73968e1996255159ad318260b002b66e1b2c49fe3f5972f0ee0d296122fea1；sha8 ff73968e）；MANIFEST sha256 183d602bae14…、REVIEW.md sha256 2e03f8166f2b…；render rc=0；機械檢查 18 PASS／0 FAIL；語義評估 NOT_RUN（待主人／A-LEAD-2）；**Jira 未上傳**（Jira 不是遊樂場，draft 交主人審核；REVIEW.md 列批准／修改／否決）。A-團隊主管（A-LEAD）簽署 deployed；批核 A-LEAD-2。已入 library：lib-20261230141543-4fbf59：JIRA_CONTENT_EDITOR_LOCAL_INGEST_20261230.zip"
+}
