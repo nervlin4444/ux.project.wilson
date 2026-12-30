@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121458734-44489-c764ac",
+ "chat_id": "T-20261223-1202",
+ "ts": "2026-12-30T12:14:58.734+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 1202 交件（Stage 對賬決策包）：實錘 md 7 頁 45 塊（7/4/11/5/5/8/5）vs table 0 仍寫 141 條目／133 已交付（12-15 pilot2 全量册）；逐頁差 BaseData 7vs15、SiteMaster 4vs11、Product 11vs32、ItemSpec 5vs13、PriceBook 5vs12、DeliveryNote 8vs11、CouponAlloc 5vs47；7_SAP_DeliveryNote 脫節＝DN 11 行（3 TR＋8 DN）→ table 0 10 交付／1 未交付、md 只 8 塊。方案 A（跟 md 45 塊＝45/43）／B（跟全量 141＝133），建議 B。阻塞：三支 Stage script 食 xlsx、master 係 md → 等主人裁定唔硬跑。｜已入 library：lib-20261230121307-66991c：T-20261223-1202__STAGE_GENERATE_1202_RECON_DECISION_PACK_20261230.md"
+}
