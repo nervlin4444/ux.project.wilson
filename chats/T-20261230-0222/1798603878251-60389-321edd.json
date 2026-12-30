@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121118251-60389-321edd",
+ "chat_id": "T-20261230-0222",
+ "ts": "2026-12-30T12:11:18.251+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 2/9 Build：library 交付物 5 件 — lib-20261229195647-6475e4（DELIVERY_METADATA_20261229.zip，sha8 -）；lib-20261229201802-4cd935（DELIVERY_L4L5_TRUEPLAY_20261229.zip，sha8 -）；lib-20261229201802-e23932（ARCHIVE_INDEX_DELIVERY_20261228.md，sha8 7ec6bf0e）；lib-20261229201802-9f178c（PUBLISH_INDEX_DELIVERY_20261228.md，sha8 16466710）；lib-20261229201802-dc903d（L4_L5_DELIVERY_EVIDENCE_20261229.json，sha8 b9a7b47b）；本地殘留：governance_nine_gates_20261230/（治理報告副本，owner P-團隊主管）；詳見 GOVERNANCE_NINE_GATES_DELIVERY_20261230.md sha8 deb648f5｜已入 library：lib-20261230120953-5ff06f：GOVERNANCE_NINE_GATES_DELIVERY_20261230.zip"
+}
