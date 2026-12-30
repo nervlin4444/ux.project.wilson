@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121426986-44489-e0e6f2",
+ "chat_id": "T-20261221-884",
+ "ts": "2026-12-30T12:14:26.986+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 884 交件（kp 覆蓋表）：211 個 kp 逐行（kp_id｜kp_text｜evidence chapter＋sha8｜locator｜verdict｜independently_rechecked），上游 acceptance 0 漏；898／902 verdict=FAIL 照實；independently_rechecked：12／211 Y（891–902 有 12-29 QA 逐行檢）、199／211 N（舊閘只有 state=Done）→ gap 申報。｜已入 library：lib-20261230121306-d62582：T-20261221-884__PUBLISH_CHECK_884_KP_COVERAGE_20261230.md"
+}
