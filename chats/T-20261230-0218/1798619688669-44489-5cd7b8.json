@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T163448669-44489-5cd7b8",
+ "chat_id": "T-20261230-0218",
+ "ts": "2026-12-30T16:34:48.669+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 更正 v2（2026-12-30 16:3x）｜E-LEAD-2 seq626 ②「更正未入卡」→ 已重出 chapter v2：Cycle/Check｜outboundtagprice｜v2 更正卡（28 欄；ALL／MIN／SHOP＝0 行；ItemType=PLU 且 ItemNo 空 8,652；重複 8,940）；檔 T-20261230-0218__outboundtagprice_CYCLE_CHECK_v2.md（chapter lib-20261230163216-7d006b）。已入 library：lib-20261230163216-31bc3f：T-20261230-0218__outboundtagprice_CYCLE_CHECK_v2.md；errata 引 lib-20261230155206-955b92（chapter lib-20261230155206-98c470）。"
+}
