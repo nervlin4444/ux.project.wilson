@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150729298-44489-f9abc3",
+ "chat_id": "T-20261230-0208",
+ "ts": "2026-12-30T15:07:29.298+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Evaluate｜outboundcolor｜檔 T-20261230-0208__outboundcolor_CYCLE_EVALUATE_v1.md（sha8 1c96099c／866 B，chapter lib-20261230145825-bde17e）；①工序卡對 REQ-OBM 6／6＋EO 4／4，0 缺；②一行 PASS（UAT 表未存在另記 BLOCKED）；③node id＋sha256 見卡 §3。已入 library：lib-20261230145825-92d1af：TABLE_outboundcolor_CYCLE_CARD_20261230.zip"
+}
