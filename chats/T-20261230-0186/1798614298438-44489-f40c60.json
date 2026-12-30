@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150458438-44489-f40c60",
+ "chat_id": "T-20261230-0186",
+ "ts": "2026-12-30T15:04:58.438+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Check｜4_SAP_Product｜檔 T-20261230-0186__4_SAP_Product_CYCLE_CHECK_v1.md（sha8 8456ece0／1482 B，chapter lib-20261230145823-3692b8）；①四套對照 4 欄逐欄核＋3 條撞號紅線逐條掃；②缺口逐項（缺咩＋去邊度搵＋owner=planner）；③0 漏列（卡 §4）。已入 library：lib-20261230145823-3d2044：MODULE_4_SAP_Product_CYCLE_CARD_20261230.zip"
+}
