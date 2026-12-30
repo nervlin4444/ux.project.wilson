@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T144712262-60389-a5d7b9",
+ "chat_id": "T-20261230-0287",
+ "ts": "2026-12-30T14:47:12.262+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Develop Requirement Jira Ingestion｜Publish/Generate（公開文件（4 件統一檢查））：由 jira-content-editor（doc_ingest_develop_requirement.py v1.0.0）執行；Publish：**Jira 未上傳**（依主人令 Jira 不是遊樂場）；Jira task draft 交主人審核（REVIEW.md：批准／修改／否決）；此關不能常態化，永久由主人審核。指定本地 /Users/kevinlinz/WorkBuddy/jira_content_local/develop_requirement_jira_ingestion；素材 2 件（INVENTORY_ENQUIRY_API_PIPELINE_PLAN_20261229.md sha256 b4380fa9fa8d…、INVENTORY_ENQUIRY_DEVELOP_REQUIREMENT.material.json sha256 a3f01ad143fe…）；**summary（h1）＝Inventory Enquiry API**（workflow name，短、可帶編號）；建議 Jira 母單：WIL-142（SIP API Wilson Integration）— Jira 搜尋：無 summary 為「SIP API Wilson Outbound」獨立 task；WIL-142（SIP API Wilson Integration）User Story 之 description §2.1 列 Wilson Outbound 清單（W18–W25 等），為 Wilson Outbound 母單；W-CHK/Inventory Enquiry 同屬此整合單，建議掛 WIL-142（待主人確認）（待主人確認）；Jira task draft JIRA_TASK_DRAFT_INVENTORY_ENQUIRY_DEVELOP_REQUIREMENT.md（7253B；sha256 0155d927da5694d1fd1eac3ab4286fd5d238fc08e0bc5888f38f38f62b43c1ba；sha8 0155d927）；MANIFEST sha256 f8ebd9a993c3…、REVIEW.md sha256 b5c655763800…；render rc=0；機械檢查 18 PASS／0 FAIL；語義評估 NOT_RUN（待主人／A-LEAD-2）；**Jira 未上傳**（Jira 不是遊樂場，draft 交主人審核；REVIEW.md 列批准／修改／否決）。A-團隊主管（A-LEAD）簽署 deployed；批核 A-LEAD-2。已入 library：lib-20261230144144-1975df：JIRA_CONTENT_EDITOR_LOCAL_INGEST_20261230.zip"
+}
