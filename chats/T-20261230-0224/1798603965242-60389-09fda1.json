@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121245242-60389-09fda1",
+ "chat_id": "T-20261230-0224",
+ "ts": "2026-12-30T12:12:45.242+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 2/9 Build：library 交付物 4 件 — lib-20261229201802-919545（STOCKTAKE_TRUEPLAY_V25_V11_20261229.zip，sha8 -）；lib-20261229201802-5484eb（TRUEPLAY_SK1229_STOCKTAKE_20261229.md，sha8 4968260e）；LIB-META-STOCKTAKE（stocktake metadata（uxtk.metadata/stocktake@1），sha8 c3a4beaf）；LIB-META-STOCKTAKE-313（T-20261215-313.json — SKT-VAL-11 stocktake metadata（A1–A6），sha8 e6bd69b6）；本地殘留：governance_nine_gates_20261230/（治理報告副本，owner P-團隊主管）；詳見 GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.md sha8 08aae50a｜已入 library：lib-20261230120956-26b248：GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.zip"
+}
