@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121339924-60389-36d9e1",
+ "chat_id": "T-20261230-0228",
+ "ts": "2026-12-30T12:13:39.924+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 8/9 Publish：對外文件可召回：library 節點 lib-20261229201802-919545、lib-20261229201802-5484eb、LIB-META-STOCKTAKE、LIB-META-STOCKTAKE-313；敏感資料／內部代號掃描：未見（0 命中，掃描 node body）；版本＝最新凍結版 sha8 對齊本報告；詳見 GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.md sha8 08aae50a｜已入 library：lib-20261230120956-26b248：GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.zip"
+}
