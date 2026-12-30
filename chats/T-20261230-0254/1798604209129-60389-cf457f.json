@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121649129-60389-cf457f",
+ "chat_id": "T-20261230-0254",
+ "ts": "2026-12-30T12:16:49.129+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 7/9 Audit：GET /api/v1/governor/audit 9 項全 0（pipelines_partial_gates=0；gates_null_stage=0；gates_with_issues=0；steps_gate_not_in_pipeline=0；substep_not_contiguous=0；checklist_null_created=0；checklist_orphan_pipeline=0；checklist_gate_not_in_pipeline=0；checklist_library_ref_orphan=0）；抽 3 行覆核 evidence／sha 對齊：T-20261229-0012（Inventory Enquiry/Transform，sha8 6f7e1102）；T-20261229-0005（Inventory Enquiry/Transform，sha8 6f7e1102）；T-20261228-0141（Inventory Enquiry/Audit，sha8 fc912b2f）；詳見 GOVERNANCE_NINE_GATES_INVENTORY_20261230.md sha8 3071eb06｜已入 library：lib-20261230121019-875efa：GOVERNANCE_NINE_GATES_INVENTORY_20261230.zip"
+}
