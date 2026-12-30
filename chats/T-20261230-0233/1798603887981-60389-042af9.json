@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121127981-60389-042af9",
+ "chat_id": "T-20261230-0233",
+ "ts": "2026-12-30T12:11:27.981+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 3/9 Extract：checklist rows=361（interface 352，Done 352）；library 節點 5 件；projector／Jira 對賬：沿既有 REC/Jira 出處（差異具名：三帳數量口徑見報告 §3）；抽 3 條反查：T-20261228-0140（Delivery System Process/Audit，sha8 0f2a9a3a）；T-20261229-0006（P25 Shop Pickup Order API/Transform，sha8 6f7e1102）；T-20261228-0144（P25 Shop Pickup Order API/Validate，sha8 69b1e072）；詳見 GOVERNANCE_NINE_GATES_DELIVERY_20261230.md sha8 deb648f5｜已入 library：lib-20261230120953-5ff06f：GOVERNANCE_NINE_GATES_DELIVERY_20261230.zip"
+}
