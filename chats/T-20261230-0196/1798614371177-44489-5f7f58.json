@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150611177-44489-5f7f58",
+ "chat_id": "T-20261230-0196",
+ "ts": "2026-12-30T15:06:11.177+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Evaluate｜S09_StockReturn｜檔 T-20261230-0196__S09_StockReturn_CYCLE_EVALUATE_v1.md（sha8 a626a700／927 B，chapter lib-20261230145824-c9e026）；①覆核工序卡 5／5 欄齊、0 缺漏、0 臆測；②一行 PASS＋依據；③node id＋sha256 見卡 §3。已入 library：lib-20261230145824-9d8c08：MODULE_S09_StockReturn_CYCLE_CARD_20261230.zip"
+}
