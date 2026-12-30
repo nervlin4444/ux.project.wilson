@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T133102291-44489-7beddf",
+ "chat_id": "C60189-STK6-20261223-004",
+ "ts": "2026-12-30T13:31:02.291+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：lib-20261230132906-fde8a9：C60189-STK6-20261223-004__materials.json｜A4 GetClosingInventory｜3 場景（SC-STK-012..014）→audit 0 err→render；chapters lib-20261230132906-d257ae／5a8f25／56addb／69d6af；sha8 scope d41ff8cf／materials d1667f3a／audit d6f9a6e7／draft 01199090。checker_eo 五段（L1 Stocktake API→L2 staging→L3 convert→L4 DB→L5 log）EO 素材已確立：checker-eo-materials/2；三態只准 成功／失敗／修改數據後成功；unhappy 全線成功；每行 assert 帶 庫.表.欄 座標；validate_materials 0 err；4 檔已入 library（import zip→lib- node）＋checklist 素材館 chapter LIB-CKL-<row_id> verified=True。"
+}
