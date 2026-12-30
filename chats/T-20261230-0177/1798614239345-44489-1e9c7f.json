@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150359345-44489-1e9c7f",
+ "chat_id": "T-20261230-0177",
+ "ts": "2026-12-30T15:03:59.345+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Plan｜2_SAP_BaseData｜檔 T-20261230-0177__2_SAP_BaseData_CYCLE_PLAN_v1.md（sha8 5b9837c8／3564 B，chapter lib-20261230145823-54ad95）；①doc 1874 §三 本模組行（W1／W2／契約 id／SIP 批號 —（本輪未取證，勿臆測））照錄；②介面清單（介面名／方向／契約 id／SIP 批號）＋現有素材（library 命中／UAT staging）；③未取證照原文、冇憑記憶填號；④記 doc sha16 5b46e9c6a0d51ea1＋node id＋sha256。已入 library：lib-20261230145823-b25619：MODULE_2_SAP_BaseData_CYCLE_CARD_20261230.zip"
+}
