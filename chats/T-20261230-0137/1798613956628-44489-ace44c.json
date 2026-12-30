@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T145916628-44489-ace44c",
+ "chat_id": "T-20261230-0137",
+ "ts": "2026-12-30T14:59:16.628+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Plan｜SIP-03｜檔 T-20261230-0137__SIP-03_ARCHIVE_PLAN_v1.md（sha8 e9594037／4340 B，chapter lib-20261230145824-f80084）；①掃 API library q=SIP-03 → 7 命中（逐件 node id＋sha256 見卡 §2）＋本地散落 4 件（path＋size＋sha8 見卡 §3）；②清單（來源／檔名／用途估）見卡 §2–§3；③node id＋sha256 記於卡 §2；④掃完（未掃完＝未完）。已入 library：lib-20261230145824-833616：SIP-03_ARCHIVE_SEAL_20261230.zip"
+}
