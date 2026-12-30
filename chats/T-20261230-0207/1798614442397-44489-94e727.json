@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150722397-44489-94e727",
+ "chat_id": "T-20261230-0207",
+ "ts": "2026-12-30T15:07:22.397+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Generate｜outboundcolor｜檔 T-20261230-0207__outboundcolor_CYCLE_GENERATE_v1.md（sha8 e42ffc1f／1693 B，chapter lib-20261230145825-88bdf7）；①DDL 三件套（ob_master_staging.py --print-ddl／--check／--apply／--rollback）＋EO-1..4；②卡入 API library；③UAT 表未存在＝BLOCKED（唔當 FAIL）；④記 doc sha16 15def40734b2e87e。已入 library：lib-20261230145825-92d1af：TABLE_outboundcolor_CYCLE_CARD_20261230.zip"
+}
