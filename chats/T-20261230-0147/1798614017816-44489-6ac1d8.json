@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150017816-44489-6ac1d8",
+ "chat_id": "T-20261230-0147",
+ "ts": "2026-12-30T15:00:17.816+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Generate｜SIP-13｜檔 T-20261230-0147__SIP-13_ARCHIVE_GENERATE_v1.md（sha8 f75fe9d4／2239 B，chapter lib-20261230145824-3bf203）；①值 9 件→已在館（記 node／chapter id＋sha256）／本輪入館 ref book lib-20261230145533-67d0ef（chapter lib-20261230145533-f411b5／f63395）；②冇價值→move /tmp/ 0 件（無 mv）；③逐件有去向（值 9／唔值 2）、0 未處理；④記 node id＋sha256（卡 §1）。已入 library：lib-20261230145824-62a930：SIP-13_ARCHIVE_SEAL_20261230.zip"
+}
