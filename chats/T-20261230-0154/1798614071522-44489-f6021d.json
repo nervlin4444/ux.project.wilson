@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150111522-44489-f6021d",
+ "chat_id": "T-20261230-0154",
+ "ts": "2026-12-30T15:01:11.522+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Check｜SIP-15｜檔 T-20261230-0154__SIP-15_ARCHIVE_CHECK_v1.md（sha8 10b34695／3028 B，chapter lib-20261230145824-1193b9）；①逐件判 11／11（library 7＋本地 4）：值 9／唔值 2，逐件寫理由（卡 §1）；②0 漏判；③UAT L5 候選只記指針、唔硬配（卡 §3）；④記 node id＋sha256。已入 library：lib-20261230145824-5890ef：SIP-15_ARCHIVE_SEAL_20261230.zip"
+}
