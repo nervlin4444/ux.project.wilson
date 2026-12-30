@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121416765-60389-de939d",
+ "chat_id": "T-20261230-0230",
+ "ts": "2026-12-30T12:14:16.765+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 2/9 Build：library 交付物 3 件 — lib-20261228233431-4c0c48（01_SIT需求卡/11_POS_BufferOrder_需求卡.md，sha8 1f86e633）；lib-20261228233432-525e5e（04_規格/BUFFER_ORDER_OUTCOME_20261104.md，sha8 a54dc7e6）；lib-20261228233432-204615（04_規格/SPEC-BUF-SWAPI-001_BufferOrder_POS_Swagger_spec_60789_20261105.md，sha8 4427579c）；本地殘留：governance_nine_gates_20261230/（治理報告副本，owner P-團隊主管）；詳見 GOVERNANCE_NINE_GATES_BUFFER_20261230.md sha8 72cff360｜已入 library：lib-20261230121000-5bfcf4：GOVERNANCE_NINE_GATES_BUFFER_20261230.zip"
+}
