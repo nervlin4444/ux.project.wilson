@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150623644-44489-f2551c",
+ "chat_id": "T-20261230-0198",
+ "ts": "2026-12-30T15:06:23.644+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Check｜PS-02_WPCare｜檔 T-20261230-0198__PS-02_WPCare_CYCLE_CHECK_v1.md（sha8 3cb0553b／1447 B，chapter lib-20261230145824-c1fab1）；①四套對照 4 欄逐欄核＋3 條撞號紅線逐條掃；②缺口逐項（缺咩＋去邊度搵＋owner=planner）；③0 漏列（卡 §4）。已入 library：lib-20261230145824-87aa76：MODULE_PS-02_WPCare_CYCLE_CARD_20261230.zip"
+}
