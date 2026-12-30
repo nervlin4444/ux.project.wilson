@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121159226-60389-1b83e0",
+ "chat_id": "T-20261230-0236",
+ "ts": "2026-12-30T12:11:59.226+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 6/9 Stage：真打三類 log：DEV MySQL ux_wilson_new（120.79.28.117:13308）L5 實寫 api_process_log 134 行／api_ledger 134 行／tk_trueplay_log 9 行（run_id DLV-TP-20261229-200201，每行帶 api_code/run_id/src_scn_cd）；log 檔在 library lib-20261229201802-4cd935（DELIVERY_L4L5_TRUEPLAY_20261229.zip）；查詢入口＝DEV MySQL 三表；0 外部環境污染（只寫 DEV）；詳見 GOVERNANCE_NINE_GATES_DELIVERY_20261230.md sha8 deb648f5｜已入 library：lib-20261230120953-5ff06f：GOVERNANCE_NINE_GATES_DELIVERY_20261230.zip"
+}
