@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T143923172-44489-73d818",
+ "chat_id": "T-20261229-0018",
+ "ts": "2026-12-30T14:39:23.172+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：lib-20261230143639-a42619：STOCKTAKE_A1-A6_EO_REPORT_v2_20261230.md｜A5 GetClosingInventoryLookup v2 新契約 EO：4 場景（closing scope 全量 10 欄多行／舊 key_* 400 fail-closed／查無 200 空集合／fallback 4-4）；chapter LIB-CKL-T-20261229-0018 verified=True。 共 6 份 v2 合併版 STOCKTAKE_A1-A6_EO_REPORT_v2_20261230.md（sha8 fdd78d78；lib-20261230143639-a42619）；6 份 materials 均 validate 0 err；舊契約 0 殘留（accbilstock/XHQ/ux_wilson_uat.Result/seq_no）。"
+}
