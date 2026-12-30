@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150221737-44489-058df4",
+ "chat_id": "T-20261230-0164",
+ "ts": "2026-12-30T15:02:21.737+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Archive/Evaluate｜SIP-22｜檔 T-20261230-0164__SIP-22_ARCHIVE_EVALUATE_v1.md（sha8 948885a5／1140 B，chapter lib-20261230145824-b3ba98）；①重掃 q=SIP-22 → 6（一致）／本地 4（一致）→ 未處理殘留 0；②一行 **PASS**（依據：掃 2 軸齊、判 10／10 0 漏判、逐件有去向、封存卡 4 檔在館）；③node id＋sha256 見卡 §3。已入 library：lib-20261230145824-2ae653：SIP-22_ARCHIVE_SEAL_20261230.zip"
+}
