@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121317447-60389-7e9d85",
+ "chat_id": "T-20261230-0241",
+ "ts": "2026-12-30T12:13:17.447+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 5/9 Transform：workflow_api 全屬本 pipeline 綁定清單（8 個，含 Governance）；命名異常 0（0）；API Admission 4 行真重複已標待刪；詳見 GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.md sha8 08aae50a｜已入 library：lib-20261230120956-26b248：GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.zip"
+}
