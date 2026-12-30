@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121919573-60389-3ecabe",
+ "chat_id": "T-20261210-014",
+ "ts": "2026-12-30T12:19:19.573+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT 遺留素材行 T-20261210-014（014）：三件素材核對齊 — ①DDL `config/metadata/stocktake/T-20261215-313.json` v12 sha256 54388e15c2028e35ee86609ff3f364b996f083769db0f51c5ecc998c9ee7fd5f（9 表 109 欄；逐表 closing 25／result 22／uncounted 13／dataset 12／stock 11／serial 9／stock_move 8／doa_inventory 5／item_attr 4）；②樣本庫 `/Users/kevinlinz/WorkBuddy/automation-2026-12-13-02-07-17/P-TCSIM-2/data/sk1229_run1/stocktake.db` sha256 c1e364e354fb54c15b7f3518af6d2af7a83b00412c60658d7ceff7ad3322d63b（14 表；st_template 9／st_batch 9／closing 1）；③接口清單 `docs/DOC_PIPELINE_STOCKTAKE_API_20261222.md` sha256 fb4caaeda3ca21da8a68ace8ccdee76fa4ed6253db07574ac5aa5f5b6f2f0dee（A1–A6 6 支）。報告 STOCKTAKE_MATERIALS_THREE_ITEMS_20261230.md sha256 819b286da12bb03a43d03f9d09e294753a4033dd7de2cebadc5b0248bfd686b6（sha8 819b286d）。已入 library：lib-20261230121902-55a3ce：STOCKTAKE_LEGACY_1210_MATERIALS_REVIEW_20261230.zip"
+}
