@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121449321-44489-4d04aa",
+ "chat_id": "T-20261221-888",
+ "ts": "2026-12-30T12:14:49.321+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 888 交件（wiki 召回檢核＋實跑）：doc_wiki_search×3＋doc_wiki_fanout（keywords SIP_OUT_W18／createDeposit／SAP outbound staging → verdict insufficient、hit_rate 0.0%）；本次新增條目 0 → 「非業務內容」掃描 vacuous 唔算通過；doc_id 對工單無法檢（887 未入庫）→ 前置同 G-887-1，wiki 需求索引覆蓋 0% 屬真缺口。｜已入 library：lib-20261230121307-e8010b：T-20261221-888__PUBLISH_GENERATE_888_WIKI_RECALL_20261230.md"
+}
