@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121442923-44489-57a167",
+ "chat_id": "T-20261221-887",
+ "ts": "2026-12-30T12:14:42.923+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 887 交件（入庫檢核，如實未入庫）：上游 891／893 Transform 產出＝REQUEST_SAMPLES（唔係 REC／TC md）＋冇 workorder_manifest.json；library REC_SIP_OUT／TC_SIP_OUT 0 命中；wilson.db ticket LIKE %SIP_OUT% = 0 條 → 無貨可入庫、唔造假工單。12 欄 payload 草案已列；記 gap G-887-1 等主任／主人指示。｜已入 library：lib-20261230121307-1092bd：T-20261221-887__PUBLISH_GENERATE_887_DB_TICKET_INTERLOCK_20261230.md"
+}
