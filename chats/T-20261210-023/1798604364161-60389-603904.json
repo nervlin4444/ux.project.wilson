@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121924161-60389-603904",
+ "chat_id": "T-20261210-023",
+ "ts": "2026-12-30T12:19:24.161+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT 遺留行 T-20261210-023（023）：客戶回覆 7 項逐項對照 DDL（0 加欄；key_val/key_type/key_scan 屬 A5 API 契約非 DDL；CreateBy 無；batch_seq_no 有；stock_type 有；A7 廢棄；PascalCase 不改 DDL）；DDL diff N/A。報告 STOCKTAKE_DDL_REVIEW_CLIENT_REPLY_20261230.md sha256 8ec01aeb6709dc51b45c160a66c9ee5596714dbc2872ccabefc34ceb0cd65df3（sha8 8ec01aeb）。已入 library：lib-20261230121902-55a3ce：STOCKTAKE_LEGACY_1210_MATERIALS_REVIEW_20261230.zip"
+}
