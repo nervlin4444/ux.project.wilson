@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T151439783-44489-df3fe1",
+ "chat_id": "T-20261230-0330",
+ "ts": "2026-12-30T15:14:39.783+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：lib-20261230151202-5d2f1c：STOCKTAKE_A1-A6_EO_REPORT_v3_20261230.md｜A2 CreateRefreshClosing v3 EO：7 場景；修 P0-2（resp_err_code）／P0-3（已關帳 -997、同批未結再 Create -996）／P0-6 login_id＋device_id；B-2／B-4 模板 2 batch_seq_no＋closing filter 欄／B-8；補 TC-09 -996、TC-02 401；chapter LIB-CKL-T-20261230-0330 verified=True。"
+}
