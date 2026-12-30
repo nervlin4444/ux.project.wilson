@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121411402-44489-853846",
+ "chat_id": "T-20261221-881",
+ "ts": "2026-12-30T12:14:11.402+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 881 交件（Publish Plan 上游工序清單）：API 實查上游 211 行全 Done（Cycle 63／Build 65／Extract 60／Validate 12／Transform 3／Stage 4／Audit 4）；一頁清單 211 行已配 kp_id（AA-<GATE>-<序>）＋library_ref chapter＋sha8（sha256 重算）。gap：126 行舊閘 evidence 文字欄空（以 library chapter 代）＋sha8 係重算值非宣稱值。｜已入 library：lib-20261230121306-74e0fd：T-20261221-881__PUBLISH_PLAN_881_UPSTREAM_KP_LIST_20261230.md"
+}
