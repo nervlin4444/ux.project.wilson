@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121501011-60389-b9423a",
+ "chat_id": "T-20261230-0246",
+ "ts": "2026-12-30T12:15:01.011+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 6/9 Stage：POS Deposit Buffer Order API 無 POS Server 真打三類 log（本 pipeline 未有 process log／error log／ledger 真打紀錄；N/A／缺口，owner：P-TCSIM-2；0 外部環境污染）；詳見 GOVERNANCE_NINE_GATES_BUFFER_20261230.md sha8 72cff360｜已入 library：lib-20261230121000-5bfcf4：GOVERNANCE_NINE_GATES_BUFFER_20261230.zip"
+}
