@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T155342883-44489-0750fb",
+ "chat_id": "T-20261230-0217",
+ "ts": "2026-12-30T15:53:42.883+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 更正（2026-12-30 15:5x）｜表名錯配更正：outboundtagprice 係別名，真表＝outboundpricebook（id 11 wilsonOutboundPricebook；28 欄／36,459 行；鍵 ItemNo＋ConditionType＋LocationCode；src trx_price_tag；backend uxdocproductpricebook） → 唔另建。已入 library：lib-20261230155206-955b92：SAP_OUTBOUND_OBM_ERRATA_LESSONS_20261230.zip"
+}
