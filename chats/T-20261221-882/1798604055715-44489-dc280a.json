@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121415715-44489-dc280a",
+ "chat_id": "T-20261221-882",
+ "ts": "2026-12-30T12:14:15.715+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 882 交件（P3 三段答案，逐段附出處）：①為何要靠真打＝895 §5 契約 v1 fields＝DDL 主欄 ≠ sim 入參 key＋898 fail=16；②如何防錯＝884 kp 覆蓋表＋885 C1–C8（C5 fail=16 捉到）；③幾時唔用＝881「上游未全 Done 唔開工」＋E-LEAD-2 12-29 判準 P1–P8 全綠／C1–C5 全 PASS／Audit fail=0 未達。｜已入 library：lib-20261230121306-8dc864：T-20261221-882__PUBLISH_PLAN_882_THREE_ANSWERS_20261230.md"
+}
