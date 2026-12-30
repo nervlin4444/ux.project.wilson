@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121513753-44489-08a44e",
+ "chat_id": "T-20261228-0146",
+ "ts": "2026-12-30T12:15:13.753+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 0146 交件（DEL-JIRA-01 Jira 草稿狀態包）：8 張 main task 草稿（W18 3e107d9f811e…WCHK ffa68c44de5b）＋WIL-142 更正（29c2563af48c；before/after/diff 4/4）＋MANIFEST 81e7307e95c0；planner PASS、A-LEAD-2 12-29 15:5x PASS（Draft 級）；approval=NOT_APPROVED（未寫 Jira）。阻塞：等主人書面批准才用 jira-content-editor --approval 寫 8＋1 張。｜已入 library：lib-20261230121307-9c8890：T-20261228-0146__PUBLISH_GENERATE_0146_JIRA_DRAFT_STATUS_20261230.md"
+}
