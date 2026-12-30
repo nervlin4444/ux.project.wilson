@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121305864-60389-143674",
+ "chat_id": "T-20261230-0225",
+ "ts": "2026-12-30T12:13:05.864+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 4/9 Validate：Done 246 行；evidence 空白 82 行（歷史批次蓋 Done 行，樣本 T-20261215-836, T-20261215-835, T-20261215-838, T-20261210-021, T-20261216-841, T-20261216-840；owner P-LEAD-2/P-團隊主管 待裁）；含 sha8 行 148；抽檢重跑驗收命令 PASS（見報告 §4）；詳見 GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.md sha8 08aae50a｜已入 library：lib-20261230120956-26b248：GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.zip"
+}
