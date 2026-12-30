@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150527535-44489-9097ca",
+ "chat_id": "T-20261230-0190",
+ "ts": "2026-12-30T15:05:27.535+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Check｜8_SAP_CouponAlloc｜檔 T-20261230-0190__8_SAP_CouponAlloc_CYCLE_CHECK_v1.md（sha8 bc52d6b0／1347 B，chapter lib-20261230145824-e453f1）；①四套對照 4 欄逐欄核＋3 條撞號紅線逐條掃；②缺口逐項（缺咩＋去邊度搵＋owner=planner）；③0 漏列（卡 §4）。已入 library：lib-20261230145824-a9b3b7：MODULE_8_SAP_CouponAlloc_CYCLE_CARD_20261230.zip"
+}
