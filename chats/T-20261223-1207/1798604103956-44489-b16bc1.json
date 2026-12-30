@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121503956-44489-b16bc1",
+ "chat_id": "T-20261223-1207",
+ "ts": "2026-12-30T12:15:03.956+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 1207 交件（Transform 陳舊內容修復包）：4 類實錘 — NEED_SOURCE_ANCHOR 1 處（修訂行 6）／alpha 引用 2 處（行 5、6）／未執行步 \"-\" 4 行（4_SAP_Product SC-WP_ITEM_INFO-001／002 st5／st6）／渲染缺口 md 8 塊 vs 全量 11 塊（3 塊 TR 未入）。規則：補源錨＋md_to_xlsx 正典線補渲染；阻塞同 1202（md 係 pilot2 節錄 45 塊 vs 全量 141）→ 等主人裁定，未改字。｜已入 library：lib-20261230121307-e86d41：T-20261223-1207__TRANSFORM_GENERATE_1207_STALE_FIX_PACK_20261230.md"
+}
