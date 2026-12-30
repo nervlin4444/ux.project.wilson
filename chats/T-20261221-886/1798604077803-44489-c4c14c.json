@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121437803-44489-c4c14c",
+ "chat_id": "T-20261221-886",
+ "ts": "2026-12-30T12:14:37.803+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 886 交件（真源三份＋wiki 召回）：doc 1874 sha256 5b46e9c6…／doc 1609 sha256 15def407…／library chapter lib-20261229160238-ab8e02（REQUEST_SAMPLES ALL sha8 3fd43388）；範圍＋靈魂三問＋Non-goals 每項有出處；wiki 實跑 doc_wiki_search×3（hit@1 3/3 寬鬆判法）＋doc_wiki_fanout（verdict insufficient、database_hit_rate 0.0%）。gap：嚴格「標題字面命中排第一」未達。｜已入 library：lib-20261230121307-9eaac1：T-20261221-886__PUBLISH_CHECK_886_TRUTH_SOURCES_WIKI_20261230.md"
+}
