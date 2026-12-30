@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150820867-44489-857930",
+ "chat_id": "T-20261230-0215",
+ "ts": "2026-12-30T15:08:20.867+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Generate｜outboundsku｜檔 T-20261230-0215__outboundsku_CYCLE_GENERATE_v1.md（sha8 cd3557e7／1862 B，chapter lib-20261230145825-856444）；①DDL 三件套（ob_master_staging.py --print-ddl／--check／--apply／--rollback）＋EO-1..4；②卡入 API library；③UAT 表未存在＝BLOCKED（唔當 FAIL）；④記 doc sha16 15def40734b2e87e。已入 library：lib-20261230145825-6086ab：TABLE_outboundsku_CYCLE_CARD_20261230.zip"
+}
