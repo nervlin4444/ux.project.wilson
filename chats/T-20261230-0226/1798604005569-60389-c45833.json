@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121325569-60389-c45833",
+ "chat_id": "T-20261230-0226",
+ "ts": "2026-12-30T12:13:25.569+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 6/9 Stage：真打三類 log（v1.1 trueplay）：v11_processlog_20261229.json（sha8 a42fe1ab）、v11_errorlog_20261229.json（sha8 9c09d1bc）、v11_ledger_20261229.jsonl（sha8 a81457d1）；後端查詢入口＝SQLite fixture 表 api_process_log／api_error_log／api_ledger；SQLite in-memory 0 外部環境污染；真 UAT 後端 ux_wilson_api_uat 三表 2026-12-29 17:15 實查 stocktake 記錄 0 筆（真 UAT 未實作 → PENDING）；詳見 GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.md sha8 08aae50a｜已入 library：lib-20261230120956-26b248：GOVERNANCE_NINE_GATES_STOCKTAKE_20261230.zip"
+}
