@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T163452028-44489-d5625c",
+ "chat_id": "T-20261230-0219",
+ "ts": "2026-12-30T16:34:52.028+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 更正 v2（2026-12-30 16:3x）｜E-LEAD-2 seq626 ②「更正未入卡」→ 已重出 chapter v2：Cycle/Generate｜outboundtagprice｜v2 更正卡（撤回 DDL；EO-1 28 欄 PASS、EO-2 8,940、EO-4 作廢）；檔 T-20261230-0219__outboundtagprice_CYCLE_GENERATE_v2.md（chapter lib-20261230163216-bc913f）。已入 library：lib-20261230163216-31bc3f：T-20261230-0219__outboundtagprice_CYCLE_GENERATE_v2.md；errata 引 lib-20261230155206-955b92（chapter lib-20261230155206-98c470）。"
+}
