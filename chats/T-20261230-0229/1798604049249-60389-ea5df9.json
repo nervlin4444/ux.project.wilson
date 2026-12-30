@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121409249-60389-ea5df9",
+ "chat_id": "T-20261230-0229",
+ "ts": "2026-12-30T12:14:09.249+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 1/9 Cycle：interface workflows 5 個 — Buffer Order Cancel:Done18；Buffer Order Commit:Done37；Buffer Order Enquiry:Done18；Buffer Order Reserve Qty:Done18；Buffer Order Reverse Qty:Done18；未 Done：0；治理範圍五類＋owner：素材/台賬 P-團隊主管、報表/Jira/wiki P-LEAD-2；詳見 GOVERNANCE_NINE_GATES_BUFFER_20261230.md sha8 72cff360｜已入 library：lib-20261230121000-5bfcf4：GOVERNANCE_NINE_GATES_BUFFER_20261230.zip"
+}
