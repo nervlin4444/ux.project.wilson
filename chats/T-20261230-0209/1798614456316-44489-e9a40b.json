@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150736316-44489-e9a40b",
+ "chat_id": "T-20261230-0209",
+ "ts": "2026-12-30T15:07:36.316+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Plan｜outboundsize｜檔 T-20261230-0209__outboundsize_CYCLE_PLAN_v1.md（sha8 049055cc／3088 B，chapter lib-20261230145825-df6802）；①doc 1609 §2 本表行（接口→staging 表／業務鍵／backend／來源）照錄；②REQ-OBM-01..06 關本表逐條列驗收；③記 doc sha16 15def40734b2e87e＋node id＋sha256；④未取證照寫。已入 library：lib-20261230145825-bf00f9：TABLE_outboundsize_CYCLE_CARD_20261230.zip"
+}
