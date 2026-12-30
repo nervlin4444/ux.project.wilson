@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T150557191-44489-bc124e",
+ "chat_id": "T-20261230-0194",
+ "ts": "2026-12-30T15:05:57.191+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Cycle/Check｜S09_StockReturn｜檔 T-20261230-0194__S09_StockReturn_CYCLE_CHECK_v1.md（sha8 3aa53df5／1596 B，chapter lib-20261230145824-799222）；①四套對照 4 欄逐欄核＋3 條撞號紅線逐條掃；②缺口逐項（缺咩＋去邊度搵＋owner=planner）；③0 漏列（卡 §4）。已入 library：lib-20261230145824-9d8c08：MODULE_S09_StockReturn_CYCLE_CARD_20261230.zip"
+}
