@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121759686-60389-c6eada",
+ "chat_id": "T-20261229-0023",
+ "ts": "2026-12-30T12:17:59.686+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-1229-08【補做】SK-1229 v1.2 trueplay TS-33–TS-38 6/6 PASS（fixture 真打；真 UAT 後端未實作標 PENDING）：TS-33 process log 10 筆（unique request 10／SQL/params/response_rows/ts 10-10／A1–A6 齊）；TS-34 error log 1 筆（400／-999／closing_id 不存在）；TS-35 ledger 1 筆（closing_id=1／revise_no=1／accepted 10305／rejected 0）；TS-36 當日筆數差 0；TS-37 按介面 A1 1/A2 1/A3 3/A4 3/A5 1/A6 1＝10；TS-38 規格 REC v1.2 §2.3＋§2.4 欄位／時機／口徑齊。報告 TRUEPLAY_SK1229_V12_TS33_38_20261230.md sha256 4eedbb2660ca0ba25130dba502a580c534c8c61cce0d7fc00b4ec34277ce4e09（sha8 4eedbb26）＋SK1229_V12_TS33_38_RESULT_20261230.json。已入 library：lib-20261230121741-397433：SK1229_V12_TRUEPLAY_TS33_38_20261230.zip"
+}
