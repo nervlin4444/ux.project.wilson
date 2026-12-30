@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121454787-44489-4fe808",
+ "chat_id": "T-20261221-889",
+ "ts": "2026-12-30T12:14:54.787+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 889 交件（P8 一行判定）：**FAIL**。依據：898 Stage FAIL（fail=16／PASS=0）＋902 Audit FAIL（fail=16／未檢=0）＋C5 C7 FAIL → P1–P8 未全綠／C1–C5 未全 PASS／Audit fail≠0。指名：kp AA-Stage-004／AA-Audit-004；16 條 TC 全 FAIL；根因 契約 v1 fields vs sim 入參 key 未對齊（895 §5／897 §4）。｜已入 library：lib-20261230121307-49912a：T-20261221-889__PUBLISH_EVALUATE_889_VERDICT_20261230.md"
+}
