@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121508401-44489-ec80b0",
+ "chat_id": "T-20261228-0142",
+ "ts": "2026-12-30T12:15:08.401+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 0142 交件（Validate 契約 v1 機驗包）：7 支 chapter＋sha8 重算 7／7 相符（001 d57fb765 unfrozen gap 3 條／005 40503442／009 cf7b51bd／013 2dd27186／017 c0d76281／021 148b61a4／025 cf6723a5，全部 v1）；機驗 15 支＝14 PASS／1 BLOCKED（AB-001）／0 FAIL。gap：7 支 endpoint.source 仍寫已作廢 config/api_ledger.json → 需 v2 supersedes；契約正本在 library 唔在 Claw config 目錄。｜已入 library：lib-20261230121307-375ece：T-20261228-0142__VALIDATE_CHECK_0142_CONTRACT_V1_PACK_20261230.md"
+}
