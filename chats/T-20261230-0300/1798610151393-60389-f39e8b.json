@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T135551393-60389-f39e8b",
+ "chat_id": "T-20261230-0300",
+ "ts": "2026-12-30T13:55:51.393+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata Management｜Build/Plan（素材渠道清單（Jira fields／issue types／statuses／labels／links／attachm）：由 ux-jira-prober（doc_jira_metadata_collect.py）執行；渠道／素材入 library 對賬：snapshot 4 件（JSON／MD／MANIFEST／ZIP）已入 library lib-20261230135522-c918aa；sha256 對齊；核心 endpoint 9/9 OK。Jira metadata snapshot JIRA_METADATA_20261230_135447（JSON sha256 b747388fae3f…／MD sha256 d9d7a9ad521f9dfd17a5831e8af82cefcbf5d596dcbfda62d8632db48e4a99b5；library lib-20261230135522-c918aa）：server 10.3.5；fields 111／issue_types 17／statuses 11／status_categories 4／priorities 7／resolutions 6／projects 35／issue_link_types 23／permission_schemes 1；project WIL（issueTypes 17、components 0、versions 0）。A-團隊主管（A-LEAD）簽署 deployed；批核 A-LEAD-2。已入 library：lib-20261230135522-c918aa：JIRA_METADATA_20261230_135447.zip"
+}
