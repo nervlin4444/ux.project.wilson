@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T151427277-44489-4e11e5",
+ "chat_id": "T-20261230-0329",
+ "ts": "2026-12-30T15:14:27.277+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：lib-20261230151202-5d2f1c：STOCKTAKE_A1-A6_EO_REPORT_v3_20261230.md｜A1 GetBatchList v3 EO：6 場景；修 P0-5（14 欄、無 is_selected、沉底 data[-1] SELECTED、A1→A2→A1 三步）／P0-6（login_id＋device_id）／B-3 st_batch EXPIRED／B-6／B-7；補 TC-19 stock_type→400、TC-41 03:00 boundary；chapter LIB-CKL-T-20261230-0329 verified=True。"
+}
