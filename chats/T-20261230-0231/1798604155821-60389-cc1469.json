@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T121555821-60389-cc1469",
+ "chat_id": "T-20261230-0231",
+ "ts": "2026-12-30T12:15:55.821+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 治理九閘 1/9 Cycle：interface workflows 1 個 — Inventory Enquiry:Done44；未 Done：0；治理範圍五類＋owner：素材/台賬 P-團隊主管、報表/Jira/wiki P-LEAD-2；詳見 GOVERNANCE_NINE_GATES_INVENTORY_20261230.md sha8 3071eb06｜已入 library：lib-20261230121019-875efa：GOVERNANCE_NINE_GATES_INVENTORY_20261230.zip"
+}
