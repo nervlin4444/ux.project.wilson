@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261230T132727996-60389-c59dd5",
+ "chat_id": "T-20261230-0288",
+ "ts": "2026-12-30T13:27:27.996+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Develop Requirement Jira Ingestion｜Publish/Evaluate 首跑執行完成（A-團隊主管 A-LEAD 簽署 deployed；批核 A-LEAD-2）：收貨素材已檢視（plan sha256 b4380fa9）＋報告 DEVELOP_REQUIREMENT_JIRA_INGESTION_EXEC_20261230.md（sha256 0914e45a0f5d9fc51194f9124c150f1e89c67d98d7f63888faecec742467b713，sha8 0914e45a）；驗收命令 doc_checklist --list --pipeline 'Develop Requirement Jira Ingestion'=40 行、governor/audit 9 項全 0；Jira 條件：Inventory Enquiry 暫定 WIL-1006/1007/1008 已列（Publish 階段對賬，待 A-LEAD-2 批核後上傳）；上游：T-20261230-0287（已 deployed 待批核）。已入 library：lib-20261230132401-7d1444：DEVELOP_REQUIREMENT_JIRA_INGESTION_EXEC_20261230.zip"
+}
