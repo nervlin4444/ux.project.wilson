@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102613025-44489-2fbf6e",
+ "chat_id": "T-20261230-0414",
+ "ts": "2026-12-31T10:26:13.025+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0414｜Cash Adjustment｜Publish Evaluate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102552-8a5d36：T-20261230-0414__S12_PUBLISH_EVALUATE_v1.md（sha256 241be6aa3dd35c8b25af469dee7074216b5d5ec405a6a3c48798c53f3bb55f27；809 B）。驗收逐條：①讀回逐件核 16/16 相等；②一行 verdict **PASS**（交付物 16/16 在館、sha 全等）；③node＋sha256 已記；④殘留 0（另註 4 行阻塞唔屬 publish 殘留）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102552-0c90e3，zip sha256 809202cfe23c497963caddf3b05b1b8755fe7110f98623129b89e1213fade8cc）；manifest chapter lib-20261231102552-724191。"
+}
