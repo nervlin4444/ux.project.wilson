@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102310646-44489-83208b",
+ "chat_id": "T-20261230-0521",
+ "ts": "2026-12-31T10:23:10.646+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0521｜Sales Related Ledger｜Audit Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102253-227d06：T-20261230-0521__S16_AUDIT_GENERATE_v1.md（sha256 86b0da321a8987ddd261d1f85321e3598f0ccb13c2b1304f7a58f2afa93ef810；1858 B）。驗收逐條：①稽核報告逐項 4 項（項／結果／依據＝違規列數 n）→ PASS 0／FAIL 4；②已入 library（同批 zip）；③簽名 workbuddy:uxsoft 蝦仁 44489＋script sha16；④唔自認 PASS（照實記 verdict FAIL）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102253-03970d，zip sha256 17aaaa4c870e0afc8540d8d03fe605d0940076291e8522ffd614c38dfacbf5f1）；manifest chapter lib-20261231102253-d3f982。"
+}
