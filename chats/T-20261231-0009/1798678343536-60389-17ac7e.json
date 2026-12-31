@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T085223536-60389-17ac7e",
+ "chat_id": "T-20261231-0009",
+ "ts": "2026-12-31T08:52:23.536+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Create Order｜Extract/Plan（邊界詞／schema（Jira metadata 欄位定義：fields／issue types／statuses））：抽取：Audit Plan 素材清單逐件 path＋sha8（1 件）；代表 `plan_w19_order.md` sha8 7a96ca57。素材包 DELIVERY_W19_MATERIALS_20261231.zip（68 件，sha8 cf1ff249）INDEX DELIVERY_W19_INDEX_20261231.md sha8 dff62c3a；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231085012-3e29f2：DELIVERY_W19_MATERIALS_20261231.zip"
+}
