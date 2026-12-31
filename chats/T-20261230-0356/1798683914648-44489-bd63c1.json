@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102514648-44489-bd63c1",
+ "chat_id": "T-20261230-0356",
+ "ts": "2026-12-31T10:25:14.648+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0356｜Inter-Shop Transfer｜Publish Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102505-902091：T-20261230-0356__S09_PUBLISH_CHECK_v1.md（sha256 68d91df95e95fd278aa350db075d8e82069a25e2998e3de547cc9f3f97bc6fae；2027 B）。驗收逐條：①逐件 sha256 實算（本地檔重算＋library 讀回）16/16 一致；②齊 16／缺 0；③輸出逐件 sha16 表列；④缺件即未齊 → 無缺 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102505-36c58f，zip sha256 023dd2afe45a0a4fe63e917c3db27854fc2a374dd10912a92eecc3d75dc5791b）；manifest chapter lib-20261231102505-d6460a。"
+}
