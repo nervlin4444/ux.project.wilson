@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T101405272-60389-ad1b74",
+ "chat_id": "T-20261230-0282",
+ "ts": "2026-12-31T10:14:05.272+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Develop Requirement Jira Ingestion｜Audit/Check（逐格核素材（row→evidence→library→sha））：審計：逐格核 row→evidence→library→sha；機械 18 PASS／0 FAIL；report_gate=0。素材包 DEVELOP_REQUIREMENT_JIRA_INGESTION_MATERIALS_20261231.zip（16 件，sha8 1c323f43）；真源 76ebe195／579e809c（pre-fix a018509f／726a72bf）；truth node lib-20261231095200-4c30bb；A-團隊主管（A-LEAD）簽署 deployed；批核 A-LEAD-2；Jira 未上傳。已入 library：lib-20261231100947-5b4ed8：DEVELOP_REQUIREMENT_JIRA_INGESTION_MATERIALS_20261231.zip"
+}
