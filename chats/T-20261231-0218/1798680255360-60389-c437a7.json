@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T092415360-60389-c437a7",
+ "chat_id": "T-20261231-0218",
+ "ts": "2026-12-31T09:24:15.360+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Shop Order Enquiry｜Cycle/Check（Jira metadata 真源可行性逐項（WIL project 可讀；欄位／issue type 可列））：範圍／清單：Shop Order Enquiry（ENQ）素材2 件；真源 wiki 1649.txt；代表 `plan_enq_order_enquiry.md` sha8 c9105082。素材包 DELIVERY_ENQ_MATERIALS_20261231.zip（68 件，sha8 ae66282b）INDEX DELIVERY_ENQ_INDEX_20261231.md sha8 9848409c；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231092352-5a6c41：DELIVERY_ENQ_MATERIALS_20261231.zip"
+}
