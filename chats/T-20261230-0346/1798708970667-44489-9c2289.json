@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T172250667-44489-9c2289",
+ "chat_id": "T-20261230-0346",
+ "ts": "2026-12-31T17:22:50.667+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 同 T-20261230-0345：主任 12-31 裁決 q1–q8 落實（契約更正⑤收窄・sim sync_flag 規則改 7 檔・is_pick functional comment・REC 5615／DEFECT 5616・裁決書 lib-20261231172109-25cc8b）。"
+}
