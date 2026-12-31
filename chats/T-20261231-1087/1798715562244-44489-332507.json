@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T191242244-44489-332507",
+ "chat_id": "T-20261231-1087",
+ "ts": "2026-12-31T19:12:42.244+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-1087（verified=True）｜Generate PDF Official Receipt（PDF）Cycle/Generate 交付（檔 T-20261231-1087__DELIVERY_PDF_Generate_PDF_Official_Receipt_Cycle_Generate_20261231.md，sha8 1a71a521）；素材索引 PDF＝LIB 節點（見報告）；ADDENDUM v6＝lib-20261231172106-14d408；真源：v2 素材包＋ADDENDUM v6＋Jira（見報告）；zip book lib-20261231190921-bce38f。"
+}
