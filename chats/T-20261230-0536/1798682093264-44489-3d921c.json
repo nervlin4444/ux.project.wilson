@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095453264-44489-3d921c",
+ "chat_id": "T-20261230-0536",
+ "ts": "2026-12-31T09:54:53.264+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0536｜Repair & Damage Transaction｜Validate Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095423-caf1db：T-20261230-0536__S17_VALIDATE_CHECK_v1.md（sha256 d1799cc03db4048dfdf785f6187d93e8122e89aaca84853a8c98e8e390b9fac6；7147 B）。驗收逐條：①UAT staging 表實查 inboundsales_service COUNT(*) 73／欄 71；inboundsales_service_status_log COUNT(*) 116／欄 7；inboundsales_service_stock_link COUNT(*) 4／欄 10；②欄數／值域／基數核（information_schema＋GROUP BY 原文）；③異常列：V5 必填欄空值：case_no 0；ref_type **53**、ref_status **51**、srv_status_id **71**、srv_type **73**；V6 值域：ref_type：`2`×17、`1`×2、**`0`×1**（`SS20-2611-100081-2`）→ 域外 1 行；V9 參照完整性（status_log／stock_link → service）：status_log 孤兒 **56 行**（全部屬 `TKSVC-20261207-*` 種子 case）；stock_link 孤兒 **2 行**（`TK；④SQL＋輸出原文見文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095423-6075a3，zip sha256 5e1392c609e69419185edc39e37a61b6eb35d59f2e85c6817a1a50216a5da5b5）；manifest chapter lib-20261231095423-bf7a5d。"
+}
