@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095256701-44489-9f646c",
+ "chat_id": "T-20261230-0476",
+ "ts": "2026-12-31T09:52:56.701+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0476｜Sales Transaction｜Extract Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095245-d9af97：T-20261230-0476__S15_EXTRACT_CHECK_v1.md（sha256 d9b925c7f9c2ce3ea92fba5cb7f3a68b7099f7a4644739070ce6d8e76f22f0cf；2286 B）。驗收逐條：①32/32 TC 逐條表核，缺漏 0（差集 ∅）；②需求 10/10 逐條對位（全部有 TC）；③缺口 0；④doc sha16 e6105077048ed48c＋node lib-20261230173735-e18de6＋body sha256 已記。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095245-bee235，zip sha256 28abc536f031864edd115a5f25304cc87b92912bfe746a3758ef9f99c38c7fc5）；manifest chapter lib-20261231095245-05165b。"
+}
