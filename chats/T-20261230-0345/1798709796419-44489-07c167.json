@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T173636419-44489-07c167",
+ "chat_id": "T-20261230-0345",
+ "ts": "2026-12-31T17:36:36.419+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 更正：工單改走 proj API（POST /api/v1/project/tickets）——sip-inb-rec-ispick-20261231=ticket 5632、sip-inb-defect-istar-20261231=ticket 5633（已 GET 讀回 total 2）。之前講「回收站還原 wilson.db（5615／5616）」作廢，還原檔已移出 skill 目錄 → /tmp/wilson.db_restored_20261231_tmp。ERRATA 入 library lib-20261231173610-6a96c3。"
+}
