@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T093325536-60389-54bcf1",
+ "chat_id": "T-20261231-0277",
+ "ts": "2026-12-31T09:33:25.536+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Received eShop / Welab Shop Pickup｜Audit/Plan（審計計劃（抽樣方法／覆蓋範圍））：審計：trueplay PASS 9/9（FAIL 0／NOT_PROBED 0）；素材 5 件。素材包 DELIVERY_P25_MATERIALS_20261231.zip（68 件，sha8 53d1e2f9）INDEX DELIVERY_P25_INDEX_20261231.md sha8 b37dc8fe；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231093010-973182：DELIVERY_P25_MATERIALS_20261231.zip"
+}
