@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T084347167-60389-d9954e",
+ "chat_id": "T-20261230-1294",
+ "ts": "2026-12-31T08:43:47.167+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Create Deposit｜Validate/Evaluate（出口判定（PASS／FAIL））：驗證：Validate Plan/Check/Generate/Evaluate 產物 7 件；freeze version＋sha256 對齊；代表 `T-20261227-0005_VALIDATE_PLAN_W18_20261227.md` sha8 08ec303f。素材包 DELIVERY_W18_MATERIALS_20261231.zip（67 件，sha8 19a52d01）INDEX DELIVERY_W18_INDEX_20261231.md sha8 6151f85a；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231084203-d76ffc：DELIVERY_W18_MATERIALS_20261231.zip"
+}
