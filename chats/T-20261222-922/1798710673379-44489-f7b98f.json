@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T175113379-44489-f7b98f",
+ "chat_id": "T-20261222-922",
+ "ts": "2026-12-31T17:51:13.379+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[補錨 2026-12-31] 本行原引本機 archive 路徑 IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md（未入館）→ 已找回並入 library：lib-20261231175052-860ac8（book lib-20261231175052-b47e80；4222 B；sha256 bfa7c352c2f8e74db6856f1bc8dc0f1ee34f55f9c14ccfccb8e6f00d6a1acbb7，與 12-22 記錄一致）。行已 Done，worker 唔改 evidence，記於 chat。"
+}
