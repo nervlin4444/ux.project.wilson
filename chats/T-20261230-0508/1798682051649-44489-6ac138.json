@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095411649-44489-6ac138",
+ "chat_id": "T-20261230-0508",
+ "ts": "2026-12-31T09:54:11.649+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0508｜Sales Related Ledger｜Validate Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095337-5e4ef2：T-20261230-0508__S16_VALIDATE_CHECK_v1.md（sha256 531be6259fe2f496bf4482f3424335290017ba459ae04b8eda8dcf5c3709a07a；7173 B）。驗收逐條：①UAT staging 表實查 inboundsales_deposit_list COUNT(*) 86／欄 92；inboundsales_deposit_add COUNT(*) 106／欄 18；②欄數／值域／基數核（information_schema＋GROUP BY 原文）；③異常列：V4 業務鍵唯一：**重複 2 組**，全部源自 `deposit_id IS NULL`（(NULL,0)×14、(NULL,1)×15 → 各成 1 組重複）；V5 必填鍵欄空值：deposit_list：deposit_id **29**、deposit_type 0、deposit_status 0、invoice_no 0；depo；V9 參照完整性（deposit_add → deposit_list）：**52 行** 孤兒（例：deposit_id 55／56／57…；另有 deposit_id NULL 1 行）；④SQL＋輸出原文見文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095337-ebc5a6，zip sha256 e6932ce297368d87976fe98c8cb058cb6636dc039ad6f66d735f096f358d35eb）；manifest chapter lib-20261231095337-662212。"
+}
