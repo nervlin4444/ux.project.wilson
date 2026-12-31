@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T093438856-60389-eae19f",
+ "chat_id": "T-20261231-0286",
+ "ts": "2026-12-31T09:34:38.856+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Received eShop / Welab Shop Pickup｜Archive/Check（四項統一檢查）：封存：Archive Plan/Check/Generate/Evaluate＋封存包 20 件；handoff 下一輪入口明確；代表 `T-20261228-0081_SIP_OUT_P25_ARCHIVE_PLAN_20261228.md` sha8 ce0776d7。素材包 DELIVERY_P25_MATERIALS_20261231.zip（68 件，sha8 53d1e2f9）INDEX DELIVERY_P25_INDEX_20261231.md sha8 b37dc8fe；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231093010-973182：DELIVERY_P25_MATERIALS_20261231.zip"
+}
