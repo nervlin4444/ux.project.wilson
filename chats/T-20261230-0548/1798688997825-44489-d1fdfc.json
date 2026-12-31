@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T114957825-44489-d1fdfc",
+ "chat_id": "T-20261230-0548",
+ "ts": "2026-12-31T11:49:57.825+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0548｜Repair & Damage Transaction｜Audit Check v2（時效窗）交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231114949-bd03f1：T-20261230-0548__S17_AUDIT_CHECK_v2.md（sha256 242b717298d8a8130ece71e5e24ab8ec650e8c76ee960d43697927e8b998790e；16734 B）。驗收逐條：①跑 script（命令＋rc=0，2026-12-31 11:48:27，cutoff 2026-11-10）；②輸出原文照錄（6 PASS／0 FAIL）；③FAIL 0；④輸出 sha16 已記；⑤素材變更（staging 落表：刪舊行＋由最新 L1 單據落新素材，逐句 SQL＋before/after 對賬）已記。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231114949-9e6c8c，zip sha256 cc889eebdfbd0ad438cc459dfbb7213db8c38d2191043d607c97f1f2f2f01661）；manifest chapter lib-20261231114949-6c1099。"
+}
