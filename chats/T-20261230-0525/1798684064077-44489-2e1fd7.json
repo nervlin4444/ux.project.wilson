@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102744077-44489-2e1fd7",
+ "chat_id": "T-20261230-0525",
+ "ts": "2026-12-31T10:27:44.077+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0525｜Sales Related Ledger｜Publish Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102729-d44284：T-20261230-0525__S16_PUBLISH_GENERATE_v1.md（sha256 dc762df76e3079c7422bf4990303d9a8214b24899d3b9723f2beffc37a322f20；1028 B）。驗收逐條：①上架＝POST /api/v1/library/import 200 ok（本接口 3 批 book，zip sha256 前16 列於文）；②read-back 對 sha 16/16 相等；③逐件 node id 見 Plan 表；④一致 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102729-9ed055，zip sha256 94f0c497cd889b7f8ac64888e64e3f52cfe9c9f5831ea79406cb47aa7be529a5）；manifest chapter lib-20261231102729-2f615c。"
+}
