@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095416949-44489-7fa0db",
+ "chat_id": "T-20261230-0509",
+ "ts": "2026-12-31T09:54:16.949+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0509｜Sales Related Ledger｜Validate Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095337-abfb8b：T-20261230-0509__S16_VALIDATE_GENERATE_v1.md（sha256 43ffe72f08026c025e9ecf54ce2aecc517e332a8c8ba836c5af122e60b589b9d；4001 B）。驗收逐條：①逐項評分 PASS 5／FAIL 3／BLOCKED 0（V4、V5、V9 FAIL）；②gap G1 deposit_list `deposit_id` NULL 29 行（連帶 `uk__deposit_list` 重複；G2 deposit_add `invoice_no` NULL 61 行；G3 deposit_add→deposit_list 孤兒 52 行（deposit_id 對不上）（owner E-團隊主管／期限 2026-12-31 18:00）；③來源 node＋sha256 已記；④數字全為 SQL 回傳原文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095337-ebc5a6，zip sha256 e6932ce297368d87976fe98c8cb058cb6636dc039ad6f66d735f096f358d35eb）；manifest chapter lib-20261231095337-662212。"
+}
