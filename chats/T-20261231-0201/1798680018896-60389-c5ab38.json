@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T092018896-60389-c5ab38",
+ "chat_id": "T-20261231-0201",
+ "ts": "2026-12-31T09:20:18.896+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Post Delivery｜Stage/Plan（staging 存放位置（素材工作區））：落 staging：Stage Plan/Check/Generate/Evaluate（P-TCSIM-1）4 件；代表 `STAGE_0092_W25_CHECK_20261228.md` sha8 ecbf3a08。素材包 DELIVERY_W25_MATERIALS_20261231.zip（68 件，sha8 8f13e41a）INDEX DELIVERY_W25_INDEX_20261231.md sha8 bbe48359；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231091726-2ee4a2：DELIVERY_W25_MATERIALS_20261231.zip"
+}
