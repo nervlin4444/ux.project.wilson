@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T203626106-44489-8e831f",
+ "chat_id": "T-20261231-1058",
+ "ts": "2026-12-31T20:36:26.106+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-1058（verified=True）｜Received eShop / Welab Shop Pickup（P25）Extract/Check 交付（檔 T-20261231-1058__DELIVERY_P25_Received_eShop_Welab_Shop_Pickup_Extract_Check_20261231.md，sha8 d13176dc）；素材索引 P25＋ADDENDUM v6 lib-20261231172106-14d408；zip book lib-20261231203250-e47f73。"
+}
