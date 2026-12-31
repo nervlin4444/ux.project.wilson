@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102126322-44489-8b4086",
+ "chat_id": "T-20261230-0381",
+ "ts": "2026-12-31T10:21:26.322+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0381｜Goods Receipt / DN-In｜Audit Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102112-29da72：T-20261230-0381__S10_AUDIT_GENERATE_v1.md（sha256 fa2a32986e86f8c5c865876241bd2145273aaadb7fa27eb07e745335f2b5b871；1814 B）。驗收逐條：①稽核報告逐項 7 項（項／結果／依據＝違規列數 n）→ PASS 6／FAIL 1；②已入 library（同批 zip）；③簽名 workbuddy:uxsoft 蝦仁 44489＋script sha16；④唔自認 PASS（照實記 verdict FAIL）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102111-8a6d20，zip sha256 ad95473567c9122134b198693216c8d6a4cc04f6ac89f4bc1e2e22a6388da260）；manifest chapter lib-20261231102112-3ac151。"
+}
