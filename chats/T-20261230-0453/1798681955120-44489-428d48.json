@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095235120-44489-428d48",
+ "chat_id": "T-20261230-0453",
+ "ts": "2026-12-31T09:52:35.120+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0453｜Store Stock Adjustment｜Validate Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095151-441e32：T-20261230-0453__S14_VALIDATE_GENERATE_v1.md（sha256 98091dbac63db2832a828b231d1c41069b471ff4a72ee2e6c8975c061dc674af；3539 B）。驗收逐條：①逐項評分 PASS 7／FAIL 2／BLOCKED 0（V4、V6 FAIL）；②gap G1 hdr `adj_no` 重複 1 組（`SA261100027` 整列重複 2 行）；G2 adj_reason_cd 域外 3 行（`A07`／`貨品破了`／空字串；hdr＋dtl 同步）（owner E-團隊主管／期限 2026-12-31 18:00）；③來源 node＋sha256 已記；④數字全為 SQL 回傳原文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095151-4f3a0c，zip sha256 bf82cff171ec02ac57353cafe8ad0e69c25ce58c92a7f2f64d8ee669535376ba）；manifest chapter lib-20261231095151-91beeb。"
+}
