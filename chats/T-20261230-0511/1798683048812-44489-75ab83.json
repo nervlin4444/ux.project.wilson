@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T101048812-44489-75ab83",
+ "chat_id": "T-20261230-0511",
+ "ts": "2026-12-31T10:10:48.812+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0511｜Sales Related Ledger｜Transform Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231101044-82c335：T-20261230-0511__S16_TRANSFORM_PLAN_v1.md（sha256 0042d7b309514cc148e25957b2853db6fd8d6eed96c9cc39dc31209a2a476091；10419 B）。驗收逐條：①來源→目標對照總覽（L1 候選表欄數實查 × L3 目標表欄數＋COUNT(*) 實查）；②L3 逐欄表（欄名／型別／nullable／key／必填＝NOT NULL／對照）全列；③候選對照一律標「待確認」；未對欄見文 §③ → 依 acceptance③「未對完＝未完」→ **verdict 未完（BLOCKED）**；④缺口 G1（L1 源表規格／SIP API 輸入欄位表未入館）／G2（語義對照待業務確認），owner E-團隊主管。本行交件＝缺口報告（唔算完成）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231101044-98b1f0，zip sha256 e97cf6a0d0088183ca30f86c60f5302fefce6e84ce5c857753c53cfd052d20f5）；manifest chapter lib-20261231101044-b50f2e。"
+}
