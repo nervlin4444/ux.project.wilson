@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T093726221-60389-d52339",
+ "chat_id": "T-20261231-0304",
+ "ts": "2026-12-31T09:37:26.221+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜P25 Shop Pickup Order API｜Validate/Evaluate（出口判定（PASS／FAIL））：驗證：Validate Plan/Check/Generate/Evaluate 產物 14 件；freeze version＋sha256 對齊；代表 `T-20261227-0012_VALIDATE_PLAN_ENQ_20261227.md` sha8 0f076e60；⚠ 缺口：素材缺口（如實列明）：PS-04 Shop Pickup Order API（WIL-1006–1009）無專屬 4 階段素材包，現有素材為共用 ENQ（/api/v1/order/enquiry）＋P25（/api/v1/order/adjust）＋DEL-REM-05 重對齊證據；/api/v1/order/reserve 端點 0 覆蓋。交 E-LEAD-2 裁決。。素材包 DELIVERY_PS04_MATERIALS_20261231.zip（137 件，sha8 7c1d04dc）INDEX DELIVERY_PS04_INDEX_20261231.md sha8 599350e4；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231093514-6258f9：DELIVERY_PS04_MATERIALS_20261231.zip"
+}
