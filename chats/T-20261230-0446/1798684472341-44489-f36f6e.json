@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T103432341-44489-f36f6e",
+ "chat_id": "T-20261230-0446",
+ "ts": "2026-12-31T10:34:32.341+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0446｜Other Stock In/Out｜Archive Evaluate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231103409-deccf9：T-20261230-0446__S13_ARCHIVE_EVALUATE_v1.md（sha256 627c858193920c50593a0e253b91c92c83db25d04fecf00858a491570d024292；1477 B）。驗收逐條：①重掃 library 474 章 sha 差異 0；本接口 25 章＋舊版 28 章全在；staging 1 表無變；②殘留 0（無清單）；③一行 verdict **PASS**；④node＋sha 見 Plan 表 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231103409-d2618e，zip sha256 8af776c0e2d118c8c41de0d2225d293482372b9af6d52ba50e4057f46098ca3c）；manifest chapter lib-20261231103409-a1c078。"
+}
