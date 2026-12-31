@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095314805-44489-4586ff",
+ "chat_id": "T-20261230-0479",
+ "ts": "2026-12-31T09:53:14.805+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0479｜Sales Transaction｜Validate Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095245-4ba769：T-20261230-0479__S15_VALIDATE_PLAN_v1.md（sha256 89c1cca56f26c0710cab731453dfb472f7c779e40dbd59d4280f55fc8b60993d；2836 B）。驗收逐條：①驗料項 V1–V10 共 10 項（可機械判據逐項單句 SQL）；②no_skip 8 項（V1、V2、V3、V4、V5、V6、V7、V8）；③每項寫可機械判據；④未定完＝0。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095245-bee235，zip sha256 28abc536f031864edd115a5f25304cc87b92912bfe746a3758ef9f99c38c7fc5）；manifest chapter lib-20261231095245-05165b。"
+}
