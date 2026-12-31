@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102710361-44489-e4b555",
+ "chat_id": "T-20261230-0495",
+ "ts": "2026-12-31T10:27:10.361+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0495｜Sales Transaction｜Publish Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102706-b0fbed：T-20261230-0495__S15_PUBLISH_PLAN_v1.md（sha256 f88a7bf1c01bdc94755c191866f20c0151c9ed3b3c775af1858c009bd413128c；3293 B）。驗收逐條：①交付物清單 16 件逐條列（行／閘-階段／檔名／sha256 前16／去向 node，其中 8 件＝E-LEAD-2 12-30 交件）；②read-back 判據＝GET node 取 body 實算 sha256 同表列相等；③未列完 0 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102706-4b2dc2，zip sha256 228292f64daa3f6da14b19d4eb9ac52d56b6afb58afeca5fafb69abce2264739）；manifest chapter lib-20261231102706-79085b。"
+}
