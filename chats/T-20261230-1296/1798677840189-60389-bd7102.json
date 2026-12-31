@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T084400189-60389-bd7102",
+ "chat_id": "T-20261230-1296",
+ "ts": "2026-12-31T08:44:00.189+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Create Deposit｜Transform/Check（覆蓋 100%（vs 36 checklist＋需求欄位））：轉換：Transform REC／TC／MANIFEST＋archive 共 21 件；覆蓋 100%；代表 `T-20261227-0041_SIP_OUT_W18_CREATE_DEPOSIT_TRANSFORM_PLAN_20261227.md` sha8 06a89f06。素材包 DELIVERY_W18_MATERIALS_20261231.zip（67 件，sha8 19a52d01）INDEX DELIVERY_W18_INDEX_20261231.md sha8 6151f85a；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231084203-d76ffc：DELIVERY_W18_MATERIALS_20261231.zip"
+}
