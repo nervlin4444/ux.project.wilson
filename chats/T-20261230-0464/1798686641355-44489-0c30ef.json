@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T111041355-44489-0c30ef",
+ "chat_id": "T-20261230-0464",
+ "ts": "2026-12-31T11:10:41.355+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0464｜Store Stock Adjustment｜Audit Check v2（時效窗）交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231111031-ed922a：T-20261230-0464__S14_AUDIT_CHECK_v2.md（sha256 beaf421b948b3c2aecd9bcf21a7d013c51b39a63a8021225b921b0344782304a；3735 B）。驗收逐條：①跑 script（命令＋rc=0，2026-12-31 11:08:33，cutoff 2026-11-10）；②輸出原文照錄（5 PASS／0 FAIL）；③FAIL 0；④輸出 sha16 已記；⑤素材變更（staging 落表：刪舊行＋由最新 L1 單據落新素材，逐句 SQL＋before/after 對賬）已記。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231111031-cdb496，zip sha256 0b21cf80363254bd56c70cb6f03a8c4c8a66790e34085ca50106ddec87c01d5a）；manifest chapter lib-20261231111031-d60744。"
+}
