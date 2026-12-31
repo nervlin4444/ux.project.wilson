@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T084449360-60389-ad135c",
+ "chat_id": "T-20261230-1303",
+ "ts": "2026-12-31T08:44:49.360+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Create Deposit｜Audit/Plan（審計計劃（抽樣方法／覆蓋範圍））：審計：trueplay PASS 16/16（FAIL 0／NOT_PROBED 0）；素材 5 件。素材包 DELIVERY_W18_MATERIALS_20261231.zip（67 件，sha8 19a52d01）INDEX DELIVERY_W18_INDEX_20261231.md sha8 6151f85a；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231084203-d76ffc：DELIVERY_W18_MATERIALS_20261231.zip"
+}
