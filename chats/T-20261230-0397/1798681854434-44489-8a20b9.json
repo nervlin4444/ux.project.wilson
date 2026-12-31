@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095054434-44489-8a20b9",
+ "chat_id": "T-20261230-0397",
+ "ts": "2026-12-31T09:50:54.434+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0397｜Cash Adjustment｜Validate Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231094952-842086：T-20261230-0397__S12_VALIDATE_GENERATE_v1.md（sha256 bd76283136169c6f2861515ad7473970df3ea3777412173228b1e7e02fbdca1d；3868 B）。驗收逐條：①逐項評分 PASS 6／FAIL 3／BLOCKED 0（V5、V6、V7 FAIL）；②gap G1 bill_type 域外 35 行（非種子：`DAYEND` 33／`GROUPBUY` 1／`B2B` 1）；另 36；G2 `amount` NULL 7 行（非種子 5 行）；G3 `amount`＝0 60 行（非種子 30 行）——違 TC-S12-R029「0 元要擋」（owner E-團隊主管／期限 2026-12-31 18:00）；③來源 node＋sha256 已記；④數字全為 SQL 回傳原文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231094952-82946d，zip sha256 be58a3f9c83a3d897fb2060586282108f407ee391fef36433ff228d2dff37603）；manifest chapter lib-20261231094952-dae958。"
+}
