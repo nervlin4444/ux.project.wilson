@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T090328048-60389-0a463e",
+ "chat_id": "T-20261231-0089",
+ "ts": "2026-12-31T09:03:28.048+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Update Status｜Transform/Plan（工單／素材轉換（Jira metadata → 清單／模板））：轉換：Transform REC／TC／MANIFEST＋archive 共 21 件；覆蓋 100%；代表 `T-20261227-0044_SIP_OUT_W21_UPDATE_STATUS_TRANSFORM_PLAN_20261227.md` sha8 5737885b。素材包 DELIVERY_W21_MATERIALS_20261231.zip（68 件，sha8 46a74872）INDEX DELIVERY_W21_INDEX_20261231.md sha8 01fe6a3c；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090056-903a53：DELIVERY_W21_MATERIALS_20261231.zip"
+}
