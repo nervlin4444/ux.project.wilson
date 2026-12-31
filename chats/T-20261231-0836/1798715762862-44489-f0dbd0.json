@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T191602862-44489-f0dbd0",
+ "chat_id": "T-20261231-0836",
+ "ts": "2026-12-31T19:16:02.862+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-0836（verified=True）｜Deposit Fix-up Invoice（W20）Cycle/Evaluate 交付（檔 T-20261231-0836__DELIVERY_W20_Deposit_Fix_up_Invoice_Cycle_Evaluate_20261231.md，sha8 9cd89406）；素材索引 W20＝LIB 節點（見報告）；ADDENDUM v6＝lib-20261231172106-14d408；真源：v2 素材包＋ADDENDUM v6＋Jira（見報告）；zip book lib-20261231190921-bce38f。"
+}
