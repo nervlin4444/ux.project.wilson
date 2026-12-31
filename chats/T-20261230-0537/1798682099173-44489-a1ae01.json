@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095459173-44489-a1ae01",
+ "chat_id": "T-20261230-0537",
+ "ts": "2026-12-31T09:54:59.173+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0537｜Repair & Damage Transaction｜Validate Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095423-1a5720：T-20261230-0537__S17_VALIDATE_GENERATE_v1.md（sha256 bd908323755ef368b92ecaada19edae22b45e7740cf5c6aa3128e5bd96008ebd；4181 B）。驗收逐條：①逐項評分 PASS 6／FAIL 3／BLOCKED 0（V5、V6、V9 FAIL）；②gap G1 service 四個欄大量 NULL：ref_type 53／ref_status 51／srv_status_id 7；G2 ref_type 域外 1 行（`SS20-2611-100081-2` ref_type=0）；G3 status_log 孤兒 56 行＋stock_link 孤兒 2 行（皆 `TKSVC-*` 種子 case，剔種子（owner E-團隊主管／期限 2026-12-31 18:00）；③來源 node＋sha256 已記；④數字全為 SQL 回傳原文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095423-6075a3，zip sha256 5e1392c609e69419185edc39e37a61b6eb35d59f2e85c6817a1a50216a5da5b5）；manifest chapter lib-20261231095423-bf7a5d。"
+}
