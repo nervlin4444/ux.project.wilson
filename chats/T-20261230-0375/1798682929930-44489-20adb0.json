@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T100849930-44489-20adb0",
+ "chat_id": "T-20261230-0375",
+ "ts": "2026-12-31T10:08:49.930+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0375｜Goods Receipt / DN-In｜Stage Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231100832-fa7f9c：T-20261230-0375__S10_STAGE_PLAN_v1.md（sha256 17028513106344dc49f97d201e3cef9ea7c489519e80457b14c7014c449e6ef1；2435 B）。驗收逐條：①目標表逐張（欄數＋COUNT(*) 實查＋業務鍵）；②回退方案（bak 表＋MAX(id) 水位＋DELETE id>水位，未執行）；③驗收判據 A1–A4（行數對賬／抽樣／可回退實測／時間戳）；④三項定完 → **PASS**（實際落表待寫入授權）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231100832-635a32，zip sha256 65814e17192d7abb2ca74288a45d6b9b37932692ac71e8515a525b772ac5eef2）；manifest chapter lib-20261231100832-46734f。"
+}
