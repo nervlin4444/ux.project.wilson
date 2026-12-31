@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T230002251-44489-831652",
+ "chat_id": "T-20261231-0930",
+ "ts": "2026-12-31T23:00:02.251+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-0930（verified=True）｜Refund / Void Deposit Fix Up（W22）Audit/Check 交付（檔 T-20261231-0930__DELIVERY_W22_Refund_Void_Deposit_Fix_Up_Audit_Check_20261231.md，sha8 7a0236b8）；素材索引 W22＋ADDENDUM v6 lib-20261231172106-14d408；zip book lib-20261231223906-f13966。"
+}
