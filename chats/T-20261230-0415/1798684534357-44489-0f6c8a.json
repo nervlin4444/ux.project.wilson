@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T103534357-44489-0f6c8a",
+ "chat_id": "T-20261230-0415",
+ "ts": "2026-12-31T10:35:34.357+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0415｜Cash Adjustment｜Archive Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231103530-3873ce：T-20261230-0415__S12_ARCHIVE_PLAN_v1.md（sha256 a7533364c64d705a368c34bd4ab68ccad896a80229e3d5cbf9e33a92f1969d12；8684 B）。驗收逐條：①三來源掃畢（API library 25 章＝交件 md 20＋附章 5；舊版材料章 28；本地 md 20／zip 5／script 1；UAT staging 1 表 COUNT(*) 實查）；②清單列來源／檔名／用途估；③node＋sha256 逐件記（完整 64 位於 manifest 附錄）；④未掃 0 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231103530-bc9e32，zip sha256 2bc7ab789b96f46366d7275609cd2396539e21cb2855497e13416fc05caacbc8）；manifest chapter lib-20261231103530-68fdb5。"
+}
