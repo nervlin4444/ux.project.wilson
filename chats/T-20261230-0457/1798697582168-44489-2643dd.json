@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141302168-44489-2643dd",
+ "chat_id": "T-20261230-0457",
+ "ts": "2026-12-31T14:13:02.168+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0457｜Store Stock Adjustment｜Transform Generate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141237-075e1e：T-20261230-0457__S14_TRANSFORM_GENERATE_v1.md（sha256 962bd82fa2eff76a1e5822969a4e1d84d9b1564b28e1d1f00f63a86dddb2a6ad；2183 B）。手動轉換執行：manual_transform.py（rc 0）→ 逐表輸出列數＝L3 源列數；判 PARTIAL（執行 PASS；欄位級未對完）。 佐料：manual_transform.py＋payload_S14.json＋xf_S14.log＋stage_probe_S14.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141237-b6f87f，zip sha256 67e97e0eb485c05143c7bea16643f8756dadde951da48a0cd907a36195e2c4a0）；manifest chapter lib-20261231141237-86960e。"
+}
