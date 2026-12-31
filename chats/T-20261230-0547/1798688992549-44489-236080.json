@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T114952549-44489-236080",
+ "chat_id": "T-20261230-0547",
+ "ts": "2026-12-31T11:49:52.549+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0547｜Repair & Damage Transaction｜Audit Plan v2（時效窗）交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231114949-af694d：T-20261230-0547__S17_AUDIT_PLAN_v2.md（sha256 a8068dd904c8106197cd9213138e6c6236dbfcc2388f14e2cf5aac07be9d96ff；2531 B）。驗收逐條：①指名稽核 script `sip_inbound_audit_v2.py`（sha16 9f9288db5fb3882e）＋判據（每項違規列數 0=PASS、>0=FAIL）＋6 項判據清單＋時效窗（cutoff 2026-11-10：素材必須係 2026-11-10 之後新單據、舊紀錄舊種子唔計）；②no_skip 全 6 項標 ✔；③預期輸出格式＋期望列明（本檔只記期望）；④定完 → **PASS**。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231114949-9e6c8c，zip sha256 cc889eebdfbd0ad438cc459dfbb7213db8c38d2191043d607c97f1f2f2f01661）；manifest chapter lib-20261231114949-6c1099。"
+}
