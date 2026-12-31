@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T090525470-60389-7325d5",
+ "chat_id": "T-20261231-0104",
+ "ts": "2026-12-31T09:05:25.470+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Update Status｜Publish/Evaluate（Jira upload 前素材把關（Jira 條件達標、遮罩 0、read-back PASS））：發佈前把關：Publish Plan/Check/Generate/Evaluate／manifest 6 件；可召回；代表 `T-20261228-0040_SIP_OUT_W21_PUBLISH_PLAN_20261228.md` sha8 eb1730e2。素材包 DELIVERY_W21_MATERIALS_20261231.zip（68 件，sha8 46a74872）INDEX DELIVERY_W21_INDEX_20261231.md sha8 01fe6a3c；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090056-903a53：DELIVERY_W21_MATERIALS_20261231.zip"
+}
