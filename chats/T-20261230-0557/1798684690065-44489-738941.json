@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T103810065-44489-738941",
+ "chat_id": "T-20261230-0557",
+ "ts": "2026-12-31T10:38:10.065+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0557｜Repair & Damage Transaction｜Archive Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231103748-d5e36f：T-20261230-0557__S17_ARCHIVE_GENERATE_v1.md（sha256 8f2a446577c25ae997c9f13f58d532e278a2a352f19572319abe1dfb6b6be15d；4722 B）。驗收逐條：①封存卡逐件（版本／檔名／sha256／去向）26 項；②舊版 28 章只讀唔刪（館內無 move API，觀察 O1）；③本批 zip 已入館（200 ok）；④node 已記 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231103748-a2f822，zip sha256 b18ab8fd49a037c7c35c5f4c4a304c2014ae176afadd8162586ab596c0a14875）；manifest chapter lib-20261231103748-26554f。"
+}
