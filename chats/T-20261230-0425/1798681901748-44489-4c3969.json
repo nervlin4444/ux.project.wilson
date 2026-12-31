@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095141747-44489-4c3969",
+ "chat_id": "T-20261230-0425",
+ "ts": "2026-12-31T09:51:41.747+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0425｜Other Stock In/Out｜Validate Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095104-0b14d3：T-20261230-0425__S13_VALIDATE_GENERATE_v1.md（sha256 25adff03e5d9efc6140c86f0a068c3e6bf9a3ff00697917056f4e9e24b995928；3272 B）。驗收逐條：①逐項評分 PASS 8／FAIL 0／BLOCKED 0（無 FAIL）；②gap 0（owner E-團隊主管／期限 2026-12-31 18:00）；③來源 node＋sha256 已記；④數字全為 SQL 回傳原文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095104-b0e86a，zip sha256 3b8c0bf8fef73f2dcafa682f66382f2f93d02b5de846d6e5d0311f0bf117790a）；manifest chapter lib-20261231095104-6c3a27。"
+}
