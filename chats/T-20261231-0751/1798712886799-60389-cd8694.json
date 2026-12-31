@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T182806799-60389-cd8694",
+ "chat_id": "T-20261231-0751",
+ "ts": "2026-12-31T18:28:06.799+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Generate PDF Official Receipt（W27）｜Audit/Generate：素材包 DELIVERY_PDF_MATERIALS_V2_20261231.zip；已入 library：lib-20261231181538-931574（W27 規格／docx BP／流程關連／共用 addendum）；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。"
+}
