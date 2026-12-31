@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T111011045-44489-e1a1b1",
+ "chat_id": "T-20261230-0351",
+ "ts": "2026-12-31T11:10:11.045+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0351｜Inter-Shop Transfer｜Audit Plan v2（時效窗）交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231111007-abc9fc：T-20261230-0351__S09_AUDIT_PLAN_v2.md（sha256 9c4b6534c9546fbc06b13839b26db8ae8e8f876d86fd365e9ea2dc12ab5d4f9a；2388 B）。驗收逐條：①指名稽核 script `sip_inbound_audit_v2.py`（sha16 d1a5f0cbe8fda299）＋判據（每項違規列數 0=PASS、>0=FAIL）＋6 項判據清單＋時效窗（cutoff 2026-11-10：素材必須係 2026-11-10 之後新單據、舊紀錄舊種子唔計）；②no_skip 全 6 項標 ✔；③預期輸出格式＋期望列明（本檔只記期望）；④定完 → **PASS**。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231111007-b83e45，zip sha256 3240e8c9f63a83842b414fb9e79e296843fd0af73aa2c1edb3dd2ea70a1988f6）；manifest chapter lib-20261231111007-82c759。"
+}
