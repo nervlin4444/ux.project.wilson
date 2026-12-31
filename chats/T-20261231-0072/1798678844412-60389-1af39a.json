@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T090044412-60389-1af39a",
+ "chat_id": "T-20261231-0072",
+ "ts": "2026-12-31T09:00:44.412+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Deposit Fix-up Invoice｜Archive/Evaluate（最終封存（handoff））：封存：Archive Plan/Check/Generate/Evaluate＋封存包 20 件；handoff 下一輪入口明確；代表 `T-20261228-0075_SIP_OUT_W20_ARCHIVE_PLAN_20261228.md` sha8 1d68ad18。素材包 DELIVERY_W20_MATERIALS_20261231.zip（68 件，sha8 716943cf）INDEX DELIVERY_W20_INDEX_20261231.md sha8 04fdb23d；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231085612-7e2274：DELIVERY_W20_MATERIALS_20261231.zip"
+}
