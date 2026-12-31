@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T205940143-44489-35d9c1",
+ "chat_id": "T-20261231-1026",
+ "ts": "2026-12-31T20:59:40.143+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-1026（verified=True）｜Shop Order Enquiry（ENQ）Validate/Check 交付（檔 T-20261231-1026__DELIVERY_ENQ_Shop_Order_Enquiry_Validate_Check_20261231.md，sha8 d7db6236）；素材索引 ENQ＋ADDENDUM v6 lib-20261231172106-14d408；zip book lib-20261231205849-fd8a34。"
+}
