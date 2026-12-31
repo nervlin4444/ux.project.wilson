@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T091008084-60389-7b1a63",
+ "chat_id": "T-20261231-0134",
+ "ts": "2026-12-31T09:10:08.084+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Refund / Void Deposit Fix Up｜Audit/Check（逐格核素材（row→evidence→library→sha））：審計：trueplay PASS 11/11（FAIL 0／NOT_PROBED 0）；素材 5 件。素材包 DELIVERY_W22_MATERIALS_20261231.zip（68 件，sha8 dd197afe）INDEX DELIVERY_W22_INDEX_20261231.md sha8 986ba2b4；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090635-94baa0：DELIVERY_W22_MATERIALS_20261231.zip"
+}
