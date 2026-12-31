@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T100755944-44489-6f5f94",
+ "chat_id": "T-20261231-0325",
+ "ts": "2026-12-31T10:07:55.944+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：lib-20261231100658-ef5e2e：INVENTORY_ENQUIRY_EO_20261231.md（sha8 a071cd57，63,609 字）｜Inventory Enquiry API Checker EO：21 場景對 TC 579e809c（21 TC）／REC 76ebe195；L1–L5 五段齊、斷言帶 庫.表.欄；materials sha8 820b7b7d validate 0 err；chapter LIB-CKL-T-20261231-0325 verified=True；真源包 lib-20261231095200-4c30bb；QA chat seq661。"
+}
