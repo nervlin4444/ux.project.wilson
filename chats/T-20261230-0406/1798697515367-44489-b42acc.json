@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141155367-44489-b42acc",
+ "chat_id": "T-20261230-0406",
+ "ts": "2026-12-31T14:11:55.367+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0406｜Cash Adjustment｜Stage Evaluate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141152-3a50af：T-20261230-0406__S12_STAGE_EVALUATE_v1.md（sha256 b3c276fc5ba80edf0cd0e441ee9cd09a36cfba84ce5bd11c99a52222b7a574c6；994 B）。對賬 0 差＋抽樣一致＋可回退實測通過 → PASS。 佐料：manual_transform.py＋payload_S12.json＋xf_S12.log＋stage_probe_S12.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141152-e17b7f，zip sha256 0ef6b46dafc55fffed0aa975415addde38d4fabf094181a9e19f6ed3fb0a770e）；manifest chapter lib-20261231141152-b0db2b。"
+}
