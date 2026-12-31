@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T085719352-60389-6ab21f",
+ "chat_id": "T-20261231-0045",
+ "ts": "2026-12-31T08:57:19.352+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Deposit Fix-up Invoice｜Extract/Plan（邊界詞／schema（Jira metadata 欄位定義：fields／issue types／statuses））：抽取：Audit Plan 素材清單逐件 path＋sha8（1 件）；代表 `plan_w20_fixup.md` sha8 fd9d7fdc。素材包 DELIVERY_W20_MATERIALS_20261231.zip（68 件，sha8 716943cf）INDEX DELIVERY_W20_INDEX_20261231.md sha8 04fdb23d；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231085612-7e2274：DELIVERY_W20_MATERIALS_20261231.zip"
+}
