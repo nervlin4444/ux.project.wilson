@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102055539-44489-a6c5d9",
+ "chat_id": "T-20261230-0352",
+ "ts": "2026-12-31T10:20:55.539+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0352｜Inter-Shop Transfer｜Audit Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102045-b4da78：T-20261230-0352__S09_AUDIT_CHECK_v1.md（sha256 d8d9b4e7d1c6b3cde80aac68b1e27f03f0ab49ba808f49d400d2d47d421320da；1531 B）。驗收逐條：①跑 script（命令＋rc=0，2026-12-31 10:19:17）；②輸出原文照錄（5 PASS／1 FAIL）；③FAIL 逐項列：A3 n=2；④輸出 sha16 已記。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102045-40f349，zip sha256 aa5aab451270e315d7bbc4ebc847d2d2dca373481340467f004149738ba4def7）；manifest chapter lib-20261231102045-2eedb4。"
+}
