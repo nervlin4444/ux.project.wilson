@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T103456536-44489-f8de33",
+ "chat_id": "T-20261230-0361",
+ "ts": "2026-12-31T10:34:56.536+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0361｜Inter-Shop Transfer｜Archive Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231103441-fc547e：T-20261230-0361__S09_ARCHIVE_GENERATE_v1.md（sha256 441dc8b3540a7670ec6cdf8815d2c42edd665a2c2b5e91faf132fdecd38f4b72；4678 B）。驗收逐條：①封存卡逐件（版本／檔名／sha256／去向）25 項；②舊版 28 章只讀唔刪（館內無 move API，觀察 O1）；③本批 zip 已入館（200 ok）；④node 已記 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231103441-d38617，zip sha256 790c8488aaaba5f0171ec90878029cbfe842f7b7536b0b881b4f046f4798ba71）；manifest chapter lib-20261231103441-bd00f7。"
+}
