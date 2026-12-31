@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102315232-44489-54fdb9",
+ "chat_id": "T-20261230-0522",
+ "ts": "2026-12-31T10:23:15.232+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0522｜Sales Related Ledger｜Audit Evaluate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102253-f30d49：T-20261230-0522__S16_AUDIT_EVALUATE_v1.md（sha256 4db848599d278e4f041da7cbb97e9a3ef76df8da2a0efdf7da091cb3aa871f1e；1411 B）。驗收逐條：①重核 A1 n=2／A2 n=29／A3 n=52／A4 n=61 非 0 → FAIL 逐項列；②一行 verdict：**FAIL** — 4 項之中 4 項違規列數>0；③node＋sha256＋script sha256 已記。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102253-03970d，zip sha256 17aaaa4c870e0afc8540d8d03fe605d0940076291e8522ffd614c38dfacbf5f1）；manifest chapter lib-20261231102253-d3f982。"
+}
