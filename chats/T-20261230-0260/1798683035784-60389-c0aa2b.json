@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T101035784-60389-c0aa2b",
+ "chat_id": "T-20261230-0260",
+ "ts": "2026-12-31T10:10:35.784+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Develop Requirement Jira Ingestion｜Cycle/Evaluate（核實註冊齊（pipeline／workflow／team 名冊））：開輪定範圍：pipeline／workflow＝Develop Requirement Jira Ingestion；素材＝真源 REC／TC（SIP_OUT_W-CHK）、planner 計劃、附件衍生四件套、Jira task draft 共 16 件。素材包 DEVELOP_REQUIREMENT_JIRA_INGESTION_MATERIALS_20261231.zip（16 件，sha8 1c323f43）；真源 76ebe195／579e809c（pre-fix a018509f／726a72bf）；truth node lib-20261231095200-4c30bb；A-團隊主管（A-LEAD）簽署 deployed；批核 A-LEAD-2；Jira 未上傳。已入 library：lib-20261231100947-5b4ed8：DEVELOP_REQUIREMENT_JIRA_INGESTION_MATERIALS_20261231.zip"
+}
