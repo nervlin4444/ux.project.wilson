@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102114669-44489-5d2f89",
+ "chat_id": "T-20261230-0379",
+ "ts": "2026-12-31T10:21:14.669+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0379｜Goods Receipt / DN-In｜Audit Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102111-41f209：T-20261230-0379__S10_AUDIT_PLAN_v1.md（sha256 54770a052ad4467b047904bfc8b7004e1620eef8a1f723c03fc729c6c99933db；1936 B）。驗收逐條：①指名稽核 script `sip_inbound_audit.py`（sha16 9bfd6f16d6b63198）＋判據（每項違規列數 0=PASS、>0=FAIL）＋7 項判據清單；②no_skip 全 7 項標 ✔；③預期輸出格式＋期望列明（本檔只記期望）；④定完 → **PASS**。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102111-8a6d20，zip sha256 ad95473567c9122134b198693216c8d6a4cc04f6ac89f4bc1e2e22a6388da260）；manifest chapter lib-20261231102112-3ac151。"
+}
