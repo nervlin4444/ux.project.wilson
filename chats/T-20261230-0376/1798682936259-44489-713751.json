@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T100856259-44489-713751",
+ "chat_id": "T-20261230-0376",
+ "ts": "2026-12-31T10:08:56.259+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0376｜Goods Receipt / DN-In｜Stage Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231100832-083315：T-20261230-0376__S10_STAGE_CHECK_v1.md（sha256 5c363d064fe426a49037074ab24c11120a2f1111e3a5ad5b29960f390d66eb11；2075 B）。驗收逐條：①information_schema 實查表存在＋欄數；②業務鍵／索引（statistics 實查）；③行數用 COUNT(*) 實數（唔用 TABLE_ROWS 估）；④SQL＋輸出原文照錄；⑤**PASS**（事實核）；未寫入（staging 唯讀）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231100832-635a32，zip sha256 65814e17192d7abb2ca74288a45d6b9b37932692ac71e8515a525b772ac5eef2）；manifest chapter lib-20261231100832-46734f。"
+}
