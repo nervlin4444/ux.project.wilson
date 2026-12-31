@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102749513-44489-9bf9e0",
+ "chat_id": "T-20261230-0526",
+ "ts": "2026-12-31T10:27:49.513+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0526｜Sales Related Ledger｜Publish Evaluate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102729-555e3e：T-20261230-0526__S16_PUBLISH_EVALUATE_v1.md（sha256 38db4ceddca362691cc6168d103d0aee8cfa688a2e8339f1bfbfc20e65b0210d；814 B）。驗收逐條：①讀回逐件核 16/16 相等；②一行 verdict **PASS**（交付物 16/16 在館、sha 全等）；③node＋sha256 已記；④殘留 0（另註 4 行阻塞唔屬 publish 殘留）。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102729-9ed055，zip sha256 94f0c497cd889b7f8ac64888e64e3f52cfe9c9f5831ea79406cb47aa7be529a5）；manifest chapter lib-20261231102729-2f615c。"
+}
