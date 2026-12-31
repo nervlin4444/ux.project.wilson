@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T101254582-60389-e6bbd6",
+ "chat_id": "T-20261230-0273",
+ "ts": "2026-12-31T10:12:54.582+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Develop Requirement Jira Ingestion｜Transform/Plan（工單轉換（Jira → 工作單））：轉換：真源→12 節 Jira draft（sha8 0a98a3b0，7,257B）；覆蓋 100%、0 TBD；sha256 對 MANIFEST。素材包 DEVELOP_REQUIREMENT_JIRA_INGESTION_MATERIALS_20261231.zip（16 件，sha8 1c323f43）；真源 76ebe195／579e809c（pre-fix a018509f／726a72bf）；truth node lib-20261231095200-4c30bb；A-團隊主管（A-LEAD）簽署 deployed；批核 A-LEAD-2；Jira 未上傳。已入 library：lib-20261231100947-5b4ed8：DEVELOP_REQUIREMENT_JIRA_INGESTION_MATERIALS_20261231.zip"
+}
