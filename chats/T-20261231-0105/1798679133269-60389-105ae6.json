@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T090533269-60389-105ae6",
+ "chat_id": "T-20261231-0105",
+ "ts": "2026-12-31T09:05:33.269+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Update Status｜Archive/Plan（封存清單）：封存：Archive Plan/Check/Generate/Evaluate＋封存包 20 件；handoff 下一輪入口明確；代表 `T-20261228-0076_SIP_OUT_W21_ARCHIVE_PLAN_20261228.md` sha8 a7de19ad。素材包 DELIVERY_W21_MATERIALS_20261231.zip（68 件，sha8 46a74872）INDEX DELIVERY_W21_INDEX_20261231.md sha8 01fe6a3c；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090056-903a53：DELIVERY_W21_MATERIALS_20261231.zip"
+}
