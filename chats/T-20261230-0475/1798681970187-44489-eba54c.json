@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095250187-44489-eba54c",
+ "chat_id": "T-20261230-0475",
+ "ts": "2026-12-31T09:52:50.187+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0475｜Sales Transaction｜Extract Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095245-5f2295：T-20261230-0475__S15_EXTRACT_PLAN_v1.md（sha256 3d8ea776e13c9495384998675410edfcbee890f7af41fef5ff4a0dfcc2280895；3714 B）。驗收逐條：①doc1709 §二 本介面行照錄（需求 8／案例 20）＋L3 落點 `inboundsales_hdr`／`inboundsales_dtl`／`inboundsales_tender`（UAT staging 實查 inboundsales_hdr 44 欄／331 行；inboundsales_dtl 45 欄／434 行；inboundsales_tender 14 欄／395 行）；②TC 號全集 32/32（TC 10＋EXE 18＋NEW 4）＋需求 10/10 全列；③來源 doc 1709 sha16 e6105077048ed48c／chapter lib-20261230173735-e18de6；④未列完＝0。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095245-bee235，zip sha256 28abc536f031864edd115a5f25304cc87b92912bfe746a3758ef9f99c38c7fc5）；manifest chapter lib-20261231095245-05165b。"
+}
