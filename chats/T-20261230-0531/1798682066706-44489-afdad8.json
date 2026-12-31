@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095426706-44489-afdad8",
+ "chat_id": "T-20261230-0531",
+ "ts": "2026-12-31T09:54:26.706+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0531｜Repair & Damage Transaction｜Extract Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095423-affae8：T-20261230-0531__S17_EXTRACT_PLAN_v1.md（sha256 310957c7b0b9afe52d2ae120d7b3efd4a1c5c6e6656e051ff3fea22e4351960c；3972 B）。驗收逐條：①doc1709 §二 本介面行照錄（需求 27／案例 56）＋L3 落點 `inboundsales_service`／`inboundsales_service_status_log`／`inboundsales_service_stock_link`（UAT staging 實查 inboundsales_service 71 欄／73 行；inboundsales_service_status_log 7 欄／116 行；inboundsales_service_stock_link 10 欄／4 行）；②TC 號全集 56/56（TC 27＋EXE 29＋NEW 0）＋需求 27/27 全列；③來源 doc 1709 sha16 e6105077048ed48c／chapter lib-20261230173735-e18de6；④未列完＝0。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095423-6075a3，zip sha256 5e1392c609e69419185edc39e37a61b6eb35d59f2e85c6817a1a50216a5da5b5）；manifest chapter lib-20261231095423-bf7a5d。"
+}
