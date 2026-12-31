@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T191405073-44489-a1d171",
+ "chat_id": "T-20261231-0761",
+ "ts": "2026-12-31T19:14:05.073+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-0761（verified=True）｜Create Deposit（W18）Cycle/Plan 交付（檔 T-20261231-0761__DELIVERY_W18_Create_Deposit_Cycle_Plan_20261231.md，sha8 92f82d80）；素材索引 W18＝LIB 節點（見報告）；ADDENDUM v6＝lib-20261231172106-14d408；真源：v2 素材包＋ADDENDUM v6＋Jira（見報告）；zip book lib-20261231190921-bce38f。"
+}
