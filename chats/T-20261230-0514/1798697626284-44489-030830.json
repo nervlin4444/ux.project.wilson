@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141346284-44489-030830",
+ "chat_id": "T-20261230-0514",
+ "ts": "2026-12-31T14:13:46.284+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0514｜Sales Related Ledger｜Transform Evaluate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141331-ad98f1：T-20261230-0514__S16_TRANSFORM_EVALUATE_v1.md（sha256 6b4116af38f3db7800a99f3f78b7e36391afb81b54f8a1bd01542d2f1dc18e09；1684 B）。手動結果驗收：列數對（來源＝輸出）、抽樣一致 → PASS；欄位級缺口不變。 佐料：manual_transform.py＋payload_S16.json＋xf_S16.log＋stage_probe_S16.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141331-700ab2，zip sha256 5cf9ab48f84a875a17f7a34e6daf02feb826c4fce7fe7eeec0feabf75f4cdb19）；manifest chapter lib-20261231141332-172194。"
+}
