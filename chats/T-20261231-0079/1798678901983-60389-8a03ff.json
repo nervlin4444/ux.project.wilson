@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T090141983-60389-8a03ff",
+ "chat_id": "T-20261231-0079",
+ "ts": "2026-12-31T09:01:41.983+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Update Status｜Build/Generate（合併衝突標記（重複欄位／版本衝突））：渠道／素材入 library 對賬：2 件（metadata＋freeze＋來源）；library lib-20261231090056-903a53；缺件 0（本接口）。素材包 DELIVERY_W21_MATERIALS_20261231.zip（68 件，sha8 46a74872）INDEX DELIVERY_W21_INDEX_20261231.md sha8 01fe6a3c；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090056-903a53：DELIVERY_W21_MATERIALS_20261231.zip"
+}
