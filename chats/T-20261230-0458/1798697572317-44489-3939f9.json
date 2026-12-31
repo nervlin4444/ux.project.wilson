@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141252317-44489-3939f9",
+ "chat_id": "T-20261230-0458",
+ "ts": "2026-12-31T14:12:52.317+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0458｜Store Stock Adjustment｜Transform Evaluate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141237-e75653：T-20261230-0458__S14_TRANSFORM_EVALUATE_v1.md（sha256 1ec1ee7300391062cfb9670279d2c5c1a191400c498a5661687c1c8c94737edf；1662 B）。手動結果驗收：列數對（來源＝輸出）、抽樣一致 → PASS；欄位級缺口不變。 佐料：manual_transform.py＋payload_S14.json＋xf_S14.log＋stage_probe_S14.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141237-b6f87f，zip sha256 67e97e0eb485c05143c7bea16643f8756dadde951da48a0cd907a36195e2c4a0）；manifest chapter lib-20261231141237-86960e。"
+}
