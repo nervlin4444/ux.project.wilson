@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141351412-44489-34832d",
+ "chat_id": "T-20261230-0513",
+ "ts": "2026-12-31T14:13:51.412+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0513｜Sales Related Ledger｜Transform Generate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141331-1eb9ad：T-20261230-0513__S16_TRANSFORM_GENERATE_v1.md（sha256 91554f91d1434a95cb23d377a3ddf9ffb0ecccda4f397c6af93c813801c4dd6c；2197 B）。手動轉換執行：manual_transform.py（rc 0）→ 逐表輸出列數＝L3 源列數；判 PARTIAL（執行 PASS；欄位級未對完）。 佐料：manual_transform.py＋payload_S16.json＋xf_S16.log＋stage_probe_S16.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141331-700ab2，zip sha256 5cf9ab48f84a875a17f7a34e6daf02feb826c4fce7fe7eeec0feabf75f4cdb19）；manifest chapter lib-20261231141332-172194。"
+}
