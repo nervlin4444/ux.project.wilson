@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T100934657-44489-63481d",
+ "chat_id": "T-20261230-0428",
+ "ts": "2026-12-31T10:09:34.657+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0428｜Other Stock In/Out｜Transform Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231100926-4f91b5：T-20261230-0428__S13_TRANSFORM_CHECK_v1.md（sha256 621f245e14cc42e0afebf996a5692d9bcaf370d3be5c4ba2403d0fc7b6b6f6f5；2432 B）。驗收逐條：①逐欄核（欄數實查＝mapping 表列數；型別分佈；nullable／必填）；②例外欄清單：API 系統欄（無源欄）＋未對業務欄（blocker）；③SQL＋實查輸出原文照錄；④**blocker：缺 L1 源表規格 → 唔當通過（BLOCKED）**。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231100926-ad60aa，zip sha256 9582c15d95391bf68c3304c27021da3ed9c359f06c662b6a94b17f1bdc05556f）；manifest chapter lib-20261231100926-8b697e。"
+}
