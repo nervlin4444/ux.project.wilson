@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T091036093-60389-dcccfe",
+ "chat_id": "T-20261231-0138",
+ "ts": "2026-12-31T09:10:36.093+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Refund / Void Deposit Fix Up｜Publish/Check（凍結前核齊（版本／遮罩））：發佈前把關：Publish Plan/Check/Generate/Evaluate／manifest 6 件；可召回；代表 `T-20261228-0041_SIP_OUT_W22_W23_PUBLISH_PLAN_20261228.md` sha8 6655e033。素材包 DELIVERY_W22_MATERIALS_20261231.zip（68 件，sha8 dd197afe）INDEX DELIVERY_W22_INDEX_20261231.md sha8 986ba2b4；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090635-94baa0：DELIVERY_W22_MATERIALS_20261231.zip"
+}
