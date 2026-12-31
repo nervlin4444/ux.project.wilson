@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141211573-44489-6964b1",
+ "chat_id": "T-20261230-0401",
+ "ts": "2026-12-31T14:12:11.573+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0401｜Cash Adjustment｜Transform Generate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141152-22a8c9：T-20261230-0401__S12_TRANSFORM_GENERATE_v1.md（sha256 674e82ce310f1fa186db03eae8edddd41eec5b63edeff6535c375dc0e56bca2e；1991 B）。手動轉換執行：manual_transform.py（rc 0）→ 逐表輸出列數＝L3 源列數；判 PARTIAL（執行 PASS；欄位級未對完）。 佐料：manual_transform.py＋payload_S12.json＋xf_S12.log＋stage_probe_S12.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141152-e17b7f，zip sha256 0ef6b46dafc55fffed0aa975415addde38d4fabf094181a9e19f6ed3fb0a770e）；manifest chapter lib-20261231141152-b0db2b。"
+}
