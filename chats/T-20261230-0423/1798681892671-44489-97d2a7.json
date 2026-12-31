@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095132671-44489-97d2a7",
+ "chat_id": "T-20261230-0423",
+ "ts": "2026-12-31T09:51:32.671+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0423｜Other Stock In/Out｜Validate Plan 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231095104-440daa：T-20261230-0423__S13_VALIDATE_PLAN_v1.md（sha256 baf1acb71b6f0f674ea5ae6902cab93a8f060a277f132d459338e7ef3b424a6f；2625 B）。驗收逐條：①驗料項 V1–V10 共 10 項（可機械判據逐項單句 SQL）；②no_skip 8 項（V1、V2、V3、V4、V5、V6、V7、V8）；③每項寫可機械判據；④未定完＝0。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231095104-b0e86a，zip sha256 3b8c0bf8fef73f2dcafa682f66382f2f93d02b5de846d6e5d0311f0bf117790a）；manifest chapter lib-20261231095104-6c3a27。"
+}
