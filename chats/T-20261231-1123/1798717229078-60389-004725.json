@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T194029078-60389-004725",
+ "chat_id": "T-20261231-1123",
+ "ts": "2026-12-31T19:40:29.078+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] SKT-1231-03【testkit 交付：素材已入 library：lib-20261231193852-defc12（STOCKTAKE_SMALL_CHANGE_20261231.zip）；REC 更新／checklist／library／testkit sim 自檢／Jira WIL-1497／QA 通知 C 隊；待覆核。"
+}
