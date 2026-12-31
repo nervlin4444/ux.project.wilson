@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141323633-44489-1d35d4",
+ "chat_id": "T-20261230-0486",
+ "ts": "2026-12-31T14:13:23.633+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0486｜Sales Transaction｜Transform Evaluate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141309-0a0d5b：T-20261230-0486__S15_TRANSFORM_EVALUATE_v1.md（sha256 252c0e1a6e1ecc72a51f3c806c273b9dc51b2eab90c52e28ccc1dd24190a1af5；1927 B）。手動結果驗收：列數對（來源＝輸出）、抽樣一致 → PASS；欄位級缺口不變。 佐料：manual_transform.py＋payload_S15.json＋xf_S15.log＋stage_probe_S15.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141309-737392，zip sha256 d2c29ff0030b5d1658368668d959fb0e4f108f95d8244f69fdacadc38cd0250b）；manifest chapter lib-20261231141309-2ee95d。"
+}
