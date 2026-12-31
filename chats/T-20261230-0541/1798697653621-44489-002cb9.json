@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141413621-44489-002cb9",
+ "chat_id": "T-20261230-0541",
+ "ts": "2026-12-31T14:14:13.621+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0541｜Repair & Damage Transaction｜Transform Generate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141354-0e5d73：T-20261230-0541__S17_TRANSFORM_GENERATE_v1.md（sha256 743df98328ca7e7d8c9d620f68c726a1696b34a2892cc1ce713d7763c3b65c10；2367 B）。手動轉換執行：manual_transform.py（rc 0）→ 逐表輸出列數＝L3 源列數；判 PARTIAL（執行 PASS；欄位級未對完）。 佐料：manual_transform.py＋payload_S17.json＋xf_S17.log＋stage_probe_S17.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141354-eebd7b，zip sha256 625d48c4d2919a0dba0b298d0ed498ca5a1c47442d7911813364c0b549a9eee5）；manifest chapter lib-20261231141354-6e8ae5。"
+}
