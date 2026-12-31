@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T141329060-44489-cb0988",
+ "chat_id": "T-20261230-0485",
+ "ts": "2026-12-31T14:13:29.060+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0485｜Sales Transaction｜Transform Generate 手動補充交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管）：已入 library：lib-20261231141309-a5f13b：T-20261230-0485__S15_TRANSFORM_GENERATE_v1.md（sha256 b56cd9b39bf49783c94424f82380d368cc0ea597a0ec38dc76dae8d71da977e3；2273 B）。手動轉換執行：manual_transform.py（rc 0）→ 逐表輸出列數＝L3 源列數；判 PARTIAL（執行 PASS；欄位級未對完）。 佐料：manual_transform.py＋payload_S15.json＋xf_S15.log＋stage_probe_S15.json 同包。入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231141309-737392，zip sha256 d2c29ff0030b5d1658368668d959fb0e4f108f95d8244f69fdacadc38cd0250b）；manifest chapter lib-20261231141309-2ee95d。"
+}
