@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095029895-44489-af27e4",
+ "chat_id": "T-20261230-0393",
+ "ts": "2026-12-31T09:50:29.895+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0393｜Cash Adjustment｜Extract Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231094952-b637f8：T-20261230-0393__S12_EXTRACT_GENERATE_v1.md（sha256 4c8c69bd64fd2682ca7bde19323d28e3b923ccb36145b20229d7340c61a9d6da；14913 B）。驗收逐條：①工序清單表 50 行（TC 號／需求號／場景／預期／層／對應 checklist row）；②件數 50 條（TC 30＋EXE 20＋NEW 0）；③已入 library（同批入館）；④全欄照 doc1709 原文抄錄，— 照錄 —，冇代填。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231094952-82946d，zip sha256 be58a3f9c83a3d897fb2060586282108f407ee391fef36433ff228d2dff37603）；manifest chapter lib-20261231094952-dae958。"
+}
