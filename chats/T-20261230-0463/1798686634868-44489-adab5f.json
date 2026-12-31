@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T111034868-44489-adab5f",
+ "chat_id": "T-20261230-0463",
+ "ts": "2026-12-31T11:10:34.868+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0463｜Store Stock Adjustment｜Audit Plan v2（時效窗）交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231111031-8c4103：T-20261230-0463__S14_AUDIT_PLAN_v2.md（sha256 3667be7a229df9a75c055662fa9bca9dfded8447121fce11fde5a7fd0cd60345；2307 B）。驗收逐條：①指名稽核 script `sip_inbound_audit_v2.py`（sha16 d1a5f0cbe8fda299）＋判據（每項違規列數 0=PASS、>0=FAIL）＋5 項判據清單＋時效窗（cutoff 2026-11-10：素材必須係 2026-11-10 之後新單據、舊紀錄舊種子唔計）；②no_skip 全 5 項標 ✔；③預期輸出格式＋期望列明（本檔只記期望）；④定完 → **PASS**。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231111031-cdb496，zip sha256 0b21cf80363254bd56c70cb6f03a8c4c8a66790e34085ca50106ddec87c01d5a）；manifest chapter lib-20261231111031-d60744。"
+}
