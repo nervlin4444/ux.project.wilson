@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T102656903-44489-05c7c4",
+ "chat_id": "T-20261230-0469",
+ "ts": "2026-12-31T10:26:56.903+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0469｜Store Stock Adjustment｜Publish Generate 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231102641-05f387：T-20261230-0469__S14_PUBLISH_GENERATE_v1.md（sha256 3ef816b360c4d13af06fcff8066e5ea80e22e8015186db9c4e3e4d31647620fa；1030 B）。驗收逐條：①上架＝POST /api/v1/library/import 200 ok（本接口 3 批 book，zip sha256 前16 列於文）；②read-back 對 sha 16/16 相等；③逐件 node id 見 Plan 表；④一致 → PASS。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231102641-556d4e，zip sha256 8c13a39c8f624b8c3d850ad8a9a650c7b9bf1154ad0abf378a04a9336a783567）；manifest chapter lib-20261231102641-20edef。"
+}
