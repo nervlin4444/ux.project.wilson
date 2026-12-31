@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T085911347-60389-b00c2c",
+ "chat_id": "T-20261231-0059",
+ "ts": "2026-12-31T08:59:11.347+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Deposit Fix-up Invoice｜Stage/Generate（素材分發／Jira metadata 樣本（含 log））：落 staging：Stage Plan/Check/Generate/Evaluate（P-TCSIM-1）4 件；代表 `STAGE_0088_W20_CHECK_20261228.md` sha8 2dd2aba8。素材包 DELIVERY_W20_MATERIALS_20261231.zip（68 件，sha8 716943cf）INDEX DELIVERY_W20_INDEX_20261231.md sha8 04fdb23d；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231085612-7e2274：DELIVERY_W20_MATERIALS_20261231.zip"
+}
