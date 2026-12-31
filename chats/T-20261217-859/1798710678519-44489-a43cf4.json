@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T175118519-44489-a43cf4",
+ "chat_id": "T-20261217-859",
+ "ts": "2026-12-31T17:51:18.519+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[補錨 2026-12-31] 本行三向對齊引嘅 simulator 定版 v4＝IFACE_MSSQL_MAP_v4_SHEET13_17_S2S_S2W_20261217.md（原住本機 archive 路徑，未入館）→ 已找回並入 library：lib-20261231175052-860ac8（book lib-20261231175052-b47e80；4222 B；sha256 bfa7c352c2f8e74d…）。行已 Done，worker 唔改 evidence，記於 chat。"
+}
