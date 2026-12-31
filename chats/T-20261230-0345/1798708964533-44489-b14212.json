@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T172244533-44489-b14212",
+ "chat_id": "T-20261230-0345",
+ "ts": "2026-12-31T17:22:44.533+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] 主任 12-31 逐題裁決 q1–q8 已落實：契約更正⑤（收窄）＝transfer out 只 T2S／D2S 調撥出庫單 sync_flag=1；sim 7 個 .py 已改（ist_sync_flag 唯一真源）＋is_pick functional comment；projector 工單 sip-inb-rec-ispick-20261231（ticket 5615）／sip-inb-defect-istar-20261231（ticket 5616）；裁決書入 library lib-20261231172109-25cc8b（book lib-20261231172109-529059）。未做：q3 ZDUMMY（VPN DOWN）、q4／q5 memory-12 找唔到、q6 重出同單驗證要 DB。"
+}
