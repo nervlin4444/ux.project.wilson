@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T114105175-44489-a67092",
+ "chat_id": "T-20261230-0519",
+ "ts": "2026-12-31T11:41:05.175+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0519｜Sales Related Ledger｜Audit Plan v2（時效窗）交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231114101-22220e：T-20261230-0519__S16_AUDIT_PLAN_v2.md（sha256 1ab8a30a57d3fe3730be325a018f79730d0fc8531bf39a34cd7c3480843173a6；2384 B）。驗收逐條：①指名稽核 script `sip_inbound_audit_v2.py`（sha16 d1a5f0cbe8fda299）＋判據（每項違規列數 0=PASS、>0=FAIL）＋4 項判據清單＋時效窗（cutoff 2026-11-10：素材必須係 2026-11-10 之後新單據、舊紀錄舊種子唔計）；②no_skip 全 4 項標 ✔；③預期輸出格式＋期望列明（本檔只記期望）；④定完 → **PASS**。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231114101-7cf2e3，zip sha256 b0c7d2be18bcfb2771162b662381755d7429f172d2166c160174ac03a0235d4c）；manifest chapter lib-20261231114101-bf22d4。"
+}
