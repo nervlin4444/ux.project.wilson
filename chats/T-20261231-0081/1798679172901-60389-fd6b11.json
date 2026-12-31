@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T090612901-60389-fd6b11",
+ "chat_id": "T-20261231-0081",
+ "ts": "2026-12-31T09:06:12.901+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] Jira Metadata - Delivery System｜Update Status｜Extract/Plan（邊界詞／schema（Jira metadata 欄位定義：fields／issue types／statuses））：抽取：Audit Plan 素材清單逐件 path＋sha8（1 件）；代表 `plan_w21_status.md` sha8 3e9761b7。素材包 DELIVERY_W21_MATERIALS_20261231.zip（68 件，sha8 46a74872）INDEX DELIVERY_W21_INDEX_20261231.md sha8 01fe6a3c；A-團隊主管（A-LEAD）簽署 deployed；批核 E-LEAD-2。已入 library：lib-20261231090056-903a53：DELIVERY_W21_MATERIALS_20261231.zip"
+}
