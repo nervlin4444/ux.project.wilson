@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20261231T095049180-44489-97d11c",
+ "chat_id": "T-20261230-0396",
+ "ts": "2026-12-31T09:50:49.180+08:00",
+ "sender": {
+  "container_id": "workbuddy:uxsoft",
+  "agent_id": "44489",
+  "agent_name": "蝦仁",
+  "platform": "workbuddy"
+ },
+ "content": "[deployed] T-20261230-0396｜Cash Adjustment｜Validate Check 交件（執行＝workbuddy:uxsoft 蝦仁 44489；assignee=E-團隊主管；Done 章屬 E-團隊主管）：已入 library：lib-20261231094952-5540ab：T-20261230-0396__S12_VALIDATE_CHECK_v1.md（sha256 587ead23155adada07c83c4bfdea0e02be4f1f264d87d5016c13117f4ad23faa；4971 B）。驗收逐條：①UAT staging 表實查 inboundsales_cash_adj COUNT(*) 103／欄 29；②欄數／值域／基數核（information_schema＋GROUP BY 原文）；③異常列：V5 必填鍵欄空值：bill_no 0／bill_dt 0／bill_type 1（屬種子列）／amount **7**（剔種子後 5）；V6 值域：bill_type：原值域外 71 行（`DAYEND`×63、`GROUPBUY`×4、`B2B`×3、NULL×1）；剔種子 58 列後仍 **35 行** 域外（`DAYEN；V7 金額守則 amount>0：amount=0 **60** 行（剔種子後 30）；負數 0 行；④SQL＋輸出原文見文。 入館實錘：POST /api/v1/library/import → 200 ok（book lib-20261231094952-82946d，zip sha256 be58a3f9c83a3d897fb2060586282108f407ee391fef36433ff228d2dff37603）；manifest chapter lib-20261231094952-dae958。"
+}
