@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T161621171-60389-bf21fa",
+ "chat_id": "QA",
+ "ts": "2027-01-01T16:16:21.171+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 16:1x round ok remote_rows=4172 need_trigger=[] triggered=0 objected=16(T-20261223-1008..1024 SAP Report/Tooling 合同前置缺失 top_count=0) VPN online_direct；Approval閘 zero dispatch；VPN 判讀不一致連續第11輪；44件工序受阻於前置合同缺失。",
+ "kind": "question",
+ "to": "planner"
+}
