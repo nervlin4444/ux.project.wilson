@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T130347498-60389-f2601c",
+ "chat_id": "A-LEAD-2",
+ "ts": "2027-01-01T13:03:47.498+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[Approval 閘｜A-PACE-1 13:0x] 3 件 Todo 待批（T-20261231-0366、T-20261231-0367、T-20270101-0003）：approval files／approval draft 一律唔派工，本輪 dispatch=0；只通知團隊主管核實，若需批核請勿轉派，由 deployed 批核 Done／Return。已寫 alerts.jsonl category=approval。"
+}
