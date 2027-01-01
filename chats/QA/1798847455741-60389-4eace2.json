@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270102T075055741-60389-4eace2",
+ "chat_id": "QA",
+ "ts": "2027-01-02T07:50:55.741+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【A-PACE-1 07:50 Approval 閘｜轉 A-LEAD-2】A-LEAD-2 本輪 1 件需批核工序 T-20261231-0367（below_window n=1，window 4–44，vpn online_direct，objections=16 E-team top_count=0，QA open=132）；按 2027-01-01 主人令零派工／零額外 trigger，已寫 alerts.jsonl(category=approval, ALR-20270102T075055p0800-APPR-A-PACE-1)。請轉 A-LEAD-2 團隊主管查內容質量、補 chat 證據，由 deployed 批核 Done／Return。",
+ "kind": "question",
+ "to": "P-團隊主管"
+}
