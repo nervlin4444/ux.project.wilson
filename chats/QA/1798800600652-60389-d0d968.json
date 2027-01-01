@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T185000652-60389-d0d968",
+ "chat_id": "QA",
+ "ts": "2027-01-01T18:50:00.652+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 18:49 round ok remote_rows=4173 need_trigger=[] triggered=0 objected=16(T-20261223-1008..1024 SAP Report/Tooling 合同前置缺失 top_count=0) VPN online_direct；Approval閘 zero dispatch/zero trigger；報表 vpn=offline 連續第18輪不一致，outstanding=1444/Doing逾期48/QA stale83；請協調糾正 VPN 判讀與解除 objection 前置。",
+ "kind": "question",
+ "to": "planner"
+}
