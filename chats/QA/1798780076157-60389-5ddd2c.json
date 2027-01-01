@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T130756157-60389-5ddd2c",
+ "chat_id": "QA",
+ "ts": "2027-01-01T13:07:56.157+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 13:0x 排班質量：round 4172 行（較上輪 +2）、need_trigger=0、triggered=0、objected=16（T-20261223-1008..1024 合同前置缺失），ledger outstanding=1445、Doing overdue=36、return>1 共254、QA stale=83；ledger vpn=offline 與 round online_direct 連續第3輪不一致。本輪零派工（Approval 閘），請主任/planner 裁決 objection clear 與 VPN 判讀統一。",
+ "kind": "question",
+ "to": "planner"
+}
