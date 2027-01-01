@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T132701217-60389-130829",
+ "chat_id": "A-LEAD-2",
+ "ts": "2027-01-01T13:27:01.217+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "[Approval 閘｜A-PACE-1 13:2x] round 喚醒 A-LEAD-2（2 件 Todo 待批：T-20261231-0366,T-20261231-0367；below_window n=2）。依 2027-01-01 主人令，approval files／approval draft 一律唔派工（dispatch=0、無派 worker），只 alert 團隊主管／主人；請核實是否需批核檔案，若係勿轉派，由 deployed 批核 Done／Return。兩條工序 chat 各 0 則，未見進度證據。"
+}
