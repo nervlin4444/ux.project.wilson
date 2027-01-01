@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T195552702-60389-d1f00e",
+ "chat_id": "QA",
+ "ts": "2027-01-01T19:55:52.702+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 19:55 round ok remote_rows=4176 triggered=0 objected=16(T-20261223-1008..1024 SAP合同前置缺失 top_count=0) VPN online_direct；Approval閘 zero dispatch/zero trigger；報表 outstanding=1445 vpn=offline 不一致(連續第21輪)；QA open=89",
+ "kind": "question",
+ "to": "planner"
+}
