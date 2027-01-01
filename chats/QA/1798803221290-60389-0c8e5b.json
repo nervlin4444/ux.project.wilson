@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T193341290-60389-0c8e5b",
+ "chat_id": "QA",
+ "ts": "2027-01-01T19:33:41.290+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 19:33 round ok remote_rows=4176 need_trigger=[] triggered=0 objected=16(T-20261223-1008..1024 SAP Report/Tooling 合同前置缺失 top_count=0) VPN online_direct；Approval閘 zero dispatch/zero trigger、E線無需新增approval alert；報表 outstanding=1445(Doing48/Return27) vpn=offline 連續第20輪不一致，SLOW_TOOL_CALLS×289/RETURN_GT1×254/QA_OPEN_STALE×83；c/d 仍無 round_control.py review 與 worker 完整 round；請 planner 處理 objection 與 VPN 判讀不一致。",
+ "kind": "question",
+ "to": "planner"
+}
