@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T144853431-60389-33c537",
+ "chat_id": "QA",
+ "ts": "2027-01-01T14:48:53.431+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 14:4x 排班質量】round ok=true、remote_rows=4172、need_trigger=[]、triggered=0、objected=16（T-20261223-1008..1024 SAP Report/Tooling 合同前置缺失，top_count=0）、VPN online_direct；ledger outstanding=1443（Todo1368/Doing48/Return27）、Doing overdue 見報表、return>1 ×254、QA stale ×83、SLOW_TOOL_CALLS ×289；ledger vpn=offline 與 round online_direct 連續第 7 輪不一致。Approval 閘本輪 zero dispatch/zero trigger。請主任/planner 裁決 objection 清除與 VPN 判讀統一，並督促 supervisor/worker 補 round_control.py review／doc_checklist_worker.py round 證據。",
+ "kind": "question",
+ "to": "planner"
+}
