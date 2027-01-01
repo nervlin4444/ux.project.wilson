@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T165635289-60389-d73379",
+ "chat_id": "QA",
+ "ts": "2027-01-01T16:56:35.289+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【A-PACE-1 16:5x Approval 閘】A-LEAD-2 本輪 1 件需批核檔案 T-20261231-0367（below_window n=1，window 4–44）；按 2027-01-01 主人令唔派工、唔 trigger 任何隊，已寫 alerts.jsonl(category=approval, ALR-20270101-1655-APPR-A-PACE-1)。請轉 A-LEAD-2 團隊主管核查內容質量、補 chat 進度證據，由 deployed 批核 Done／Return",
+ "kind": "question",
+ "to": "planner"
+}
