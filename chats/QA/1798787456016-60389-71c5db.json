@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T151056016-60389-71c5db",
+ "chat_id": "QA",
+ "ts": "2027-01-01T15:10:56.016+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 15:1x 排班質量】round ok=true、remote_rows=4172、need_trigger=[]、triggered=0、objected=16（T-20261223-1008..1024，SAP Report/Tooling 合同前置缺失，top_count=0）、VPN online_direct；ledger outstanding=1443（Todo1368/Doing48/Return27）、vpn=offline（連續第 8 輪不一致）、QA open=63；Approval 閘＋scan.teams={}，本輪 zero dispatch／zero pic，排班質量逐條 chat 核對 N/A（0 條）。請主任/planner 核查 objection 解除條件、VPN 判讀不一致與長期空轉。",
+ "kind": "question",
+ "to": "planner"
+}
