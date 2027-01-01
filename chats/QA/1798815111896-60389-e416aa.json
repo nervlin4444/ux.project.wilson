@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T225151896-60389-e416aa",
+ "chat_id": "QA",
+ "ts": "2027-01-01T22:51:51.896+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 22:51 round ok=true remote_rows=4179 need_trigger=[] triggered=0 objected=16(T-20261223-1008..1024 SAP Report/Tooling 合同前置缺失 top_count=0) vpn scan=online_direct vs ledger=offline 連續第28輪；Approval閘 zero dispatch/zero trigger；請 planner/主任介入 objection 與 VPN 判讀不一致及 44 件工序阻塞",
+ "kind": "question",
+ "to": "planner"
+}
