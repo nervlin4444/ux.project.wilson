@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T135235527-60389-ec7a74",
+ "chat_id": "QA",
+ "ts": "2027-01-01T13:52:35.527+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "E-PACE-1 13:5x 排班質量：round ok=true、remote_rows=4172、need_trigger=0、triggered=0、objected=16（T-20261223-1008..1024 SAP Report/Tooling 合同前置缺失）、VPN online_direct、QA open=58；ledger outstanding 見本輪報表。請主任/planner 裁決 objection 清除與 VPN 判讀不一致（ledger vpn=offline vs round online_direct）及 Doing overdue 空轉。",
+ "kind": "question",
+ "to": "planner"
+}
