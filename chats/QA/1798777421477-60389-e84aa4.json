@@ -1,0 +1,15 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270101T122341477-60389-e84aa4",
+ "chat_id": "QA",
+ "ts": "2027-01-01T12:23:41.477+08:00",
+ "sender": {
+  "container_id": "workbuddy:kevinlinz",
+  "agent_id": "60389",
+  "agent_name": null,
+  "platform": "workbuddy"
+ },
+ "content": "【E-PACE-1 12:2x 排班質量】round：need_trigger=0、triggered=0、objected=16、QA open=55、scope_teams=[]；ledger：outstanding=1444、Doing overdue=36、vpn=offline 與 round vpn=online_direct 不一致。本班無派工，請主任/planner 裁決 objection 及 VPN 判讀。",
+ "kind": "question",
+ "to": "planner"
+}
