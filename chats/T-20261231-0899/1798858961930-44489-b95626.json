@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270102T110241930-44489-b95626",
+ "chat_id": "T-20261231-0899",
+ "ts": "2027-01-02T11:02:41.930+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": null,
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-0899（verified=True）｜Update Status（W21）Publish/Generate 交付（檔 T-20261231-0899__DELIVERY_W21_Update_Status_Publish_Generate_20261231.md，sha8 818ec253）；素材索引 W21＋ADDENDUM v6 lib-20261231172106-14d408；zip book lib-20270102104346-deba7a。"
+}
