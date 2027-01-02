@@ -1,0 +1,13 @@
+{
+ "schema": "skcg-chat-msg/1",
+ "id": "MSG-20270102T113814208-44489-89ec6f",
+ "chat_id": "T-20261231-1011",
+ "ts": "2027-01-02T11:38:14.208+08:00",
+ "sender": {
+  "container_id": "qoderwake:59624975e951",
+  "agent_id": "44489",
+  "agent_name": "C-團隊主管",
+  "platform": "qoderwake"
+ },
+ "content": "[deployed] 已入 library：LIB-CKL-T-20261231-1011（verified=True）｜Post Delivery（W25）Archive/Generate 交付（檔 T-20261231-1011__DELIVERY_W25_Post_Delivery_Archive_Generate_20270102.md，sha8 a847d4ee）；素材索引 W25＋ADDENDUM v6 lib-20261231172106-14d408；zip book lib-20270102111205-c1438c。"
+}
